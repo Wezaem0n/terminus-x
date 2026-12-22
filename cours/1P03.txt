@@ -1,0 +1,32 @@
+@intro
+À 300 m de profondeur, l'eau appuie sur un hublot avec la force d'un camion chargé. Et pourtant, l'air au-dessus de ta tête appuie lui aussi sur toi : environ 10 tonnes par mètre carré, sans que tu le sentes.
+Ce chapitre relie deux échelles : les **molécules** qui s'agitent et cognent, et ce que mesure un manomètre.
+@cours
+## Du microscopique au macroscopique
+:def Trois grandeurs ¦ **Masse volumique** $\rho=\frac mV$ : à quel point les molécules sont serrées. **Température** : leur agitation. **Pression** : l'effet de leurs chocs sur les parois.
+:prop Force pressante ¦ Un fluide exerce sur une surface $S$ une force perpendiculaire à la surface, dirigée du fluide vers la paroi : $F=P\times S$, avec $P$ en pascals (Pa), $S$ en m². $1$ bar $=10^5$ Pa.
+:ex Quelle force l'air ($P=1{,}0\times10^5$ Pa) exerce-t-il sur une table de $0{,}80$ m² ? ¦ $F=8{,}0\times10^4$ N, le poids d'environ 8 tonnes. La table tient, car l'air pousse aussi par-dessous.
+## Loi de Mariotte
+:prop Loi de Mariotte ¦ Pour une quantité de gaz donnée, à température constante : $P\times V=\text{constante}$, donc $P_1V_1=P_2V_2$. C'est un **modèle**, valable aux pressions modérées.
+:rem Interprétation ¦ Volume divisé par 2 : les molécules frappent les parois deux fois plus souvent, la pression double.
+## Statique des fluides
+:prop Loi fondamentale ¦ Dans un fluide incompressible au repos, entre $A$ (en haut) et $B$ (en bas) séparés d'une hauteur $h$ : $$P_B-P_A=\rho\,g\,h.$$
+:fig prof
+:demo Équilibre d'une colonne de fluide ¦ On isole une colonne de section $S$ et de hauteur $h$, au repos. Son poids vaut $\rho Sh\,g$. ¦ Elle est à l'équilibre : la poussée du bas compense la poussée du haut et le poids, $P_BS=P_AS+\rho Sh\,g$. ¦ On divise par $S$ : $P_B-P_A=\rho gh$.
+:meth Réflexe ¦ Dans l'eau, la pression augmente d'environ $1$ bar tous les $10$ m. Et elle ne dépend **que** de la profondeur, pas de la forme du récipient.
+@app
+= Une force de 600 N s'exerce sur 0,020 m². Pression, en Pa ? ¦ 30000 ¦ $P=F/S$ ¦ $600/0{,}020=3{,}0\times10^4$ Pa.
+= Un gaz occupe 6,0 L sous 1,0 bar. On le comprime à 2,0 L, à température constante. Pression, en bar ? ¦ 3 ¦ $P_1V_1=P_2V_2$ ¦ $6{,}0/2{,}0=3{,}0$ bar.
+? À la même profondeur, la pression est plus grande… ¦ dans l'eau salée ¦ dans l'eau douce ¦ c'est identique ¦ dans le récipient le plus large ¦ Laquelle est la plus dense ? ¦ $\rho$ est plus grand pour l'eau de mer.
+? Chauffer un gaz dans un volume fixe augmente sa pression, car les molécules… ¦ vont plus vite et frappent plus fort ¦ deviennent plus nombreuses ¦ grossissent ¦ se collent aux parois ¦ Que mesure la température ? ¦ La température traduit l'agitation.
+= Écart de pression, en Pa, entre la surface et le fond d'une piscine de 3,0 m ($g=10$ N/kg) ? ¦ 30000 ¦ $\rho gh$ avec $\rho=1000$. ¦ $1000\times10\times3=3{,}0\times10^4$ Pa.
+@pb Le hublot du sous-marin ¦ Un sous-marin est à $300$ m de profondeur. $\rho=1{,}0\times10^3$ kg/m³, $g=9{,}8$ N/kg, pression atmosphérique $P_0=1{,}0\times10^5$ Pa. À l'intérieur règne $P_0$. Le hublot est un disque de rayon $20$ cm.
+- Calcule la pression de l'eau à cette profondeur. ¦ $P=P_0+\rho gh=1{,}0\times10^5+2{,}94\times10^6\approx3{,}0\times10^6$ Pa, soit $30$ bars. ¦ Loi fondamentale depuis la surface.
+- Calcule la surface du hublot. ¦ $S=\pi r^2=\pi\times0{,}20^2\approx0{,}126$ m². ¦ Convertis en mètres.
+- Calcule la force totale qui pousse le hublot vers l'intérieur. ¦ $F=(P-P_0)S=2{,}94\times10^6\times0{,}126\approx3{,}7\times10^5$ N. ¦ L'air pousse dans l'autre sens.
+- À quelle masse cela correspond-il ? ¦ $m=\frac Fg\approx3{,}8\times10^4$ kg, soit près de $38$ tonnes. ¦ $P=mg$.
+@plus Le baromètre et l'aspirateur impossible ¦ Au XVIIᵉ siècle, les fontainiers de Florence constatent qu'aucune pompe aspirante ne monte l'eau à plus de 10 m. Torricelli comprend pourquoi. ¦ Dans l'atmosphère, $\rho$ varie avec l'altitude. La loi devient $dP=-\rho g\,dz$, une **équation différentielle** dont la solution est une exponentielle : c'est l'atmosphère isotherme de MPSI.
+- On retourne un tube plein de mercure dans une cuve. Il reste une colonne de $76$ cm, avec du vide au-dessus. Retrouve la pression atmosphérique ($\rho=13\,600$ kg/m³, $g=9{,}81$). ¦ $P_0=0+\rho gh=13600\times9{,}81\times0{,}76\approx1{,}01\times10^5$ Pa. ¦ Dans le vide, la pression est nulle.
+- Quelle hauteur aurait-on avec de l'eau ? ¦ $h=\frac{P_0}{\rho g}=\frac{1{,}01\times10^5}{1000\times9{,}81}\approx10{,}3$ m. ¦ Même pression, autre masse volumique.
+- Explique alors la limite des pompes aspirantes. ¦ Une pompe ne « tire » pas l'eau : elle fait le vide, et c'est l'atmosphère qui pousse l'eau. Elle ne peut pas pousser plus haut que $10{,}3$ m. ¦ Qui fait vraiment monter l'eau ?
+- Peut-on boire à la paille depuis le 5ᵉ étage ($15$ m) ? ¦ Non, même avec des poumons parfaits : $15>10{,}3$. ¦ Applique la question précédente.

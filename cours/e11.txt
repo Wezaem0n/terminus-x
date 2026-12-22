@@ -1,0 +1,33 @@
+@intro
+Pourquoi l'eau, indispensable, ne coûte presque rien, alors que le diamant, inutile, coûte une fortune ? Ce paradoxe a occupé les économistes pendant un siècle. La réponse tient en un mot : **la marge**. Ce qui compte n'est pas l'utilité de toute l'eau du monde, mais celle du prochain verre.
+@cours
+## Offre et demande
+:def Marché ¦ Lieu, réel ou non, où se rencontrent une offre et une demande et où se forme un prix. C'est une **institution** : il a besoin de règles (droits de propriété, contrats, monnaie).
+:prop Loi de la demande ¦ Quand le prix monte, la quantité demandée baisse : effet de **revenu** (on peut moins acheter) et de **substitution** (on se tourne vers autre chose).
+:prop Loi de l'offre ¦ Quand le prix monte, la quantité offerte augmente : produire davantage devient rentable malgré un **coût marginal** croissant.
+:def Équilibre ¦ Prix pour lequel offre et demande sont égales. Au-dessus : excédent, le prix baisse. En dessous : pénurie, il monte.
+:fig offre
+:meth Déplacement ou mouvement ? ¦ Si le **prix** change, on se déplace *le long* de la courbe. Si **autre chose** change (revenus, goûts, coûts, taxe), c'est la courbe entière qui se déplace.
+:ex Une sécheresse détruit une partie du blé. Que deviennent le prix et la quantité ? ¦ L'offre se déplace vers la gauche : le prix monte, la quantité échangée baisse.
+## Surplus et élasticité
+:def Surplus ¦ **Consommateur** : différence entre ce qu'il était prêt à payer et le prix. **Producteur** : différence entre le prix et son coût marginal. En concurrence parfaite, la somme est maximale.
+:def Élasticité-prix ¦ $$e=\frac{\text{variation de la quantité demandée en }\%}{\text{variation du prix en }\%}$$ Demande élastique : $|e|>1$ (voyages). Inélastique : $|e|<1$ (essence, tabac).
+:prop Concurrence parfaite ¦ Cinq hypothèses : atomicité, homogénéité du produit, libre entrée, information parfaite, mobilité des facteurs. Chaque entreprise est alors **preneuse de prix** et produit jusqu'à $P=C_m$.
+:rem Une taxe ¦ Elle fait monter le prix payé, baisser le prix reçu et réduit la quantité. La charge se partage : le côté le **moins élastique** en paie la plus grande part.
+@app
+? Le prix du café baisse. Sur le marché du café, la courbe de demande… ¦ ne bouge pas ¦ se déplace à droite ¦ se déplace à gauche ¦ disparaît ¦ Prix du bien lui-même. ¦ On se déplace le long de la courbe.
+? Le prix du thé, substitut du café, augmente. La demande de café… ¦ augmente ¦ baisse ¦ ne change pas ¦ devient nulle ¦ On remplace l'un par l'autre. ¦ La courbe se déplace vers la droite.
+= Le prix augmente de 10 %, la quantité demandée baisse de 4 %. Élasticité ? ¦ -0.4 ¦ Quantité sur prix. ¦ $\frac{-4}{10}=-0{,}4$ : demande inélastique.
+? Un vendeur dont la demande est inélastique augmente son prix. Sa recette… ¦ augmente ¦ baisse ¦ ne change pas ¦ devient nulle ¦ $P\times Q$ ¦ $P$ augmente plus que $Q$ ne baisse.
+= Demande : $Q=100-2P$. Offre : $Q=3P$. Prix d'équilibre ? ¦ 20 ¦ Égalise. ¦ $100=5P$.
+@pb Une taxe sur les cigarettes ¦ Sur un marché, $Q_d=120-4P$ et $Q_o=2P$ ($Q$ en milliers, $P$ en euros). L'État impose une taxe de $6$ € par paquet, payée par les vendeurs.
+- Calcule l'équilibre sans taxe. ¦ $120-4P=2P$, donc $P=20$ € et $Q=40$. ¦ Offre = demande.
+- Écris la nouvelle offre, puis le nouvel équilibre. ¦ Le vendeur reçoit $P-6$ : $Q_o=2(P-6)$. $120-4P=2P-12$, donc $P=22$ € et $Q=32$. ¦ Que touche le vendeur ?
+- Qui supporte la taxe ? ¦ L'acheteur paie $2$ € de plus, le vendeur touche $16$ € au lieu de $20$ : il en supporte $4$. ¦ Compare à 20 €.
+- Pourquoi le vendeur en paie-t-il plus ici ? ¦ Autour de l'équilibre, la demande est plus sensible au prix que l'offre : c'est le côté le moins élastique qui paie. ¦ Compare les coefficients 4 et 2.
+- Calcule la recette de l'État et la perte sèche. ¦ Recette : $6\times32=192$ milliers d'euros. Perte sèche : triangle de base $6$ et de hauteur $8$, soit $24$. Des échanges utiles aux deux n'ont plus lieu. ¦ Aire d'un triangle.
+@plus Maximiser comme un entrepreneur ¦ Une petite entreprise en concurrence vend au prix $P=40$. Son coût total est $C(q)=q^2+4q+100$. Jusqu'où produire ? ¦ C'est la condition $P=C_m$, au cœur de la **microéconomie** de prépa ECG. À HEC, les maths et l'économie se rejoignent exactement là : optimisation, dérivées, puis fonctions de plusieurs variables.
+- Écris le profit et sa dérivée. ¦ $\pi(q)=40q-q^2-4q-100=-q^2+36q-100$ et $\pi'(q)=36-2q$. ¦ Recette − coût.
+- Trouve la production optimale et le profit. ¦ $q=18$, $\pi=-324+648-100=224$. ¦ $\pi'(q)=0$
+- Vérifie que $P=C_m$. ¦ $C_m(q)=2q+4=40$ pour $q=18$. Tant que l'unité suivante rapporte plus qu'elle ne coûte, on produit. ¦ Coût marginal = dérivée du coût.
+- À partir de quel prix l'entreprise couvre-t-elle tous ses coûts ? ¦ Au minimum du coût moyen $CM(q)=q+4+\frac{100}q$, atteint en $q=10$ : $P=24$. En dessous, elle fait des pertes et finit par sortir du marché à long terme. ¦ Dérive le coût moyen.

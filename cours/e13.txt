@@ -1,0 +1,33 @@
+@intro
+Le marché fixe bien le prix des tomates. Mais qui paie pour l'air pollué ? Qui finance un phare que tout le monde voit ? Et comment acheter une voiture d'occasion quand le vendeur en sait plus que toi ? Trois situations où le marché **seul** échoue.
+@cours
+## Les externalités
+:def Externalité ¦ Effet d'une activité sur d'autres personnes, sans compensation monétaire. **Négative** : pollution, bruit. **Positive** : vaccination, éducation, abeilles d'un apiculteur.
+:prop Pourquoi c'est un échec ¦ Le pollueur ignore une partie du coût : il produit **trop**. Celui qui crée un effet positif n'en touche pas tout le bénéfice : il produit **trop peu**.
+:prop Trois remèdes ¦ **Réglementation** : normes, interdictions. **Taxe** : le pollueur paie (Pigou). **Marché de quotas** : on fixe un plafond total et les entreprises échangent des droits d'émission.
+:fig externe
+## Biens communs et biens collectifs
+:def Deux critères ¦ **Rivalité** : ma consommation prive-t-elle les autres ? **Exclusion** : peut-on empêcher d'accéder celui qui ne paie pas ?
+:rem Quatre cas ¦ Privatif (pomme) : rival, exclusif. **Commun** (poissons) : rival, non exclusif. **Collectif** (éclairage public) : ni l'un ni l'autre. De club (abonnement vidéo) : non rival, exclusif.
+:def Deux problèmes ¦ Bien collectif : le **passager clandestin** profite sans payer, donc personne ne finance. Bien commun : la **surexploitation**. Elinor Ostrom a montré que des communautés peuvent aussi les gérer elles-mêmes.
+## Asymétries d'information
+:def Sélection adverse ¦ **Avant** le contrat, l'un en sait plus que l'autre. Voitures d'occasion (Akerlof) : les acheteurs craignent les mauvaises et offrent un prix moyen, les vendeurs de bonnes voitures s'en vont, le marché se vide.
+:def Aléa moral ¦ **Après** le contrat, on change de comportement parce qu'on est couvert : l'assuré fait moins attention.
+:rem Remèdes ¦ Contrôle technique, garanties, labels pour la première. Franchise, bonus-malus pour le second.
+@app
+? Ton voisin repeint sa façade et ta rue devient plus belle. C'est… ¦ une externalité positive ¦ une externalité négative ¦ un bien commun ¦ un aléa moral ¦ Tu en profites sans payer. ¦ Il n'est pas rémunéré pour cet effet.
+? Les bancs de thon en haute mer sont un bien… ¦ commun ¦ collectif ¦ privatif ¦ de club ¦ Rival ? Exclusif ? ¦ Rival mais non exclusif, d'où la surpêche.
+? Un assuré roule plus vite parce qu'il est bien couvert. C'est… ¦ l'aléa moral ¦ la sélection adverse ¦ une externalité positive ¦ un passager clandestin ¦ Avant ou après le contrat ? ¦ Le comportement change après la signature.
+? Un quota d'émission échangeable permet surtout… ¦ de réduire la pollution là où cela coûte le moins ¦ de polluer sans limite ¦ de supprimer les usines ¦ d'augmenter les prix ¦ Qui vend ses droits ? ¦ L'entreprise pour qui dépolluer est bon marché.
+? Le problème du passager clandestin concerne surtout… ¦ les biens collectifs ¦ les pommes ¦ le cinéma ¦ les voitures ¦ On ne peut exclure personne. ¦ Chacun attend que les autres paient.
+@pb Deux usines et un lac ¦ Deux usines rejettent chacune 100 tonnes de polluant. L'État veut réduire le total de moitié. Dépolluer coûte 10 € la tonne à l'usine A et 40 € à l'usine B.
+- Norme uniforme : chacune réduit de 50 tonnes. Coût total ? ¦ $50\times10+50\times40=2\,500$ €. ¦ Deux coûts à ajouter.
+- L'État distribue 50 quotas à chacune, échangeables. Qui vend à qui ? ¦ A dépollue au-delà de son obligation et vend ses quotas à B, à un prix compris entre 10 et 40 €. ¦ Pour qui est-ce le moins cher ?
+- Quel est le coût total final de dépollution ? ¦ A réduit de 100 tonnes, B de 0 : $1\,000$ €. Même résultat pour le lac, 2,5 fois moins cher. ¦ Qui dépollue au final ?
+- Quelle taxe donnerait la même réduction ? ¦ Toute taxe entre 10 et 40 € la tonne : A préfère dépolluer, B préfère payer. ¦ Compare taxe et coût de dépollution.
+- Donne une limite de chaque instrument. ¦ Taxe : on ne connaît pas d'avance la quantité polluée. Quotas : le prix peut être instable ou trop bas si l'on en distribue trop. ¦ Prix fixé ou quantité fixée ?
+@plus Pourquoi le marché des bonnes voitures disparaît ¦ La qualité $q$ d'une voiture est répartie uniformément entre 0 et 100. Le vendeur la connaît et accepte tout prix au moins égal à $q$. L'acheteur ne la connaît pas, mais la voiture vaut $1{,}5\,q$ pour lui. ¦ C'est l'article d'**Akerlof** (1970), prix Nobel 2001. Le même mécanisme explique la crise des subprimes et l'assurance santé obligatoire.
+- Si la qualité était connue de tous, les échanges auraient-ils lieu ? ¦ Toujours : chaque voiture vaut plus pour l'acheteur que pour le vendeur. ¦ Compare $1{,}5q$ et $q$.
+- L'acheteur propose un prix $P\leq100$. Quelles voitures sont à vendre ? Quelle est leur qualité moyenne ? ¦ Celles dont $q\leq P$ : en moyenne $\frac P2$. ¦ Qui accepte $P$ ?
+- Combien vaut en moyenne une voiture vendue, pour l'acheteur ? ¦ $1{,}5\times\frac P2=0{,}75P<P$. ¦ Multiplie.
+- Conclus. ¦ Quel que soit $P$, l'acheteur y perd : aucun échange n'a lieu, alors que tous seraient avantageux. L'information cachée a détruit le marché. ¦ Acheterais-tu ?

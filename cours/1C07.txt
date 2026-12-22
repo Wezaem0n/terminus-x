@@ -1,0 +1,31 @@
+@intro
+L'arôme de banane d'un bonbon n'a jamais vu de banane : il sort d'un ballon chauffé pendant une heure. Fabriquer une molécule, c'est une recette en quatre temps : **transformer, isoler, purifier, vérifier**.
+@cours
+## Les étapes
+:def 1. Transformation ¦ On mélange les réactifs, souvent avec un catalyseur, et on chauffe pour accélérer.
+:prop Montage à reflux ¦ Le réfrigérant liquéfie les vapeurs, qui retombent dans le ballon. On chauffe longtemps **sans perdre de matière**. Le réfrigérant reste ouvert en haut pour éviter une surpression.
+:fig reflux
+:def 2. Isolement ¦ On sépare le produit du mélange : décantation ou extraction pour un liquide, filtration (Büchner) pour un solide.
+:def 3. Purification ¦ **Distillation** pour un liquide (selon les températures d'ébullition), **recristallisation** pour un solide.
+:def 4. Analyse ¦ **CCM** (une tache unique au bon niveau), température de fusion ou d'ébullition, indice de réfraction, spectre IR.
+## Rendement
+:prop Rendement d'une synthèse ¦ $$\eta=\frac{n_{\text{obtenue}}}{n_{\text{max}}}=\frac{m_{\text{obtenue}}}{m_{\text{max}}}$$ $n_{\text{max}}$ se calcule avec le réactif limitant.
+:meth Calculer un rendement ¦ 1. Quantités initiales. 2. Réactif limitant et $x_{max}$. 3. Masse maximale de produit. 4. Rapport avec la masse pesée.
+:rem Où est passé le reste ? ¦ Réaction non totale, réactions parasites, pertes lors des transferts et des lavages.
+@app
+? Le rôle principal du reflux est de… ¦ chauffer sans perdre de matière ¦ refroidir le ballon ¦ distiller le produit ¦ filtrer ¦ Que deviennent les vapeurs ? ¦ Elles se condensent et retombent.
+? Pour purifier un solide, on utilise… ¦ la recristallisation ¦ la distillation ¦ le reflux ¦ la CCM ¦ Dissoudre à chaud, refroidir. ¦ Les impuretés restent en solution.
+= Masse maximale 26,0 g, obtenue 13,0 g. Rendement, en % ? ¦ 50 ¦ Rapport des masses. ¦ $13/26$.
+? Une CCM du produit montre deux taches. Le produit est… ¦ impur ¦ pur ¦ absent ¦ gazeux ¦ Une espèce pure donne une tache. ¦ Il reste une autre espèce.
+? Un catalyseur… ¦ accélère sans figurer dans le bilan ¦ augmente la masse maximale ¦ est le réactif limitant ¦ ralentit la réaction ¦ Il est régénéré. ¦ Il ne change pas $x_{max}$.
+@pb L'arôme de banane ¦ On chauffe à reflux $30{,}0$ g d'acide éthanoïque ($M=60$) et $17{,}6$ g d'alcool isoamylique ($M=88$), avec un peu d'acide sulfurique. Acide + alcool → ester + eau, coefficients 1. L'ester a pour masse molaire $130$ g/mol. On obtient $18{,}2$ g d'ester.
+- Calcule les quantités de réactifs. ¦ $n(\text{acide})=0{,}500$ mol et $n(\text{alcool})=0{,}200$ mol. ¦ $m/M$
+- Quel est le réactif limitant ? ¦ L'alcool : $x_{max}=0{,}200$ mol. ¦ Coefficients égaux à 1.
+- Calcule la masse maximale d'ester. ¦ $0{,}200\times130=26{,}0$ g. ¦ $n=x_{max}$
+- Calcule le rendement. ¦ $\frac{18{,}2}{26{,}0}=70\,\%$. ¦ Obtenu sur maximal.
+- L'ester (densité 0,87) n'est pas miscible à l'eau. Comment l'isoler ? ¦ On ajoute de l'eau salée, on décante : l'ester est au-dessus. On le lave, on le sèche, puis on le distille. ¦ Ampoule à décanter.
+@plus Dix étapes, un gramme ¦ Un médicament demande souvent une dizaine d'étapes de synthèse. Même si chacune marche bien, le résultat final peut être décevant. ¦ C'est le problème de la **synthèse multi-étapes** de terminale. Les plans « convergents » ont permis de fabriquer des anticancéreux qu'on ne pouvait pas extraire des plantes en quantité suffisante.
+- Cinq étapes à $80\,\%$ chacune. Quel est le rendement global ? ¦ $0{,}8^5\approx33\,\%$. ¦ On multiplie.
+- Dix étapes : quel rendement par étape faut-il pour garder $50\,\%$ à la fin ? On donne $0{,}93^{10}\approx0{,}48$ et $0{,}94^{10}\approx0{,}54$. ¦ Environ $93$ à $94\,\%$ à chaque étape : très exigeant. ¦ Résous $r^{10}=0{,}5$.
+- On peut préparer $A$ (4 étapes) et $B$ (4 étapes) séparément, puis les assembler (1 étape). Compare à 9 étapes en ligne, à $80\,\%$ chacune, pour le trajet le plus long. ¦ En ligne : $0{,}8^9\approx13\,\%$. Convergent : $0{,}8^5\approx33\,\%$ sur chaque branche. ¦ Combien d'étapes subit chaque matière première ?
+- Pourquoi placer l'étape la moins efficace au début ? ¦ Le rendement global est le même (c'est un produit), mais on gaspille des réactifs simples et bon marché plutôt qu'une molécule qui a déjà coûté des semaines de travail. ¦ Le produit dépend-il de l'ordre ? Et le coût ?

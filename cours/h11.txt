@@ -1,0 +1,34 @@
+@intro
+Le 14 juillet 1789 au soir, Louis XVI note « Rien » dans son carnet. Il parlait de la chasse. En trois ans, une monarchie vieille de plusieurs siècles va disparaître, et la question posée ce jour-là n'est toujours pas refermée : **qui a le droit de gouverner ?**
+@cours
+## Pourquoi 1789 ?
+:rem Trois crises en même temps ¦ **Financière** : l'État est endetté, notamment par la guerre d'Amérique. **Économique** : mauvaise récolte de 1788, le pain au plus haut. **Politique et sociale** : une société d'ordres (clergé, noblesse, tiers état) contestée par les Lumières.
+:fig frise
+## 1789–1792 : la monarchie constitutionnelle
+:prop Été 1789 ¦ **17 juin** : le tiers état se proclame Assemblée nationale. **20 juin** : serment du Jeu de paume. **14 juillet** : prise de la Bastille. **4 août** : abolition des privilèges. **26 août** : Déclaration des droits de l'homme et du citoyen.
+:def Souveraineté nationale ¦ Le pouvoir vient de la nation, non plus de Dieu à travers le roi.
+:rem La rupture ¦ Fuite du roi arrêtée à Varennes (juin 1791), guerre contre l'Autriche (avril 1792), chute de la monarchie le **10 août 1792**.
+## 1792–1799 : la République
+:prop La Convention ¦ République proclamée en septembre 1792. Louis XVI est exécuté le 21 janvier 1793. Guerre extérieure et guerre civile (Vendée) conduisent à la **Terreur** (1793–1794), qui s'achève avec la chute de Robespierre le 9 thermidor.
+:rem Un acquis et une limite ¦ Première abolition de l'esclavage en février 1794. Mais les femmes restent sans droits politiques, malgré Olympe de Gouges (Déclaration de 1791), guillotinée en 1793.
+## 1799–1815 : Napoléon
+:prop Consolider ou trahir ? ¦ Coup d'État du 18 brumaire (novembre 1799), Empire en 1804. Il garde l'égalité civile (**Code civil**, 1804), l'administration (préfets, lycées), mais supprime les libertés politiques et rétablit l'esclavage en 1802.
+:rem La chute ¦ Austerlitz (1805), désastre de Russie (1812), Waterloo (18 juin 1815). Le congrès de Vienne redessine l'Europe des rois, mais les idées de nation et de liberté ont circulé.
+:meth Rédiger une réponse à une question problématisée ¦ Une idée par paragraphe : **affirmer, expliquer, illustrer** par un fait daté. Termine en répondant à la question.
+@app
+? L'abolition des privilèges date du… ¦ 4 août 1789 ¦ 14 juillet 1789 ¦ 26 août 1789 ¦ 10 août 1792 ¦ Une nuit d'été. ¦ Votée dans la nuit du 4 août.
+? La souveraineté nationale signifie que le pouvoir vient… ¦ de la nation ¦ du roi ¦ de l'Église ¦ de l'armée ¦ Article 3 de la Déclaration. ¦ C'est la vraie rupture.
+? La monarchie tombe le… ¦ 10 août 1792 ¦ 14 juillet 1789 ¦ 21 janvier 1793 ¦ 18 juin 1815 ¦ Prise des Tuileries. ¦ La République est proclamée le mois suivant.
+? Napoléon conserve de la Révolution… ¦ l'égalité civile ¦ la liberté de la presse ¦ les élections libres ¦ la République ¦ Code civil. ¦ Mais il réduit fortement les libertés.
+? Le congrès de Vienne (1815) cherche à… ¦ rétablir l'ordre des monarchies ¦ créer des nations libres ¦ étendre la République ¦ abolir la noblesse ¦ Autriche, Prusse, Russie, Royaume-Uni. ¦ Les mouvements nationaux y répondront.
+@pb Question problématisée ¦ « En quoi les années 1789 à 1815 marquent-elles une rupture durable en France ? » Prépare ta réponse au brouillon.
+- Quels sont les bornes et le mot clé du sujet ? ¦ De la réunion des États généraux à Waterloo. Mot clé : « rupture **durable** » : il faut dire ce qui change et ce qui reste après 1815. ¦ Souligne chaque terme.
+- Premier paragraphe : quelle rupture politique ? ¦ Fin de la monarchie absolue, souveraineté nationale, Déclaration de 1789, première République. ¦ Qui détient le pouvoir ?
+- Deuxième paragraphe : quelle rupture sociale ? ¦ Fin de la société d'ordres (4 août), égalité devant la loi, vente des biens nationaux, Code civil. ¦ Et la vie des gens ?
+- Troisième paragraphe : quelles limites ? ¦ Terreur, dictature impériale, femmes et esclaves exclus, retour des rois en 1815. ¦ Qu'est-ce qui n'a pas tenu ?
+- Conclus en deux phrases. ¦ Le régime politique reste instable, mais l'égalité civile et l'idée de nation survivent à tous les régimes suivants. La Révolution devient une référence pour tout le XIXᵉ siècle. ¦ Réponds à « durable ».
+@plus Un même événement, trois récits ¦ La Révolution est-elle née de la misère, des idées ou d'un accident politique ? Les historiens ne sont pas d'accord, et c'est normal. ¦ Comprendre comment un récit se construit, c'est l'**historiographie**. À l'oral de français de l'X ou en culture générale à HEC, savoir discuter une interprétation vaut mieux que réciter.
+- Pour Tocqueville, la Révolution **continue** la monarchie. Quel argument peut-on trouver ? ¦ La centralisation : préfets et administration prolongent l'œuvre des rois. ¦ Regarde l'État, pas le régime.
+- Une lecture marxiste y voit la victoire de la bourgeoisie. Qu'est-ce qui l'appuie, qu'est-ce qui la gêne ? ¦ Appui : fin des privilèges, liberté d'entreprendre, propriété. Gêne : des nobles libéraux y participent, et les paysans et sans-culottes jouent un rôle décisif. ¦ Qui agit ? Qui en profite ?
+- Pour Furet, c'est d'abord une révolution **politique**. Quelle question cela pose-t-il ? ¦ Si les idées ont un rôle moteur, la Terreur est-elle un accident dû à la guerre, ou une possibilité contenue dès 1789 ? ¦ Relie 1789 et 1793.
+- Pourquoi ces lectures peuvent-elles être vraies ensemble ? ¦ Elles ne regardent pas la même échelle : temps long de l'État, conflits sociaux, enchaînement des événements. ¦ Mêmes faits, questions différentes.

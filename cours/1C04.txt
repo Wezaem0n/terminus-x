@@ -1,0 +1,34 @@
+@intro
+L'eau est liquide, le dioxyde de carbone est un gaz. Les deux molécules ont pourtant trois atomes. Ce qui les sépare, c'est leur **forme** : l'une est coudée, l'autre droite.
+Avec un crayon, un schéma de Lewis et une règle simple (les électrons se repoussent), tu vas prévoir la forme des molécules.
+@cours
+## Schéma de Lewis
+:def Doublets ¦ Les électrons de valence se regroupent en doublets **liants** (une liaison entre deux atomes) ou **non liants** (portés par un seul atome).
+:meth Nombre de liaisons ¦ Pour s'entourer de 8 électrons (2 pour H) : H fait 1 liaison, O en fait 2 et garde 2 doublets non liants, N en fait 3 et garde 1 doublet, C en fait 4.
+:def Lacune électronique ¦ Un atome qui n'a pas ses 8 électrons possède une lacune, notée par un rectangle vide. Exemple : le bore dans $\text{BF}_3$, l'ion $\text{H}^+$.
+:rem Ions ¦ $\text{H}_3\text{O}^+$ : l'oxygène a 3 liaisons et 1 doublet, il porte la charge $+$. $\text{HO}^-$ : 1 liaison et 3 doublets, charge $-$.
+## Géométrie
+:prop Répulsion des doublets ¦ Les doublets autour d'un atome se placent le plus loin possible les uns des autres. Une liaison double compte pour **une** direction.
+:rem Formes à connaître ¦ $\text{CH}_4$ : 4 directions, tétraédrique (109°). $\text{NH}_3$ : 3 liaisons + 1 doublet, pyramidale. $\text{H}_2\text{O}$ : 2 liaisons + 2 doublets, **coudée** (105°). $\text{CO}_2$ : 2 directions, **linéaire**. $\text{BF}_3$, $\text{H}_2\text{CO}$ : 3 directions, plane triangulaire.
+:fig molec
+## Polarité
+:def Électronégativité ¦ Capacité d'un atome à attirer les électrons d'une liaison. Elle augmente vers la droite et vers le haut du tableau périodique : F > O > N ≈ Cl > C > H.
+:prop Molécule polaire ¦ Une liaison est polarisée si les électronégativités sont assez différentes. Une molécule est **polaire** si les centres des charges partielles $+$ et $-$ ne coïncident pas. Une molécule symétrique peut avoir des liaisons polarisées et être apolaire.
+:ex $\text{CO}_2$ est-elle polaire ? ¦ Les liaisons C=O le sont, mais la molécule est linéaire et symétrique : les deux effets se compensent. Elle est apolaire.
+@app
+= Nombre de doublets non liants dans la molécule d'eau ? ¦ 2 ¦ Tous sur l'oxygène. ¦ O : 6 électrons de valence, 2 engagés.
+? La molécule d'ammoniac $\text{NH}_3$ est… ¦ pyramidale ¦ plane ¦ linéaire ¦ coudée ¦ N'oublie pas le doublet. ¦ 4 directions, dont un doublet non liant.
+? Laquelle est apolaire ? ¦ $\text{CH}_4$ ¦ $\text{H}_2\text{O}$ ¦ $\text{NH}_3$ ¦ $\text{HCl}$ ¦ La plus symétrique. ¦ Tétraèdre régulier.
+? Dans HCl, la charge partielle négative est sur… ¦ Cl ¦ H ¦ les deux ¦ aucun ¦ Le plus électronégatif. ¦ Cl attire les électrons.
+? L'atome qui possède une lacune est… ¦ B dans $\text{BF}_3$ ¦ N dans $\text{NH}_3$ ¦ C dans $\text{CH}_4$ ¦ O dans $\text{H}_2\text{O}$ ¦ Compte les électrons autour. ¦ 3 liaisons, soit 6 électrons.
+@pb Trois molécules de l'air ¦ On étudie $\text{CO}_2$, $\text{H}_2\text{O}$ et $\text{H}_2\text{CO}$ (méthanal). Électrons de valence : C 4, O 6, H 1.
+- Combien de doublets faut-il placer dans $\text{CO}_2$ ? ¦ $4+2\times6=16$ électrons, soit 8 doublets. ¦ Additionne, divise par 2.
+- Donne son schéma de Lewis et sa géométrie. ¦ O=C=O avec 2 doublets non liants sur chaque O : linéaire. ¦ C fait 4 liaisons.
+- Même question pour $\text{H}_2\text{CO}$. ¦ 12 électrons, 6 doublets : C lié à deux H et par une double liaison à O, qui garde 2 doublets. 3 directions : plane triangulaire. ¦ La double liaison compte pour une direction.
+- Lesquelles sont polaires ? ¦ $\text{H}_2\text{O}$ (coudée) et $\text{H}_2\text{CO}$ (charge partielle négative du côté de O). Pas $\text{CO}_2$. ¦ Cherche la symétrie.
+- Que se passerait-il si l'eau était linéaire ? ¦ Elle serait apolaire, avec des interactions bien plus faibles : elle bouillirait à très basse température. Pas d'océans. ¦ Relie polarité et cohésion.
+@plus Prévoir une molécule jamais vue ¦ On te donne la règle de répulsion des doublets et rien d'autre. Jusqu'où peut-on aller ? ¦ C'est la **théorie VSEPR**. Elle prévoit la forme mais pas tout : pour comprendre les doubles liaisons ou la couleur, il faut les orbitales, en physique quantique.
+- Pourquoi l'angle passe-t-il de $109°$ dans $\text{CH}_4$ à $107°$ dans $\text{NH}_3$ puis $105°$ dans $\text{H}_2\text{O}$ ? ¦ Un doublet non liant est plus près du noyau et prend plus de place : il repousse davantage les liaisons, qui se resserrent. ¦ Compte les doublets non liants.
+- Prévois la forme de $\text{H}_3\text{O}^+$. ¦ 3 liaisons + 1 doublet : pyramidale, comme $\text{NH}_3$, qui a le même nombre d'électrons. ¦ À quelle molécule ressemble-t-il ?
+- $\text{NH}_3$ et $\text{BF}_3$ réagissent sans perdre d'atome. Propose une explication. ¦ N a un doublet non liant, B une lacune : le doublet de N comble la lacune de B et forme une liaison N–B. ¦ L'un a trop, l'autre pas assez.
+- Le soufre est sous l'oxygène dans le tableau. Prévois la forme de $\text{H}_2\text{S}$ et compare sa polarité à celle de l'eau. ¦ Même colonne, même schéma de Lewis : coudée. Mais S est moins électronégatif que O : moins polaire. D'où son ébullition vers $-60$ °C. ¦ Même famille chimique.

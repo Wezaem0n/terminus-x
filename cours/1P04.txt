@@ -1,0 +1,31 @@
+@intro
+Une sonde spatiale coupe ses moteurs et continue pendant des années. Une voiture coupe son moteur et s'arrête. La différence n'est pas dans l'objet, mais dans **les forces qui agissent**.
+L'idée à retenir va contre l'intuition : une force ne donne pas la vitesse, elle **change** la vitesse.
+@cours
+## Vecteur variation de vitesse
+:def Vecteur vitesse ¦ Au point $M_i$ d'un enregistrement, $\vec v_i\approx\dfrac{\overrightarrow{M_iM_{i+1}}}{\Delta t}$. Il est tangent à la trajectoire et dans le sens du mouvement.
+:def Variation de vitesse ¦ $\Delta\vec v=\vec v_{i+1}-\vec v_i$. Il n'est pas nul si la valeur change, **ou** si la direction change.
+## Lien avec les forces
+:prop Relation approchée ¦ Pour un système de masse $m$ assimilé à un point, entre deux instants proches : $$m\frac{\Delta\vec v}{\Delta t}\approx\sum\vec F.$$ $\Delta\vec v$ a donc la direction et le sens de la somme des forces.
+:rem Deux cas ¦ $\sum\vec F=\vec0$ : $\Delta\vec v=\vec0$, le vecteur vitesse est constant (principe d'inertie). Et à somme de forces égale, plus la masse est grande, plus la variation est petite.
+:fig force
+:ex Une balle de 0,10 kg passe de 0 à 30 m/s en 5,0 ms sous un coup de raquette. Force moyenne ? ¦ $F\approx0{,}10\times\frac{30}{5{,}0\times10^{-3}}=600$ N, bien plus que son poids (1 N).
+:meth Exploiter une chronophotographie ¦ 1. Trace $\vec v_i$ et $\vec v_{i+1}$ à l'échelle. 2. Reporte-les au même point. 3. Construis $\Delta\vec v$ du bout de $\vec v_i$ au bout de $\vec v_{i+1}$. 4. Compare avec les forces.
+:rem Chute libre ¦ Seul le poids agit : $m\frac{\Delta\vec v}{\Delta t}\approx m\vec g$. La masse se simplifie, $\Delta\vec v\approx\vec g\,\Delta t$ : tous les corps tombent de la même façon dans le vide.
+@app
+= Une force de 12 N agit pendant 0,50 s sur un objet de 3,0 kg au repos. Vitesse acquise, en m/s ? ¦ 2 ¦ $\Delta v=\frac{F\Delta t}m$ ¦ $12\times0{,}5/3=2$ m/s.
+? Le vecteur vitesse d'un avion est constant. La somme des forces est… ¦ nulle ¦ vers l'avant ¦ égale au poids ¦ vers le haut ¦ $\Delta\vec v=\vec0$ ¦ Poussée et frottements se compensent, portance et poids aussi.
+? Une balle est lancée vers le haut, sans frottements. Au sommet, $\Delta\vec v$ est… ¦ vers le bas ¦ nul ¦ vers le haut ¦ horizontal ¦ Le poids agit-il au sommet ? ¦ Le poids agit toujours, donc $\Delta\vec v$ pointe vers le bas.
+? En mouvement circulaire uniforme, $\Delta\vec v$ pointe… ¦ vers le centre ¦ vers l'extérieur ¦ vers l'avant ¦ nulle part ¦ La direction change. ¦ La force aussi pointe vers le centre.
+= Dans le vide, de combien augmente la vitesse d'une pierre en 0,30 s de chute ($g=10$ N/kg), en m/s ? ¦ 3 ¦ $g\Delta t$ ¦ $10\times0{,}30=3{,}0$ m/s, quelle que soit la masse.
+@pb La pierre de curling ¦ Une pierre de $20$ kg glisse en ligne droite sur la glace. On relève sa vitesse toutes les $0{,}50$ s : $2{,}0$ ; $1{,}9$ ; $1{,}8$ ; $1{,}7$ m/s.
+- Fais le bilan des forces. ¦ Le poids (vertical, vers le bas), la réaction de la glace (verticale, vers le haut), les frottements (horizontaux, opposés au mouvement). ¦ Qui touche la pierre ?
+- Que vaut $\Delta v$ entre deux relevés, et vers où pointe $\Delta\vec v$ ? ¦ $-0{,}1$ m/s : $\Delta\vec v$ est opposé au mouvement. ¦ La vitesse diminue.
+- Déduis-en la valeur des frottements. ¦ Poids et réaction se compensent. $f\approx20\times\frac{0{,}1}{0{,}50}=4{,}0$ N. ¦ $m\frac{\Delta v}{\Delta t}$
+- Si les frottements restent constants, quand s'arrête-t-elle ? ¦ Elle perd $0{,}1$ m/s toutes les $0{,}50$ s : il faut $20$ intervalles, soit $10$ s. ¦ Combien d'intervalles pour perdre $2{,}0$ m/s ?
+- Les joueurs balaient et la force tombe à $2{,}0$ N. Conséquence ? ¦ La vitesse baisse deux fois moins vite : arrêt en $20$ s. La pierre va plus loin. ¦ $\Delta v$ est proportionnel à la force.
+@plus Tomber sans jamais toucher le sol ¦ Newton imagine un canon au sommet d'une montagne très haute. Plus il tire fort, plus le boulet tombe loin. Et si le boulet tombait… en ratant toujours la Terre ? ¦ Tu viens d'établir $a=\frac{v^2}R$, l'accélération d'un **mouvement circulaire uniforme**, et la vitesse de satellisation. C'est le chapitre de terminale sur les satellites et les lois de Kepler.
+- Un objet tourne à vitesse constante $v$ sur un cercle de rayon $R$. Pendant $\Delta t$ très court, il tourne d'un angle $\alpha$. Exprime $\alpha$. ¦ L'arc parcouru vaut $v\Delta t=R\alpha$, donc $\alpha=\frac{v\Delta t}R$ (en radians). ¦ Longueur d'arc = rayon × angle.
+- $\vec v$ a tourné du même angle. Montre que $\Delta v\approx v\alpha$. ¦ $\vec v_i$, $\vec v_{i+1}$ et $\Delta\vec v$ forment un triangle isocèle de côtés $v$ et d'angle $\alpha$ : pour un petit angle, la base vaut à peu près l'arc, $v\alpha$. ¦ Dessine les deux vecteurs depuis le même point.
+- Déduis-en $\frac{\Delta v}{\Delta t}$. ¦ $\frac{\Delta v}{\Delta t}=\frac{v^2}R$, vers le centre. ¦ Remplace $\alpha$.
+- Pour un satellite rasant, la seule force est le poids. Trouve sa vitesse ($g=9{,}8$ N/kg, $R=6{,}37\times10^6$ m). ¦ $m\frac{v^2}R=mg$, donc $v=\sqrt{gR}\approx7{,}9\times10^3$ m/s, soit 7,9 km/s. ¦ Relation entre variation de vitesse et force.

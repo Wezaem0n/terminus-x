@@ -1,0 +1,32 @@
+@intro
+Une plante ne bouge pas, ne chasse pas, n'a pas de squelette. Elle fabrique pourtant sa propre nourriture avec de l'air, de l'eau et de la lumière, et certains arbres dépassent 100 mètres.
+Tout s'explique par trois différences avec une cellule animale : une **paroi**, des **chloroplastes** et une **grande vacuole**.
+@cours
+## Ce que la cellule végétale a en plus
+:fig cellV
+:def Trois particularités ¦ **Paroi** : enveloppe rigide de cellulose, autour de la membrane. **Chloroplastes** : organites verts de la photosynthèse. **Vacuole** : grande poche d'eau qui occupe jusqu'à 90 % du volume.
+:prop Turgescence ¦ La vacuole gonflée pousse la membrane contre la paroi : la cellule est rigide. Sans eau, elle devient molle : la plante fane. Dans une eau très salée, la membrane se décolle de la paroi : c'est la **plasmolyse**.
+:meth Comparer deux cellules ¦ Points communs : noyau, mitochondries, ribosomes, réticulum, Golgi, membrane. Les cellules végétales ont **aussi** des mitochondries : elles respirent jour et nuit.
+## La photosynthèse
+:prop Bilan ¦ $$6\,\text{CO}_2+6\,\text{H}_2\text{O}\xrightarrow{\text{lumière}}\text{C}_6\text{H}_{12}\text{O}_6+6\,\text{O}_2$$ La lumière est convertie en énergie chimique.
+:rem Deux phases ¦ **Photochimique** (membranes des thylakoïdes) : la chlorophylle capte la lumière, l'eau est oxydée, O₂ est libéré, ATP et pouvoir réducteur sont produits. **Chimique** (stroma) : le CO₂ est transformé en sucres, c'est le cycle de Calvin.
+:rem Pourquoi les feuilles sont vertes ¦ La chlorophylle absorbe surtout le rouge et le bleu, et renvoie le vert.
+## Une plante entière
+:prop Se nourrir sans bouger ¦ **Racines** : eau et ions. **Feuilles** : lumière et CO₂, par les **stomates**. **Xylème** : sève brute vers le haut. **Phloème** : sève élaborée (sucres) vers tous les organes.
+:rem Se défendre et attirer ¦ Tanins, épines et toxines contre les herbivores. Pigments, nectar et parfums pour les pollinisateurs.
+@app
+? Une cellule de racine n'est pas verte car elle… ¦ n'a pas de chloroplastes ¦ n'a pas de noyau ¦ n'a pas de paroi ¦ ne respire pas ¦ Y a-t-il de la lumière sous terre ? ¦ Elle est nourrie par la sève élaborée.
+? L'O₂ libéré par la photosynthèse vient… ¦ de l'eau ¦ du CO₂ ¦ du glucose ¦ de l'air ¦ L'eau est oxydée. ¦ Une expérience avec de l'oxygène marqué l'a prouvé.
+? La nuit, une plante… ¦ respire ¦ ne fait rien ¦ photosynthétise ¦ produit de l'O₂ ¦ Et les mitochondries ? ¦ Elle consomme O₂ et rejette du CO₂.
+? La sève élaborée circule dans… ¦ le phloème ¦ le xylème ¦ les stomates ¦ la vacuole ¦ Sucres. ¦ Le xylème transporte eau et ions.
+? Une salade trop salée devient molle car… ¦ l'eau sort de ses cellules ¦ l'eau y entre ¦ la paroi fond ¦ le sel la brûle ¦ Osmose. ¦ La vacuole se vide, la turgescence disparaît.
+@pb L'expérience d'Engelmann ¦ En 1882, Engelmann éclaire une algue filamenteuse avec un spectre coloré. Il ajoute des bactéries attirées par l'O₂. Elles s'accumulent dans le rouge et dans le bleu, très peu dans le vert.
+- Quel est le rôle des bactéries ? ¦ Elles servent de détecteur d'O₂. ¦ Où vont-elles ?
+- Que montre leur répartition ? ¦ L'algue produit plus d'O₂, donc photosynthétise davantage, dans le rouge et le bleu. ¦ Beaucoup de bactéries = beaucoup d'O₂.
+- Relie ce résultat à la chlorophylle. ¦ Son spectre d'absorption a ses maximums dans le rouge et le bleu : la lumière efficace est celle qui est absorbée. ¦ Que devient la lumière verte ?
+- Quelles couleurs de LED choisir pour une serre ? ¦ Un mélange de rouge et de bleu, plus économe en énergie. ¦ Applique le résultat.
+@plus Monter de l'eau à 100 mètres sans pompe ¦ En physique, tu as vu qu'une pompe aspirante ne peut pas dépasser 10 m. Le séquoia Hyperion fait pourtant 115 m. ¦ L'eau dans le xylème est réellement **sous tension**, à pression négative : un état étonnant de la matière. Ce lien entre biologie et mécanique des fluides est un thème classique de TIPE.
+- Quelle différence de pression faut-il pour soulever une colonne d'eau de $115$ m ? ¦ $\rho gh=1000\times9{,}8\times115\approx1{,}1\times10^6$ Pa, soit 11 bars. ¦ Statique des fluides.
+- La remontée par capillarité vaut $h=\frac{1{,}5\times10^{-5}}r$ (en mètres). Suffit-elle dans un vaisseau de rayon $r=25$ µm ? ¦ $h=0{,}6$ m : non. ¦ Remplace $r$.
+- Et dans les pores de la paroi des feuilles, où $r\approx5$ nm ? ¦ $h=3000$ m : les minuscules ménisques peuvent retenir une colonne immense. ¦ Même formule.
+- L'eau s'évapore des feuilles. Explique alors la montée. ¦ L'évaporation tire sur l'eau. Les molécules se tiennent par ponts hydrogène : toute la colonne monte d'un bloc, comme une corde. L'énergie vient du Soleil. ¦ Qu'est-ce qui relie les molécules d'eau ?

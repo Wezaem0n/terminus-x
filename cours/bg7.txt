@@ -1,0 +1,32 @@
+@intro
+Tu retires ta main d'une plaque brûlante **avant** d'avoir mal. Le signal est allé jusqu'à ta moelle épinière et en est revenu en moins d'un dixième de seconde, sans demander l'avis de ton cerveau.
+@cours
+## Le neurone
+:def Structure ¦ **Corps cellulaire** et **dendrites** : reçoivent. **Axone** : conduit, parfois sur un mètre. **Terminaisons** : transmettent. La gaine de **myéline** accélère la conduction jusqu'à environ 100 m/s.
+:prop Message électrique ¦ Au repos, l'intérieur du neurone est à $-70$ mV. Au-delà d'un seuil, un **potentiel d'action** apparaît : une inversion brève, toujours de même amplitude (loi du tout ou rien). L'intensité est codée par la **fréquence** des potentiels d'action.
+:fig neurone
+:prop Message chimique ¦ À la **synapse**, le neurone libère un **neurotransmetteur**, qui se fixe sur des récepteurs de la cellule suivante. L'intensité est codée par sa concentration. Entre neurone et muscle : l'acétylcholine.
+## Réflexe et mouvement volontaire
+:def Réflexe myotatique ¦ Un muscle étiré se contracte. Circuit : fuseau neuromusculaire → neurone sensitif (corps dans le ganglion spinal) → **une seule synapse** dans la moelle → neurone moteur → même muscle. Le muscle opposé est inhibé.
+:prop Mouvement volontaire ¦ Il part du **cortex moteur**. Les voies se croisent : l'hémisphère gauche commande la droite du corps. Le neurone moteur additionne tous les signaux reçus (sommation) et décide.
+:rem Plasticité ¦ Apprendre modifie les connexions entre neurones. Après un accident vasculaire cérébral, d'autres zones peuvent prendre en partie le relais grâce à la rééducation.
+## Le muscle
+:prop Contraction ¦ Dans la fibre musculaire, les filaments de **myosine** tirent sur ceux d'**actine** : le sarcomère raccourcit. Il faut du **calcium** (le signal) et de l'**ATP** (l'énergie).
+:rem Sans ATP ¦ Les têtes de myosine restent accrochées : c'est la rigidité cadavérique.
+:rem Substances et cerveau ¦ Beaucoup de drogues ressemblent à des neurotransmetteurs et activent anormalement le circuit de la récompense (dopamine), ce qui peut conduire à l'addiction.
+@app
+? Une douleur plus intense est codée par des potentiels d'action… ¦ plus fréquents ¦ plus grands ¦ plus rapides ¦ plus longs ¦ Tout ou rien. ¦ L'amplitude est fixe, seule la fréquence change.
+? Dans une synapse, le message est… ¦ chimique ¦ électrique ¦ mécanique ¦ lumineux ¦ Neurotransmetteur. ¦ Il redevient électrique ensuite.
+? Une lésion du cortex moteur gauche provoque une paralysie… ¦ à droite ¦ à gauche ¦ des deux côtés ¦ des yeux seulement ¦ Les voies se croisent. ¦ On parle d'hémiplégie droite.
+= Un signal parcourt 1,2 m à 60 m/s. Durée, en ms ? ¦ 20 ¦ $d/v$ ¦ $0{,}020$ s.
+? L'ion qui déclenche la contraction musculaire est… ¦ le calcium ¦ le sodium ¦ le chlorure ¦ le fer ¦ Libéré dans la fibre. ¦ Il permet à la myosine d'accrocher l'actine.
+@pb Le marteau du médecin ¦ Un choc sous la rotule déclenche une extension de la jambe. Le signal parcourt $0{,}80$ m aller-retour jusqu'à la moelle. La contraction débute $21$ ms après le choc.
+- Quel réflexe est testé ? Quel est le stimulus ? ¦ Le réflexe myotatique : le choc étire le tendon, donc le muscle quadriceps. ¦ Que fait le choc au muscle ?
+- La conduction se fait à $50$ m/s. Combien de temps prend-elle ? ¦ $\frac{0{,}80}{50}=16$ ms. ¦ $d/v$
+- À quoi correspondent les $5$ ms restantes ? ¦ À la transduction dans le muscle, au franchissement de la synapse dans la moelle et de la synapse neuromusculaire. ¦ Quelles étapes ne sont pas de la conduction ?
+- Le réflexe est absent à droite, présent à gauche. Que peut-on suspecter ? ¦ Une atteinte d'un élément du circuit à droite : nerf, racine ou moelle à ce niveau. Un médecin complétera l'examen. ¦ Suis le circuit.
+@plus Pourquoi la myéline change tout ¦ Le calmar a besoin d'axones géants pour fuir vite. Toi, tu as des axones minuscules et pourtant plus rapides. Le secret est une gaine isolante. ¦ Le potentiel d'action est décrit par les équations de **Hodgkin et Huxley**, prix Nobel 1963, un des plus beaux succès des maths en biologie. La sclérose en plaques est une destruction de la myéline.
+- Sans myéline, la vitesse est à peu près proportionnelle à $\sqrt d$ ($d$ : diamètre). Un axone de $500$ µm conduit à $25$ m/s. Quel diamètre pour $100$ m/s ? ¦ Vitesse $\times4$, donc diamètre $\times16$ : $8$ mm ! ¦ Élève au carré.
+- Avec myéline, la vitesse est proportionnelle au diamètre, environ $6$ m/s par µm. Quel diamètre pour $100$ m/s ? ¦ Environ $17$ µm : presque 500 fois plus fin. ¦ Divise.
+- Ta moelle contient des millions d'axones. Que se passerait-il sans myéline ? ¦ À vitesse égale, elle devrait avoir un diamètre de plusieurs mètres : impossible. ¦ Un million d'axones de 8 mm, quelle surface ?
+- Explique le rôle des nœuds de Ranvier. ¦ La gaine est interrompue régulièrement : le potentiel d'action « saute » d'un nœud à l'autre au lieu d'avancer partout. ¦ Où peut entrer le courant ?

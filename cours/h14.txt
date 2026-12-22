@@ -1,0 +1,31 @@
+@intro
+En août 1914, des soldats partent en pantalon rouge, persuadés d'être rentrés à Noël. Quatre ans plus tard, environ dix millions de militaires sont morts, quatre empires ont disparu et le siècle a changé de visage.
+@cours
+## Pourquoi la guerre ?
+:prop Des tensions ¦ Rivalités coloniales et économiques, course aux armements, nationalismes dans les Balkans. Deux blocs : **Triple Entente** (France, Royaume-Uni, Russie) et **Triple Alliance** (Allemagne, Autriche-Hongrie, Italie).
+:rem L'engrenage ¦ **28 juin 1914** : l'archiduc François-Ferdinand est assassiné à Sarajevo. En une semaine, au tournant d'août, le jeu des alliances entraîne toute l'Europe.
+## Quatre ans
+:fig frise
+:prop Trois phases ¦ **Mouvement** (1914) : arrêt allemand sur la Marne en septembre. **Position** (fin 1914–début 1918) : tranchées, Verdun et la Somme en 1916, des centaines de milliers de morts pour quelques kilomètres. **Retour du mouvement** (1918).
+:rem 1917, l'année tournante ¦ Révolutions en Russie, qui signe la paix en mars 1918. Entrée en guerre des États-Unis en avril. Mutineries et grèves en France.
+:def Guerre totale ¦ Toute la société est mobilisée : économie (usines d'armement), femmes au travail, finances (emprunts), esprits (propagande, censure), colonies.
+:prop Violences de masse ¦ Artillerie, gaz. Le **génocide des Arméniens** dans l'Empire ottoman, à partir d'avril 1915, fait au moins un million de morts.
+## Sortir de la guerre
+:rem Armistice le 11 novembre 1918 ¦ La France compte environ 1,4 million de morts militaires. Monuments aux morts, Soldat inconnu (1920).
+:prop Traité de Versailles (28 juin 1919) ¦ L'Allemagne est déclarée responsable, perd l'Alsace-Moselle et ses colonies, doit des réparations. Elle y voit un « diktat ». La **Société des Nations**, voulue par Wilson, naît sans les États-Unis.
+@app
+? L'événement déclencheur est… ¦ l'attentat de Sarajevo ¦ la bataille de la Marne ¦ la révolution russe ¦ le traité de Versailles ¦ 28 juin 1914. ¦ Déclencheur, mais pas cause unique.
+? La bataille de Verdun a lieu en… ¦ 1916 ¦ 1914 ¦ 1917 ¦ 1918 ¦ De février à décembre. ¦ Symbole de la guerre de position.
+? Une guerre est dite totale quand… ¦ toute la société est mobilisée ¦ tous les pays participent ¦ elle dure plus de quatre ans ¦ il n'y a pas d'armistice ¦ Pense à l'arrière. ¦ Économie, finances, esprits.
+? En 1917, la Russie… ¦ connaît deux révolutions ¦ entre en guerre ¦ gagne la guerre ¦ rejoint l'Allemagne ¦ Février et octobre. ¦ Les bolcheviks prennent le pouvoir.
+? Le traité de Versailles est ressenti en Allemagne comme… ¦ un diktat ¦ une victoire ¦ un compromis ¦ un détail ¦ Elle n'a pas négocié. ¦ Hitler exploitera ce sentiment.
+@pb Analyse d'une lettre de poilu ¦ Méthode sur un document type : lettre d'un soldat à sa femme, Verdun, juin 1916. Il parle du bruit, de la boue, des camarades morts, et écrit : « Ne montre pas cette lettre à maman ».
+- Présente le document. ¦ Nature : lettre privée. Auteur : un simple soldat. Date et lieu : juin 1916, en pleine bataille. Destinataire : sa femme. ¦ Qui, quoi, quand, à qui, pourquoi.
+- Que nous apprend-il sur la guerre ? ¦ La guerre de position, l'artillerie, la mort de masse, l'expérience quotidienne des combattants. ¦ Relie chaque détail au cours.
+- Que révèle la phrase finale ? ¦ Les soldats cachent la réalité à l'arrière : autocensure, en plus de la censure militaire. ¦ Pourquoi cacher ?
+- Quelles sont les limites du document ? ¦ Un seul témoin, un moment, une lettre peut-être ouverte par la censure. Il faut le croiser avec d'autres sources. ¦ Est-il représentatif ?
+@plus Pourquoi ont-ils tenu ? ¦ Comment des millions d'hommes ont-ils supporté quatre ans de tranchées ? Les historiens français s'opposent sur cette question depuis les années 1990. ¦ Ce débat, « consentement contre contrainte », apprend à manier deux thèses à la fois : exactement ce qu'on attend d'une bonne **dissertation**.
+- Première thèse : le consentement. Quels indices ? ¦ Patriotisme formé par l'école, conviction de défendre son sol, haine de l'ennemi : une « culture de guerre ». ¦ Pourquoi se croit-on dans son droit ?
+- Seconde thèse : la contrainte. Quels indices ? ¦ Conseils de guerre, fusillés pour l'exemple, pression du groupe et des officiers. ¦ Que risque-t-on à refuser ?
+- Que montrent les mutineries de 1917 ? ¦ Les soldats refusent surtout les offensives inutiles, pas toujours la défense du pays. Elles appuient et nuancent les deux thèses. ¦ Refusent-ils toute la guerre ?
+- Propose un dépassement. ¦ Les petits liens : camaraderie, famille, sens du métier. On tient pour ceux d'à côté, dans un mélange de conviction, d'habitude et de contrainte qui varie selon les moments. ¦ Pour qui tient-on ?

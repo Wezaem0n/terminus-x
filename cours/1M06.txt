@@ -1,0 +1,49 @@
+@intro
+Ton compteur affiche 90 km/h à un instant précis. Mais une vitesse, c'est une distance divisée par une durée, et à un instant précis la durée est nulle. Alors, que mesure-t-on vraiment ?
+Newton et Leibniz ont répondu au XVIIᵉ siècle : on prend une durée de plus en plus petite et on regarde **vers quoi se rapproche** le quotient. Ce nombre s'appelle le nombre dérivé.
+Géométriquement, c'est la pente de la courbe en un point. Avec quelques formules, tu sauras la calculer presque partout, et c'est l'outil qui servira le plus jusqu'à la prépa.
+@cours
+## Taux de variation et nombre dérivé
+:def Taux de variation ¦ Entre $a$ et $a+h$ (avec $h\neq0$), le taux de variation de $f$ est $$\frac{f(a+h)-f(a)}h.$$ C'est la pente de la sécante passant par les points d'abscisses $a$ et $a+h$.
+:def Nombre dérivé ¦ Si ce taux se rapproche d'un réel quand $h$ tend vers $0$, on dit que $f$ est dérivable en $a$. Ce réel est le nombre dérivé, noté $f'(a)$.
+:fig secante
+:ex Calcule $f'(3)$ pour $f(x)=x^2$. ¦ $\frac{(3+h)^2-9}h=\frac{6h+h^2}h=6+h$. Quand $h$ tend vers $0$, on trouve $f'(3)=6$.
+## Tangente
+:prop Équation de la tangente ¦ La tangente à la courbe au point d'abscisse $a$ a pour pente $f'(a)$ et pour équation $$y=f'(a)(x-a)+f(a).$$
+:demo Équation de la tangente (à connaître) ¦ Sa pente est $f'(a)$, donc son équation s'écrit $y=f'(a)x+p$. ¦ Elle passe par $A(a\,;f(a))$, donc $f(a)=f'(a)a+p$, soit $p=f(a)-f'(a)a$. ¦ On remplace : $y=f'(a)x-f'(a)a+f(a)=f'(a)(x-a)+f(a)$.
+:rem Approximation ¦ Tout près de $a$, la courbe et sa tangente se confondent presque : $f(a+h)\approx f(a)+hf'(a)$. Par exemple $\sqrt{4{,}1}\approx2+0{,}1\times\frac14=2{,}025$.
+## Dérivées à connaître
+:prop Fonctions de référence ¦ $k$ constante → $0$ · $x$ → $1$ · $x^2$ → $2x$ · $x^3$ → $3x^2$
+$x^n$ → $nx^{n-1}$ ($n$ entier)
+$\dfrac1x$ → $-\dfrac1{x^2}$ sur $\mathbb R^*$ · $\sqrt x$ → $\dfrac1{2\sqrt x}$ sur $]0\,;+\infty[$
+:demo Dérivée de $x^2$ (à connaître) ¦ $\frac{(a+h)^2-a^2}h=\frac{2ah+h^2}h=2a+h$. ¦ Quand $h$ tend vers $0$, on obtient $2a$.
+:demo Dérivée de $\frac1x$ (à connaître) ¦ Pour $a\neq0$ et $a+h\neq0$ : $\frac1{a+h}-\frac1a=\frac{a-(a+h)}{a(a+h)}=\frac{-h}{a(a+h)}$. ¦ On divise par $h$ : le taux vaut $\frac{-1}{a(a+h)}$. ¦ Quand $h$ tend vers $0$, on obtient $-\frac1{a^2}$.
+:demo $\sqrt x$ n'est pas dérivable en $0$ (à connaître) ¦ Pour $h>0$ : $\frac{\sqrt h-0}h=\frac1{\sqrt h}$. ¦ Quand $h$ tend vers $0$, ce nombre dépasse toute valeur : il n'a pas de limite réelle. La tangente est verticale.
+:rem Valeur absolue ¦ $|x|$ n'est pas dérivable en $0$ : le taux vaut $1$ à droite et $-1$ à gauche. La courbe a un angle.
+## Opérations
+:prop Règles de calcul ¦ $(u+v)'=u'+v'$ et $(ku)'=ku'$
+$(uv)'=u'v+uv'$
+$\left(\dfrac1v\right)'=-\dfrac{v'}{v^2}$ et $\left(\dfrac uv\right)'=\dfrac{u'v-uv'}{v^2}$
+$x\mapsto g(ax+b)$ a pour dérivée $a\,g'(ax+b)$
+:demo Dérivée d'un produit (à connaître) ¦ On ajoute et on retranche $u(a)v(a+h)$ : $u(a+h)v(a+h)-u(a)v(a)=[u(a+h)-u(a)]v(a+h)+u(a)[v(a+h)-v(a)]$. ¦ On divise par $h$ : $\frac{u(a+h)-u(a)}h\,v(a+h)+u(a)\,\frac{v(a+h)-v(a)}h$. ¦ Quand $h$ tend vers $0$, $v(a+h)$ tend vers $v(a)$ : on obtient $u'(a)v(a)+u(a)v'(a)$.
+:ex Dérive $f(x)=\dfrac{2x+1}{x-3}$ sur $\mathbb R\setminus\{3\}$. ¦ $f'(x)=\frac{2(x-3)-(2x+1)}{(x-3)^2}=\frac{-7}{(x-3)^2}$.
+:ex Dérive $f(x)=(3x-1)^2$. ¦ Ici $g(X)=X^2$ et $a=3$ : $f'(x)=3\times2(3x-1)=6(3x-1)$.
+@app
+= $f(x)=3x^2-5x+1$. Calcule $f'(2)$. ¦ 7 ¦ $f'(x)=6x-5$ ¦ $12-5=7$.
+? La tangente à la courbe de $x^3$ au point d'abscisse $1$ a pour équation… ¦ $y=3x-2$ ¦ $y=3x+1$ ¦ $y=3x$ ¦ $y=x+2$ ¦ $f(1)=1$ et $f'(1)=3$. ¦ $y=3(x-1)+1=3x-2$.
+= $f(x)=\sqrt x$. Calcule $f'(9)$. (Tu peux répondre par une fraction.) ¦ 1/6 ¦ $\frac1{2\sqrt x}$ ¦ $\frac1{2\times3}=\frac16$.
+? La dérivée de $\dfrac{4}{x}$ est… ¦ $-\dfrac4{x^2}$ ¦ $\dfrac4{x^2}$ ¦ $-\dfrac1{4x^2}$ ¦ $4$ ¦ $4\times\frac1x$ ¦ $4\times\left(-\frac1{x^2}\right)$.
+? La dérivée de $x\sqrt x$ sur $]0\,;+\infty[$ est… ¦ $\dfrac32\sqrt x$ ¦ $\dfrac1{2\sqrt x}$ ¦ $\sqrt x$ ¦ $\dfrac32x$ ¦ Produit : $u=x$, $v=\sqrt x$. ¦ $\sqrt x+\frac{x}{2\sqrt x}=\sqrt x+\frac{\sqrt x}2$.
+? La dérivée de $(2x+5)^3$ est… ¦ $6(2x+5)^2$ ¦ $3(2x+5)^2$ ¦ $2(2x+5)^3$ ¦ $6(2x+5)^3$ ¦ $a\,g'(ax+b)$ avec $g(X)=X^3$. ¦ $2\times3(2x+5)^2$.
+@pb Une courbe et ses tangentes ¦ Soit $f(x)=x^3-3x^2+4$, définie sur $\mathbb R$, et $\mathcal C$ sa courbe. Sans calculatrice.
+- Calcule $f'(x)$. ¦ $f'(x)=3x^2-6x=3x(x-2)$. ¦ Dérive terme à terme.
+- En quels points la tangente est-elle horizontale ? ¦ $f'(x)=0$ pour $x=0$ ou $x=2$. $f(0)=4$ et $f(2)=8-12+4=0$ : les points $(0\,;4)$ et $(2\,;0)$. ¦ Pente nulle.
+- Détermine la tangente $T$ au point d'abscisse $1$. ¦ $f(1)=2$ et $f'(1)=-3$. $T : y=-3(x-1)+2=-3x+5$. ¦ $y=f'(1)(x-1)+f(1)$.
+- Montre que $f(x)-(-3x+5)=(x-1)^3$. Quelle est la position de $\mathcal C$ par rapport à $T$ ? ¦ $f(x)+3x-5=x^3-3x^2+3x-1=(x-1)^3$. C'est du signe de $x-1$ : $\mathcal C$ est sous $T$ pour $x<1$, au-dessus pour $x>1$. La courbe traverse sa tangente. ¦ Développe $(x-1)^3$.
+- Y a-t-il des tangentes parallèles à la droite $y=9x$ ? ¦ $3x^2-6x=9\iff x^2-2x-3=0$, soit $x=-1$ ou $x=3$. Oui, en deux points. ¦ Parallèles : même pente.
+@plus La formule pour toutes les puissances ¦ On sait que la dérivée de $x^2$ est $2x$ et celle de $x^3$ est $3x^2$. On va prouver la formule $nx^{n-1}$ d'un seul coup, pour tout entier $n\geq1$, sans deviner. ¦ La factorisation de $x^n-a^n$ revient en **arithmétique** et avec les **polynômes** en maths expertes et en MPSI. Et la formule $\alpha x^{\alpha-1}$ reste vraie pour tous les exposants réels.
+- Développe $(x-a)(x^2+ax+a^2)$. ¦ $x^3+ax^2+a^2x-ax^2-a^2x-a^3=x^3-a^3$. ¦ Tout se simplifie par paires.
+- Conjecture puis prouve une factorisation de $x^n-a^n$ par $x-a$. ¦ $x^n-a^n=(x-a)(x^{n-1}+ax^{n-2}+\dots+a^{n-1})$. En développant, chaque terme de $x(\dots)$ est annulé par un terme de $a(\dots)$, sauf $x^n$ et $-a^n$. ¦ C'est la même idée que pour $1+q+\dots+q^n$.
+- Déduis-en le nombre dérivé de $x^n$ en $a$. ¦ Le taux entre $a$ et $x$ est $x^{n-1}+ax^{n-2}+\dots+a^{n-1}$. Quand $x$ tend vers $a$, chacun des $n$ termes tend vers $a^{n-1}$. Donc $f'(a)=na^{n-1}$. ¦ Le taux de variation, c'est $\frac{x^n-a^n}{x-a}$. Combien y a-t-il de termes ?
+- Et pour $x^{-n}=\frac1{x^n}$, avec $x\neq0$ ? ¦ $\left(\frac1v\right)'=-\frac{v'}{v^2}=-\frac{nx^{n-1}}{x^{2n}}=-nx^{-n-1}$. La même formule marche pour les exposants négatifs. ¦ Utilise la dérivée de $\frac1v$.
+- Dérive l'égalité $1+x+\dots+x^n=\frac{x^{n+1}-1}{x-1}$ pour calculer $1+2x+3x^2+\dots+nx^{n-1}$. ¦ À gauche on obtient la somme voulue. À droite : $\frac{(n+1)x^n(x-1)-(x^{n+1}-1)}{(x-1)^2}=\frac{nx^{n+1}-(n+1)x^n+1}{(x-1)^2}$, pour $x\neq1$. ¦ Dérive chaque côté séparément.

@@ -1,0 +1,34 @@
+@intro
+Un gène est une phrase écrite avec quatre lettres. Un muscle, un cheveu, une hormone sont faits de protéines, écrites avec vingt « lettres » différentes. Il faut donc un **traducteur**.
+Ce mécanisme est le même chez toi, chez la rose et chez la bactérie. C'est ce qui permet de faire fabriquer de l'insuline humaine par un microbe.
+@cours
+## Du gène à la protéine
+:def Transcription ¦ Dans le noyau, l'**ARN polymérase** copie un brin d'ADN en **pré-ARN messager**. L'ARN a un seul brin, et U remplace T.
+:prop Épissage ¦ Chez les eucaryotes, on retire les **introns** et on raccorde les **exons**. L'épissage alternatif garde des exons différents selon la cellule : un seul gène peut donner plusieurs protéines.
+:def Traduction ¦ Dans le cytoplasme, le **ribosome** lit l'ARNm par groupes de trois lettres, les **codons**. Des ARN de transfert apportent l'acide aminé correspondant.
+:prop Le code génétique ¦ 64 codons pour 20 acides aminés. Il est **redondant** (plusieurs codons par acide aminé), **univoque** (un codon, un seul acide aminé) et presque **universel**. AUG marque le début, UAA, UAG et UGA la fin.
+:ex L'ARNm AUG UUU GGC UAA donne quelle chaîne ? (UUU : Phe, GGC : Gly) ¦ Met – Phe – Gly, puis arrêt.
+## Effets d'une mutation
+:prop Quatre cas ¦ **Silencieuse** : même acide aminé. **Faux-sens** : un acide aminé change. **Non-sens** : un codon stop apparaît, la protéine est tronquée. **Décalage du cadre** : une insertion ou délétion qui n'est pas un multiple de 3 change tout ce qui suit.
+:rem Du génotype au phénotype ¦ Le phénotype se lit à trois échelles : moléculaire (la protéine), cellulaire, et celle de l'organisme. L'environnement intervient aussi.
+## Les enzymes
+:def Enzyme ¦ Protéine qui accélère une réaction sans être consommée. Son **site actif**, de forme précise, reconnaît un substrat : double spécificité, de substrat et de réaction.
+:prop Conditions ¦ Chaque enzyme a une température et un pH optimaux. À trop haute température, elle se déforme de façon irréversible : elle est **dénaturée**.
+:rem Vitesse et concentration ¦ Avec beaucoup de substrat, la vitesse plafonne : tous les sites actifs sont occupés. C'est la saturation.
+:fig enzyme
+@app
+? ADN transcrit T A C G G A. L'ARNm est… ¦ A U G C C U ¦ A T G C C T ¦ U A C G G A ¦ A U G G C U ¦ Complémentaire, avec U. ¦ T→A, A→U, C→G, G→C, G→C, A→U.
+= Un ARNm codant contient 300 nucléotides, codon stop compris. Combien d'acides aminés ? ¦ 99 ¦ Divise par 3, retire le stop. ¦ 100 codons, dont un stop.
+? La délétion d'un seul nucléotide au début du gène est souvent grave, car… ¦ elle décale toute la lecture ¦ elle supprime un acide aminé ¦ elle double le gène ¦ elle est toujours réparée ¦ Lis par groupes de 3. ¦ Tous les codons suivants changent.
+? Une fièvre à 42 °C est dangereuse notamment parce que… ¦ des enzymes perdent leur forme ¦ l'ADN fond ¦ les codons changent ¦ les introns apparaissent ¦ Que fait la chaleur aux protéines ? ¦ L'activité des enzymes s'effondre.
+? Un même gène produit deux protéines différentes grâce à… ¦ l'épissage alternatif ¦ une mutation ¦ la réplication ¦ la mitose ¦ On ne garde pas toujours les mêmes exons. ¦ Le pré-ARNm est découpé différemment.
+@pb La drépanocytose ¦ Cette maladie déforme les globules rouges en faucille. Au 6ᵉ codon du gène de la β-globine, GAG (acide glutamique) devient GUG (valine).
+- De quel type de mutation s'agit-il ? ¦ Une substitution (A→U dans l'ARNm), faux-sens. ¦ Combien de lettres ont changé ? L'acide aminé aussi ?
+- Décris le phénotype aux trois échelles. ¦ Moléculaire : hémoglobine S, qui forme des fibres quand l'oxygène manque. Cellulaire : globules en faucille, rigides. Organisme : anémie, douleurs, vaisseaux bouchés. ¦ Du plus petit au plus grand.
+- Un individu a un seul allèle muté. Il fabrique les deux hémoglobines et vit presque normalement. L'allèle est-il dominant ? ¦ À l'échelle de l'organisme, la maladie est récessive. À l'échelle moléculaire, les deux allèles s'expriment : ils sont codominants. ¦ Change d'échelle.
+- Pourquoi cet allèle est-il fréquent dans des régions où sévit le paludisme ? ¦ Les porteurs d'un seul allèle résistent mieux aux formes graves de paludisme. La sélection naturelle maintient l'allèle malgré la maladie. ¦ Qui survit le mieux ?
+@plus Pourquoi trois lettres ? ¦ Avant toute expérience, des physiciens comme Gamow ont cherché par le raisonnement combien de lettres devait compter un « mot » du code génétique. ¦ Tu viens de raisonner en **théorie de l'information**. Les ciseaux CRISPR et les vaccins à ARN messager exploitent directement ce code.
+- Avec 4 lettres, combien de mots de 1, 2 et 3 lettres ? Conclus. ¦ 4, 16 et 64. Il faut au moins 20 mots : trois lettres sont le minimum. ¦ $4^k$
+- Crick ajoute une, deux, puis trois lettres au début d'un gène. Avec une ou deux, la protéine est détruite. Avec trois, elle marche presque. Explique. ¦ Une ou deux insertions décalent le cadre de lecture. Trois le rétablissent, avec un acide aminé en plus. C'est la preuve expérimentale des triplets. ¦ Écris une phrase de mots de trois lettres.
+- La redondance est surtout sur la troisième lettre. Quel avantage ? ¦ Beaucoup d'erreurs sur la troisième lettre sont silencieuses : le code amortit les mutations. ¦ Que se passe-t-il si elle change ?
+- Un vaccin à ARNm peut-il modifier ton ADN ? Argumente avec le cours. ¦ L'ARNm reste dans le cytoplasme, il est traduit puis dégradé rapidement. Il n'entre pas dans le noyau et n'apporte pas l'enzyme nécessaire pour être recopié en ADN. ¦ Où a lieu la traduction ?

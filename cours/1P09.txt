@@ -1,0 +1,30 @@
+@intro
+Ton écran ne contient que trois couleurs de lumière : rouge, vert, bleu. Regarde-le avec une goutte d'eau, tu les verras. Alors, d'où vient le jaune ?
+La couleur n'est pas dans l'objet. Elle dépend de la **lumière** qui l'éclaire, de ce que la matière **absorbe**, et de ton **œil**.
+@cours
+## Voir en trois couleurs
+:def Trichromie ¦ La rétine contient trois types de cônes, surtout sensibles au rouge, au vert et au bleu. Le cerveau fabrique toutes les couleurs à partir de ces trois signaux.
+:prop Synthèse additive ¦ On superpose des **lumières**. Rouge + vert = jaune. Vert + bleu = cyan. Rouge + bleu = magenta. Les trois ensemble : blanc. C'est le principe des écrans.
+:fig rvb
+:def Couleurs complémentaires ¦ Deux lumières colorées sont complémentaires si leur superposition donne du blanc : rouge et cyan, vert et magenta, bleu et jaune.
+## La matière soustrait
+:prop Synthèse soustractive ¦ Un filtre ou un pigment **absorbe** une partie de la lumière. Le cyan absorbe le rouge, le magenta absorbe le vert, le jaune absorbe le bleu. Superposer les trois donne du noir : c'est l'imprimerie.
+:rem Absorption, diffusion, transmission ¦ Une lumière qui arrive sur un objet peut être absorbée, diffusée dans toutes les directions ou transmise. On voit ce qui est diffusé ou transmis jusqu'à l'œil.
+:meth Trouver la couleur perçue ¦ 1. Quelles lumières (R, V, B) éclairent l'objet ? 2. Lesquelles absorbe-t-il ? 3. Additionne ce qui reste.
+:ex Un citron jaune est éclairé en lumière bleue. De quelle couleur paraît-il ? ¦ Le jaune absorbe le bleu et diffuse le rouge et le vert. Il ne reçoit que du bleu : rien n'est diffusé, il paraît noir.
+@app
+? Lumière rouge + lumière verte donne… ¦ jaune ¦ marron ¦ cyan ¦ noir ¦ Synthèse additive. ¦ Les cônes rouges et verts sont excités.
+? Un filtre magenta absorbe… ¦ le vert ¦ le rouge ¦ le bleu ¦ le rouge et le bleu ¦ Couleur complémentaire. ¦ Il laisse passer rouge et bleu.
+? Un tee-shirt rouge sous une lumière verte paraît… ¦ noir ¦ rouge ¦ vert ¦ jaune ¦ Que diffuse-t-il ? ¦ Il absorbe le vert, et ne reçoit rien d'autre.
+? Filtre jaune puis filtre cyan, en lumière blanche. On voit… ¦ vert ¦ bleu ¦ rouge ¦ noir ¦ Enlève le bleu, puis le rouge. ¦ Il reste le vert.
+? Un mur blanc éclairé en lumière cyan paraît… ¦ cyan ¦ blanc ¦ noir ¦ rouge ¦ Le blanc diffuse tout. ¦ Il renvoie ce qu'il reçoit.
+@pb Un spectacle en couleurs ¦ Sur scène, un danseur porte un haut blanc, un pantalon magenta et des gants jaunes. Le régisseur dispose de trois projecteurs : rouge, vert, bleu.
+- Quelles couleurs le pantalon absorbe-t-il et diffuse-t-il ? ¦ Il absorbe le vert, il diffuse le rouge et le bleu. ¦ Magenta = rouge + bleu.
+- Seul le projecteur rouge est allumé. Décris la tenue. ¦ Haut rouge, pantalon rouge, gants rouges : les trois diffusent le rouge. ¦ Applique la méthode à chaque vêtement.
+- Seul le vert est allumé. ¦ Haut vert, pantalon noir, gants verts. ¦ Qui absorbe le vert ?
+- Quels projecteurs allumer pour que seuls les gants paraissent noirs ? ¦ Le bleu seul : les gants absorbent le bleu. Le haut et le pantalon paraissent bleus. ¦ Que n'absorbe pas le magenta ?
+@plus Pourquoi deux jaunes différents se ressemblent ¦ La lumière d'une lampe à sodium a une seule longueur d'onde, vers 589 nm. Le jaune de ton écran ne contient aucune lumière à 589 nm. Pourtant, ton œil les confond. ¦ On modélise la couleur comme un vecteur à trois coordonnées : c'est de l'**algèbre linéaire**. Passer d'un spectre à une couleur est une projection, qui perd de l'information.
+- Explique cette confusion. ¦ Dans les deux cas, les cônes rouges et verts reçoivent des signaux comparables. Le cerveau n'a que ces trois nombres : mêmes nombres, même couleur. ¦ Que transmet la rétine au cerveau ?
+- Comment prouver que les deux lumières sont différentes ? ¦ Avec un prisme ou un réseau : une seule raie pour le sodium, deux bandes (rouge et vert) pour l'écran. ¦ Il faut séparer les longueurs d'onde.
+- Deux vêtements identiques en magasin paraissent différents dehors. Pourquoi ? ¦ La lumière reçue a changé. Deux pigments peuvent donner les mêmes trois signaux sous une lampe et des signaux différents au soleil : c'est le métamérisme. ¦ Qu'est-ce qui a changé, l'objet ou la lumière ?
+- La crevette-mante a plus de dix types de récepteurs. Combien de nombres décriraient une couleur pour elle, si elle les combinait comme nous ? ¦ Autant que de types de récepteurs. Notre monde à trois dimensions de couleur est une limite de nos yeux, pas de la lumière. ¦ Et pour nous, pourquoi trois ?

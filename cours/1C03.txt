@@ -1,0 +1,30 @@
+@intro
+Comment connaître la quantité d'eau oxygénée dans un vieux flacon ? On la fait réagir, goutte à goutte, avec une espèce dont on connaît la concentration, et on s'arrête **pile** quand il n'en reste plus.
+C'est un titrage : la méthode d'analyse la plus simple, et l'une des plus précises.
+@cours
+## Principe
+:def Titrer ¦ Déterminer une quantité de matière en utilisant une réaction chimique avec une solution **titrante** de concentration connue. Cette réaction doit être totale, rapide et unique.
+:meth Montage ¦ Dans la burette : la solution titrante. Dans l'erlenmeyer, sous agitation : un volume précis de solution à titrer, prélevé à la pipette jaugée.
+:def Équivalence ¦ Moment où les réactifs ont été introduits dans les proportions stœchiométriques : les deux sont entièrement consommés. On la repère par un **changement de couleur**.
+:prop Relation à l'équivalence ¦ Pour $a\,\text{A}+b\,\text{B}\to\dots$ : $$\frac{n_A}a=\frac{n_B}b\quad\text{soit}\quad\frac{C_AV_A}a=\frac{C_BV_E}b.$$
+:demo Pourquoi ces fractions ? ¦ À l'équivalence, l'avancement vaut $x_E$ et il ne reste rien : $n_A-ax_E=0$ et $n_B-bx_E=0$. ¦ Donc $x_E=\frac{n_A}a$ et $x_E=\frac{n_B}b$.
+:fig titrage
+:ex On titre 20,0 mL de Fe²⁺ par MnO₄⁻ à 0,020 mol/L : $\text{MnO}_4^-+5\,\text{Fe}^{2+}+8\,\text{H}^+\to\dots$ On trouve $V_E=10{,}0$ mL. Concentration en Fe²⁺ ? ¦ $n(\text{Fe}^{2+})=5\times0{,}020\times10{,}0\times10^{-3}=1{,}0\times10^{-3}$ mol, donc $C=0{,}050$ mol/L.
+:rem La couleur ¦ L'ion permanganate est violet, les autres espèces presque incolores. Avant l'équivalence, il disparaît. Après, il s'accumule : la solution devient rose persistant.
+@app
+? Avant l'équivalence, le réactif limitant est… ¦ le réactif titrant ¦ le réactif titré ¦ le produit ¦ aucun ¦ Qui disparaît dès qu'il arrive ? ¦ Le titrant versé est aussitôt consommé.
+= Réaction 1 pour 1. 10,0 mL à titrer, $V_E=15{,}0$ mL à 0,10 mol/L. Concentration cherchée, en mol/L ? ¦ 0.15 ¦ $C_AV_A=C_BV_E$ ¦ $1{,}5/10$.
+? On rince l'erlenmeyer à l'eau distillée avant d'ajouter la solution titrée. Le volume équivalent… ¦ ne change pas ¦ augmente ¦ diminue ¦ double ¦ La quantité de matière a-t-elle changé ? ¦ L'eau n'apporte pas de réactif.
+= $\text{I}_2+2\,\text{S}_2\text{O}_3^{2-}\to\dots$ Il a fallu 0,0040 mol de $\text{S}_2\text{O}_3^{2-}$. Quantité de $\text{I}_2$, en mol ? ¦ 0.002 ¦ Divise par 2. ¦ $\frac{n(\text{I}_2)}1=\frac{0{,}0040}2$.
+? Pour prélever précisément 20,0 mL, on utilise… ¦ une pipette jaugée ¦ un bécher ¦ une éprouvette ¦ un erlenmeyer ¦ La plus précise. ¦ Les autres sont trop imprécis.
+@pb L'eau oxygénée « 10 volumes » ¦ Une solution $S$ de $\text{H}_2\text{O}_2$ est diluée $10$ fois. On titre $10{,}0$ mL de solution diluée, en milieu acide, par du permanganate à $0{,}020$ mol/L. $V_E=18{,}0$ mL. $2\,\text{MnO}_4^-+5\,\text{H}_2\text{O}_2+6\,\text{H}^+\to2\,\text{Mn}^{2+}+5\,\text{O}_2+8\,\text{H}_2\text{O}$.
+- Comment repère-t-on l'équivalence ? ¦ La solution, incolore, prend une teinte rose persistante : MnO₄⁻ n'est plus consommé. ¦ Quelle espèce est colorée ?
+- Quelle quantité de MnO₄⁻ a été versée ? ¦ $0{,}020\times18{,}0\times10^{-3}=3{,}6\times10^{-4}$ mol. ¦ $CV_E$
+- Déduis-en la concentration de la solution diluée. ¦ $n(\text{H}_2\text{O}_2)=\frac52\times3{,}6\times10^{-4}=9{,}0\times10^{-4}$ mol, donc $0{,}090$ mol/L. ¦ $\frac{n(\text{MnO}_4^-)}2=\frac{n(\text{H}_2\text{O}_2)}5$
+- Et celle de $S$. ¦ $0{,}90$ mol/L. ¦ Facteur 10.
+- Le « titre en volumes » est le volume de O₂ (en L, à 0 °C, $V_m=22{,}4$ L/mol) libéré par 1 L selon $2\,\text{H}_2\text{O}_2\to2\,\text{H}_2\text{O}+\text{O}_2$. L'étiquette « 10 volumes » est-elle correcte ? ¦ $\frac{0{,}90}2\times22{,}4\approx10{,}1$ L : oui. ¦ Deux H₂O₂ pour un O₂.
+@plus Titrer ce qu'on ne peut pas titrer ¦ La vitamine C réagit trop lentement pour un titrage direct commode. L'astuce : ajouter un **excès connu** de diiode, attendre, puis titrer ce qui reste. Un comprimé est dissous dans $100$ mL, et on en prélève $10{,}0$ mL. ¦ Ce **titrage indirect**, ou « en retour », tombe régulièrement aux concours. L'idée est générale : mesurer ce qui reste pour connaître ce qui est parti.
+- On ajoute $10{,}0$ mL de $\text{I}_2$ à $0{,}050$ mol/L. Quelle quantité de $\text{I}_2$ introduit-on ? ¦ $5{,}0\times10^{-4}$ mol. ¦ $CV$
+- L'excès est titré par $8{,}0$ mL de $\text{S}_2\text{O}_3^{2-}$ à $0{,}050$ mol/L ($\text{I}_2+2\,\text{S}_2\text{O}_3^{2-}\to\dots$). Combien restait-il de $\text{I}_2$ ? ¦ $n(\text{S}_2\text{O}_3^{2-})=4{,}0\times10^{-4}$ mol, donc $2{,}0\times10^{-4}$ mol de $\text{I}_2$. ¦ Divise par 2.
+- La vitamine C réagit 1 pour 1 avec $\text{I}_2$. Quelle quantité y avait-il dans la prise ? ¦ $5{,}0\times10^{-4}-2{,}0\times10^{-4}=3{,}0\times10^{-4}$ mol. ¦ Ce qui est parti.
+- L'étiquette annonce $500$ mg ($M=176$ g/mol). Conclus. ¦ Dans $100$ mL : $3{,}0\times10^{-3}$ mol, soit $528$ mg. L'écart est d'environ $6\,\%$, à comparer aux incertitudes. ¦ N'oublie pas le facteur 10.

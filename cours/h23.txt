@@ -1,0 +1,31 @@
+@intro
+Pendant plus de quarante ans, deux États capables de détruire la planète ne se sont jamais fait la guerre directement. Ils se sont affrontés partout ailleurs : à Berlin, en Corée, au Vietnam, dans l'espace, et même aux échecs.
+@cours
+## Deux blocs
+:fig frise
+:prop 1947, la rupture ¦ **Doctrine Truman** (endiguement du communisme) et plan Marshall. En face, la **doctrine Jdanov**. L'Europe est coupée par un « rideau de fer ». OTAN (1949), pacte de Varsovie (1955).
+:def Guerre froide ¦ Affrontement idéologique, militaire, économique et culturel entre États-Unis et URSS, sans guerre directe entre eux. Raymond Aron : « paix impossible, guerre improbable ».
+:rem Les crises ¦ Blocus de Berlin (1948–1949), guerre de Corée (1950–1953), mur de Berlin (13 août 1961), **missiles de Cuba** (octobre 1962), guerre du Vietnam, Afghanistan (1979).
+:def Équilibre de la terreur ¦ Chacun peut détruire l'autre même après avoir été frappé : attaquer serait un suicide. Après Cuba vient la **détente** (téléphone rouge, accords SALT de 1972).
+## La fin des empires coloniaux
+:prop Décolonisation ¦ Inde et Pakistan (1947), Indonésie, puis l'Afrique : 17 pays indépendants en **1960**. Par la négociation, ou par la guerre : Indochine (1946–1954), Algérie (1954–1962).
+:rem Un troisième acteur ¦ Conférence de **Bandung** (1955), non-alignés (Belgrade, 1961) : Nehru, Nasser, Tito, Sukarno.
+## La chute
+:prop 1985–1991 ¦ Gorbatchev lance la *perestroïka* et la *glasnost*. Chute du mur de Berlin le **9 novembre 1989**, réunification allemande (3 octobre 1990), fin de l'URSS en **décembre 1991**.
+:rem Après ¦ Hyperpuissance américaine, attentats du 11 septembre 2001, montée de la Chine, retour de la guerre en Europe avec l'invasion de l'Ukraine en 2022 : un monde **multipolaire**.
+@app
+? L'endiguement est la doctrine de… ¦ Truman ¦ Jdanov ¦ Gorbatchev ¦ Nehru ¦ 1947. ¦ Empêcher l'expansion du communisme.
+? La crise de Cuba a lieu en… ¦ 1962 ¦ 1949 ¦ 1975 ¦ 1989 ¦ Kennedy et Khrouchtchev. ¦ Treize jours au bord de la guerre nucléaire.
+? La conférence de Bandung réunit… ¦ des pays d'Asie et d'Afrique ¦ les deux Grands ¦ l'Europe ¦ les membres de l'OTAN ¦ 1955. ¦ Naissance politique du tiers-monde.
+? Le mur de Berlin tombe le… ¦ 9 novembre 1989 ¦ 13 août 1961 ¦ 26 décembre 1991 ¦ 3 octobre 1990 ¦ Le 13 août 1961, il est construit. ¦ Le 3 octobre 1990 est la réunification.
+? La guerre d'Algérie se termine par… ¦ les accords d'Évian ¦ la conférence de Bandung ¦ les accords de Genève ¦ le traité de Rome ¦ Mars 1962. ¦ Genève (1954) concerne l'Indochine.
+@pb Étude de cas : Cuba, octobre 1962 ¦ Le 14 octobre, un avion américain photographie des rampes de missiles soviétiques à Cuba, à 150 km de la Floride. Le 22, Kennedy annonce un blocus naval. Le 28, Khrouchtchev retire les missiles.
+- Pourquoi Khrouchtchev a-t-il installé ces missiles ? ¦ Protéger Cuba après la baie des Cochons (1961), et répondre aux missiles américains en Turquie. ¦ Que se passe-t-il près de l'URSS ?
+- Pourquoi Kennedy choisit-il un blocus plutôt qu'un bombardement ? ¦ Il montre sa fermeté tout en laissant à l'adversaire le temps et la possibilité de reculer. ¦ Laisser une porte de sortie.
+- Quel est le compromis ? ¦ Retrait des missiles contre la promesse de ne pas envahir Cuba, et, en secret, le retrait des missiles de Turquie. ¦ Il y a une partie publique et une partie secrète.
+- En quoi la crise résume-t-elle la guerre froide ? ¦ Affrontement indirect, équilibre de la terreur, puis dialogue : elle ouvre la détente. ¦ Relis la définition.
+@plus La poule mouillée nucléaire ¦ Deux voitures foncent l'une vers l'autre. Le premier qui tourne le volant perd la face. Si personne ne tourne, les deux meurent. ¦ **Thomas Schelling**, prix Nobel d'économie, a appliqué la théorie des jeux à la dissuasion nucléaire. Une discipline où se croisent maths, histoire et stratégie.
+- Écris un tableau de gains plausible. ¦ Dévier–dévier : (0 ; 0). Dévier–foncer : (−1 ; 1). Foncer–foncer : (−100 ; −100). ¦ Perdre la face coûte peu, mourir beaucoup.
+- Quels sont les équilibres de Nash ? ¦ Deux : l'un fonce, l'autre dévie, et l'inverse. Aucun des deux n'a de stratégie dominante. ¦ Que faire si l'autre fonce ?
+- Un joueur arrache son volant et le jette par la fenêtre, bien en vue. Pourquoi est-ce malin ? ¦ Il ne peut plus dévier : l'autre est obligé de le faire. Se retirer une option peut rendre une menace crédible. ¦ Que voit l'adversaire ?
+- Pourquoi est-ce terriblement dangereux dans la réalité ? ¦ Si les deux le font en même temps, ou si le message n'est pas compris, c'est la catastrophe. D'où le téléphone rouge installé en 1963. ¦ Et si l'autre a eu la même idée ?

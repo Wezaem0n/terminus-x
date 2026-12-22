@@ -1,0 +1,46 @@
+@intro
+Une grande roue, une marée, une note de musique, le courant de ta prise : tout ce qui **revient périodiquement** se décrit avec un point qui tourne sur un cercle.
+Au collège, sinus et cosinus vivaient dans un triangle rectangle, avec des angles entre $0°$ et $90°$. On les libère : ils deviennent définis pour n'importe quel réel, même $-1000$. Il faut pour cela une nouvelle unité d'angle, bien plus naturelle que le degré : le radian.
+@cours
+## Radian et enroulement
+:def Cercle trigonométrique ¦ C'est le cercle de centre $O$ et de rayon $1$, parcouru dans le sens inverse des aiguilles d'une montre (sens direct).
+:def Radian ¦ La mesure en radians d'un angle est la **longueur de l'arc** qu'il découpe sur le cercle de rayon $1$. Le tour complet mesure $2\pi$, donc $180°=\pi$ rad.
+:prop Enrouler la droite des réels ¦ À chaque réel $x$ correspond un point $M$ du cercle : on parcourt la longueur $|x|$ depuis $I(1\,;0)$, dans le sens direct si $x>0$, dans l'autre si $x<0$. Deux réels donnent le même point quand leur différence est un multiple de $2\pi$.
+:meth Convertir ¦ Proportionnalité avec $180°=\pi$. Par exemple $60°=\frac{60}{180}\pi=\frac\pi3$ et $\frac{3\pi}4=\frac34\times180°=135°$.
+## Cosinus et sinus d'un réel
+:def Cosinus et sinus ¦ Si $M$ est le point du cercle associé à $x$, alors $\cos x$ est son abscisse et $\sin x$ son ordonnée.
+:fig cercle
+:prop Conséquences immédiates ¦ $-1\leq\cos x\leq1$ et $-1\leq\sin x\leq1$
+$\cos^2x+\sin^2x=1$
+$\cos(x+2\pi)=\cos x$ et $\sin(x+2\pi)=\sin x$
+:prop Valeurs à connaître ¦ $$\begin{array}{c|ccccc}x&0&\frac\pi6&\frac\pi4&\frac\pi3&\frac\pi2\\\hline\cos x&1&\frac{\sqrt3}2&\frac{\sqrt2}2&\frac12&0\\\sin x&0&\frac12&\frac{\sqrt2}2&\frac{\sqrt3}2&1\end{array}$$
+:demo Valeurs en $\frac\pi4$ (à connaître) ¦ L'angle vaut $45°$ : le point $M$ est sur la droite $y=x$, donc $\cos\frac\pi4=\sin\frac\pi4$. ¦ Avec $\cos^2+\sin^2=1$ : $2\cos^2\frac\pi4=1$. ¦ Le cosinus est positif : $\cos\frac\pi4=\frac1{\sqrt2}=\frac{\sqrt2}2$.
+:demo Valeurs en $\frac\pi3$ (à connaître) ¦ $OI=OM=1$ et l'angle $\widehat{IOM}$ vaut $60°$ : le triangle $OIM$ est équilatéral. ¦ La hauteur issue de $M$ tombe au milieu de $[OI]$ : $\cos\frac\pi3=\frac12$. ¦ $\sin^2\frac\pi3=1-\frac14=\frac34$ et le sinus est positif : $\sin\frac\pi3=\frac{\sqrt3}2$.
+## Angles associés
+:prop Symétries du cercle ¦ $\cos(-x)=\cos x$ et $\sin(-x)=-\sin x$
+$\cos(\pi-x)=-\cos x$ et $\sin(\pi-x)=\sin x$
+$\cos(\pi+x)=-\cos x$ et $\sin(\pi+x)=-\sin x$
+$\cos\left(\frac\pi2-x\right)=\sin x$ et $\sin\left(\frac\pi2-x\right)=\cos x$
+:meth Ne les apprends pas par cœur ¦ Dessine le cercle, place $x$ petit, et regarde où tombe l'autre point. La symétrie donne la formule.
+:ex Calcule $\cos\frac{5\pi}6$. ¦ $\frac{5\pi}6=\pi-\frac\pi6$, donc $\cos\frac{5\pi}6=-\cos\frac\pi6=-\frac{\sqrt3}2$.
+## Les fonctions cosinus et sinus
+:prop Parité et périodicité ¦ Les deux fonctions ont pour période $2\pi$. Cosinus est paire, sinus est impaire. Leurs courbes sont des vagues identiques, décalées de $\frac\pi2$.
+@app
+? $150°$ en radians, c'est… ¦ $\frac{5\pi}6$ ¦ $\frac{2\pi}3$ ¦ $\frac{3\pi}4$ ¦ $\frac{6\pi}5$ ¦ $\frac{150}{180}\pi$ ¦ On simplifie $\frac{150}{180}=\frac56$.
+= Calcule $\cos\frac{2\pi}3$. ¦ -1/2 ¦ $\frac{2\pi}3=\pi-\frac\pi3$ ¦ $-\cos\frac\pi3=-\frac12$.
+= Calcule $\sin\left(-\frac\pi6\right)$. ¦ -1/2 ¦ Le sinus est impair. ¦ $-\sin\frac\pi6=-\frac12$.
+= $x\in\left[0\,;\frac\pi2\right]$ et $\cos x=\frac35$. Calcule $\sin x$. ¦ 4/5 ¦ $\cos^2+\sin^2=1$ ¦ $\sin^2x=1-\frac9{25}=\frac{16}{25}$, et $\sin x\geq0$.
+? Le réel $\frac{17\pi}4$ correspond au même point que… ¦ $\frac\pi4$ ¦ $-\frac\pi4$ ¦ $\frac{3\pi}4$ ¦ $\pi$ ¦ Enlève des tours de $2\pi=\frac{8\pi}4$. ¦ $\frac{17\pi}4-\frac{16\pi}4=\frac\pi4$.
+? Dans $]-\pi\,;\pi]$, les solutions de $\cos x=\frac12$ sont… ¦ $\frac\pi3$ et $-\frac\pi3$ ¦ $\frac\pi3$ seulement ¦ $\frac\pi3$ et $\frac{2\pi}3$ ¦ $\frac\pi6$ et $-\frac\pi6$ ¦ Deux points ont pour abscisse $\frac12$. ¦ Ils sont symétriques par rapport à l'axe des abscisses.
+@pb Une équation trigonométrique ¦ Soit $f(x)=2\cos^2x-\cos x-1$, définie sur $\mathbb R$. Sans calculatrice.
+- Calcule $f(0)$, $f\left(\frac\pi3\right)$ et $f(\pi)$. ¦ $f(0)=2-1-1=0$. $f\left(\frac\pi3\right)=\frac12-\frac12-1=-1$. $f(\pi)=2+1-1=2$. ¦ $\cos\pi=-1$
+- Montre que $f$ est paire et de période $2\pi$. Sur quel intervalle suffit-il de l'étudier ? ¦ $f(-x)=f(x)$ car $\cos(-x)=\cos x$, et $f(x+2\pi)=f(x)$. Il suffit de $[0\,;\pi]$, puis on complète par symétrie et par translation. ¦ Utilise les propriétés du cosinus.
+- Résous $2X^2-X-1=0$. ¦ $1$ est racine évidente, le produit vaut $-\frac12$ : l'autre est $-\frac12$. ¦ Racine évidente.
+- Déduis-en les solutions de $f(x)=0$ dans $]-\pi\,;\pi]$. ¦ $\cos x=1$ donne $x=0$. $\cos x=-\frac12$ donne $x=\frac{2\pi}3$ ou $x=-\frac{2\pi}3$. ¦ Pose $X=\cos x$.
+- Quelles sont la plus petite et la plus grande valeur de $f$ ? ¦ $X=\cos x$ parcourt $[-1\,;1]$. Le trinôme $2X^2-X-1$ est minimal en $X=\frac14$, de valeur $\frac18-\frac14-1=-\frac98$. Aux bords : $2$ en $X=-1$ et $0$ en $X=1$. Donc $-\frac98\leq f(x)\leq2$. ¦ Étudie le trinôme sur $[-1\,;1]$.
+@plus Calculer $\pi$ comme Archimède ¦ Au IIIᵉ siècle avant notre ère, Archimède encadre $\pi$ avec des polygones, sans décimales ni calculatrice. On considère un polygone régulier à $n$ côtés inscrit dans le cercle de rayon $1$. ¦ En posant $x=\frac\pi n$, ton encadrement dit que $\frac{\sin x}x$ se rapproche de $1$ quand $x$ tend vers $0$. C'est la clé pour prouver que **la dérivée de sinus est cosinus**, au programme de terminale.
+- Montre que chaque côté mesure $2\sin\frac\pi n$. ¦ Le triangle formé par le centre et un côté est isocèle, d'angle $\frac{2\pi}n$. Sa hauteur le coupe en deux triangles rectangles d'hypoténuse $1$ et d'angle $\frac\pi n$ : la moitié du côté vaut $\sin\frac\pi n$. ¦ Coupe le triangle isocèle en deux.
+- Déduis-en que $n\sin\frac\pi n<\pi$. ¦ Le périmètre $2n\sin\frac\pi n$ est plus court que celui du cercle, $2\pi$ : une corde est plus courte que son arc. ¦ Compare les périmètres.
+- On note $c_n$ le côté du polygone à $n$ côtés. Montre que $c_{2n}=\sqrt{2-\sqrt{4-c_n^2}}$. ¦ Soit $M$ le milieu de l'arc. La hauteur du triangle vaut $\sqrt{1-\frac{c_n^2}4}$, donc la distance de $M$ au côté est $1-\sqrt{1-\frac{c_n^2}4}$. Pythagore : $c_{2n}^2=\frac{c_n^2}4+\left(1-\sqrt{1-\frac{c_n^2}4}\right)^2=2-2\sqrt{1-\frac{c_n^2}4}=2-\sqrt{4-c_n^2}$. ¦ Place le milieu de l'arc et applique deux fois Pythagore.
+- Pars de l'hexagone, $c_6=1$. Donne l'approximation de $\pi$ avec $6$, puis avec $12$ côtés ($\sqrt{2-\sqrt3}\approx0{,}5176$). ¦ La moitié du périmètre est $\frac{nc_n}2$. Avec $6$ côtés : $3$. Avec $12$ : $6\times0{,}5176\approx3{,}106$. ¦ Moitié du périmètre.
+- Avec des polygones à l'extérieur du cercle, on obtient $\pi<n\tan\frac\pi n$, où $\tan x=\frac{\sin x}{\cos x}$. Écris l'encadrement pour $n=6$, puis montre que $\cos\frac\pi n<\frac{\sin(\pi/n)}{\pi/n}<1$ pour $n\geq3$. ¦ $6\sin\frac\pi6=3$ et $6\tan\frac\pi6=2\sqrt3\approx3{,}46$ : $3<\pi<3{,}47$. Avec $x=\frac\pi n$ : $n\sin x<\pi$ donne $\frac{\sin x}x<1$, et $\pi<n\frac{\sin x}{\cos x}$ donne $\cos x<\frac{\sin x}x$. ¦ Remplace $n$ par $\frac\pi x$.

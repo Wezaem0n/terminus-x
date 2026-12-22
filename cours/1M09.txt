@@ -1,0 +1,44 @@
+@intro
+Tu tires une valise à roulettes. Si tu tires vers l'avant, tout ton effort est utile. Si tu tires vers le haut, elle n'avance pas. Entre les deux, seule **une partie** de ta force compte : sa projection sur la direction du mouvement.
+Le produit scalaire mesure exactement ça. C'est une multiplication de vecteurs dont le résultat est un nombre. Il détecte les angles droits, calcule des longueurs et des angles, et il est derrière le travail d'une force en physique.
+@cours
+## Définitions
+:def Avec l'angle ¦ Pour deux vecteurs non nuls : $$\vec u\cdot\vec v=\|\vec u\|\times\|\vec v\|\times\cos(\vec u,\vec v).$$ Si l'un des vecteurs est nul, le produit scalaire vaut $0$.
+:def Avec le projeté ¦ Si $H$ est le projeté orthogonal de $C$ sur la droite $(AB)$ : $\overrightarrow{AB}\cdot\overrightarrow{AC}=\overrightarrow{AB}\cdot\overrightarrow{AH}$. Il vaut $AB\times AH$ si $\overrightarrow{AB}$ et $\overrightarrow{AH}$ ont le même sens, $-AB\times AH$ sinon.
+:fig scal
+:ex $ABC$ est équilatéral de côté $4$. Calcule $\overrightarrow{AB}\cdot\overrightarrow{AC}$. ¦ $4\times4\times\cos60°=16\times\frac12=8$.
+## Règles de calcul
+:prop Symétrie et bilinéarité ¦ $\vec u\cdot\vec v=\vec v\cdot\vec u$
+$\vec u\cdot(\vec v+\vec w)=\vec u\cdot\vec v+\vec u\cdot\vec w$
+$(k\vec u)\cdot\vec v=k(\vec u\cdot\vec v)$
+On développe donc comme avec des nombres.
+:prop Orthogonalité ¦ $\vec u$ et $\vec v$ sont orthogonaux si et seulement si $\vec u\cdot\vec v=0$.
+:prop Normes ¦ $\vec u\cdot\vec u=\|\vec u\|^2$, d'où $$\|\vec u+\vec v\|^2=\|\vec u\|^2+2\,\vec u\cdot\vec v+\|\vec v\|^2$$ $$\|\vec u-\vec v\|^2=\|\vec u\|^2-2\,\vec u\cdot\vec v+\|\vec v\|^2$$
+## Avec des coordonnées
+:prop Dans un repère orthonormé ¦ Si $\vec u(x\,;y)$ et $\vec v(x'\,;y')$ : $\vec u\cdot\vec v=xx'+yy'$ et $\|\vec u\|=\sqrt{x^2+y^2}$.
+:demo Pourquoi $xx'+yy'$ ? ¦ On écrit $\vec u=x\vec\imath+y\vec\jmath$ et $\vec v=x'\vec\imath+y'\vec\jmath$, puis on développe : $xx'\,\vec\imath\cdot\vec\imath+xy'\,\vec\imath\cdot\vec\jmath+yx'\,\vec\jmath\cdot\vec\imath+yy'\,\vec\jmath\cdot\vec\jmath$. ¦ Le repère est orthonormé : $\vec\imath\cdot\vec\imath=\vec\jmath\cdot\vec\jmath=1$ et $\vec\imath\cdot\vec\jmath=0$. ¦ Il reste $xx'+yy'$.
+:meth Calculer un angle ¦ Calcule $\vec u\cdot\vec v$ avec les coordonnées, puis les normes, et isole : $\cos(\vec u,\vec v)=\dfrac{\vec u\cdot\vec v}{\|\vec u\|\,\|\vec v\|}$.
+## Deux grands résultats
+:prop Formule d'Al-Kashi ¦ Dans un triangle $ABC$, avec $a=BC$, $b=CA$, $c=AB$ : $$a^2=b^2+c^2-2bc\cos\widehat A.$$ Si $\widehat A$ est droit, on retrouve Pythagore.
+:demo Formule d'Al-Kashi (à connaître) ¦ $\overrightarrow{BC}=\overrightarrow{AC}-\overrightarrow{AB}$. ¦ $BC^2=\|\overrightarrow{AC}-\overrightarrow{AB}\|^2=AC^2-2\,\overrightarrow{AC}\cdot\overrightarrow{AB}+AB^2$. ¦ Et $\overrightarrow{AC}\cdot\overrightarrow{AB}=bc\cos\widehat A$. On remplace.
+:prop Ensemble des points $M$ tels que $\overrightarrow{MA}\cdot\overrightarrow{MB}=0$ ¦ C'est le cercle de diamètre $[AB]$.
+:demo Cercle de diamètre $[AB]$ (à connaître) ¦ Soit $I$ le milieu de $[AB]$. $\overrightarrow{MA}=\overrightarrow{MI}+\overrightarrow{IA}$ et $\overrightarrow{MB}=\overrightarrow{MI}+\overrightarrow{IB}=\overrightarrow{MI}-\overrightarrow{IA}$. ¦ $\overrightarrow{MA}\cdot\overrightarrow{MB}=(\overrightarrow{MI}+\overrightarrow{IA})\cdot(\overrightarrow{MI}-\overrightarrow{IA})=MI^2-IA^2$. ¦ Cela vaut $0$ si et seulement si $MI=IA$ : $M$ est sur le cercle de centre $I$ et de rayon $\frac{AB}2$.
+@app
+= $\vec u(3\,;-2)$ et $\vec v(4\,;5)$. Calcule $\vec u\cdot\vec v$. ¦ 2 ¦ $xx'+yy'$ ¦ $12-10=2$.
+= $\|\vec u\|=2$, $\|\vec v\|=3$ et l'angle vaut $60°$. Calcule $\vec u\cdot\vec v$. ¦ 3 ¦ $\cos60°=\frac12$ ¦ $2\times3\times\frac12=3$.
+= Mêmes vecteurs : calcule $\|\vec u+\vec v\|^2$. ¦ 19 ¦ $\|\vec u\|^2+2\,\vec u\cdot\vec v+\|\vec v\|^2$ ¦ $4+6+9=19$.
+= Pour quelle valeur de $m$ les vecteurs $(m\,;3)$ et $(2\,;-4)$ sont-ils orthogonaux ? ¦ 6 ¦ Produit scalaire nul. ¦ $2m-12=0$.
+= Dans un triangle, $b=5$, $c=8$ et $\widehat A=60°$. Calcule $a$. ¦ 7 ¦ Al-Kashi. ¦ $a^2=25+64-40=49$.
+? $\vec u\cdot\vec v<0$ signifie que l'angle entre $\vec u$ et $\vec v$ est… ¦ obtus ou plat ¦ aigu ¦ droit ¦ nul ¦ Signe du cosinus. ¦ $\cos<0$ au-delà de $90°$.
+@pb Étude d'un triangle ¦ Dans un repère orthonormé, on donne $A(1\,;2)$, $B(5\,;4)$ et $C(3\,;-2)$. Sans calculatrice.
+- Calcule $\overrightarrow{AB}\cdot\overrightarrow{AC}$. Que peut-on en déduire ? ¦ $\overrightarrow{AB}(4\,;2)$ et $\overrightarrow{AC}(2\,;-4)$ : $8-8=0$. Le triangle est rectangle en $A$. ¦ Coordonnées des vecteurs d'abord.
+- Montre qu'il est aussi isocèle, puis calcule son aire. ¦ $AB=\sqrt{16+4}=\sqrt{20}$ et $AC=\sqrt{4+16}=\sqrt{20}$. Aire : $\frac{\sqrt{20}\times\sqrt{20}}2=10$. ¦ Compare $AB$ et $AC$.
+- Calcule $\overrightarrow{BA}\cdot\overrightarrow{BC}$ et retrouve la mesure de l'angle $\widehat B$. ¦ $\overrightarrow{BA}(-4\,;-2)$, $\overrightarrow{BC}(-2\,;-6)$ : $8+12=20$. $\cos\widehat B=\frac{20}{\sqrt{20}\sqrt{40}}=\frac{\sqrt{20}}{\sqrt{40}}=\frac1{\sqrt2}$, donc $\widehat B=45°$. ¦ $\cos\widehat B=\frac{\overrightarrow{BA}\cdot\overrightarrow{BC}}{BA\times BC}$
+- Soit $I$ le milieu de $[BC]$. Montre que $(AI)$ est perpendiculaire à $(BC)$. ¦ $I(4\,;1)$, $\overrightarrow{AI}(3\,;-1)$ et $\overrightarrow{AI}\cdot\overrightarrow{BC}=-6+6=0$. ¦ Produit scalaire nul.
+- Quel est l'ensemble des points $M$ tels que $\overrightarrow{MB}\cdot\overrightarrow{MC}=0$ ? $A$ en fait-il partie ? ¦ Le cercle de diamètre $[BC]$, de centre $I(4\,;1)$ et de rayon $\frac{\sqrt{40}}2=\sqrt{10}$. Oui : l'angle en $A$ est droit, et $AI=\sqrt{9+1}=\sqrt{10}$. ¦ Résultat du cours.
+@plus Pourquoi les hauteurs se croisent ¦ Trace un triangle et ses trois hauteurs : elles passent toujours par un même point. Deux droites se croisent, c'est normal. Mais pourquoi la troisième passe-t-elle exactement là ? ¦ Ce point $H$ s'appelle l'orthocentre. Il est aligné avec le centre de gravité et le centre du cercle circonscrit : c'est la **droite d'Euler**. Et le produit scalaire se généralise à des espaces de fonctions, au programme de MPSI.
+- Montre que pour tous points $M,A,B,C$ : $\overrightarrow{MA}\cdot\overrightarrow{BC}+\overrightarrow{MB}\cdot\overrightarrow{CA}+\overrightarrow{MC}\cdot\overrightarrow{AB}=0$. ¦ On note $\vec a=\overrightarrow{MA}$, $\vec b=\overrightarrow{MB}$, $\vec c=\overrightarrow{MC}$. La somme vaut $\vec a\cdot(\vec c-\vec b)+\vec b\cdot(\vec a-\vec c)+\vec c\cdot(\vec b-\vec a)$. En développant, tout s'annule deux à deux. ¦ Écris tous les vecteurs à partir de $M$.
+- Soit $H$ l'intersection des hauteurs issues de $A$ et de $B$. Que valent $\overrightarrow{HA}\cdot\overrightarrow{BC}$ et $\overrightarrow{HB}\cdot\overrightarrow{CA}$ ? ¦ $0$ tous les deux : une hauteur est perpendiculaire au côté opposé. ¦ Définition d'une hauteur.
+- Conclus. ¦ L'égalité avec $M=H$ donne $\overrightarrow{HC}\cdot\overrightarrow{AB}=0$. Donc $(HC)$ est perpendiculaire à $(AB)$ (ou $H=C$) : $H$ est aussi sur la troisième hauteur. ¦ Prends $M=H$.
+- Soit $O$ le centre du cercle circonscrit et $K$ le point tel que $\overrightarrow{OK}=\overrightarrow{OA}+\overrightarrow{OB}+\overrightarrow{OC}$. Montre que $\overrightarrow{AK}\cdot\overrightarrow{BC}=0$. ¦ $\overrightarrow{AK}=\overrightarrow{OB}+\overrightarrow{OC}$ et $\overrightarrow{BC}=\overrightarrow{OC}-\overrightarrow{OB}$. Le produit vaut $OC^2-OB^2=0$, car $O$ est à égale distance des sommets. ¦ $\overrightarrow{AK}=\overrightarrow{OK}-\overrightarrow{OA}$
+- Qui est $K$ ? Déduis-en que $O$, $H$ et le centre de gravité $G$ sont alignés. ¦ Par le même calcul, $K$ est sur les trois hauteurs, donc $K=H$. Comme $\overrightarrow{OA}+\overrightarrow{OB}+\overrightarrow{OC}=3\overrightarrow{OG}$, on obtient $\overrightarrow{OH}=3\overrightarrow{OG}$ : les trois points sont alignés. ¦ On admet $\overrightarrow{OA}+\overrightarrow{OB}+\overrightarrow{OC}=3\overrightarrow{OG}$.

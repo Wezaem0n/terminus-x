@@ -1,0 +1,60 @@
+@intro
+Une suite, c'est une liste de nombres rangés, avec une règle : l'épargne d'un compte année après année, une population de bactéries heure après heure, le nombre de coups d'une partie de casse-tête.
+Tu connais les fonctions, où $x$ varie en continu. Ici, on avance **par étapes** : $n=0,1,2,3\ldots$ C'est le langage des algorithmes et de tout ce qui se répète.
+Deux familles suffisent pour commencer : celles où l'on **ajoute** toujours le même nombre, et celles où l'on **multiplie** toujours par le même nombre. La différence entre les deux est immense.
+@cours
+## Définir une suite
+:def Suite numérique ¦ Une suite $(u_n)$ associe à chaque entier naturel $n$ un réel $u_n$, appelé terme de rang $n$.
+:def Deux façons de la donner ¦ **Explicite** : $u_n=f(n)$, par exemple $u_n=n^2-3$. On calcule directement $u_{100}$.
+**Par récurrence** : un premier terme et une règle, par exemple $u_0=1$ et $u_{n+1}=2u_n+3$. Il faut passer par tous les termes.
+:ex $u_0=1$ et $u_{n+1}=2u_n+3$. Calcule $u_3$. ¦ $u_1=5$, $u_2=13$, $u_3=29$.
+## Sens de variation
+:prop Étudier la différence ¦ Si $u_{n+1}-u_n\geq0$ pour tout $n$, la suite est croissante. Si $u_{n+1}-u_n\leq0$ pour tout $n$, elle est décroissante.
+:ex Étudie $u_n=n^2+n$. ¦ $u_{n+1}-u_n=(n+1)^2+(n+1)-n^2-n=2n+2>0$ : la suite est croissante.
+## Suites arithmétiques
+:def Suite arithmétique ¦ On ajoute toujours le même nombre $r$, la raison : $u_{n+1}=u_n+r$.
+:prop Terme général ¦ $u_n=u_0+nr$, et plus largement $u_n=u_p+(n-p)r$. Croissante si $r>0$, décroissante si $r<0$.
+:demo Terme général ¦ $u_1=u_0+r$, $u_2=u_1+r$, …, $u_n=u_{n-1}+r$ : on a écrit $n$ égalités. ¦ On les additionne. Les termes $u_1,\dots,u_{n-1}$ sont des deux côtés et se simplifient. ¦ Il reste $u_n=u_0+nr$.
+:fig arith
+## Suites géométriques
+:def Suite géométrique ¦ On multiplie toujours par le même nombre $q$, la raison : $u_{n+1}=q\times u_n$.
+:prop Terme général ¦ $u_n=u_0\times q^n$, et $u_n=u_p\times q^{n-p}$ si $q\neq0$.
+:meth Reconnaître une évolution en pourcentage ¦ Augmenter de $5\,\%$ chaque année, c'est multiplier par $1{,}05$ : suite géométrique. Ajouter $50$ € chaque année : suite arithmétique.
+:fig seuil
+## Deux sommes à connaître
+:prop Sommes ¦ $$1+2+\dots+n=\frac{n(n+1)}2$$ $$1+q+q^2+\dots+q^n=\frac{1-q^{n+1}}{1-q}\quad(q\neq1)$$
+:demo Somme des entiers ¦ On pose $S=1+2+\dots+n$ et on l'écrit à l'envers : $S=n+(n-1)+\dots+1$. ¦ On additionne colonne par colonne : chaque colonne vaut $n+1$, et il y en a $n$. ¦ Donc $2S=n(n+1)$.
+:demo Somme des puissances ¦ On pose $S=1+q+\dots+q^n$. Alors $qS=q+q^2+\dots+q^{n+1}$. ¦ On soustrait, presque tout disparaît : $S-qS=1-q^{n+1}$. ¦ Donc $(1-q)S=1-q^{n+1}$, et on divise par $1-q\neq0$.
+:ex Calcule $1+2+4+\dots+2^{10}$. ¦ $\frac{1-2^{11}}{1-2}=2^{11}-1=2047$.
+## Vers la limite
+:rem Première approche ¦ Quand $n$ devient très grand : $\frac1n$ se rapproche de $0$ ; $n^2$ dépasse n'importe quel nombre ; $(-1)^n$ ne se rapproche de rien. Pour $q^n$ : si $0<q<1$, il tend vers $0$ ; si $q>1$, il tend vers $+\infty$.
+:meth Chercher un seuil en Python ¦ On cherche le premier $n$ tel que $u_n>200$ avec $u_0=100$ et $q=1{,}05$.
+```
+u = 100
+n = 0
+while u <= 200:
+    u = 1.05 * u
+    n = n + 1
+print(n)
+```
+La boucle tourne **tant que** le seuil n'est pas dépassé. Elle affiche $15$.
+@app
+= $u_0=2$ et $u_{n+1}=3u_n-1$. Calcule $u_3$. ¦ 41 ¦ Avance terme par terme. ¦ $u_1=5$, $u_2=14$, $u_3=41$.
+= $(u_n)$ est arithmétique, $u_0=7$ et $r=-2$. Calcule $u_{15}$. ¦ -23 ¦ $u_0+nr$ ¦ $7-30=-23$.
+= $(u_n)$ est géométrique, $u_0=5$ et $q=2$. Calcule $u_6$. ¦ 320 ¦ $2^6=64$ ¦ $5\times64=320$.
+? La suite $u_n=-3n+10$ est… ¦ arithmétique et décroissante ¦ géométrique et décroissante ¦ arithmétique et croissante ¦ ni l'un ni l'autre ¦ Calcule $u_{n+1}-u_n$. ¦ La différence vaut toujours $-3$.
+= Calcule $1+2+3+\dots+40$. ¦ 820 ¦ $\frac{n(n+1)}2$ ¦ $\frac{40\times41}{2}=820$.
+? Un prix baisse de 10 % par an. La suite des prix est géométrique de raison… ¦ $0{,}9$ ¦ $-0{,}1$ ¦ $0{,}1$ ¦ $1{,}1$ ¦ Que reste-t-il après une baisse de 10 % ? ¦ Il reste 90 % : on multiplie par $0{,}9$.
+@pb Un traitement médical ¦ Un patient a $100$ mg d'un médicament dans le sang. Chaque heure, son corps en élimine $20\,\%$, puis une perfusion en ajoute $10$ mg. On note $u_n$ la quantité, en mg, après $n$ heures. Sans calculatrice.
+- Calcule $u_1$ et $u_2$, puis justifie que $u_{n+1}=0{,}8u_n+10$. ¦ $u_1=80+10=90$ et $u_2=72+10=82$. Éliminer $20\,\%$ revient à multiplier par $0{,}8$, puis on ajoute $10$. ¦ Que reste-t-il après avoir perdu 20 % ?
+- La suite est-elle arithmétique ? Géométrique ? ¦ $u_1-u_0=-10$ mais $u_2-u_1=-8$ : pas arithmétique. $\frac{u_1}{u_0}=0{,}9$ mais $\frac{u_2}{u_1}=\frac{82}{90}\neq0{,}9$ : pas géométrique. ¦ Compare différences, puis quotients.
+- On pose $v_n=u_n-50$. Montre que $(v_n)$ est géométrique. ¦ $v_{n+1}=u_{n+1}-50=0{,}8u_n-40=0{,}8(u_n-50)=0{,}8v_n$. La raison est $0{,}8$ et $v_0=50$. ¦ Exprime $v_{n+1}$ avec $u_n$, puis factorise par $0{,}8$.
+- Déduis-en $u_n$ en fonction de $n$, puis le sens de variation. ¦ $v_n=50\times0{,}8^n$, donc $u_n=50+50\times0{,}8^n$. Et $u_{n+1}-u_n=50\times0{,}8^n(0{,}8-1)=-10\times0{,}8^n<0$ : la suite est décroissante. ¦ $u_n=v_n+50$.
+- Vers quelle valeur la quantité se stabilise-t-elle ? ¦ $0{,}8^n$ se rapproche de $0$, donc $u_n$ se rapproche de $50$ mg. ¦ Que devient $0{,}8^n$ ?
+- On donne $0{,}8^7\approx0{,}21$ et $0{,}8^8\approx0{,}17$. À partir de quelle heure y a-t-il moins de $60$ mg ? ¦ $u_n<60\iff50\times0{,}8^n<10\iff0{,}8^n<0{,}2$. C'est vrai à partir de $n=8$. ¦ Isole $0{,}8^n$.
+@plus Les tours de Hanoï ¦ Trois piquets, $n$ disques empilés du plus grand au plus petit. On déplace un disque à la fois, jamais un grand sur un petit. On veut transférer toute la pile. On note $u_n$ le nombre minimal de coups. ¦ L'argument « si je sais faire pour $n$, je sais faire pour $n+1$ » s'appelle le **raisonnement par récurrence**. C'est l'outil numéro un de terminale et de prépa.
+- Trouve $u_1$, $u_2$ et $u_3$ en essayant. ¦ $u_1=1$, $u_2=3$, $u_3=7$. ¦ Prends trois pièces de tailles différentes.
+- Explique pourquoi $u_{n+1}=2u_n+1$. ¦ Pour bouger le plus grand disque, il faut que les $n$ autres soient tous empilés sur le troisième piquet : au moins $u_n$ coups. Puis $1$ coup pour le grand. Puis encore $u_n$ coups pour ramener la pile dessus. On ne peut pas faire moins, et cette méthode y arrive. ¦ Concentre-toi sur le plus grand disque.
+- On pose $v_n=u_n+1$. Trouve $u_n$. ¦ $v_{n+1}=2u_n+2=2v_n$ et $v_1=2$, donc $v_n=2^n$ et $u_n=2^n-1$. ¦ Montre que $(v_n)$ est géométrique.
+- La légende parle de $64$ disques, à un coup par seconde. Combien de temps ? On donne $2^{64}\approx1{,}8\times10^{19}$ et $1$ an $\approx3{,}2\times10^7$ s. ¦ $\frac{1{,}8\times10^{19}}{3{,}2\times10^7}\approx5{,}6\times10^{11}$ : plus de 500 milliards d'années, une quarantaine de fois l'âge de l'Univers. ¦ Divise les secondes par la durée d'une année.
+- Généralise : pour $u_{n+1}=au_n+b$ avec $a\neq1$, quel nombre $\ell$ faut-il retrancher pour obtenir une suite géométrique ? ¦ On veut $u_{n+1}-\ell=a(u_n-\ell)$, donc $b-\ell=-a\ell$, soit $\ell=\frac{b}{1-a}$. C'est le point fixe : $\ell=a\ell+b$. Pour Hanoï, $\ell=-1$ ; pour le médicament, $\ell=50$. ¦ Regarde les deux exemples : $-1$ et $50$.

@@ -1,0 +1,32 @@
+@intro
+Un litre d'essence pèse 750 g et rejette pourtant **2,3 kg** de CO₂. Magie ? Non : le carbone est allé chercher de l'oxygène dans l'air.
+Ce chapitre explique d'où vient l'énergie d'une flamme, et pourquoi tous les combustibles ne se valent pas pour le climat.
+@cours
+## Écrire une combustion
+:def Combustion ¦ Réaction d'oxydo-réduction entre un combustible et un comburant (souvent O₂), qui libère de l'énergie. Complète, elle ne donne que CO₂ et H₂O.
+:meth Équilibrer ¦ Dans l'ordre : C, puis H, puis O. Exemple : $\text{C}_3\text{H}_8+5\,\text{O}_2\to3\,\text{CO}_2+4\,\text{H}_2\text{O}$.
+:rem Combustion incomplète ¦ Si le dioxygène manque, il se forme du carbone (suie) et du monoxyde de carbone CO, un gaz mortel, inodore et invisible. D'où l'importance d'aérer et d'entretenir les chauffages.
+## D'où vient l'énergie
+:prop Énergie molaire de réaction ¦ Rompre une liaison coûte de l'énergie, en former une en libère : $$E_r=\sum E(\text{liaisons rompues})-\sum E(\text{liaisons formées}).$$ Pour une combustion, $E_r<0$ : la réaction est exothermique.
+:fig liaisons
+:ex Calcule $E_r$ pour $\text{CH}_4+2\,\text{O}_2\to\text{CO}_2+2\,\text{H}_2\text{O}$. Énergies en kJ/mol : C–H 413, O=O 498, C=O (dans CO₂) 804, O–H 463. ¦ Rompues : $4\times413+2\times498=2648$. Formées : $2\times804+4\times463=3460$. $E_r=-812$ kJ/mol.
+:def Pouvoir calorifique ¦ Énergie libérée par kilogramme de combustible : $PC=\dfrac{|E_r|}M$. Ordre de grandeur : bois 15 à 18 MJ/kg, essence 44, méthane 50, dihydrogène 120.
+## Enjeux
+:rem Combustibles et climat ¦ Les combustibles fossiles libèrent un carbone stocké depuis des millions d'années. La biomasse libère un carbone capté récemment, à condition que les forêts repoussent. Brûler H₂ ne donne que de l'eau, mais il faut d'abord produire ce H₂.
+@app
+= Dans la combustion complète d'une molécule de propane $\text{C}_3\text{H}_8$, combien de molécules de O₂ ? ¦ 5 ¦ C, H, puis O. ¦ $3\times2+4=10$ atomes O.
+= Combien de CO₂ pour une molécule d'éthanol $\text{C}_2\text{H}_6\text{O}$ ? ¦ 2 ¦ Conservation du carbone. ¦ Deux atomes C.
+? Former des liaisons… ¦ libère de l'énergie ¦ coûte de l'énergie ¦ ne change rien ¦ détruit de l'énergie ¦ L'inverse de les rompre. ¦ C'est le gain qui chauffe.
+? $E_r<0$ signifie que la réaction… ¦ libère de l'énergie ¦ absorbe de l'énergie ¦ est impossible ¦ est lente ¦ Point de vue du système. ¦ Le système perd de l'énergie.
+= Énergie libérée par 2,0 kg d'un combustible de pouvoir calorifique 45 MJ/kg, en MJ ? ¦ 90 ¦ Multiplie. ¦ $2\times45$.
+@pb Le vrai poids d'un litre d'essence ¦ On assimile l'essence à l'octane $\text{C}_8\text{H}_{18}$ ($M=114$ g/mol, $750$ g par litre). Une voiture consomme $6{,}0$ L aux $100$ km. $M(\text{CO}_2)=44$ g/mol.
+- Écris l'équation de la combustion complète. ¦ $\text{C}_8\text{H}_{18}+\frac{25}2\,\text{O}_2\to8\,\text{CO}_2+9\,\text{H}_2\text{O}$. ¦ Coefficient fractionnaire autorisé.
+- Quelle quantité d'octane dans un litre ? ¦ $\frac{750}{114}\approx6{,}58$ mol. ¦ $m/M$
+- Quelle masse de CO₂ par litre ? ¦ $8\times6{,}58\times44\approx2{,}3\times10^3$ g, soit 2,3 kg. ¦ 8 CO₂ par octane.
+- Et par kilomètre ? ¦ $0{,}060\times2{,}3\approx0{,}14$ kg, soit environ 140 g/km. ¦ $6{,}0$ L pour $100$ km.
+- Pourquoi la masse de CO₂ dépasse-t-elle celle de l'essence ? ¦ Les atomes d'oxygène viennent de l'air, et ils sont plus lourds que l'hydrogène parti dans l'eau. ¦ D'où vient O ?
+@plus Quel combustible fossile émet le moins ? ¦ À énergie égale, tous les combustibles n'émettent pas la même quantité de CO₂. Le secret est dans le rapport H/C. ¦ Comparer à **énergie égale**, et sur tout le cycle de vie : c'est le raisonnement de l'ingénieur. En MP, tu calculeras ces énergies avec les enthalpies de formation et la loi de Hess.
+- Énergies libérées : méthane $802$ kJ/mol, octane $5\,070$ kJ/mol. Calcule la masse de CO₂ par MJ pour chacun. ¦ Méthane : $\frac{44}{0{,}802}\approx55$ g/MJ. Octane : $\frac{8\times44}{5{,}07}\approx69$ g/MJ. ¦ Masse de CO₂ pour une mole, divisée par l'énergie.
+- Explique avec les formules. ¦ Le méthane a 4 H pour 1 C, l'octane 2,25. Une plus grande part de son énergie vient de la formation d'eau. ¦ Compare H/C.
+- Le charbon est presque du carbone pur : $394$ kJ/mol. Calcule. ¦ $\frac{44}{0{,}394}\approx112$ g/MJ : deux fois plus que le gaz. ¦ $\text{C}+\text{O}_2\to\text{CO}_2$
+- Une fuite de $3\,\%$ de méthane annule-t-elle l'avantage du gaz ? On admet que $1$ g de CH₄ réchauffe comme environ $80$ g de CO₂ sur 20 ans. ¦ Pour $1$ mol brûlée ($44$ g de CO₂), il fuit environ $0{,}03$ mol, soit $0{,}48$ g de CH₄, équivalent à $38$ g de CO₂. Le total double presque : l'avantage sur le charbon disparaît. ¦ Convertis la fuite en équivalent CO₂.

@@ -1,0 +1,30 @@
+@intro
+Tu fabriques et consommes chaque jour à peu près **ton propre poids** d'une molécule appelée ATP. Tu n'en as pourtant que quelques dizaines de grammes : chacune est recyclée environ mille fois par jour.
+@cours
+## La monnaie de la cellule
+:def ATP ¦ Adénosine triphosphate. Sa transformation en ADP + phosphate libère l'énergie utilisée par la contraction, les pompes et les synthèses. Elle n'est pas stockée : elle est régénérée en permanence.
+## La respiration
+:prop Bilan ¦ $$\text{C}_6\text{H}_{12}\text{O}_6+6\,\text{O}_2\to6\,\text{CO}_2+6\,\text{H}_2\text{O}+\text{énergie}$$ Environ **30 à 32 ATP** par glucose.
+:rem Trois étapes ¦ **Glycolyse** (cytoplasme, sans O₂) : glucose → 2 pyruvates, 2 ATP. **Cycle de Krebs** (matrice de la mitochondrie) : le carbone part en CO₂, 2 ATP. **Chaîne respiratoire** (membrane interne) : les électrons sont transmis jusqu'à l'O₂, l'essentiel de l'ATP est produit.
+:prop Un barrage miniature ¦ La chaîne respiratoire pompe des protons H⁺ d'un côté de la membrane. En revenant, ils font tourner l'**ATP synthase**, comme l'eau d'un barrage fait tourner une turbine.
+:fig atp
+## La fermentation
+:def Sans oxygène ¦ La cellule se contente de la glycolyse : **2 ATP** par glucose. **Lactique** : pyruvate → lactate (muscle à l'effort, yaourt). **Alcoolique** : pyruvate → éthanol + CO₂ (levure, pain, vin).
+:rem Selon l'effort ¦ Moins de 10 s : réserves d'ATP et de phosphocréatine. De 10 s à 2 min : surtout fermentation lactique. Au-delà : surtout respiration.
+:rem Idée reçue ¦ Les courbatures du lendemain ne viennent pas de l'acide lactique, éliminé en une heure environ, mais de microlésions des fibres.
+@app
+? La chaîne respiratoire se trouve dans… ¦ la membrane interne des mitochondries ¦ le noyau ¦ le cytoplasme ¦ la paroi ¦ Là où l'on accumule des protons. ¦ Ses replis augmentent la surface.
+= Combien d'ATP produit la fermentation d'un glucose ? ¦ 2 ¦ Glycolyse seule. ¦ La respiration en donne environ 15 fois plus.
+? Le pain lève grâce… ¦ au CO₂ de la fermentation ¦ à l'O₂ ¦ à l'ATP ¦ au lactate ¦ Les levures manquent d'air. ¦ L'éthanol s'évapore à la cuisson.
+? Le cyanure bloque la chaîne respiratoire. La cellule… ¦ manque d'ATP même avec de l'O₂ ¦ respire mieux ¦ passe à la photosynthèse ¦ ne change pas ¦ L'O₂ n'est plus utilisé. ¦ Les électrons ne circulent plus.
+? Un sprint de 400 m repose surtout sur… ¦ la fermentation lactique ¦ la respiration seule ¦ la photosynthèse ¦ la phosphocréatine seule ¦ Environ 45 s. ¦ La filière dominante entre 10 s et 2 min.
+@pb Des levures avec et sans air ¦ Deux cultures de levures reçoivent chacune 10 g de glucose. Avec O₂ : 5 g de levures produites, tout le glucose est consommé. Sans O₂ : 0,2 g de levures, 4 g de glucose consommés, de l'éthanol apparaît.
+- Quel métabolisme dans chaque cas ? ¦ Avec O₂ : respiration. Sans : fermentation alcoolique. ¦ Cherche l'éthanol.
+- Calcule la masse de levures produite par gramme de glucose consommé. ¦ Avec : $\frac5{10}=0{,}5$. Sans : $\frac{0{,}2}4=0{,}05$. ¦ Rapport.
+- Interprète le facteur 10. ¦ La respiration extrait bien plus d'ATP par glucose : plus d'énergie pour fabriquer de nouvelles cellules. ¦ Combien d'ATP dans chaque cas ?
+- Où se trouve l'énergie non récupérée dans la fermentation ? ¦ Dans l'éthanol, encore très énergétique : il brûle. ¦ Peut-on brûler un des produits ?
+@plus Un humain, une ampoule ¦ Tu manges environ $2\,000$ kcal par jour. Convertissons ton corps en machine. ¦ Tu viens de traiter la cellule comme une **machine thermique** et de comparer des densités de puissance, exactement comme un ingénieur. L'origine des mitochondries, d'anciennes bactéries, est au programme de terminale.
+- Convertis en puissance moyenne ($1$ kcal $=4{,}18$ kJ). ¦ $\frac{2000\times4180}{86400}\approx97$ W : une ampoule à l'ancienne. ¦ $P=E/\Delta t$
+- L'hydrolyse de l'ATP libère environ $50$ kJ/mol dans la cellule, et le rendement de production est de $40\,\%$. Combien de moles d'ATP par jour ? ¦ $\frac{0{,}4\times8360}{50}\approx67$ mol. ¦ Énergie utile / énergie par mole.
+- $M(\text{ATP})\approx507$ g/mol. Quelle masse ? ¦ Environ $34$ kg par jour au repos relatif, et le double avec du sport. ¦ $m=nM$
+- Compare la puissance par kilogramme d'un humain de $70$ kg et du Soleil ($3{,}8\times10^{26}$ W pour $2{,}0\times10^{30}$ kg). ¦ Humain : $1{,}4$ W/kg. Soleil : $2\times10^{-4}$ W/kg. À masse égale, tu produis des milliers de fois plus de puissance que le Soleil. ¦ Divise, sans te méfier du résultat.

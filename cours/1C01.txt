@@ -1,0 +1,31 @@
+@intro
+Un médecin lit « 1 g/L de glucose », un chimiste « 5,5 mmol/L ». C'est la même chose, dans deux langues. La première pèse, la seconde **compte les molécules**, et c'est elle qui permet de prévoir une réaction.
+Et pour compter des molécules dans une solution colorée, un rayon de lumière suffit.
+@cours
+## Compter en moles
+:prop Trois façons de trouver $n$ ¦ Solide ou liquide : $n=\dfrac mM$. Gaz : $n=\dfrac V{V_m}$ avec $V_m\approx24$ L/mol à 20 °C. Soluté : $n=C\times V$. Volumes en litres.
+:def Deux concentrations ¦ En quantité de matière : $C=\dfrac nV$ (mol/L). En masse : $C_m=\dfrac mV$ (g/L). Lien : $C_m=C\times M$.
+:ex Concentration en quantité de matière de 1,0 g/L de glucose ($M=180$ g/mol) ? ¦ $C=\frac{1{,}0}{180}=5{,}6\times10^{-3}$ mol/L.
+:fig mole
+## Couleur et absorbance
+:rem Couleur d'une solution ¦ Elle paraît de la couleur **complémentaire** de celle qu'elle absorbe le plus. Une solution magenta absorbe le vert.
+:prop Loi de Beer-Lambert ¦ $A=\varepsilon\,\ell\,C$ : l'absorbance est proportionnelle à la concentration, pour une solution assez diluée et une longueur d'onde fixée.
+:fig beer
+:meth Dosage par étalonnage ¦ 1. Règle le spectrophotomètre au maximum d'absorption. 2. Mesure $A$ pour des solutions de concentrations connues. 3. Trace la droite $A=kC$. 4. Mesure l'inconnue et lis $C$. 5. Si elle a été diluée, multiplie par le facteur de dilution.
+@app
+= Quantité de matière dans 90 g d'eau ($M=18$ g/mol), en mol ? ¦ 5 ¦ $m/M$ ¦ $90/18=5{,}0$ mol.
+= Volume occupé par 0,50 mol de gaz ($V_m=24$ L/mol), en L ? ¦ 12 ¦ $nV_m$ ¦ $0{,}50\times24$.
+= On dissout 0,10 mol dans 250 mL. Concentration, en mol/L ? ¦ 0.4 ¦ Litres ! ¦ $0{,}10/0{,}250$.
+? Une solution jaune absorbe surtout… ¦ le bleu ¦ le jaune ¦ le rouge ¦ le vert ¦ Complémentaire. ¦ Jaune et bleu sont complémentaires.
+= $A=0{,}60$ pour $C=4{,}0$ mmol/L. Concentration pour $A=0{,}45$, en mmol/L ? ¦ 3 ¦ Proportionnalité. ¦ $k=0{,}15$, donc $0{,}45/0{,}15$.
+@pb La bouillie bordelaise ¦ On cherche la teneur en sulfate de cuivre ($M=250$ g/mol) d'une solution bleue. Étalons (mmol/L → absorbance) : 1,0 → 0,16 ; 2,0 → 0,32 ; 4,0 → 0,64 ; 6,0 → 0,96. La solution, diluée $5$ fois, donne $A=0{,}48$.
+- Vérifie la loi de Beer-Lambert et donne le coefficient $k$. ¦ $\frac AC=0{,}16$ dans les quatre cas : proportionnalité, $k=0{,}16$ L/mmol. ¦ Calcule les rapports.
+- Détermine la concentration de la solution diluée. ¦ $C=\frac{0{,}48}{0{,}16}=3{,}0$ mmol/L. ¦ $C=A/k$
+- Et celle de la solution initiale. ¦ $5\times3{,}0=15$ mmol/L. ¦ Facteur de dilution.
+- Quelle masse de sulfate de cuivre y a-t-il dans $100$ mL ? ¦ $n=1{,}5\times10^{-3}$ mol, donc $m=0{,}375$ g. ¦ $n=CV$ puis $m=nM$.
+- Pourquoi fallait-il diluer ? ¦ Non diluée, elle aurait donné $A=2{,}4$, hors de la gamme étudiée : la proportionnalité n'y est pas garantie. ¦ Compare à la gamme d'étalonnage.
+@plus Doser deux colorants à la fois ¦ Un sirop vert contient un colorant jaune et un colorant bleu, dont les spectres se chevauchent. On ne peut pas les séparer. Combien de mesures faut-il ? ¦ Avec $n$ espèces, on résout un système de $n$ équations : ce sont des **matrices**. Les analyseurs de sang font cela en permanence.
+- Les absorbances s'ajoutent. À $\lambda_1$ : $0{,}20x+0{,}05y$, et à $\lambda_2$ : $0{,}10x+0{,}15y$, avec $x$ et $y$ en mmol/L. Pourquoi une seule mesure ne suffit-elle pas ? ¦ Une équation, deux inconnues : une infinité de solutions. ¦ Compte équations et inconnues.
+- On mesure $A_1=0{,}45$ et $A_2=0{,}35$. Trouve $x$ et $y$. ¦ $3\times$ la première moins la seconde : $0{,}50x=1{,}00$, donc $x=2{,}0$ et $y=1{,}0$. ¦ Élimine $y$.
+- Que se passerait-il si, à $\lambda_2$, on avait $0{,}40x+0{,}10y$ ? ¦ C'est exactement le double de la première équation : pas d'information nouvelle, le système n'a pas une solution unique. ¦ Compare les deux équations.
+- Comment choisir les deux longueurs d'onde ? ¦ Là où l'une des espèces absorbe beaucoup et l'autre peu, puis l'inverse : les équations sont alors très différentes. ¦ On veut deux équations les moins « parallèles » possible.

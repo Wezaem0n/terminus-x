@@ -1,0 +1,31 @@
+@intro
+Une pile, la rouille, l'eau de Javel et ta respiration ont un point commun : des **électrons changent de main**. Ce sont des réactions d'oxydo-réduction.
+Ce chapitre apprend deux gestes : écrire ces réactions, puis prévoir **combien** il reste de chaque espèce à la fin.
+@cours
+## Échanger des électrons
+:def Oxydant, réducteur ¦ Un **oxydant** capte des électrons, un **réducteur** en cède. Ils forment un couple Ox/Red lié par une demi-équation : $\text{Ox}+n\,e^-=\text{Red}$.
+:meth Équilibrer une demi-équation ¦ Dans l'ordre : 1. l'élément principal, 2. O avec H₂O, 3. H avec H⁺, 4. les charges avec des e⁻. Exemple : $\text{MnO}_4^-+8\,\text{H}^++5\,e^-=\text{Mn}^{2+}+4\,\text{H}_2\text{O}$.
+:prop Équation de la réaction ¦ L'oxydant d'un couple réagit avec le réducteur de l'autre. On multiplie les demi-équations pour échanger autant d'électrons, puis on additionne.
+:fig redox
+## Avancement
+:def Avancement ¦ L'avancement $x$ (en mol) mesure la progression. Pour $a\text{A}+b\text{B}\to c\text{C}$ : $n_A=n_A^0-ax$, $n_B=n_B^0-bx$, $n_C=cx$.
+:prop Réactif limitant ¦ $x_{max}$ est la plus petite des valeurs $\frac{n_A^0}a$ et $\frac{n_B^0}b$. Si les deux sont égales, le mélange est **stœchiométrique**.
+:rem Totale ou pas ¦ Transformation totale : $x_f=x_{max}$. Non totale : $x_f<x_{max}$, il reste de tous les réactifs.
+:fig avanc
+@app
+? Dans $\text{Cu}^{2+}+\text{Fe}\to\text{Cu}+\text{Fe}^{2+}$, l'oxydant est… ¦ $\text{Cu}^{2+}$ ¦ $\text{Fe}$ ¦ $\text{Cu}$ ¦ $\text{Fe}^{2+}$ ¦ Qui gagne des électrons ? ¦ $\text{Cu}^{2+}+2e^-=\text{Cu}$.
+= Nombre d'électrons dans la demi-équation du couple $\text{Al}^{3+}/\text{Al}$ ? ¦ 3 ¦ Équilibre les charges. ¦ $\text{Al}^{3+}+3e^-=\text{Al}$.
+= $2\,\text{Al}+3\,\text{Cl}_2\to2\,\text{AlCl}_3$, avec 0,40 mol d'Al et 0,30 mol de Cl₂. $x_{max}$, en mol ? ¦ 0.1 ¦ $0{,}40/2$ et $0{,}30/3$ ¦ Cl₂ est limitant.
+= Même réaction : quantité d'aluminium restante, en mol ? ¦ 0.2 ¦ $0{,}40-2x$ ¦ $0{,}40-0{,}20$.
+? Un mélange stœchiométrique est un mélange où… ¦ les réactifs s'épuisent ensemble ¦ les masses sont égales ¦ les quantités sont égales ¦ rien ne réagit ¦ Pense aux coefficients. ¦ $\frac{n_A}a=\frac{n_B}b$.
+@pb Le zinc et l'acide ¦ On plonge $0{,}654$ g de zinc ($M=65{,}4$ g/mol) dans $50{,}0$ mL d'acide chlorhydrique à $0{,}50$ mol/L en ions H⁺. Couples : $\text{H}^+/\text{H}_2$ et $\text{Zn}^{2+}/\text{Zn}$. La réaction est totale. $V_m=24$ L/mol.
+- Écris l'équation de la réaction. ¦ $2\,\text{H}^++2e^-=\text{H}_2$ et $\text{Zn}=\text{Zn}^{2+}+2e^-$, d'où $\text{Zn}+2\,\text{H}^+\to\text{Zn}^{2+}+\text{H}_2$. ¦ Demi-équations d'abord.
+- Calcule les quantités initiales. ¦ $n(\text{Zn})=0{,}0100$ mol et $n(\text{H}^+)=0{,}0250$ mol. ¦ $m/M$ et $CV$
+- Trouve le réactif limitant et $x_{max}$. ¦ $\frac{0{,}0100}1<\frac{0{,}0250}2=0{,}0125$ : le zinc, $x_{max}=0{,}0100$ mol. ¦ Divise par les coefficients.
+- Quel volume de dihydrogène obtient-on ? ¦ $0{,}0100\times24=0{,}24$ L. ¦ $n(\text{H}_2)=x_{max}$
+- Quelle est la concentration finale en H⁺ ? ¦ $0{,}0250-0{,}0200=0{,}0050$ mol dans $50{,}0$ mL : $0{,}10$ mol/L. ¦ $n-2x_{max}$
+@plus L'alcootest à l'ancienne ¦ Les premiers éthylotests contenaient des cristaux orange de dichromate ($\text{Cr}_2\text{O}_7^{2-}$) qui verdissaient ($\text{Cr}^{3+}$) au contact de l'éthanol $\text{C}_2\text{H}_6\text{O}$, transformé en acide éthanoïque $\text{C}_2\text{H}_4\text{O}_2$. ¦ En MPSI, le **nombre d'oxydation** fait ce travail en un coup d'œil, et la formule de Nernst dit quelles réactions sont possibles.
+- Équilibre la demi-équation du couple $\text{Cr}_2\text{O}_7^{2-}/\text{Cr}^{3+}$. ¦ $\text{Cr}_2\text{O}_7^{2-}+14\,\text{H}^++6e^-=2\,\text{Cr}^{3+}+7\,\text{H}_2\text{O}$. Charges : $-2+14-6=+6$ des deux côtés. ¦ Cr, puis O, puis H, puis charges.
+- Équilibre celle du couple $\text{C}_2\text{H}_4\text{O}_2/\text{C}_2\text{H}_6\text{O}$. ¦ $\text{C}_2\text{H}_4\text{O}_2+4\,\text{H}^++4e^-=\text{C}_2\text{H}_6\text{O}+\text{H}_2\text{O}$. ¦ Même méthode.
+- Écris l'équation complète. ¦ $\times2$ et $\times3$ pour échanger 12 électrons : $2\,\text{Cr}_2\text{O}_7^{2-}+3\,\text{C}_2\text{H}_6\text{O}+16\,\text{H}^+\to4\,\text{Cr}^{3+}+3\,\text{C}_2\text{H}_4\text{O}_2+11\,\text{H}_2\text{O}$. ¦ Plus petit multiple commun de 6 et 4.
+- Vérifie l'équation avec les charges. ¦ À gauche : $-4+16=+12$. À droite : $4\times3=+12$. ¦ Compte des deux côtés.

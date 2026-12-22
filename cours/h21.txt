@@ -1,0 +1,31 @@
+@intro
+En 1932, plus d'un tiers des électeurs allemands vote pour un parti qui annonce vouloir détruire la démocratie. En 1933, elle est morte, sans qu'il ait eu besoin d'un coup d'État. Comprendre comment, c'est l'une des leçons les plus utiles de l'histoire.
+@cours
+## La crise de 1929
+:rem Du krach à la dépression ¦ Krach de Wall Street en octobre 1929, faillites bancaires, effondrement du commerce mondial. En 1932, l'Allemagne compte environ 6 millions de chômeurs.
+:prop Deux réponses démocratiques ¦ **New Deal** de Roosevelt (à partir de 1933). **Front populaire** en France (1936) : congés payés, semaine de 40 heures, conventions collectives.
+## Trois régimes totalitaires
+:fig frise
+:def Totalitarisme ¦ Régime de parti unique qui veut contrôler **toute** la société : idéologie obligatoire, culte du chef, terreur, propagande, économie dirigée.
+:prop URSS de Staline ¦ Collectivisation des terres, plans quinquennaux, famines (Ukraine, 1932–1933), Goulag, Grande Terreur de 1937–1938.
+:prop Italie fasciste ¦ Mussolini au pouvoir en 1922, dictature à partir de 1925. Nation, État, encadrement de la jeunesse.
+:prop Allemagne nazie ¦ Hitler est nommé chancelier le **30 janvier 1933**. Idéologie **raciste et antisémite**, « espace vital ». Lois de Nuremberg (1935), Nuit de cristal (novembre 1938).
+:rem Comparer sans confondre ¦ Les méthodes se ressemblent, les buts diffèrent : une société sans classes en URSS, une domination raciale en Allemagne.
+## Vers la guerre
+:rem Les démocraties reculent ¦ Remilitarisation de la Rhénanie (1936), guerre d'Espagne (1936–1939), annexion de l'Autriche (mars 1938), accords de **Munich** (septembre 1938), pacte germano-soviétique (août 1939), invasion de la Pologne le 1ᵉʳ septembre 1939.
+@app
+? Hitler arrive au pouvoir en janvier 1933 en étant… ¦ nommé chancelier légalement ¦ élu président ¦ porté par un coup d'État ¦ choisi par référendum ¦ Par le président Hindenburg. ¦ Il détruit ensuite la démocratie de l'intérieur.
+? Le Front populaire accorde en 1936… ¦ les congés payés ¦ le vote des femmes ¦ la Sécurité sociale ¦ le RMI ¦ Deux semaines. ¦ Avec la semaine de 40 heures.
+? La particularité du nazisme parmi les totalitarismes est… ¦ le racisme au centre de l'idéologie ¦ le parti unique ¦ la propagande ¦ le culte du chef ¦ Les autres points sont communs. ¦ L'antisémitisme conduit au génocide.
+? Les accords de Munich concernent… ¦ les Sudètes ¦ la Pologne ¦ l'Alsace ¦ la Rhénanie ¦ Tchécoslovaquie. ¦ Les démocraties cèdent pour éviter la guerre.
+? Le Goulag est… ¦ un système de camps soviétiques ¦ un parti ¦ un plan économique ¦ une police italienne ¦ Travail forcé. ¦ Des millions de personnes y sont passées.
+@pb Question problématisée ¦ « Comment les nazis ont-ils détruit la démocratie en Allemagne entre 1930 et 1934 ? »
+- Quel est le contexte ? ¦ Crise économique, chômage de masse, humiliation de Versailles, gouvernements faibles qui dirigent par décrets. ¦ Pourquoi vote-t-on nazi ?
+- Quelles sont les étapes juridiques ? ¦ Incendie du Reichstag (27 février 1933) et suspension des libertés, pleins pouvoirs (mars), parti unique (juillet), cumul des fonctions de président et chancelier (août 1934). ¦ Quatre dates.
+- Quel rôle joue la violence ? ¦ SA dans les rues, premiers camps (Dachau, mars 1933), élimination des rivaux (Nuit des longs couteaux, juin 1934). ¦ La loi ne suffit pas.
+- Quelle responsabilité pour les autres acteurs ? ¦ Des conservateurs ont cru pouvoir utiliser Hitler, et la gauche était divisée entre socialistes et communistes. ¦ Qui l'a laissé faire ?
+@plus Une démocratie peut-elle se défendre ? ¦ La République de Weimar avait l'une des constitutions les plus avancées de son temps. Cela n'a pas suffi. ¦ C'est le débat sur la « **démocratie militante** », et le paradoxe de la tolérance de **Karl Popper**. Un sujet parfait pour l'épreuve de français ou de culture générale.
+- Quel est le dilemme ? ¦ Interdire les ennemis de la liberté, c'est limiter la liberté. Les tolérer, c'est risquer de la perdre. ¦ Deux risques.
+- Qu'a fait l'Allemagne après 1949 ? ¦ La Loi fondamentale rend certains principes intouchables (dignité humaine) et permet d'interdire un parti anticonstitutionnel, sous contrôle d'un juge. ¦ Qui décide ?
+- Quel danger cette solution présente-t-elle ? ¦ Un pouvoir pourrait qualifier ses opposants d'ennemis de la démocratie. D'où l'importance d'une justice indépendante. ¦ Et si l'outil change de mains ?
+- Les règles suffisent-elles ? ¦ Non : il faut aussi des citoyens, des partis et des juges qui refusent de céder. Weimar avait des lois, il lui a manqué des défenseurs. ¦ Qu'est-ce qui a manqué en 1933 ?

@@ -1,0 +1,38 @@
+@intro
+« Les idées des économistes, qu'elles soient justes ou fausses, sont plus puissantes qu'on ne le croit », écrivait en substance Keynes. Pour une dissertation de concours, citer un auteur ne sert à rien si tu ne sais pas **à qui il répond**. Voici la grande conversation, en cinq actes.
+@cours
+## Acte 1 : les précurseurs
+:rem Mercantilistes (XVIᵉ–XVIIᵉ) ¦ La richesse, c'est l'or. L'État doit exporter plus qu'il n'importe. En France : Colbert.
+:rem Physiocrates (XVIIIᵉ) ¦ **Quesnay** : seule la terre crée de la richesse. Son *Tableau économique* (1758) est le premier circuit. Mot d'ordre : « laissez faire ».
+## Acte 2 : les classiques
+:prop Smith, Ricardo, Malthus, Say ¦ **Smith** (*La Richesse des nations*, 1776) : division du travail, main invisible. **Ricardo** (1817) : avantage comparatif, rente. **Malthus** : la population croît plus vite que les subsistances. **Say** : l'offre crée sa propre demande.
+:rem Leur question ¦ D'où vient la richesse, et comment se répartit-elle entre salaires, profits et rentes ? Valeur : le **travail**.
+:prop Marx (*Le Capital*, 1867) ¦ Il retourne les classiques : si le travail crée la valeur, le profit est du travail non payé, la **plus-value**. Le capitalisme accumule, concentre, et court à la crise.
+## Acte 3 : les néoclassiques
+:prop La révolution marginaliste (années 1870) ¦ **Jevons, Menger, Walras** : la valeur vient de l'**utilité marginale**. L'individu rationnel maximise. Walras construit l'équilibre général. Marshall et Pareto prolongent.
+## Acte 4 : Keynes
+:prop *Théorie générale* (1936) ¦ Contre Say : la demande **effective** décide de la production. Un équilibre de sous-emploi est possible, l'État doit agir. **Hicks** en tire le modèle IS-LM.
+## Acte 5 : les réponses
+:rem Monétaristes ¦ **Friedman** : l'inflation est toujours un phénomène monétaire. La relance ne marche qu'à court terme, tant que les gens se trompent sur les prix. Taux de chômage naturel.
+:rem Nouveaux classiques ¦ **Lucas** : anticipations rationnelles. Les agents prévoient la politique et la neutralisent.
+:rem Nouveaux keynésiens ¦ **Stiglitz, Akerlof, Mankiw** : même des agents rationnels produisent des échecs, à cause de l'information imparfaite et des prix rigides.
+:rem Institutions et comportements ¦ **North, Ostrom, Williamson** : les règles comptent. **Kahneman, Thaler** : l'humain réel n'est pas l'*homo œconomicus*.
+:fig frise
+:meth Utiliser un auteur en dissertation ¦ Nom, date, thèse en une phrase, **mécanisme**, puis ce qu'un autre lui répondrait. Jamais de citation isolée.
+@app
+? « L'offre crée sa propre demande » résume… ¦ la loi de Say ¦ Keynes ¦ Marx ¦ Friedman ¦ Un classique français. ¦ C'est exactement ce que Keynes conteste.
+? La valeur-utilité marginale apparaît avec… ¦ les néoclassiques ¦ les mercantilistes ¦ Marx ¦ les physiocrates ¦ Années 1870. ¦ Jevons, Menger, Walras.
+? Pour Friedman, une relance monétaire à long terme produit surtout… ¦ de l'inflation ¦ de l'emploi ¦ de la croissance ¦ des exportations ¦ Les gens corrigent leurs erreurs. ¦ Le chômage revient à son taux naturel.
+? L'ordre chronologique correct est… ¦ Quesnay, Smith, Marx, Keynes ¦ Smith, Quesnay, Keynes, Marx ¦ Marx, Smith, Keynes, Quesnay ¦ Quesnay, Marx, Smith, Keynes ¦ 1758, 1776, 1867, 1936. ¦ Ces quatre dates suffisent à structurer beaucoup de copies.
+? Elinor Ostrom est connue pour… ¦ la gestion des biens communs ¦ la courbe de Phillips ¦ la plus-value ¦ les taux de change ¦ Prix Nobel 2009. ¦ Ni marché ni État : des règles locales.
+@pb Construire une introduction de dissertation ¦ Sujet type : « L'État doit-il intervenir pour stabiliser l'économie ? » Entraîne-toi à la méthode, au brouillon.
+- Définis les termes du sujet. ¦ État : administrations et banque centrale. Stabiliser : limiter les fluctuations de l'activité, de l'emploi et des prix. « Doit-il » : le peut-il, et est-ce souhaitable ? ¦ Chaque mot compte.
+- Trouve la tension. ¦ Les marchés laissés seuls peuvent rester en déséquilibre (1929), mais l'intervention peut elle-même déstabiliser (inflation des années 1970). ¦ Un fait contre un autre.
+- Formule une problématique. ¦ « À quelles conditions l'action publique stabilise-t-elle l'économie plutôt que d'ajouter de l'instabilité ? » ¦ Évite « oui ou non ».
+- Propose un plan en trois parties. ¦ I. Les déséquilibres justifient une intervention (Keynes, 1929, 2008). II. Mais elle a des limites (Friedman, Lucas, dette, délais). III. Elle est efficace encadrée par des règles et adaptée au type de choc (règles, crédibilité, coordination européenne). ¦ Thèse, limites, dépassement.
+- Choisis une accroche. ¦ Un fait daté et chiffré : par exemple, le plan de soutien de 2020, quand l'État a payé les salaires de millions de salariés à l'arrêt. ¦ Un exemple précis, pas « de tout temps ».
+@plus La critique de Lucas ¦ Un gouvernement observe que, dans le passé, plus d'inflation allait avec moins de chômage (courbe de Phillips). Il décide d'utiliser cette relation. Elle disparaît. Pourquoi ? ¦ La leçon dépasse l'économie : dès qu'une mesure devient un objectif, elle cesse d'être une bonne mesure. C'est la **loi de Goodhart**.
+- On modélise : chômage $u=5-0{,}5(\pi-\pi^e)$, avec $\pi$ l'inflation et $\pi^e$ l'inflation anticipée. Que se passe-t-il si $\pi=4$ et $\pi^e=0$ ? ¦ $u=3$ : l'inflation surprise réduit le chômage. ¦ Remplace.
+- Les salariés s'adaptent : $\pi^e=4$. Que devient $u$ ? ¦ $u=5$, avec $4\,\%$ d'inflation en plus : on n'a rien gagné. ¦ La surprise a disparu.
+- Pour garder $u=3$, que faut-il faire chaque année ? ¦ Surprendre toujours : $\pi$ doit dépasser $\pi^e$ de $4$ points à chaque fois. L'inflation accélère sans fin. ¦ $\pi-\pi^e=4$
+- Si les anticipations sont rationnelles, que vaut l'annonce d'une politique ? ¦ Annoncée et crue, elle n'a aucun effet sur $u$. D'où l'importance de la **crédibilité** : une banque centrale indépendante peut réduire l'inflation à moindre coût. ¦ Si tout le monde le sait…

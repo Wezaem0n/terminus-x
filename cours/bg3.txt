@@ -1,0 +1,32 @@
+@intro
+Pourquoi ressembles-tu à tes parents sans être leur copie, ni celle de tes frères et sœurs ? Parce que chaque spermatozoïde et chaque ovule est un **tirage au sort** : plus de 8 millions de combinaisons, avant même de mélanger les chromosomes entre eux.
+Mendel l'a deviné en comptant des petits pois, sans savoir ce qu'était un gène.
+@cours
+## La méiose
+:def Méiose ¦ Deux divisions successives après une seule réplication. Une cellule **diploïde** ($2n=46$ chez l'humain) donne quatre cellules **haploïdes** ($n=23$), les gamètes. La fécondation rétablit $2n$.
+:prop Première et deuxième division ¦ 1ʳᵉ : les **chromosomes homologues** se séparent (réductionnelle). 2ᵉ : les **chromatides sœurs** se séparent (équationnelle).
+## Deux brassages
+:prop Brassage interchromosomique ¦ En anaphase 1, chaque paire se répartit au hasard, indépendamment des autres : $2^{23}\approx8{,}4$ millions de gamètes possibles.
+:prop Brassage intrachromosomique ¦ En prophase 1, les chromosomes homologues échangent des morceaux : c'est le **crossing-over**. Il crée des combinaisons nouvelles d'allèles sur un même chromosome.
+## Prévoir une descendance
+:def Vocabulaire ¦ **Allèles** : versions d'un gène. **Homozygote** : deux allèles identiques. **Hétérozygote** : deux allèles différents. Un allèle **dominant** s'exprime même en un seul exemplaire, un **récessif** seulement en double.
+:fig mendel
+:ex Deux parents sains porteurs d'une maladie autosomique récessive. Risque pour un enfant ? ¦ A/a × A/a donne 1/4 A/A, 1/2 A/a, 1/4 a/a. Risque d'être malade : 1/4 à chaque grossesse.
+:meth Le croisement-test ¦ On croise l'individu étudié avec un homozygote récessif. Les phénotypes obtenus montrent directement ses gamètes. Quatre phénotypes en quantités égales : gènes indépendants. Deux majoritaires et deux minoritaires : gènes **liés** sur le même chromosome.
+:rem Erreurs de méiose ¦ Une paire qui ne se sépare pas donne un gamète avec un chromosome en trop. Exemple : la trisomie 21, dont la fréquence augmente avec l'âge maternel. Un crossing-over inégal peut dupliquer un gène et créer des familles de gènes.
+@app
+= Une espèce a $2n=8$. Combien de chromosomes dans un gamète ? ¦ 4 ¦ Haploïde. ¦ $n=4$.
+= Même espèce : combien de gamètes différents par le seul brassage interchromosomique ? ¦ 16 ¦ $2^n$ ¦ $2^4$.
+? Les homologues se séparent pendant… ¦ l'anaphase 1 ¦ l'anaphase 2 ¦ la mitose ¦ la phase S ¦ Première division. ¦ La seconde sépare les chromatides.
+? Un croisement A/a × a/a donne… ¦ 50 % [A], 50 % [a] ¦ 75 % [A], 25 % [a] ¦ 100 % [A] ¦ 25 % [A] ¦ Les gamètes de A/a : moitié A, moitié a. ¦ C'est un croisement-test.
+? Le daltonisme, récessif, est porté par le chromosome X. Il touche surtout les hommes, car… ¦ ils n'ont qu'un X ¦ ils ont deux X ¦ l'allèle est sur Y ¦ les femmes n'ont pas ce gène ¦ XY et XX. ¦ Un seul allèle muté suffit chez l'homme.
+@pb La mucoviscidose dans une famille ¦ Cette maladie autosomique récessive touche environ 1 naissance sur 4 500 en France. Un couple sain a un premier enfant malade.
+- Donne le génotype des parents. ¦ Chacun est sain mais a transmis un allèle m : ils sont tous deux M/m. ¦ L'enfant est m/m.
+- Quel est le risque que le deuxième enfant soit malade ? ¦ $\frac14$, comme pour le premier : les tirages sont indépendants. ¦ Le hasard a-t-il une mémoire ?
+- Leur deuxième enfant est sain. Quelle est la probabilité qu'il soit porteur ? ¦ Sachant qu'il est sain, on exclut m/m. Il reste M/M (1) et M/m (2) : $\frac23$. ¦ C'est une probabilité conditionnelle.
+- On note $q$ la fréquence de m et on suppose que $q^2=\frac1{4500}$. Estime la fréquence des porteurs, $2pq$ avec $p=1-q$. ¦ $q\approx0{,}015$ et $2pq\approx0{,}029$ : environ 1 personne sur 34. ¦ $\sqrt{4500}\approx67$
+@plus La carte cachée des chromosomes ¦ En 1913, Alfred Sturtevant, étudiant, dresse la première carte génétique en une nuit, sans jamais voir un gène. Son idée : plus deux gènes sont éloignés, plus un crossing-over a de chances de tomber entre eux. ¦ Cette méthode a permis de localiser le gène de la mucoviscidose en 1989. Et l'égalité $q^2$, $2pq$, $p^2$ est la loi de **Hardy-Weinberg**, au programme de terminale.
+- Un croisement-test donne 415 [A B], 405 [a b], 92 [A b], 88 [a B]. Les gènes sont-ils indépendants ? ¦ Non : on attendrait 250 de chaque. Ils sont liés, et les parents avaient AB sur un chromosome et ab sur l'autre. ¦ Compare à des quarts.
+- Calcule le pourcentage de recombinés. ¦ $\frac{92+88}{1000}=18\,\%$ : les gènes sont à 18 centimorgans. ¦ Les phénotypes minoritaires.
+- On mesure A–B : 18, B–C : 7, A–C : 24. Quel est l'ordre des gènes ? ¦ A – B – C : 18 + 7 = 25, proche de 24. ¦ Quelle est la plus grande distance ?
+- Pourquoi 24 et pas 25 ? ¦ Deux crossing-over entre A et C se compensent : on ne les voit pas, et la distance mesurée est sous-estimée. ¦ Que donne un double échange ?

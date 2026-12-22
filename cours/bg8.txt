@@ -1,0 +1,32 @@
+@intro
+Après une part de gâteau comme après une nuit sans manger, ton sang contient presque la même quantité de sucre : environ **1 gramme par litre**. Trop peu, tu perds connaissance. Trop, longtemps, tes vaisseaux s'abîment.
+Ton corps tient cet équilibre avec deux hormones et une boucle de régulation, comme un thermostat.
+@cours
+## Une valeur surveillée
+:def Glycémie ¦ Concentration de glucose dans le sang. À jeun : entre 0,7 et 1,1 g/L.
+:def Hormone ¦ Molécule libérée dans le sang par une glande, active à distance sur des **cellules cibles** qui possèdent le bon récepteur.
+## La boucle de régulation
+:prop Insuline ¦ Sécrétée par les cellules **β** du pancréas quand la glycémie monte. Elle fait entrer le glucose dans les cellules musculaires et adipeuses, et le fait stocker en **glycogène** dans le foie et les muscles. Seule hormone **hypoglycémiante**.
+:prop Glucagon ¦ Sécrété par les cellules **α** quand la glycémie baisse. Il fait libérer par le foie le glucose stocké. **Hyperglycémiant**.
+:fig glyc
+:def Rétrocontrôle négatif ¦ L'effet s'oppose à la cause : la hausse de glycémie déclenche ce qui la fait baisser. C'est le principe de la plupart des régulations du corps.
+:rem Le rôle du foie ¦ Seul le foie peut relâcher son glucose dans le sang. Les muscles gardent le leur pour eux.
+## Quand la régulation échoue
+:def Deux diabètes ¦ **Type 1** : le système immunitaire détruit les cellules β, il n'y a plus d'insuline. Apparition souvent brutale, chez le jeune. Traitement : insuline. **Type 2** : les cellules répondent mal à l'insuline (insulinorésistance), puis le pancréas s'épuise. Facteurs génétiques et environnementaux.
+:rem Le stress aussi ¦ L'adrénaline (secondes) et le **cortisol** (minutes à heures) augmentent la glycémie pour préparer l'action. Le cortisol freine sa propre production : encore un rétrocontrôle.
+@app
+? Après un repas, le pancréas sécrète surtout… ¦ de l'insuline ¦ du glucagon ¦ de l'adrénaline ¦ du glycogène ¦ La glycémie monte. ¦ Il faut la faire baisser.
+? Le glucose est stocké dans le foie sous forme de… ¦ glycogène ¦ glucagon ¦ insuline ¦ amidon ¦ Attention aux noms proches. ¦ Le glucagon est l'hormone.
+= Volume de sang 5 L, glycémie 1,0 g/L. Masse de glucose dans le sang, en g ? ¦ 5 ¦ Multiplie. ¦ L'équivalent d'un morceau de sucre.
+? Le diabète de type 1 est… ¦ une maladie auto-immune ¦ une infection ¦ un excès d'insuline ¦ toujours lié au poids ¦ Qui détruit les cellules β ? ¦ Les défenses de l'organisme se trompent de cible.
+? Un rétrocontrôle négatif… ¦ stabilise une valeur ¦ l'emballe ¦ la met à zéro ¦ n'existe que chez les malades ¦ Pense au thermostat. ¦ L'effet corrige l'écart.
+@pb L'épreuve d'hyperglycémie ¦ Trois personnes boivent 75 g de glucose. Glycémie (g/L) à 0, 60 et 120 minutes. A : 0,9 – 1,4 – 1,0. B : 1,6 – 2,9 – 2,7. C : 1,5 – 2,8 – 2,6. Insulinémie : normale puis forte hausse chez A, presque nulle chez B, élevée tout le temps chez C.
+- Décris le cas A. ¦ Hausse modérée puis retour à la normale en 2 heures : régulation normale. ¦ Compare à 1 g/L.
+- Interprète le cas B. ¦ Hyperglycémie sans insuline : compatible avec un diabète de type 1. ¦ Regarde l'insuline.
+- Et le cas C ? ¦ Beaucoup d'insuline, mais une glycémie qui reste haute : les cellules y répondent mal. Compatible avec un type 2. ¦ L'insuline est là, et pourtant…
+- Pourquoi une injection d'insuline n'aurait-elle pas le même effet chez B et C ? ¦ B manque d'insuline et y est sensible. C en a déjà, mais y résiste. (Le diagnostic et le traitement reviennent à un médecin.) ¦ Quel est le maillon défaillant ?
+@plus Modéliser une perfusion ¦ La glycémie d'un patient s'écarte de l'équilibre, puis y revient. On note $u_n$ l'écart à $1$ g/L après $n$ intervalles de 10 minutes. ¦ Avec un temps continu, cela devient $y'=-ky$, l'équation de l'exponentielle. Un retard dans la boucle peut provoquer des oscillations : c'est le problème des **pancréas artificiels**.
+- La régulation supprime $30\,\%$ de l'écart à chaque intervalle. Écris la relation. ¦ $u_{n+1}=0{,}7u_n$ : suite géométrique. ¦ Que reste-t-il de l'écart ?
+- Au départ, la glycémie vaut $1{,}8$ g/L. Exprime $u_n$. ¦ $u_0=0{,}8$, donc $u_n=0{,}8\times0{,}7^n$. ¦ Écart à 1.
+- Quand repasse-t-on sous $1{,}1$ g/L ? On donne $0{,}7^5\approx0{,}17$ et $0{,}7^6\approx0{,}12$. ¦ $0{,}7^n<0{,}125$ : à $n=6$, soit une heure. ¦ $u_n<0{,}1$
+- La correction arrive avec un retard d'un intervalle et devient plus forte : $u_{n+1}=u_n-0{,}9u_{n-1}$. Calcule quelques termes avec $u_0=u_1=1$. ¦ $1\,;1\,;0{,}1\,;-0{,}8\,;-0{,}89\,;-0{,}17\,;0{,}63\dots$ La glycémie oscille autour de l'équilibre. ¦ Calcule pas à pas.

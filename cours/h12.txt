@@ -1,0 +1,30 @@
+@intro
+En 1830, un voyage de Paris à Lyon prend plusieurs jours. En 1870, une nuit. Entre les deux, le charbon et la vapeur ont changé le travail, les villes et la politique. Et les Français ont essayé cinq régimes en cinquante ans.
+@cours
+## Une valse de régimes
+:fig frise
+:prop De 1815 à 1870 ¦ **Restauration** (1815–1830), roi et suffrage censitaire. **Monarchie de Juillet** (1830–1848), Louis-Philippe. **Deuxième République** (1848–1852). **Second Empire** (1852–1870), Napoléon III.
+:prop 1848, l'espoir et la chute ¦ Février : la République. Suffrage universel **masculin**, abolition définitive de l'esclavage (27 avril, Victor Schœlcher). Juin : l'insurrection ouvrière est écrasée. Décembre : Louis-Napoléon Bonaparte est élu président. Le **2 décembre 1851**, il fait un coup d'État.
+:rem Le printemps des peuples ¦ En 1848, Vienne, Berlin, Milan, Budapest se soulèvent. Presque partout, l'ordre ancien revient, mais l'idée nationale progresse : unité italienne (1861) et allemande (1871).
+## L'industrialisation
+:def Révolution industrielle ¦ Passage à une production mécanisée, en usine, avec une énergie nouvelle. Première vague : charbon, vapeur, textile, fer, chemin de fer. Deuxième, vers 1880 : acier, électricité, pétrole, chimie.
+:prop Second Empire modernisateur ¦ Banques, 17 000 km de voies ferrées environ en 1870, traité de libre-échange avec le Royaume-Uni (1860), transformation de Paris par Haussmann.
+:rem Une société transformée ¦ Bourgeoisie industrielle et bancaire, classe ouvrière aux conditions très dures. Loi de 1841 limitant le travail des enfants, droit de grève en 1864. La France reste cependant majoritairement rurale.
+:def La question sociale ¦ Comment intégrer les ouvriers ? Réponses : catholicisme social, socialismes, **marxisme** (*Manifeste du parti communiste*, 1848).
+@app
+? Le suffrage universel masculin est établi en… ¦ 1848 ¦ 1789 ¦ 1830 ¦ 1870 ¦ Deuxième République. ¦ Les femmes votent à partir de 1945.
+? L'esclavage est définitivement aboli en France en… ¦ 1848 ¦ 1794 ¦ 1802 ¦ 1815 ¦ Schœlcher. ¦ Il avait été rétabli en 1802.
+? Le Second Empire commence après… ¦ le coup d'État du 2 décembre 1851 ¦ Waterloo ¦ la Commune ¦ Sedan ¦ Une date chère aux Bonaparte. ¦ C'est aussi celle d'Austerlitz et du sacre.
+? L'énergie de la première industrialisation est… ¦ le charbon ¦ le pétrole ¦ l'électricité ¦ le nucléaire ¦ Machine à vapeur. ¦ Pétrole et électricité viennent ensuite.
+? Vers 1870, la majorité des Français vit… ¦ à la campagne ¦ dans les grandes villes ¦ dans les mines ¦ à Paris ¦ Industrialisation progressive. ¦ La population urbaine ne devient majoritaire que vers 1930.
+@pb Question problématisée ¦ « Comment l'industrialisation transforme-t-elle la France entre 1848 et 1870 ? »
+- Délimite le sujet. ¦ De la Deuxième République à la chute du Second Empire. « Transforme » : économie, territoire, société. ¦ Trois domaines, trois paragraphes.
+- Paragraphe sur l'économie. ¦ Banques d'affaires et de dépôt, chemin de fer, sidérurgie (Le Creusot), traité de 1860. ¦ Qui finance ? Que produit-on ?
+- Paragraphe sur le territoire. ¦ Réseau ferré en étoile autour de Paris, essor des villes minières et industrielles, Paris d'Haussmann. ¦ Pense à une carte.
+- Paragraphe sur la société. ¦ Bourgeoisie enrichie, ouvriers pauvres, grèves, premiers droits (1864). ¦ Gagnants et perdants.
+- Nuance dans la conclusion. ¦ La transformation est réelle mais inégale : la France reste rurale, et l'industrie se concentre dans quelques régions. ¦ Toute la France change-t-elle au même rythme ?
+@plus Pourquoi l'Angleterre et pas la Chine ? ¦ Vers 1750, le delta du Yangzi et l'Angleterre ont des niveaux de vie peut-être comparables. Un siècle plus tard, l'écart est immense. ¦ C'est la « **grande divergence** » étudiée par Kenneth Pomeranz, un thème central d'histoire économique en prépa HEC.
+- Première piste : la géographie. ¦ Le charbon anglais est proche des villes et facile à transporter. Le charbon chinois est loin des régions riches. ¦ Où est l'énergie ?
+- Deuxième piste : les prix. ¦ En Angleterre, les salaires sont élevés et l'énergie bon marché : remplacer des bras par des machines est rentable. ¦ À qui profite une machine ?
+- Troisième piste : l'empire. ¦ Les colonies et l'esclavage fournissent coton, sucre et débouchés, qui libèrent de la terre et des bras. ¦ D'où vient le coton ?
+- Pourquoi se méfier d'une cause unique ? ¦ Chaque facteur existe ailleurs sans produire d'industrialisation : c'est leur **combinaison** qui compte, et une part de hasard. ¦ Cherche un contre-exemple à chaque piste.

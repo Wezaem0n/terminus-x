@@ -1,0 +1,31 @@
+@intro
+La Troisième République naît d'une défaite, en 1870, et personne ne parie sur elle. Elle tiendra soixante-dix ans. Elle installe l'école, la liberté de la presse, la laïcité… et construit en même temps un immense empire où ces droits ne s'appliquent pas.
+@cours
+## Installer la République
+:fig frise
+:rem Des débuts violents ¦ Défaite de Sedan, République proclamée le **4 septembre 1870**. La Commune de Paris est écrasée en mai 1871 (« semaine sanglante »). L'Allemagne annexe l'Alsace et une partie de la Lorraine.
+:prop Les grandes lois ¦ Liberté de réunion et de la presse (**1881**), école gratuite, laïque et obligatoire (**Jules Ferry, 1881–1882**), syndicats (**1884**), associations (**1901**), séparation des Églises et de l'État (**1905**).
+:rem Des symboles ¦ La Marseillaise, le 14 juillet (1880), Marianne, les mairies-écoles.
+## Des crises
+:prop L'affaire Dreyfus (1894–1906) ¦ Un officier juif, innocent, est condamné pour espionnage. *J'accuse…!* de Zola (janvier 1898) divise le pays : justice et droits d'un côté, armée et raison d'État de l'autre, sur fond d'antisémitisme. Dreyfus est réhabilité en 1906.
+:rem Les oubliés ¦ Les femmes n'ont pas le droit de vote. Les ouvriers obtiennent peu : repos hebdomadaire en 1906.
+## L'empire colonial
+:prop Pourquoi coloniser ? ¦ Raisons économiques (matières premières, débouchés), politiques (prestige après 1870), et une prétendue « mission civilisatrice », contestée dès l'époque par Clemenceau (discours de 1885).
+:rem Où ? ¦ Algérie (depuis 1830), Tunisie (1881), Indochine, Afrique occidentale et équatoriale, Madagascar, Maroc (1912). La conférence de Berlin (1884–1885) fixe des règles entre puissances européennes, sans les Africains.
+:def Société coloniale ¦ Domination politique, travail forcé, terres confisquées, **code de l'indigénat** : les colonisés sont sujets, pas citoyens.
+@app
+? La loi de séparation des Églises et de l'État date de… ¦ 1905 ¦ 1881 ¦ 1901 ¦ 1789 ¦ Début du XXᵉ siècle. ¦ Fondement de la laïcité française.
+? *J'accuse…!* est publié par… ¦ Zola ¦ Hugo ¦ Jaurès ¦ Clemenceau ¦ Dans *L'Aurore*. ¦ Le journal de Clemenceau, qui trouva le titre.
+? La Troisième République est proclamée après… ¦ la défaite de Sedan ¦ la Commune ¦ l'affaire Dreyfus ¦ Waterloo ¦ Septembre 1870. ¦ Napoléon III est fait prisonnier.
+? Le code de l'indigénat… ¦ impose des sanctions particulières aux colonisés ¦ donne la citoyenneté ¦ abolit le travail forcé ¦ concerne la métropole ¦ Sujets ou citoyens ? ¦ Il contredit les principes républicains.
+? Les lois Ferry rendent l'école primaire… ¦ gratuite, laïque et obligatoire ¦ payante ¦ religieuse ¦ réservée aux garçons ¦ 1881–1882. ¦ Pour les filles comme pour les garçons.
+@pb Question problématisée ¦ « La Troisième République avant 1914 : une démocratie accomplie ? »
+- Pourquoi la forme du sujet est-elle importante ? ¦ C'est une question qui appelle un bilan nuancé : acquis d'un côté, limites de l'autre. ¦ Peut-on répondre par oui ou par non ?
+- Rassemble les arguments pour. ¦ Suffrage universel masculin, libertés de 1881, école, associations, laïcité. ¦ Des lois et des dates.
+- Rassemble les arguments contre. ¦ Femmes exclues, colonisés sans droits, question ouvrière, antisémitisme révélé par l'affaire Dreyfus. ¦ Qui est laissé de côté ?
+- Quel plan choisir ? ¦ I. Une démocratie qui s'enracine. II. Des crises surmontées. III. Des exclusions durables. ¦ Du plus évident au plus critique.
+@plus Peut-on être républicain et colonialiste ? ¦ En juillet 1885, à la Chambre, Jules Ferry défend la colonisation au nom d'un devoir des « races supérieures ». Quelques jours plus tard, Clemenceau lui répond. ¦ Travailler une contradiction dans son contexte, sans anachronisme ni excuse, c'est la compétence attendue dans toutes les grandes écoles.
+- Quels sont les trois types d'arguments de Ferry ? ¦ Économiques (débouchés), prétendument humanitaires (civiliser), politiques (rang de la France). ¦ Argent, morale, puissance.
+- Comment peut-on les réfuter avec les principes de 1789 ? ¦ La Déclaration dit que les hommes naissent libres et égaux en droits : elle ne distingue pas de « races ». C'est la ligne de Clemenceau, qui rappelle que des savants allemands classaient aussi les Français parmi les inférieurs. ¦ Relis l'article premier.
+- Dire « c'était l'époque » suffit-il ? ¦ Non : des contemporains s'y opposaient, au Parlement même. Le contexte explique, il n'oblige pas à absoudre. ¦ Tout le monde était-il d'accord ?
+- Comment des colonisés utiliseront-ils plus tard ces mêmes principes ? ¦ Ils les retourneront contre la métropole : la déclaration d'indépendance du Vietnam, en 1945, cite celle de 1789. ¦ Pense à Hô Chi Minh.

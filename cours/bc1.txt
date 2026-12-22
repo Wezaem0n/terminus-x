@@ -1,0 +1,31 @@
+@intro
+Une cellule de ta peau est cinq fois plus petite que l'épaisseur d'un cheveu. À l'intérieur : une bibliothèque, des usines, des centrales électriques, un service de livraison et un centre de recyclage.
+@cours
+## Une ville en miniature
+:def Cellule eucaryote ¦ Cellule qui possède un **noyau** et des organites limités par des membranes. Taille typique : 10 à 30 µm. Une bactérie (procaryote) n'a pas de noyau et mesure environ 1 µm.
+:fig cellA
+:prop Les organites ¦ **Noyau** : contient l'ADN. **Mitochondrie** : produit l'ATP. **Ribosome** : fabrique les protéines. **Réticulum endoplasmique** : rugueux (protéines), lisse (lipides). **Appareil de Golgi** : trie et emballe. **Lysosome** : digère. **Cytosquelette** : forme et mouvement.
+:meth Suivre une protéine sécrétée ¦ Noyau (ARNm) → ribosome du réticulum rugueux → appareil de Golgi → vésicule → membrane → extérieur. C'est l'**exocytose**.
+## La membrane
+:def Mosaïque fluide ¦ Double couche de **phospholipides** (têtes hydrophiles dehors, queues hydrophobes dedans), avec des protéines et du cholestérol. Épaisseur : environ 7 nm.
+:prop Traverser la membrane ¦ **Diffusion simple** : O₂, CO₂. **Diffusion facilitée** par une protéine : glucose. **Osmose** : l'eau va vers le milieu le plus concentré en solutés. **Transport actif** : contre la concentration, avec de l'ATP (pompe sodium-potassium).
+:ex Un globule rouge est plongé dans de l'eau pure. Que se passe-t-il ? ¦ L'eau entre par osmose, la cellule gonfle et éclate (hémolyse). C'est pourquoi les perfusions sont isotoniques, à 9 g/L de sel.
+## Des cellules spécialisées
+:rem Même ADN, métiers différents ¦ Un neurone et une cellule du foie ont les mêmes gènes, mais n'expriment pas les mêmes. C'est la **différenciation**. Les cellules souches, elles, ne sont pas encore spécialisées.
+:def Tissus ¦ Quatre grandes familles : **épithélial** (revêtement, glandes), **conjonctif** (soutien : os, sang, graisse), **musculaire**, **nerveux**.
+@app
+? L'organite qui produit l'essentiel de l'ATP est… ¦ la mitochondrie ¦ le noyau ¦ le lysosome ¦ le ribosome ¦ La centrale électrique. ¦ Grâce à la respiration.
+? Une cellule qui sécrète beaucoup de protéines a… ¦ un réticulum rugueux très développé ¦ peu de ribosomes ¦ pas de Golgi ¦ aucun noyau ¦ Où sont-elles fabriquées ? ¦ C'est le cas des plasmocytes.
+? L'O₂ traverse la membrane par… ¦ diffusion simple ¦ transport actif ¦ exocytose ¦ une pompe ¦ Petite molécule apolaire. ¦ Elle passe entre les lipides.
+? Une cellule plongée dans une eau très salée… ¦ se ratatine ¦ gonfle ¦ éclate ¦ ne change pas ¦ Où va l'eau ? ¦ Vers le milieu le plus concentré, donc dehors.
+? Un globule rouge humain mature est particulier car… ¦ il n'a pas de noyau ¦ il a deux noyaux ¦ il photosynthétise ¦ il se divise sans cesse ¦ Il fait de la place à l'hémoglobine. ¦ Il vit environ 120 jours.
+@pb Le trajet de l'insuline ¦ On donne à des cellules du pancréas des acides aminés radioactifs pendant 5 minutes, puis on suit la radioactivité. À 5 min : réticulum rugueux. À 20 min : Golgi. À 90 min : vésicules, puis milieu extérieur.
+- Pourquoi marquer des acides aminés ? ¦ Ils servent à fabriquer les protéines : on suit ainsi les protéines neuves. ¦ De quoi est faite l'insuline ?
+- Décris le trajet. ¦ Synthèse dans le réticulum rugueux, maturation et tri dans le Golgi, transport en vésicules, sécrétion par exocytose. ¦ Lis dans l'ordre du temps.
+- On bloque la production d'ATP. Que devient la sécrétion ? ¦ Elle s'arrête : le transport des vésicules et leur fusion demandent de l'énergie. ¦ Un trafic organisé est-il gratuit ?
+- Un gène de l'insuline est introduit dans une bactérie. Pourquoi peut-elle fabriquer la protéine ? ¦ Le code génétique est universel : ses ribosomes lisent l'ARNm de la même façon. (Il faut utiliser une version du gène sans introns.) ¦ Cours sur l'expression des gènes.
+@plus Pourquoi les cellules sont-elles si petites ? ¦ Un éléphant n'a pas de plus grosses cellules que toi : il en a plus. Il y a une raison physique. ¦ La diffusion obéit à une équation aux dérivées partielles, la même que celle de la **chaleur**, au programme de MP.
+- Pour une cellule sphérique de rayon $r$, calcule le rapport surface sur volume. ¦ $\frac{4\pi r^2}{\frac43\pi r^3}=\frac3r$ : il diminue quand la cellule grandit. ¦ Formules de la sphère.
+- Pourquoi est-ce un problème ? ¦ Les besoins dépendent du volume, les échanges passent par la surface : une grosse cellule serait mal approvisionnée. ¦ Qui consomme, qui échange ?
+- Le temps de diffusion sur une distance $L$ est d'environ $\frac{L^2}{2D}$, avec $D=10^{-9}$ m²/s. Calcule-le pour $10$ µm puis pour $1$ m. ¦ $0{,}05$ s, puis $5\times10^8$ s, soit environ 16 ans. ¦ Attention aux unités.
+- Que conclure pour un grand animal ? ¦ La diffusion ne suffit pas au-delà d'une fraction de millimètre : il faut une circulation sanguine, et des capillaires près de chaque cellule. ¦ Comment l'O₂ arrive-t-il à ton orteil ?

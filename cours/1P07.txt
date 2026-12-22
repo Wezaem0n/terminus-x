@@ -1,0 +1,29 @@
+@intro
+Compte les secondes entre l'éclair et le tonnerre, divise par trois : tu as la distance de l'orage en kilomètres. Avec la même idée, on localise un séisme et on voit un bébé avant sa naissance.
+Une onde transporte de l'**énergie sans transporter de matière** : dans un stade, la ola fait le tour, mais chacun reste à sa place.
+@cours
+## Onde progressive
+:def Onde mécanique progressive ¦ Propagation d'une perturbation dans un milieu matériel, avec transport d'énergie mais sans transport global de matière. Transversale (corde) ou longitudinale (son).
+:prop Célérité et retard ¦ $v=\dfrac d{\Delta t}$. Le point $M$ reproduit le mouvement de la source avec un retard $\tau=\dfrac dv$. La célérité dépend du **milieu** : le son va à 340 m/s dans l'air, 1 500 m/s dans l'eau.
+:ex Un sonar reçoit l'écho du fond 0,40 s après l'émission. Profondeur ? ¦ L'onde fait l'aller-retour : $2h=1500\times0{,}40$, donc $h=300$ m.
+## Onde sinusoïdale
+:def Deux périodes ¦ **Période** $T$ (en s) : durée au bout de laquelle un point retrouve le même état. **Longueur d'onde** $\lambda$ (en m) : plus petite distance entre deux points dans le même état. $f=\dfrac1T$ en hertz.
+:prop Relation fondamentale ¦ $$\lambda=v\times T=\frac vf$$ En une période, l'onde avance d'une longueur d'onde.
+:fig onde
+:meth Lire un graphique ¦ Regarde l'axe horizontal ! Si c'est le **temps**, tu lis $T$. Si c'est une **distance**, tu lis $\lambda$. Mesure plusieurs motifs, puis divise.
+@app
+= Le tonnerre arrive 3,0 s après l'éclair. Distance de l'orage, en m ? ¦ 1020 ¦ $v=340$ m/s ¦ $340\times3=1020$ m.
+= Une onde a une fréquence de 50 Hz et une célérité de 20 m/s. Longueur d'onde, en m ? ¦ 0.4 ¦ $v/f$ ¦ $20/50=0{,}40$ m.
+? Une onde passe d'un milieu à un autre plus rapide. Sa fréquence ne change pas. Sa longueur d'onde… ¦ augmente ¦ diminue ¦ ne change pas ¦ s'annule ¦ $\lambda=v/f$ ¦ $v$ augmente, $f$ constante.
+? Le son se propage… ¦ dans l'air, l'eau et les solides ¦ dans le vide ¦ seulement dans l'air ¦ plus vite dans l'air que dans l'acier ¦ Il faut un milieu matériel. ¦ Pas de matière, pas de son.
+= Sur une photo de vagues, 5 longueurs d'onde mesurent 30 m. $\lambda$, en m ? ¦ 6 ¦ Divise. ¦ $30/5$.
+@pb Localiser un séisme ¦ Un séisme émet en même temps des ondes P ($6{,}0$ km/s) et des ondes S ($3{,}5$ km/s). Une station reçoit les ondes S $10$ s après les ondes P.
+- Quelles ondes arrivent en premier ? ¦ Les ondes P, plus rapides. ¦ Compare les célérités.
+- Exprime les durées de parcours $t_P$ et $t_S$ en fonction de la distance $d$. ¦ $t_P=\frac d{6{,}0}$ et $t_S=\frac d{3{,}5}$. ¦ $v=d/t$
+- Calcule $d$. ¦ $d\left(\frac1{3{,}5}-\frac1{6{,}0}\right)=10$, donc $d\approx84$ km. ¦ $t_S-t_P=10$
+- La station connaît-elle l'épicentre ? Combien de stations faut-il ? ¦ Non : il est quelque part sur un cercle de rayon 84 km. Avec trois stations, trois cercles se coupent en un point. ¦ Quels points sont à 84 km ?
+@plus Pourquoi une corde de guitare sonne juste ¦ Une corde de longueur $L=65$ cm est fixée aux deux bouts. Elle ne peut pas vibrer n'importe comment : ses extrémités restent immobiles. ¦ Des conditions aux bords qui ne laissent passer que certaines valeurs : c'est la **quantification**. Un électron enfermé dans une boîte obéit exactement au même calcul, en physique quantique (MPSI et MP).
+- En vibration stationnaire, deux points immobiles voisins sont séparés de $\frac\lambda2$. Montre que $L=n\frac\lambda2$ avec $n$ entier. ¦ Les deux bouts sont immobiles : la corde contient un nombre entier de demi-longueurs d'onde. ¦ Dessine les cas à 1, 2, 3 fuseaux.
+- Déduis-en les fréquences possibles. ¦ $f_n=\frac v{\lambda_n}=\frac{nv}{2L}$ : tous les multiples de $f_1=\frac v{2L}$. ¦ $f=v/\lambda$
+- La corde joue un la à $110$ Hz. Calcule la célérité des ondes. ¦ $v=2Lf_1=2\times0{,}65\times110=143$ m/s. ¦ $n=1$
+- Où poser le doigt pour jouer l'octave, à $220$ Hz ? ¦ $f$ double si $L$ est divisée par 2 : au milieu, à 32,5 cm. ¦ $v$ ne change pas.

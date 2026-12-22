@@ -1,0 +1,32 @@
+@intro
+Tes cheveux se dressent quand tu enlèves un bonnet, et la Lune tourne autour de la Terre. Deux phénomènes sans rapport ? Les deux forces ont pourtant **la même formule**, à une constante près.
+L'autre idée du chapitre est celle de **champ** : plutôt que de dire « la Terre attire la pomme », on dit que la Terre modifie l'espace autour d'elle, et que la pomme réagit à cette modification.
+@cours
+## Charges et force électrique
+:def Charge électrique ¦ Elle se mesure en coulombs (C). La plus petite charge isolée est $e=1{,}6\times10^{-19}$ C : le proton porte $+e$, l'électron $-e$. Électriser un corps, c'est lui ajouter ou lui retirer des **électrons**.
+:rem Influence ¦ Approche une règle chargée d'un papier neutre : ses charges se déplacent légèrement, le côté proche devient de signe opposé, et le papier est attiré sans avoir été touché.
+:prop Loi de Coulomb ¦ Entre deux charges ponctuelles $q_A$ et $q_B$ distantes de $d$ : $$F=k\frac{|q_A\,q_B|}{d^2}\qquad k=9{,}0\times10^9\ \text{N\,m}^2\,\text{C}^{-2}$$ Même signe : répulsion. Signes contraires : attraction. Les deux forces sont opposées.
+:fig coul
+## Gravitation
+:prop Loi de Newton ¦ $$F=G\frac{m_A\,m_B}{d^2}\qquad G=6{,}67\times10^{-11}\ \text{N\,m}^2\,\text{kg}^{-2}$$ Toujours attractive.
+:ex On double la distance entre deux corps. Que devient la force ? ¦ Elle est divisée par $2^2=4$, pour la gravitation comme pour l'électricité.
+## Champs
+:def Champ de gravitation, champ électrique ¦ $\vec g=\dfrac{\vec F}{m}$ (en N/kg) et $\vec E=\dfrac{\vec F}{q}$ (en N/C). Autour d'un astre de masse $M$ : $g=\dfrac{GM}{d^2}$. Autour d'une charge $Q$ : $E=k\dfrac{|Q|}{d^2}$.
+:rem Lignes de champ ¦ Elles sont tangentes au champ en chaque point et orientées comme lui. $\vec E$ s'éloigne des charges positives et va vers les négatives. Entre deux plaques parallèles chargées, le champ est **uniforme** : lignes parallèles.
+:meth Sens de la force ¦ $\vec F=q\vec E$ : même sens que $\vec E$ si $q>0$, sens opposé si $q<0$.
+@app
+? Une règle perd des électrons. Sa charge devient… ¦ positive ¦ négative ¦ nulle ¦ double ¦ L'électron est négatif. ¦ Il manque des charges négatives.
+= Deux charges exercent l'une sur l'autre une force de 36 N. On triple leur distance. Force, en N ? ¦ 4 ¦ Divise par $3^2$. ¦ $36/9=4$ N.
+? Un électron est placé dans un champ $\vec E$ dirigé vers la droite. Il subit une force… ¦ vers la gauche ¦ vers la droite ¦ nulle ¦ vers le haut ¦ $q<0$ ¦ $\vec F=-e\vec E$.
+= $g=9{,}8$ N/kg au sol. Que vaut $g$ à une altitude égale au rayon de la Terre, en N/kg ? ¦ 2.45 ¦ La distance au centre double. ¦ $9{,}8/4=2{,}45$.
+? Les lignes de champ autour d'une charge négative isolée sont… ¦ radiales, vers la charge ¦ radiales, vers l'extérieur ¦ circulaires ¦ parallèles ¦ Que subit une charge positive ? ¦ Elle serait attirée.
+@pb L'atome d'hydrogène ¦ Un proton et un électron sont distants de $d=5{,}3\times10^{-11}$ m. $m_p=1{,}67\times10^{-27}$ kg, $m_e=9{,}11\times10^{-31}$ kg.
+- Calcule la force électrique. Est-elle attractive ? ¦ $F_e=9{,}0\times10^9\times\frac{(1{,}6\times10^{-19})^2}{(5{,}3\times10^{-11})^2}\approx8{,}2\times10^{-8}$ N, attractive car les charges sont opposées. ¦ Loi de Coulomb avec $q=e$.
+- Calcule la force de gravitation. ¦ $F_g=6{,}67\times10^{-11}\times\frac{1{,}67\times10^{-27}\times9{,}11\times10^{-31}}{(5{,}3\times10^{-11})^2}\approx3{,}6\times10^{-47}$ N. ¦ Même distance, autre formule.
+- Compare-les et conclus. ¦ $\frac{F_e}{F_g}\approx2\times10^{39}$ : dans l'atome, la gravitation est totalement négligeable. ¦ Fais le rapport.
+- Le rapport dépend-il de la distance ? ¦ Non : les $d^2$ se simplifient, $\frac{F_e}{F_g}=\frac{ke^2}{Gm_pm_e}$. ¦ Écris le rapport avec les lettres.
+- Pourquoi la gravitation domine-t-elle pourtant à l'échelle des astres ? ¦ Un astre est globalement neutre : les forces électriques se compensent. La gravitation, toujours attractive, s'additionne. ¦ Quelle est la charge totale d'une planète ?
+@plus Le point où l'on ne pèse plus rien ¦ Entre la Terre et la Lune, il existe un point où leurs deux attractions se compensent. La Terre est $81$ fois plus massive que la Lune, et la distance des centres vaut $D=3{,}84\times10^5$ km. ¦ En ajoutant la rotation du système, on obtient les **points de Lagrange**, où l'on place des télescopes comme James-Webb. C'est de la mécanique en référentiel tournant, au programme de MP.
+- Soit $x$ la distance de ce point au centre de la Terre. Écris l'égalité des deux champs. ¦ $\frac{G\times81M_L}{x^2}=\frac{GM_L}{(D-x)^2}$. ¦ Les deux champs ont la même valeur et des sens opposés.
+- Trouve $x$ sans développer. ¦ $\left(\frac x{D-x}\right)^2=81$, donc $x=9(D-x)$ et $x=0{,}9D\approx3{,}46\times10^5$ km. ¦ Prends la racine carrée, tout est positif.
+- L'équation du second degré a une autre solution, $x=-9(D-x)$. Que représente-t-elle ? ¦ $x=\frac98D$, au-delà de la Lune : les valeurs sont égales, mais les deux champs ont le même sens. Ils s'ajoutent au lieu de se compenser. ¦ Où est ce point ? Dans quel sens tire chaque astre ?

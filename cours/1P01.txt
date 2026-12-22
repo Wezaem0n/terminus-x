@@ -1,0 +1,30 @@
+@intro
+Deux élèves mesurent $g$ : l'un trouve 9,7, l'autre 9,83. Qui a raison ? Sans incertitude, la question n'a **aucun sens**.
+Mesurer, ce n'est pas trouver un nombre. C'est donner un nombre et dire à quel point on peut lui faire confiance.
+@cours
+## Évaluer une incertitude
+:def Incertitude-type ¦ $u(x)$ estime la dispersion des valeurs qu'on pourrait raisonnablement attribuer à $x$.
+:prop Type A : plusieurs mesures ¦ Avec $n$ mesures indépendantes : la meilleure estimation est la moyenne $\overline x$, et $u(\overline x)=\dfrac{s}{\sqrt n}$, où $s$ est l'écart-type expérimental (donné par la calculatrice).
+:prop Type B : une seule mesure ¦ On utilise la notice ou les graduations. Si la valeur est dans un intervalle de demi-largeur $a$ sans préférence : $u=\dfrac a{\sqrt3}$.
+:fig hist
+:ex Une règle graduée au millimètre. Quelle incertitude-type de lecture ? ¦ Demi-graduation : $a=0{,}5$ mm, donc $u=\frac{0{,}5}{\sqrt3}\approx0{,}3$ mm.
+## Écrire et comparer
+:meth Écrire le résultat ¦ 1. Garde un ou deux chiffres significatifs pour $u$. 2. Arrondis $x$ au même rang. 3. Écris l'unité : $g=9{,}78$ m/s², $u(g)=0{,}06$ m/s².
+:prop Comparer à une référence ¦ On regarde l'écart rapporté à l'incertitude : $z=\dfrac{|x-x_{\text{réf}}|}{u(x)}$. Si $z\leq2$, on considère le résultat compatible avec la référence.
+:rem Si ce n'est pas compatible ¦ Cherche une erreur systématique : appareil mal réglé, modèle trop simple, incertitude sous-estimée.
+@app
+= 16 mesures, écart-type 0,80 s. Incertitude-type de la moyenne, en s ? ¦ 0.2 ¦ $s/\sqrt n$ ¦ $0{,}80/4=0{,}20$ s.
+? $L=12{,}347$ cm avec $u=0{,}1$ cm s'écrit… ¦ $12{,}3$ cm ¦ $12{,}35$ cm ¦ $12{,}347$ cm ¦ $12$ cm ¦ Même rang que $u$. ¦ $u$ porte sur les dixièmes.
+? Une seule pesée sur une balance : évaluation… ¦ de type B ¦ de type A ¦ impossible ¦ inutile ¦ Y a-t-il une série ? ¦ On utilise la notice.
+= $x=9{,}70$, $u=0{,}05$, référence $9{,}80$. Calcule $z$. ¦ 2 ¦ Écart sur $u$. ¦ $0{,}10/0{,}05=2$ : à la limite.
+= Par combien multiplier le nombre de mesures pour diviser l'incertitude par 10 ? ¦ 100 ¦ $\sqrt n$ ¦ $\sqrt{100}=10$.
+@pb La période du pendule ¦ On mesure $9$ fois la durée de $10$ oscillations d'un pendule. Moyenne : $14{,}22$ s. Écart-type : $0{,}15$ s.
+- Calcule l'incertitude-type sur cette durée. ¦ $u=\frac{0{,}15}{\sqrt9}=0{,}05$ s. ¦ Type A.
+- Déduis-en la période $T$ et son incertitude. ¦ $T=1{,}422$ s et $u(T)=0{,}005$ s : tout est divisé par 10. ¦ Une oscillation = un dixième.
+- Pourquoi avoir mesuré $10$ oscillations plutôt qu'une ? ¦ L'erreur de réaction au chronomètre reste la même, mais elle est répartie sur 10 périodes. ¦ L'erreur dépend-elle de la durée ?
+- Le modèle prévoit $1{,}419$ s. Est-ce compatible ? ¦ $z=\frac{0{,}003}{0{,}005}=0{,}6\leq2$ : oui. ¦ Calcule $z$.
+@plus D'où sort $\sqrt n$ ? ¦ Tout le monde répète que la moyenne est plus précise d'un facteur $\sqrt n$. Mais pourquoi pas $n$ ? ¦ Derrière $\sqrt n$, il y a l'**additivité des variances**, démontrée en terminale, puis la loi des grands nombres. Les sondages et la physique des particules reposent dessus.
+- Chaque mesure est une variable aléatoire $X_i$ d'écart type $\sigma$. On admet que la variance d'une somme de variables indépendantes est la somme des variances. Que vaut $V(X_1+\dots+X_n)$ ? ¦ $n\sigma^2$. ¦ Ajoute $n$ fois la même variance.
+- Déduis-en l'écart type de la moyenne. ¦ $V\left(\frac Sn\right)=\frac{n\sigma^2}{n^2}=\frac{\sigma^2}n$, donc l'écart type vaut $\frac\sigma{\sqrt n}$. ¦ $V(aX)=a^2V(X)$
+- Un sondage sur $1000$ personnes a une marge d'environ $3\,\%$. Combien de personnes pour $1\,\%$ ? ¦ 3 fois plus précis, donc $9$ fois plus de monde : $9000$. ¦ Même loi en $\sqrt n$.
+- Faire un million de mesures avec une règle mal graduée donne-t-il un résultat parfait ? ¦ Non : la moyenne réduit la dispersion, jamais l'erreur systématique. ¦ Que devient un décalage constant dans une moyenne ?

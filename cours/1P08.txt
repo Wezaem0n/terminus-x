@@ -1,0 +1,29 @@
+@intro
+Ton œil, un appareil photo, une loupe et un vidéoprojecteur sont le même objet : une lentille convergente et un écran, à des distances différentes.
+Une seule relation, celle de **conjugaison**, suffit pour prévoir où se forme l'image, sa taille et son sens.
+@cours
+## Lentille mince convergente
+:def Vocabulaire ¦ **Centre optique** $O$ : un rayon qui y passe n'est pas dévié. **Foyer image** $F'$ : les rayons parallèles à l'axe y convergent. **Foyer objet** $F$ : symétrique de $F'$. **Distance focale** : $f'=\overline{OF'}$, en mètres.
+:meth Construire une image ¦ Depuis $B$, trace deux rayons parmi trois : celui qui passe par $O$ (non dévié), celui parallèle à l'axe (ressort par $F'$), celui passant par $F$ (ressort parallèle). $B'$ est à leur croisement, $A'$ juste en dessous sur l'axe.
+:fig lentille
+## Relations
+:prop Conjugaison et grandissement ¦ Les distances sont **algébriques**, positives dans le sens de la lumière : $$\frac1{\overline{OA'}}-\frac1{\overline{OA}}=\frac1{f'}\qquad \gamma=\frac{\overline{A'B'}}{\overline{AB}}=\frac{\overline{OA'}}{\overline{OA}}$$
+:rem Lire le résultat ¦ L'objet réel est à gauche : $\overline{OA}<0$. Si $\overline{OA'}>0$, l'image est **réelle**, on peut la recevoir sur un écran. Si $\overline{OA'}<0$, elle est **virtuelle**, on la voit à travers la lentille. $\gamma<0$ : renversée. $|\gamma|>1$ : agrandie.
+:ex $f'=10$ cm, objet à 30 cm devant la lentille. Où est l'image ? ¦ $\frac1{\overline{OA'}}=\frac1{10}-\frac1{30}=\frac1{15}$ : à 15 cm derrière. $\gamma=\frac{15}{-30}=-0{,}5$ : renversée, deux fois plus petite.
+@app
+= $f'=20$ cm. Un objet est très loin. À quelle distance de la lentille se forme l'image, en cm ? ¦ 20 ¦ $\frac1{\overline{OA}}\approx0$ ¦ Dans le plan focal image.
+= $f'=10$ cm, $\overline{OA}=-20$ cm. Calcule $\overline{OA'}$, en cm. ¦ 20 ¦ $\frac1{10}-\frac1{20}$ ¦ $\frac1{20}$, donc $20$ cm : image de même taille, renversée.
+? Une loupe donne une image… ¦ virtuelle, droite, agrandie ¦ réelle, renversée, agrandie ¦ virtuelle, renversée ¦ réelle, droite ¦ L'objet est entre $F$ et $O$. ¦ On la voit à travers la lentille.
+= Même lentille ($f'=10$ cm), objet à 5 cm. Calcule le grandissement. ¦ 2 ¦ $\overline{OA'}=-10$ cm ¦ $\frac{-10}{-5}=2$ : c'est une loupe.
+? $\gamma=-3$ signifie que l'image est… ¦ renversée, 3 fois plus grande ¦ droite, 3 fois plus grande ¦ renversée, 3 fois plus petite ¦ virtuelle ¦ Signe, puis valeur absolue. ¦ Négatif : renversée.
+@pb L'œil qui accommode ¦ On modélise l'œil par une lentille (le cristallin) et un écran (la rétine), distants de $17$ mm.
+- L'œil regarde une étoile. Quelle est la distance focale du cristallin ? ¦ Objet à l'infini : l'image est à $f'$ de la lentille, donc $f'=17$ mm. ¦ $\frac1{\overline{OA}}\approx0$
+- Il lit un livre à $25$ cm. Calcule la nouvelle distance focale. ¦ $\frac1{f'}=\frac1{17}+\frac1{250}$, donc $f'\approx15{,}9$ mm. ¦ $\overline{OA'}$ ne change pas, $\overline{OA}=-250$ mm.
+- Qu'a fait le cristallin ? ¦ Il s'est bombé pour devenir plus convergent : c'est l'accommodation. ¦ Compare les deux focales.
+- Une lettre mesure $2{,}0$ mm. Taille de son image sur la rétine ? ¦ $|\gamma|=\frac{17}{250}=0{,}068$, soit $0{,}14$ mm. ¦ $\gamma=\frac{\overline{OA'}}{\overline{OA}}$
+- L'image est renversée. Pourquoi voit-on à l'endroit ? ¦ Le cerveau interprète les signaux de la rétine : c'est lui qui construit la perception. ¦ Qui « voit », l'œil ou le cerveau ?
+@plus Deux positions, une seule image nette ¦ Un objet et un écran sont fixes, séparés de $D$. On déplace une lentille de focale $f'$ entre les deux. Parfois on trouve deux positions nettes, parfois une, parfois aucune. ¦ C'est la **méthode de Bessel**, un grand classique de TP de prépa. Et tu as vu le discriminant décider d'un phénomène physique.
+- Soit $x$ la distance objet-lentille. Écris la relation de conjugaison. ¦ $\overline{OA}=-x$ et $\overline{OA'}=D-x$ : $\frac1{D-x}+\frac1x=\frac1{f'}$. ¦ Attention au signe de $\overline{OA}$.
+- Montre que $x^2-Dx+Df'=0$. ¦ $\frac{D}{x(D-x)}=\frac1{f'}$, donc $x(D-x)=Df'$. ¦ Même dénominateur.
+- À quelle condition trouve-t-on une image nette ? ¦ $\Delta=D^2-4Df'\geq0$, soit $D\geq4f'$. ¦ Discriminant.
+- Soit $d$ l'écart entre les deux positions. Montre que $f'=\frac{D^2-d^2}{4D}$. ¦ $d=\sqrt\Delta$, donc $d^2=D^2-4Df'$. On isole $f'$. ¦ Quelle est la différence des deux racines ?

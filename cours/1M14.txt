@@ -1,0 +1,50 @@
+@intro
+On te propose un jeu : 3 € la partie, et tu peux gagner 10 €. Tu acceptes ? Une seule partie ne dit rien. La vraie question est : **que se passe-t-il en moyenne, si je joue mille fois ?**
+Casinos et assurances vivent de cette question. La réponse tient en un nombre, l'espérance. Un second, l'écart type, mesure à quel point ça secoue autour de cette moyenne.
+@cours
+## Variable aléatoire et loi
+:def Variable aléatoire ¦ C'est une fonction $X$ qui associe un réel à chaque issue de l'univers. $\{X=a\}$ est l'événement « $X$ prend la valeur $a$ », et $\{X\leq a\}$ : « $X$ prend une valeur inférieure ou égale à $a$ ».
+:def Loi de probabilité ¦ Donner la loi de $X$, c'est donner toutes ses valeurs $x_i$ et leurs probabilités $p_i=P(X=x_i)$. Leur somme vaut $1$.
+:ex On lance deux pièces équilibrées et $X$ compte les piles. Donne sa loi. ¦ $P(X=0)=\frac14$, $P(X=1)=\frac12$, $P(X=2)=\frac14$.
+:fig loi
+## Espérance
+:def Espérance ¦ $E(X)=x_1p_1+x_2p_2+\dots+x_kp_k$. C'est la moyenne des valeurs, pondérée par leurs probabilités.
+:prop Linéarité ¦ $E(aX+b)=aE(X)+b$, et pour deux variables aléatoires $X$ et $Y$ : $E(X+Y)=E(X)+E(Y)$.
+:demo $E(aX+b)=aE(X)+b$ ¦ $E(aX+b)=\sum(ax_i+b)p_i=a\sum x_ip_i+b\sum p_i$. ¦ Or $\sum x_ip_i=E(X)$ et $\sum p_i=1$.
+:def Jeu équitable ¦ Un jeu est équitable si l'espérance du gain net (gain moins mise) est nulle. Si elle est négative, le jeu est défavorable au joueur.
+## Variance et écart type
+:def Variance, écart type ¦ $V(X)=E\big((X-E(X))^2\big)$ et $\sigma(X)=\sqrt{V(X)}$. Plus $\sigma$ est grand, plus les valeurs sont dispersées autour de la moyenne. $\sigma$ a la même unité que $X$.
+:prop Formule de König-Huygens ¦ $V(X)=E(X^2)-E(X)^2$.
+:demo Formule de König-Huygens ¦ On note $m=E(X)$. $(X-m)^2=X^2-2mX+m^2$. ¦ Par linéarité : $V(X)=E(X^2)-2mE(X)+m^2$. ¦ Comme $E(X)=m$ : $V(X)=E(X^2)-2m^2+m^2=E(X^2)-m^2$.
+:prop Effet d'une transformation ¦ $V(aX+b)=a^2V(X)$ et $\sigma(aX+b)=|a|\sigma(X)$. Décaler ne change pas la dispersion.
+:ex $X$ vaut $0$ ou $4$ avec probabilité $\frac12$ chacun. Calcule $\sigma(X)$. ¦ $E(X)=2$, $E(X^2)=8$, donc $V(X)=8-4=4$ et $\sigma(X)=2$.
+## Échantillons
+:rem Moyenne d'un échantillon ¦ On simule $n$ fois la variable $X$ d'espérance $\mu$ et d'écart type $\sigma$, et on calcule la moyenne $m$ obtenue. Quand on recommence beaucoup d'échantillons, l'écart entre $m$ et $\mu$ est le plus souvent inférieur à $\frac{2\sigma}{\sqrt n}$. Pour diviser l'erreur par $10$, il faut $100$ fois plus de tirages.
+:meth Simuler en Python ¦ La moyenne de $n$ lancers de dé :
+```
+from random import randint
+def moyenne(n):
+    s = 0
+    for k in range(n):
+        s = s + randint(1, 6)
+    return s / n
+```
+@app
+= $X$ vaut $-2$, $0$ ou $5$ avec les probabilités $0{,}5$, $0{,}3$ et $0{,}2$. Calcule $E(X)$. ¦ 0 ¦ Somme des $x_ip_i$. ¦ $-1+0+1=0$.
+= Même variable. Calcule $V(X)$. ¦ 7 ¦ $E(X^2)-E(X)^2$ ¦ $4\times0{,}5+25\times0{,}2=7$, et $E(X)=0$.
+= Même variable. Calcule $V(3X+2)$. ¦ 63 ¦ $a^2V(X)$ ¦ $9\times7=63$. Le $+2$ ne change rien.
+= Quelle est l'espérance d'un dé équilibré à six faces ? ¦ 3.5 ¦ Moyenne de $1$ à $6$. ¦ $\frac{21}6=3{,}5$.
+= On gagne $10$ € avec probabilité $\frac14$, rien sinon. Quelle mise rend le jeu équitable ? ¦ 2.5 ¦ Gain moyen = mise. ¦ $10\times\frac14=2{,}5$ €.
+? $E(X)=3$ et $E(X^2)=13$. L'écart type de $X$ vaut… ¦ $2$ ¦ $4$ ¦ $10$ ¦ $\sqrt{10}$ ¦ König-Huygens, puis la racine. ¦ $V=13-9=4$, donc $\sigma=2$.
+@pb Le jeu de l'urne ¦ Une urne contient 2 boules rouges et 3 noires. On mise $3$ €, puis on tire deux boules, l'une après l'autre, avec remise. Deux rouges rapportent $10$ €, une seule rouge rapporte $2$ €, aucune ne rapporte rien. $X$ est le gain net, mise déduite. Sans calculatrice.
+- Quelles sont les valeurs possibles de $X$ ? ¦ $10-3=7$, $2-3=-1$ et $0-3=-3$. ¦ Retire la mise.
+- Détermine la loi de $X$. ¦ Les tirages sont indépendants. $P(X=7)=\left(\frac25\right)^2=\frac4{25}$, $P(X=-3)=\left(\frac35\right)^2=\frac9{25}$ et $P(X=-1)=2\times\frac25\times\frac35=\frac{12}{25}$. La somme vaut bien $1$. ¦ Fais un arbre.
+- Calcule $E(X)$ et interprète. ¦ $E(X)=\frac{28-12-27}{25}=-\frac{11}{25}=-0{,}44$. En moyenne, le joueur perd $44$ centimes par partie. ¦ Mets tout sur 25.
+- Calcule $V(X)$ sous forme de fraction. ¦ $E(X^2)=\frac{49\times4+1\times12+9\times9}{25}=\frac{289}{25}$. $V(X)=\frac{289}{25}-\frac{121}{625}=\frac{7104}{625}$. ¦ König-Huygens.
+- Quelle mise rendrait le jeu équitable ? ¦ Le gain moyen hors mise est $\frac{4\times10+12\times2}{25}=\frac{64}{25}=2{,}56$ €. C'est la mise équitable. ¦ Utilise la linéarité : $E(X)=-0{,}44$ pour une mise de $3$ €.
+@plus Le meilleur résumé d'une variable ¦ On veut résumer $X$ par un seul nombre $x$. Quel est le meilleur choix ? Tout dépend de la façon dont on punit les erreurs. On étudie d'abord $f(x)=E\big((X-x)^2\big)$. ¦ Minimiser une somme de carrés, c'est la **méthode des moindres carrés** : la droite de tendance d'un nuage de points et une bonne partie de l'apprentissage automatique reposent dessus.
+- Montre que $f(x)=x^2-2E(X)x+E(X^2)$. ¦ $(X-x)^2=X^2-2xX+x^2$, puis on applique la linéarité, $x$ étant un nombre fixé. ¦ Développe d'abord.
+- Pour quelle valeur de $x$ est-elle minimale ? Combien vaut ce minimum ? ¦ Trinôme en $x$ avec $a=1>0$ : minimum en $x=E(X)$, de valeur $E(X^2)-E(X)^2=V(X)$. ¦ Sommet d'une parabole.
+- Redonne une interprétation de l'espérance et de la variance. ¦ L'espérance est le nombre qui résume le mieux $X$ au sens des carrés, et la variance est l'erreur qui reste malgré tout. ¦ Relis la question précédente.
+- On punit maintenant l'erreur sans carré : $g(x)=E(|X-x|)$. $X$ vaut $1$, $2$ ou $9$, avec probabilité $\frac13$ chacun. Compare $g(2)$ et $g(4)$. Pourquoi ces deux nombres ? ¦ $g(2)=\frac{1+0+7}3=\frac83$ et $g(4)=\frac{3+2+5}3=\frac{10}3$. $4$ est la moyenne et $2$ la médiane : ici la médiane fait mieux. ¦ Calcule la moyenne et la médiane.
+- Montre que $g$ est bien minimale en $2$ sur $[1\,;9]$. ¦ Pour $x\in[1\,;9]$, $|1-x|+|9-x|=8$. Donc $g(x)=\frac{8+|2-x|}3$, minimale quand $x=2$. ¦ Que vaut $|1-x|+|9-x|$ entre $1$ et $9$ ?

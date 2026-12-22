@@ -1,0 +1,34 @@
+@intro
+En salle d'opération, personne ne dit « le truc à gauche du ventre ». L'anatomie est d'abord un **langage**, le même dans tous les hôpitaux du monde. Une fois les mots en place, tout devient logique.
+C'est une matière qui effraie en première année de santé parce qu'on l'apprend souvent sans la comprendre. On va faire l'inverse.
+@cours
+## Se repérer
+:def Position anatomique ¦ Debout, bras le long du corps, **paumes vers l'avant**. La droite et la gauche sont toujours celles du **patient**.
+:def Directions ¦ **Médial** / latéral : vers le milieu / vers le côté. **Proximal** / distal : près / loin de la racine du membre. **Ventral** (antérieur) / dorsal. **Crânial** (supérieur) / caudal.
+:def Plans ¦ **Sagittal** : sépare la gauche de la droite. **Frontal** : l'avant de l'arrière. **Transversal** : le haut du bas, comme une coupe de scanner.
+## Le squelette
+:rem 206 os ¦ Squelette **axial** : crâne, colonne, côtes, sternum. Squelette **appendiculaire** : ceintures et membres. À la naissance, on en a près de 300 : beaucoup fusionnent.
+:prop La colonne ¦ 7 vertèbres cervicales, 12 thoraciques, 5 lombaires, puis le sacrum (5 soudées) et le coccyx. Astuce : on mange à 7 h, 12 h et 5 h.
+:rem Les membres se répondent ¦ Humérus et fémur (un os), radius + ulna et tibia + fibula (deux os), carpe et tarse, métacarpiens et métatarsiens, phalanges.
+:def Articulation synoviale ¦ Deux surfaces couvertes de **cartilage**, une capsule, un liquide lubrifiant, des **ligaments** (os à os). Un **tendon** relie un muscle à un os.
+## Où sont les organes ?
+:prop Le thorax ¦ Deux poumons : 3 lobes à droite, 2 à gauche, pour laisser la place au cœur. Entre eux, le **médiastin** : cœur, gros vaisseaux, trachée, œsophage. Le **diaphragme** ferme le bas.
+:prop L'abdomen ¦ En haut à droite : le foie et la vésicule. En haut à gauche : l'estomac et la rate. Au centre : l'intestin grêle. Autour : le côlon. En bas à droite : l'appendice. En arrière : les reins et le pancréas.
+:fig corps
+:meth Retenir ¦ Dessine de mémoire, compare, recommence. Un schéma refait cinq fois à quelques jours d'écart vaut mieux que cinquante relectures.
+@app
+? Le coude est, par rapport au poignet… ¦ proximal ¦ distal ¦ médial ¦ dorsal ¦ Plus près de l'épaule. ¦ Proximal = près de la racine.
+= Combien de vertèbres lombaires ? ¦ 5 ¦ 7, 12, 5. ¦ L1 à L5.
+? Un ligament relie… ¦ un os à un os ¦ un muscle à un os ¦ un nerf à un muscle ¦ un os à la peau ¦ Le tendon fait l'autre. ¦ Le ligament stabilise l'articulation.
+? Une douleur en bas à droite du ventre fait penser à… ¦ l'appendice ¦ la rate ¦ l'estomac ¦ le cœur ¦ Fosse iliaque droite. ¦ C'est un signe classique, qu'un médecin doit vérifier.
+? Le poumon gauche a deux lobes parce que… ¦ le cœur prend de la place ¦ il est plus vieux ¦ le foie le pousse ¦ on dort à gauche ¦ La pointe du cœur est à gauche. ¦ Le poumon droit en a trois.
+@pb Une chute à vélo ¦ Un cycliste tombe sur la main. La radio montre une fracture de l'extrémité **distale du radius**.
+- Où est la fracture : près du coude ou du poignet ? ¦ Près du poignet : distal = loin de l'épaule. ¦ Sens de « distal ».
+- Le radius est-il du côté du pouce ou de l'auriculaire ? ¦ Du côté du pouce, donc latéral en position anatomique. ¦ Paumes vers l'avant.
+- Quel est l'autre os de l'avant-bras ? À quel os de la jambe ressemble l'ensemble ? ¦ L'ulna. Radius et ulna correspondent au tibia et à la fibula. ¦ Un os, puis deux.
+- Il ne sent plus deux doigts. Pourquoi est-ce une information importante ? ¦ Des nerfs et des vaisseaux passent près de l'os : le fragment a pu en comprimer un. On vérifie toujours la sensibilité, la mobilité et le pouls en aval. ¦ Que trouve-t-on à côté des os ?
+@plus Pourquoi un éléphant n'est pas une grosse souris ¦ Galilée l'avait remarqué dès 1638 : on ne peut pas agrandir un animal sans changer sa forme. Voyons pourquoi. ¦ Ce sont les **lois d'échelle**. Elles expliquent aussi pourquoi un nourrisson se refroidit vite, et pourquoi une dose de médicament ne s'adapte pas par simple règle de trois.
+- On multiplie toutes les longueurs d'un animal par $k$. Que deviennent sa masse et la section de ses os ? ¦ Masse : $\times k^3$. Section : $\times k^2$. ¦ Volume et surface.
+- Que devient la pression dans les os ? ¦ $\frac{k^3}{k^2}=k$ : dix fois plus grand, dix fois plus de contrainte. ¦ $P=F/S$
+- De combien faut-il multiplier le diamètre des os pour garder la même contrainte ? ¦ La section doit être multipliée par $k^3$, donc le diamètre par $k^{3/2}$ : plus que $k$. D'où les pattes épaisses de l'éléphant. ¦ La section varie comme le carré du diamètre.
+- La chaleur est produite par le volume et perdue par la surface. Que se passe-t-il pour une souris ? ¦ Son rapport surface/volume est très grand, elle se refroidit vite : elle doit manger presque sans arrêt. ¦ $\frac{k^2}{k^3}$ quand $k$ est petit.

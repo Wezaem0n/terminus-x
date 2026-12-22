@@ -1,0 +1,41 @@
+@intro
+Un jeu vidéo doit savoir, soixante fois par seconde, si une balle touche un mur ou un personnage. Il ne « voit » pas la figure : il calcule avec des équations.
+C'est l'idée de Descartes : traduire la géométrie en algèbre. Une droite devient une équation, un cercle aussi, et « se couper » devient « résoudre un système ». Avec le produit scalaire, tu as tout ce qu'il faut pour gérer les perpendiculaires.
+@cours
+Dans tout le chapitre, le repère est orthonormé.
+## Droites et vecteur normal
+:def Vecteur normal ¦ Un vecteur $\vec n\neq\vec0$ est normal à une droite $d$ s'il est orthogonal à un vecteur directeur de $d$.
+:prop Équation cartésienne ¦ La droite d'équation $ax+by+c=0$, avec $(a\,;b)\neq(0\,;0)$, a pour vecteur normal $\vec n(a\,;b)$ et pour vecteur directeur $\vec u(-b\,;a)$. Réciproquement, toute droite de vecteur normal $(a\,;b)$ a une équation de cette forme.
+:demo Droite passant par $A$ de vecteur normal $\vec n(a\,;b)$ ¦ $M(x\,;y)$ est sur $d$ si et seulement si $\overrightarrow{AM}\cdot\vec n=0$. ¦ Cela s'écrit $a(x-x_A)+b(y-y_A)=0$. ¦ On développe : $ax+by+c=0$ avec $c=-ax_A-by_A$.
+:ex Donne une équation de la droite passant par $A(1\,;2)$ et de vecteur normal $\vec n(2\,;3)$. ¦ $2x+3y+c=0$, et $A$ est dessus : $2+6+c=0$, donc $c=-8$. La droite est $2x+3y-8=0$.
+:prop Droites perpendiculaires ¦ Deux droites sont perpendiculaires si et seulement si leurs vecteurs normaux sont orthogonaux.
+## Projeté orthogonal
+:meth Trouver le projeté $H$ de $A$ sur $d$ ¦ 1. Écris la perpendiculaire à $d$ passant par $A$ : elle a pour vecteur **directeur** le vecteur normal de $d$. 2. Cherche son intersection avec $d$.
+:ex Projette $A(4\,;8)$ sur $d : x+2y-5=0$. ¦ $\vec n(1\,;2)$ dirige la perpendiculaire : $H(4+t\,;8+2t)$. On reporte dans $d$ : $4+t+16+4t-5=0$, donc $t=-3$ et $H(1\,;2)$. La distance de $A$ à $d$ est $AH=\sqrt{9+36}=3\sqrt5$.
+## Cercles
+:prop Équation d'un cercle ¦ Le cercle de centre $\Omega(a\,;b)$ et de rayon $R$ a pour équation $$(x-a)^2+(y-b)^2=R^2.$$
+:demo Équation du cercle ¦ $M(x\,;y)$ est sur le cercle si et seulement si $\Omega M=R$. ¦ Les deux nombres sont positifs, donc cela équivaut à $\Omega M^2=R^2$, c'est-à-dire l'équation.
+:fig cercleq
+:meth Reconnaître un cercle ¦ Regroupe les $x$, regroupe les $y$, complète les carrés. Si le nombre de droite est strictement positif, c'est $R^2$. S'il est nul, c'est un point. S'il est négatif, l'ensemble est vide.
+:ex Que représente $x^2+y^2-4x+2y-4=0$ ? ¦ $(x-2)^2-4+(y+1)^2-1-4=0$, soit $(x-2)^2+(y+1)^2=9$ : le cercle de centre $(2\,;-1)$ et de rayon $3$.
+## Parabole
+:prop Axe et sommet ¦ La parabole $y=ax^2+bx+c$ a pour axe de symétrie la droite $x=-\frac b{2a}$, et son sommet est sur cet axe.
+@app
+? Un vecteur normal à la droite $3x-2y+5=0$ est… ¦ $(3\,;-2)$ ¦ $(2\,;3)$ ¦ $(3\,;2)$ ¦ $(-2\,;5)$ ¦ Lis $a$ et $b$. ¦ $\vec n(a\,;b)$. Et $(2\,;3)$ est un vecteur directeur.
+? La droite passant par $A(2\,;-1)$ de vecteur normal $(4\,;1)$ a pour équation… ¦ $4x+y-7=0$ ¦ $4x+y+7=0$ ¦ $x-4y-6=0$ ¦ $4x-y-9=0$ ¦ $4x+y+c=0$ passe par $A$. ¦ $8-1+c=0$ donne $c=-7$.
+? Le cercle de centre $(2\,;-1)$ et de rayon $4$ a pour équation… ¦ $(x-2)^2+(y+1)^2=16$ ¦ $(x+2)^2+(y-1)^2=16$ ¦ $(x-2)^2+(y+1)^2=4$ ¦ $(x-2)^2+(y-1)^2=16$ ¦ $(x-a)^2+(y-b)^2=R^2$ ¦ $y-(-1)=y+1$ et $R^2=16$.
+= Quel est le rayon du cercle $x^2+y^2-6x+4y-12=0$ ? ¦ 5 ¦ Complète les carrés. ¦ $(x-3)^2+(y+2)^2=12+9+4=25$.
+? Les droites $2x+y-1=0$ et $x-2y+3=0$ sont… ¦ perpendiculaires ¦ parallèles ¦ confondues ¦ sécantes, sans angle droit ¦ Produit scalaire des vecteurs normaux. ¦ $2\times1+1\times(-2)=0$.
+= Quelle est l'abscisse du projeté orthogonal de $A(3\,;5)$ sur la droite $x-y=0$ ? ¦ 4 ¦ $H(3+t\,;5-t)$ ¦ $3+t=5-t$ donne $t=1$ : $H(4\,;4)$.
+@pb Cercle, tangente et corde ¦ Soit $\Omega(1\,;2)$, $A(4\,;6)$ et $\mathcal C$ le cercle de centre $\Omega$ passant par $A$. Sans calculatrice.
+- Détermine une équation de $\mathcal C$. ¦ $\Omega A=\sqrt{9+16}=5$. Donc $(x-1)^2+(y-2)^2=25$. ¦ Le rayon est $\Omega A$.
+- La tangente en $A$ est perpendiculaire à $(\Omega A)$. Donne son équation. ¦ $\overrightarrow{\Omega A}(3\,;4)$ est un vecteur normal : $3x+4y+c=0$ avec $12+24+c=0$. La tangente est $3x+4y-36=0$. ¦ Quel vecteur est normal à la tangente ?
+- Trouve les points d'intersection de $\mathcal C$ avec l'axe des abscisses. ¦ $y=0$ : $(x-1)^2=21$, donc $x=1\pm\sqrt{21}$. Deux points. ¦ Remplace $y$ par $0$.
+- Trouve les points d'intersection de $\mathcal C$ avec la droite $d : y=x+2$. ¦ $(x-1)^2+x^2=25\iff 2x^2-2x-24=0\iff x^2-x-12=0$, soit $x=4$ ou $x=-3$. Les points sont $A(4\,;6)$ et $B(-3\,;-1)$. ¦ Remplace $y$ par $x+2$.
+- Vérifie que la droite passant par $\Omega$ et le milieu de $[AB]$ est perpendiculaire à $(AB)$. ¦ Le milieu est $I\left(\frac12\,;\frac52\right)$, $\overrightarrow{\Omega I}\left(-\frac12\,;\frac12\right)$ et $\overrightarrow{AB}(-7\,;-7)$. Produit : $\frac72-\frac72=0$. C'est normal : $\Omega$ est sur la médiatrice de la corde. ¦ Coordonnées de $I$, puis produit scalaire.
+@plus Une formule pour la distance à une droite ¦ Refaire le calcul du projeté à chaque fois est long. On cherche une formule directe pour la distance entre un point $A(x_0\,;y_0)$ et la droite $d : ax+by+c=0$. C'est elle que calcule un moteur de jeu pour gérer les collisions. ¦ La même démonstration donne la distance **d'un point à un plan** en terminale, en ajoutant juste une coordonnée. Et « distance à un sous-espace » est un chapitre entier de MPSI.
+- Soit $H$ le projeté de $A$ sur $d$. Justifie que $\overrightarrow{AH}=t\vec n$ pour un réel $t$, avec $\vec n(a\,;b)$. ¦ $(AH)$ est perpendiculaire à $d$, tout comme $\vec n$ : les deux vecteurs sont colinéaires. ¦ Direction de $(AH)$.
+- Exprime les coordonnées de $H$, puis trouve $t$ en écrivant que $H\in d$. ¦ $H(x_0+ta\,;y_0+tb)$. $a(x_0+ta)+b(y_0+tb)+c=0$ donne $t=-\frac{ax_0+by_0+c}{a^2+b^2}$. ¦ Développe et isole $t$.
+- Conclus que $AH=\dfrac{|ax_0+by_0+c|}{\sqrt{a^2+b^2}}$. ¦ $AH=|t|\,\|\vec n\|=\frac{|ax_0+by_0+c|}{a^2+b^2}\times\sqrt{a^2+b^2}$. ¦ $AH=\|t\vec n\|$
+- Vérifie avec $\Omega(1\,;2)$ et la tangente $3x+4y-36=0$ du problème précédent. ¦ $\frac{|3+8-36|}{\sqrt{9+16}}=\frac{25}5=5$ : c'est bien le rayon. ¦ Tu dois retrouver le rayon.
+- Pour quelles valeurs de $m$ la droite $y=mx$ est-elle tangente au cercle de centre $(5\,;0)$ et de rayon $3$ ? ¦ La droite $mx-y=0$ est tangente si la distance vaut $3$ : $\frac{|5m|}{\sqrt{m^2+1}}=3\iff25m^2=9m^2+9\iff m^2=\frac9{16}$, donc $m=\pm\frac34$. ¦ Tangente : distance au centre = rayon.

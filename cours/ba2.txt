@@ -1,0 +1,34 @@
+@intro
+Une grenouille qui gèle l'hiver et repart au printemps, un oiseau qui vole onze jours sans se poser, une crevette-mante dont le coup de patte accélère comme une balle de fusil. Les animaux sont la plus grande collection d'inventions techniques au monde.
+@cours
+## Comment naît une adaptation
+:prop Sélection naturelle ¦ 1. Les individus d'une population **varient**. 2. Une part de ces variations est **héréditaire**. 3. Certains laissent **plus de descendants** dans un milieu donné. Leurs allèles deviennent plus fréquents.
+:def Dérive génétique ¦ La fréquence des allèles varie aussi **au hasard**, surtout dans les petites populations. L'évolution n'a pas de but.
+:rem Erreur classique ¦ « La girafe a allongé son cou pour manger » est faux. Les girafes au cou un peu plus long ont laissé plus de descendants.
+:def Sélection sexuelle ¦ La queue du paon gêne sa fuite, mais attire les femelles. Un caractère peut coûter en survie et rapporter en reproduction.
+## Records et solutions
+:rem Vitesse ¦ Faucon pèlerin en piqué : plus de 300 km/h. Guépard : environ 100 km/h, sur quelques centaines de mètres seulement.
+:rem Endurance ¦ Une barge rousse a volé plus de 13 000 km d'Alaska en Australie, 11 jours sans manger ni se poser.
+:rem Froid ¦ La grenouille des bois laisse geler l'eau autour de ses cellules : le glucose les protège. Le manchot empereur se serre en groupe et tourne pour partager le chaud.
+:rem Profondeur ¦ La baleine à bec de Cuvier plonge à près de 3 000 m, plus de 3 heures pour la plongée la plus longue mesurée. Ses muscles stockent l'oxygène dans la myoglobine.
+:rem Sens ¦ Écholocation des chauves-souris, champ magnétique terrestre pour des oiseaux et des tortues, champs électriques pour les requins, infrarouge pour certains serpents.
+:rem Résistance ¦ Le tardigrade se dessèche et survit au vide spatial. Il n'est pas immortel : il est en pause.
+## Vivre ensemble
+:def Relations entre espèces ¦ **Mutualisme** : bénéfice réciproque (abeille et fleur). **Parasitisme** : l'un profite, l'autre souffre. **Prédation**. **Compétition**. **Commensalisme** : l'un profite, l'autre est indifférent.
+:rem Sociétés et intelligence ¦ Les abeilles dansent pour indiquer la direction et la distance des fleurs. Les corbeaux de Nouvelle-Calédonie fabriquent des outils. Les orques transmettent des techniques de chasse : une vraie culture.
+@app
+? La sélection naturelle agit sur… ¦ des variations déjà présentes ¦ des besoins ¦ la volonté des animaux ¦ un seul individu ¦ L'ordre des étapes. ¦ Le tri vient après la variation.
+? La queue du paon s'explique par… ¦ la sélection sexuelle ¦ la dérive ¦ la prédation ¦ le hasard seul ¦ Qui la regarde ? ¦ Elle augmente le succès reproducteur.
+? Le poisson-clown et l'anémone illustrent… ¦ le mutualisme ¦ le parasitisme ¦ la prédation ¦ la compétition ¦ Chacun y gagne. ¦ Protection contre nettoyage et défense.
+? La dérive génétique est plus forte dans… ¦ une petite population ¦ une grande population ¦ une population immobile ¦ l'océan ¦ Pense à pile ou face avec peu de lancers. ¦ Le hasard se compense moins.
+? Un moustique devient résistant à un insecticide parce que… ¦ les rares résistants ont survécu et se sont reproduits ¦ il s'est habitué ¦ il a voulu survivre ¦ l'insecticide crée la bonne mutation ¦ Variation d'abord. ¦ Le produit trie, il n'enseigne rien.
+@pb La phalène du bouleau ¦ En Angleterre, ce papillon existe en version claire et en version sombre. Vers 1848, près de Manchester, moins de 1 % sont sombres. Vers 1895, avec la suie des usines sur les troncs, environ 98 %. Aujourd'hui, l'air est plus propre et les clairs dominent à nouveau.
+- Quelle est l'origine de la forme sombre ? ¦ Une mutation, apparue au hasard, présente avant que la suie se généralise. ¦ D'où vient la variation ?
+- Pourquoi devient-elle majoritaire ? ¦ Sur des troncs noircis, les oiseaux repèrent mieux les clairs. Les sombres survivent et se reproduisent davantage. ¦ Qui se fait manger ?
+- Explique le retour des clairs. ¦ Les troncs sont redevenus clairs : l'avantage s'est inversé. ¦ Le milieu a changé.
+- Un papillon clair peut-il devenir sombre pour se cacher ? ¦ Non : c'est la **fréquence** des formes qui change dans la population, au fil des générations. ¦ Individu ou population ?
+@plus La stratégie du faucon ¦ Dans une population, certains animaux se battent (« faucons »), d'autres cèdent (« colombes »). Pourquoi les faucons n'éliminent-ils pas les colombes ? ¦ C'est la **théorie des jeux** appliquée à l'évolution, développée par John Maynard Smith. Le même calcul sert en économie : tu le retrouveras avec le dilemme du prisonnier.
+- Une ressource vaut $V=4$, une blessure coûte $C=10$. Deux faucons se battent, chacun gagne une fois sur deux. Gain moyen d'un faucon ? ¦ $\frac{4-10}2=-3$. ¦ Espérance.
+- Faucon contre colombe, puis colombe contre colombe ? ¦ Le faucon prend tout : $4$, la colombe $0$. Deux colombes partagent : $2$ chacune. ¦ Pas de combat.
+- Avec une proportion $p$ de faucons, écris le gain moyen de chaque type. ¦ Faucon : $-3p+4(1-p)=4-7p$. Colombe : $2(1-p)=2-2p$. ¦ Espérance selon l'adversaire.
+- Pour quel $p$ les deux gains sont-ils égaux ? Interprète. ¦ $4-7p=2-2p$ donne $p=0{,}4$, soit $\frac VC$. S'il y a trop de faucons, ils se blessent entre eux : l'équilibre est stable. ¦ Que se passe-t-il si $p$ dépasse cette valeur ?

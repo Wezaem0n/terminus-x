@@ -1,0 +1,33 @@
+@intro
+Ton cœur bat environ 100 000 fois par jour, sans repos, et fait circuler l'équivalent d'une citerne de 7 000 litres. Son rôle tient en une phrase : apporter de l'oxygène à chaque cellule, et reprendre le CO₂.
+@cours
+## Le cœur, deux pompes
+:def Quatre cavités ¦ Deux **oreillettes** reçoivent le sang, deux **ventricules** l'éjectent. Le cœur droit et le cœur gauche ne communiquent pas.
+:prop Double circulation ¦ **Pulmonaire** : ventricule droit → artère pulmonaire → poumons → veines pulmonaires → oreillette gauche. **Générale** : ventricule gauche → aorte → organes → veines caves → oreillette droite.
+:rem Artère ne veut pas dire sang rouge ¦ Une **artère** part du cœur, une **veine** y revient. L'artère pulmonaire transporte donc du sang pauvre en O₂.
+:prop Les valves ¦ Elles imposent un sens unique : entre oreillettes et ventricules (mitrale à gauche, tricuspide à droite), et à la sortie (aortique, pulmonaire). Leur fermeture fait le « poum-tac ».
+:fig coeur
+## Débit et pression
+:prop Débit cardiaque ¦ $$DC=FC\times VES$$ $FC$ : fréquence (battements/min), $VES$ : volume éjecté par battement. Au repos : $70\times70$ mL $\approx5$ L/min. À l'effort intense : 20 L/min et plus.
+:def Pression artérielle ¦ Deux valeurs : **systolique** (contraction) et **diastolique** (relâchement). « 12/8 » signifie 120 et 80 mmHg.
+:rem L'automatisme ¦ Le cœur bat seul grâce au **nœud sinusal**, son pacemaker naturel. Le système nerveux accélère (sympathique) ou ralentit (parasympathique) le rythme. L'électrocardiogramme enregistre ces signaux.
+## Respirer
+:prop Échanges gazeux ¦ Environ 300 millions d'**alvéoles**, une surface proche de 100 m², une paroi plus fine qu'un cheveu. O₂ et CO₂ traversent par **diffusion**, du plus concentré au moins concentré.
+:def Hémoglobine ¦ Protéine des globules rouges qui fixe 4 molécules de O₂. Elle capte O₂ aux poumons et le libère là où il manque.
+:rem Inspirer ¦ Le diaphragme s'abaisse, le volume du thorax augmente, la pression baisse, l'air entre. C'est la loi de Mariotte.
+@app
+? Le sang qui arrive dans l'oreillette gauche vient… ¦ des poumons ¦ des muscles ¦ du foie ¦ du ventricule droit ¦ Il vient d'être oxygéné. ¦ Par les veines pulmonaires.
+= FC = 60 battements/min et VES = 80 mL. Débit cardiaque, en L/min ? ¦ 4.8 ¦ Multiplie, convertis. ¦ 4 800 mL/min.
+? La paroi du ventricule gauche est la plus épaisse car… ¦ il envoie le sang dans tout le corps ¦ il est plus grand ¦ il reçoit le plus de sang ¦ il bat plus souvent ¦ Quelle distance à parcourir ? ¦ Il produit une pression bien plus forte.
+? L'oxygène passe des alvéoles au sang par… ¦ diffusion ¦ pompage actif ¦ filtration ¦ digestion ¦ Du plus vers le moins concentré. ¦ Sans dépense d'énergie.
+? À l'inspiration, le diaphragme… ¦ se contracte et descend ¦ se relâche et monte ¦ ne bouge pas ¦ se contracte et monte ¦ Il faut agrandir le thorax. ¦ La pression baisse, l'air entre.
+@pb Le cœur du sportif ¦ Au repos, deux personnes ont le même débit cardiaque de 5,0 L/min. Un sédentaire bat à 72 battements/min, une cycliste entraînée à 45. À l'effort maximal, toutes deux atteignent 190.
+- Calcule leurs volumes d'éjection au repos. ¦ Sédentaire : $\frac{5000}{72}\approx69$ mL. Cycliste : $\frac{5000}{45}\approx111$ mL. ¦ $VES=DC/FC$
+- Comment expliquer cet écart ? ¦ L'entraînement d'endurance agrandit le ventricule gauche et renforce sa contraction. ¦ Qu'est-ce qui change dans le muscle ?
+- À l'effort, les volumes d'éjection montent à 105 mL et 170 mL. Calcule les débits maximaux. ¦ $190\times0{,}105\approx20$ L/min et $190\times0{,}170\approx32$ L/min. ¦ $FC\times VES$
+- En quoi est-ce un avantage ? ¦ Plus de sang, donc plus d'oxygène pour les muscles par minute : sa consommation maximale d'oxygène est plus élevée. ¦ Que transporte le sang ?
+@plus Une artère à moitié bouchée ¦ Quand le rayon d'une artère diminue de moitié, on pourrait croire que le débit est divisé par 2, ou par 4. C'est bien pire. ¦ La loi de Poiseuille est au programme de biophysique en première année de santé. En prépa, tu la démontres en intégrant la vitesse d'un fluide visqueux.
+- La loi de Poiseuille dit que, à différence de pression fixée, le débit est proportionnel à $r^4$. Que devient-il si $r$ est divisé par 2 ? ¦ Il est divisé par $2^4=16$. ¦ Puissance quatre.
+- Une plaque réduit le rayon de $20\,\%$. Que reste-t-il du débit ? ¦ $0{,}8^4\approx0{,}41$ : on perd près de $60\,\%$. ¦ $r\to0{,}8r$
+- Pour garder le même débit, de combien le cœur devrait-il augmenter la différence de pression ? ¦ D'un facteur $\frac1{0{,}41}\approx2{,}4$. Impossible à tenir durablement. ¦ Le débit est proportionnel à la différence de pression.
+- Pourquoi dilater une artère de $10\,\%$ soulage-t-il autant ? ¦ $1{,}1^4\approx1{,}46$ : presque $50\,\%$ de débit en plus. C'est le principe des vasodilatateurs et des stents. ¦ Même loi, dans l'autre sens.

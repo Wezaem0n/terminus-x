@@ -1,0 +1,34 @@
+@intro
+En 1820, un Français vivait en moyenne avec l'équivalent de quelques euros par jour. Aujourd'hui, son revenu est environ **vingt fois** plus élevé. Rien de tel ne s'était produit auparavant. Que s'est-il passé, et est-ce que cela peut durer ?
+@cours
+## Mesurer
+:def PIB ¦ Somme des **valeurs ajoutées** (production − consommations intermédiaires) créées sur un territoire en un an. La croissance est la hausse du PIB **en volume**, une fois l'inflation retirée.
+:rem Limites ¦ Le PIB ignore le travail domestique, les inégalités et la destruction de l'environnement. L'IDH ajoute la santé et l'éducation.
+:meth Doublement ¦ À un taux annuel de $g\,\%$, une grandeur double en environ $\frac{70}g$ années. À $2\,\%$ : 35 ans. À $7\,\%$ : 10 ans.
+## Les sources
+:prop Facteurs et productivité ¦ La croissance vient de l'**accumulation** (plus de travail, plus de capital) et surtout de la **productivité globale des facteurs** (PGF) : produire plus avec les mêmes quantités.
+:prop Rendements décroissants ¦ Ajouter toujours plus de machines à autant d'ouvriers rapporte de moins en moins. Modèle de **Solow** (1956) : sans progrès technique, la croissance par habitant s'arrête.
+:fig solow
+:prop Croissance endogène ¦ Pour **Romer** et d'autres, le progrès vient des choix économiques : recherche, éducation, infrastructures. Une idée est non rivale, chacun peut la réutiliser : les rendements ne baissent plus.
+:def Destruction créatrice ¦ **Schumpeter** : l'innovation crée des activités et en détruit d'autres. Le streaming a remplacé le DVD, qui avait remplacé la cassette.
+:rem Les institutions ¦ Droits de propriété, justice, brevets, stabilité politique : elles incitent à investir et à innover (North, Acemoglu et Robinson).
+## Les limites
+:rem Inégalités ¦ Le progrès technique peut être **biaisé** en faveur des plus qualifiés, et creuser les écarts de salaires.
+:rem Écologie ¦ Ressources qui s'épuisent, pollution, climat. Soutenabilité **faible** : le capital technique peut remplacer la nature. Soutenabilité **forte** : non, certaines pertes sont irréversibles.
+@app
+= Une entreprise achète 40 € de tissu et vend une robe 100 €. Valeur ajoutée, en € ? ¦ 60 ¦ Production − consommations intermédiaires. ¦ $100-40$.
+= À 3,5 % par an, en combien d'années une économie double-t-elle environ ? ¦ 20 ¦ $70/g$ ¦ $70/3{,}5$.
+? La PGF mesure… ¦ la croissance non expliquée par le travail et le capital ¦ le nombre d'heures ¦ le stock de machines ¦ les impôts ¦ Un « résidu ». ¦ Solow l'a appelée la mesure de notre ignorance.
+? Dans la théorie de Schumpeter, une crise peut être… ¦ un moment où l'ancien disparaît au profit du nouveau ¦ toujours inutile ¦ due au climat ¦ évitée par les brevets ¦ Destruction créatrice. ¦ Les innovations arrivent par grappes.
+? Une idée est un bien… ¦ non rival ¦ rival ¦ sans valeur ¦ toujours exclusif ¦ Si je l'utilise, en restes-tu privé ? ¦ C'est pour cela que l'État soutient la recherche.
+@pb Décomposer la croissance ¦ Entre deux dates, un pays a une croissance annuelle de $3{,}0\,\%$. Le travail augmente de $0{,}5\,\%$ par an, le capital de $4{,}0\,\%$. La part du travail dans le revenu est de $70\,\%$, celle du capital de $30\,\%$.
+- Calcule la contribution du travail et du capital. ¦ $0{,}7\times0{,}5=0{,}35$ point et $0{,}3\times4{,}0=1{,}2$ point. ¦ Part × taux de croissance.
+- Déduis-en la contribution de la PGF. ¦ $3{,}0-0{,}35-1{,}2=1{,}45$ point, presque la moitié. ¦ Le reste.
+- De quel type de croissance s'agit-il ? ¦ Mixte : extensive (1,55 point) et intensive (1,45 point). ¦ Quantité ou efficacité ?
+- La population augmente de $1\,\%$ par an. Que devient la croissance par habitant ? ¦ Environ $2\,\%$ par an. ¦ Différence des taux.
+- Pourquoi l'épargne ne suffit-elle pas à maintenir la croissance ? ¦ Les rendements du capital sont décroissants : chaque machine de plus rapporte moins. Il faut du progrès technique. ¦ Modèle de Solow.
+@plus Le modèle de Solow en une page ¦ La production par travailleur est $y=\sqrt k$, où $k$ est le capital par travailleur. Chaque année, on épargne une part $s$ de la production, et une part $d$ du capital s'use. ¦ L'**état stationnaire** de Solow est un classique des oraux de HEC. En prépa, tu l'écriras $\dot k=sy-(n+d)k$, une équation différentielle.
+- Écris la variation annuelle de $k$. ¦ $\Delta k=s\sqrt k-dk$. ¦ Investissement − usure.
+- Trouve l'état stationnaire $k^*$. ¦ $s\sqrt k=dk$, donc $k^*=\left(\frac sd\right)^2$ et $y^*=\frac sd$. ¦ $\Delta k=0$
+- Avec $d=10\,\%$, compare $s=20\,\%$ et $s=30\,\%$. ¦ $y^*=2$ et $y^*=3$ : épargner plus rend plus riche, mais la croissance finit quand même par s'arrêter. ¦ Remplace.
+- Quelle épargne maximise la **consommation** par travailleur ? ¦ $c=(1-s)\frac sd$, maximale pour $s=\frac12$ : c'est la « règle d'or ». Épargner plus appauvrit. ¦ Second degré en $s$.

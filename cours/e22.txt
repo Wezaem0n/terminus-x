@@ -1,0 +1,32 @@
+@intro
+Un avocat tape à l'ordinateur deux fois plus vite que son secrétaire. Doit-il taper ses courriers lui-même ? Non. En répondant à cette question, David Ricardo a fourni en 1817 le meilleur argument en faveur du commerce entre les nations.
+@cours
+## Pourquoi échanger ?
+:def Avantage absolu (Smith) ¦ Un pays se spécialise dans ce qu'il produit à moindre coût que les autres.
+:prop Avantage comparatif (Ricardo) ¦ Même un pays moins efficace partout gagne à se spécialiser là où son désavantage est **le plus faible**. Ce qui compte est le **coût d'opportunité** : ce à quoi on renonce.
+:fig ricardo
+:prop Dotations factorielles (HOS) ¦ Un pays exporte les biens qui utilisent beaucoup du facteur qu'il possède en abondance : travail, capital, terre.
+:rem Et entre pays semblables ? ¦ La France vend des voitures à l'Allemagne et lui en achète : commerce **intrabranche**. Raisons : différenciation, goût pour la variété, économies d'échelle (Krugman).
+## La production se mondialise
+:def Chaîne de valeur mondiale ¦ Les étapes d'un produit (conception, composants, assemblage, vente) sont réparties entre pays. Organisée par des **firmes multinationales**, par filiales (IDE) ou sous-traitance.
+:def Compétitivité ¦ **Prix** : coûts, taux de change. **Hors prix** : qualité, innovation, image.
+## Gagnants et perdants
+:prop Effets ¦ Gains : prix plus bas, variété, productivité, baisse des inégalités entre pays. Pertes : emplois exposés à la concurrence, hausse possible des inégalités **à l'intérieur** des pays.
+:def Protectionnisme ¦ **Droits de douane**, quotas, normes, subventions. Arguments : industries naissantes (List), sécurité, dumping. Risques : prix plus élevés, représailles.
+@app
+? L'avantage comparatif repose sur… ¦ le coût d'opportunité ¦ le salaire le plus bas ¦ la taille du pays ¦ la monnaie ¦ À quoi renonce-t-on ? ¦ C'est une comparaison de comparaisons.
+? La France et l'Allemagne s'échangent des voitures. C'est du commerce… ¦ intrabranche ¦ interbranche ¦ illégal ¦ de matières premières ¦ Même branche. ¦ Les produits sont différenciés.
+? L'euro s'apprécie. Les exportations françaises hors zone euro… ¦ deviennent plus chères pour les étrangers ¦ deviennent moins chères ¦ ne changent pas ¦ sont interdites ¦ Il faut plus de dollars pour un euro. ¦ La compétitivité-prix baisse.
+? Un droit de douane protège surtout… ¦ les producteurs nationaux ¦ les consommateurs ¦ les exportateurs étrangers ¦ personne ¦ Qui vend plus cher ? ¦ Les consommateurs paient davantage.
+? L'argument de List justifie une protection… ¦ temporaire, pour une industrie naissante ¦ définitive ¦ de l'agriculture seulement ¦ des importations ¦ Le temps de grandir. ¦ Le difficile est de la supprimer ensuite.
+@pb Vin et drap ¦ Heures nécessaires pour une unité. Angleterre : drap 100, vin 120. Portugal : drap 90, vin 80.
+- Qui a l'avantage absolu ? ¦ Le Portugal, pour les deux biens. ¦ Compare ligne par ligne.
+- Calcule le coût d'opportunité d'un drap, en vin, dans chaque pays. ¦ Angleterre : $\frac{100}{120}\approx0{,}83$ vin. Portugal : $\frac{90}{80}\approx1{,}13$ vin. ¦ À combien de vin renonce-t-on ?
+- Qui se spécialise dans quoi ? ¦ L'Angleterre dans le drap, le Portugal dans le vin. ¦ Le coût d'opportunité le plus faible.
+- On échange 1 drap contre 1 vin. Combien d'heures chaque pays gagne-t-il ? ¦ Angleterre : 1 vin pour 100 h au lieu de 120, gain de 20 h. Portugal : 1 drap pour 80 h au lieu de 90, gain de 10 h. ¦ Compare produire et échanger.
+- Entre quelles limites doit se situer le prix du drap, en vin ? ¦ Entre $0{,}83$ et $1{,}13$ : en dehors, l'un des deux refuse. ¦ Chacun doit y gagner.
+@plus Qui paie un droit de douane ? ¦ Un pays importe un bien au prix mondial de $20$ €. Demande intérieure : $Q_d=100-2P$. Offre intérieure : $Q_o=2P-20$. Il impose un droit de $5$ €. ¦ L'analyse en **surplus** est un exercice type des concours. Elle montre aussi pourquoi le protectionnisme est populaire : les gagnants sont peu nombreux et visibles, les perdants dispersés.
+- Calcule production, consommation et importations sans droit. ¦ $Q_o=20$, $Q_d=60$, importations $40$. ¦ $P=20$
+- Et avec le droit de douane. ¦ $P=25$ : $Q_o=30$, $Q_d=50$, importations $20$. ¦ Prix intérieur : $20+5$.
+- Calcule ce que gagnent les producteurs, l'État, et ce que perdent les consommateurs. ¦ Consommateurs : $-\frac{(60+50)\times5}2=-275$. Producteurs : $+\frac{(20+30)\times5}2=+125$. État : $5\times20=100$. ¦ Aires de trapèzes.
+- Fais le bilan. ¦ $-275+125+100=-50$ : perte nette, due à une production nationale trop coûteuse (25) et à des achats abandonnés (25). ¦ Additionne.

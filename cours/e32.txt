@@ -1,0 +1,34 @@
+@intro
+Mars 2020 : les magasins ferment, les usines s'arrêtent. Faut-il dépenser, baisser les taux, les deux ? Pour en discuter sérieusement, les économistes utilisent depuis 1937 un schéma de deux droites, **IS et LM**. Il est simplifié, critiqué… et incontournable au concours.
+@cours
+## Le marché des biens : IS
+:def Demande globale ¦ $Y=C+I+G$ (économie fermée), avec $C=c(Y-T)+C_0$ et un investissement $I$ qui baisse quand le taux d'intérêt $i$ monte.
+:prop Courbe IS ¦ Ensemble des couples $(Y,i)$ qui équilibrent le marché des biens. **Décroissante** : si $i$ baisse, l'investissement augmente, donc $Y$ aussi. Une hausse de $G$ la déplace vers la droite.
+## Le marché de la monnaie : LM
+:def Demande de monnaie ¦ Pour les transactions (croît avec $Y$) et pour la spéculation (décroît avec $i$).
+:prop Courbe LM ¦ Couples $(Y,i)$ qui équilibrent le marché de la monnaie. **Croissante** : quand $Y$ monte, on veut plus de monnaie, le taux monte. Une hausse de la masse monétaire la déplace vers la droite.
+:fig islm
+## Utiliser le modèle
+:prop Relance budgétaire ¦ IS vers la droite : $Y$ monte, mais $i$ aussi, ce qui freine l'investissement privé. C'est l'**effet d'éviction**.
+:prop Relance monétaire ¦ LM vers la droite : $i$ baisse, $Y$ monte. Les deux ensemble (**policy mix**) évitent l'éviction.
+:rem Trappe à liquidité ¦ Quand les taux sont déjà au plus bas, LM est horizontale : la politique monétaire ne peut plus rien, la politique budgétaire est très efficace. Japon des années 1990, zone euro des années 2010.
+:rem Économie ouverte ¦ Modèle **Mundell-Fleming** : avec des capitaux mobiles, la politique budgétaire est efficace en changes fixes, la politique monétaire en changes flottants.
+:def Triangle d'incompatibilité ¦ On ne peut avoir à la fois : changes fixes, libre circulation des capitaux et politique monétaire autonome. La zone euro a renoncé à l'autonomie nationale.
+:rem Critiques ¦ Prix fixes, anticipations absentes, court terme seulement. On complète avec OG-DG (offre et demande globales) pour parler d'inflation.
+@app
+? Une hausse des dépenses publiques déplace… ¦ IS vers la droite ¦ LM vers la droite ¦ IS vers la gauche ¦ rien ¦ Marché des biens. ¦ La demande augmente à taux donné.
+? L'effet d'éviction désigne… ¦ la baisse de l'investissement privé due à la hausse des taux ¦ la fuite des capitaux ¦ le chômage ¦ une hausse des exportations ¦ Qui emprunte en même temps que l'État ? ¦ Il réduit l'effet de la relance.
+? En trappe à liquidité, il vaut mieux… ¦ une relance budgétaire ¦ une relance monétaire ¦ ne rien faire ¦ augmenter les impôts ¦ LM est horizontale. ¦ Pas de hausse des taux, donc pas d'éviction.
+? Un pays à changes fixes et capitaux libres… ¦ perd son autonomie monétaire ¦ choisit librement ses taux ¦ n'a plus de budget ¦ ne peut pas exporter ¦ Triangle d'incompatibilité. ¦ Il doit suivre les taux du pays auquel il est arrimé.
+? IS est d'autant plus plate que l'investissement est… ¦ sensible au taux ¦ insensible au taux ¦ public ¦ nul ¦ Une petite baisse de $i$ suffit. ¦ $Y$ varie alors beaucoup.
+@pb Un IS-LM chiffré ¦ $C=100+0{,}8(Y-T)$, $I=200-1000i$, $G=300$, $T=250$. Marché de la monnaie : $\frac MP=600$ et la demande est $0{,}5Y-1500i$. ($i$ en valeur décimale)
+- Écris l'équation de IS. ¦ $Y=100+0{,}8Y-200+200-1000i+300$, donc $0{,}2Y=400-1000i$ et $Y=2000-5000i$. ¦ $Y=C+I+G$
+- Écris celle de LM. ¦ $600=0{,}5Y-1500i$, donc $Y=1200+3000i$. ¦ Offre = demande de monnaie.
+- Trouve l'équilibre. ¦ $2000-5000i=1200+3000i$ : $i=0{,}10$ et $Y=1500$. ¦ Égalise.
+- $G$ augmente de $80$. Nouvel équilibre ? ¦ IS : $Y=2400-5000i$. $i=0{,}15$, $Y=1650$. ¦ $0{,}2Y=480-1000i$
+- Mesure l'effet d'éviction. ¦ Sans hausse du taux, $Y$ aurait augmenté de $\frac{80}{0{,}2}=400$. Il n'augmente que de $150$ : l'éviction en absorbe $250$. L'investissement passe de $100$ à $50$. ¦ Compare au multiplicateur simple.
+@plus La dette publique est-elle soutenable ? ¦ On note $b$ le rapport dette/PIB, $r$ le taux d'intérêt, $g$ la croissance (en valeur) et $s$ l'excédent primaire (hors intérêts), en part du PIB. ¦ L'écart $r-g$ est au cœur du débat européen et des analyses de **Blanchard**. C'est un sujet d'oral très fréquent.
+- Montre que $b_{n+1}=\frac{1+r}{1+g}b_n-s$. ¦ La dette croît de $r$ et diminue de l'excédent, le PIB croît de $g$ : on divise par le nouveau PIB. ¦ Dette nouvelle = dette × $(1+r)$ − excédent.
+- Pour des petits taux, montre que stabiliser $b$ demande $s\approx(r-g)b$. ¦ $\frac{1+r}{1+g}\approx1+r-g$, et on écrit $b_{n+1}=b_n$. ¦ Cherche le point fixe.
+- $b=110\,\%$, $r=3\,\%$, $g=2\,\%$. Quel excédent primaire faut-il ? ¦ $s\approx1{,}1\,\%$ du PIB. ¦ Remplace.
+- Et si $r<g$ ? ¦ $s$ peut être négatif : la dette se stabilise même avec un petit déficit primaire. Mais $r$ peut remonter brutalement, comme en 2022. ¦ Signe de $r-g$.

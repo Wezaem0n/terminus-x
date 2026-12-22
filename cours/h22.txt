@@ -1,0 +1,31 @@
+@intro
+De 1939 à 1945, la guerre tue plus de cinquante millions de personnes, en majorité des civils. Au cœur de ce conflit, un État moderne organise l'assassinat de tout un peuple. Après cela, il a fallu inventer un mot : génocide.
+@cours
+## Une guerre mondiale
+:fig frise
+:prop 1939–1942 : l'Axe avance ¦ Pologne, puis la France écrasée en six semaines (mai–juin 1940). Invasion de l'URSS le 22 juin 1941. Attaque japonaise sur **Pearl Harbor** le 7 décembre 1941.
+:prop 1942–1945 : le reflux ¦ Midway (juin 1942), El-Alamein (automne 1942), **Stalingrad** (février 1943), débarquement en Normandie (**6 juin 1944**), capitulation allemande (**8 mai 1945**), bombes atomiques sur Hiroshima et Nagasaki (6 et 9 août), capitulation japonaise (2 septembre 1945).
+:def Guerre d'anéantissement ¦ L'objectif n'est plus seulement de vaincre une armée, mais de détruire des populations, surtout à l'Est.
+## Le génocide des Juifs et des Tsiganes
+:prop La « solution finale » ¦ Ghettos, puis fusillades de masse à partir de 1941 (Einsatzgruppen), puis **centres de mise à mort** : Auschwitz-Birkenau, Treblinka… Conférence de Wannsee le 20 janvier 1942. Environ **6 millions** de Juifs sont assassinés, et au moins 200 000 Tsiganes.
+## La France
+:prop Vichy ¦ Armistice le 22 juin 1940. Le 10 juillet, Pétain reçoit les pleins pouvoirs. « Révolution nationale », statut des Juifs dès octobre 1940 sans demande allemande, collaboration d'État. **Rafle du Vél' d'Hiv** (16–17 juillet 1942) menée par la police française.
+:prop La Résistance et la France libre ¦ Appel du **18 juin 1940**. Jean Moulin unifie les mouvements (Conseil national de la Résistance, mai 1943). Programme du CNR (mars 1944), à l'origine de la Sécurité sociale.
+## Un nouvel ordre
+:rem 1945 ¦ ONU (charte du 26 juin), procès de **Nuremberg** (novembre 1945–octobre 1946), qui juge des crimes contre l'humanité.
+@app
+? La bataille de Stalingrad s'achève en… ¦ février 1943 ¦ juin 1941 ¦ juin 1944 ¦ mai 1945 ¦ Hiver russe. ¦ Un tournant à l'Est.
+? Le premier statut des Juifs de Vichy (octobre 1940) est pris… ¦ à l'initiative de Vichy ¦ sur ordre direct de Hitler ¦ par de Gaulle ¦ après la rafle du Vél' d'Hiv ¦ Sans demande allemande. ¦ Les travaux de Robert Paxton l'ont établi.
+? Jean Moulin est connu pour avoir… ¦ unifié la Résistance intérieure ¦ lancé l'appel du 18 juin ¦ dirigé Vichy ¦ libéré Paris ¦ CNR, mai 1943. ¦ Arrêté en juin, il meurt sous la torture.
+? Les procès de Nuremberg introduisent la notion de… ¦ crime contre l'humanité ¦ guerre froide ¦ armistice ¦ neutralité ¦ On juge des dirigeants. ¦ Une étape majeure du droit international.
+? Le débarquement de Normandie a lieu le… ¦ 6 juin 1944 ¦ 18 juin 1940 ¦ 8 mai 1945 ¦ 15 août 1944 ¦ Le Jour J. ¦ Le 15 août est celui de Provence.
+@pb Question problématisée ¦ « La France dans la guerre (1940–1944) : une nation divisée ? »
+- Quels sont les camps en présence ? ¦ Vichy et les collaborationnistes, la France libre et la Résistance, et une majorité qui attend et tente de survivre. ¦ Pas seulement deux.
+- Montre que Vichy est un choix politique. ¦ Révolution nationale, fin de la République, lois antisémites, collaboration proposée par Pétain à Montoire (octobre 1940). ¦ Est-ce seulement subi ?
+- Montre l'évolution de l'opinion. ¦ Soutien à Pétain en 1940, rejet croissant à partir de 1942 : rafles, travail obligatoire (STO, février 1943). La Résistance grandit. ¦ 1940 n'est pas 1944.
+- Conclus avec la mémoire. ¦ Après 1945, on insiste sur une France résistante. Il faut attendre 1995 pour qu'un président, Jacques Chirac, reconnaisse la responsabilité de l'État dans les déportations. ¦ Quand l'a-t-on reconnu ?
+@plus Des hommes ordinaires ¦ En 1942, en Pologne, un commandant propose à ses 500 policiers de réserve, des pères de famille de Hambourg, de ne pas participer à un massacre. Une douzaine seulement se retire aussitôt. ¦ L'historien Christopher Browning et la philosophe **Hannah Arendt** (« banalité du mal ») ont fait de cette question l'une des plus importantes du siècle.
+- Pourquoi ce cas est-il si troublant ? ¦ Ils n'étaient ni des fanatiques sélectionnés, ni menacés de mort en cas de refus : ils avaient le choix. ¦ Qu'est-ce qui ne les obligeait pas ?
+- Quels mécanismes peut-on proposer ? ¦ Conformisme, ne pas laisser le « sale travail » aux camarades, autorité, propagande antisémite, habitude, division des tâches. ¦ Le groupe, le chef, les idées.
+- L'historien Daniel Goldhagen insiste au contraire sur l'antisémitisme allemand. Que peut-on lui objecter ? ¦ Des hommes d'autres nations ont commis des actes semblables dans des situations comparables. L'idéologie compte, mais n'explique pas tout. ¦ Les bourreaux étaient-ils tous allemands ?
+- Expliquer, est-ce excuser ? ¦ Non. Montrer que des gens ordinaires l'ont fait rend chacun plus responsable, puisque quelques-uns ont refusé. ¦ Que prouve la douzaine d'hommes ?

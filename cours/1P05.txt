@@ -1,0 +1,33 @@
+@intro
+La batterie de ton téléphone chauffe quand tu le charges. Cette chaleur est de l'énergie perdue, et c'est la même raison qui fait qu'on transporte l'électricité sous 400 000 volts.
+Derrière tout circuit, il y a des charges qui circulent et une question : **où va l'énergie ?**
+@cours
+## Courant et tension
+:def Intensité ¦ Le courant est un déplacement de porteurs de charge : électrons dans un métal, ions dans une solution. L'intensité est un débit de charges : $I=\dfrac Q{\Delta t}$, en ampères (1 A = 1 C/s).
+:ex Une batterie débite 2,0 A pendant 1 h. Quelle charge a circulé ? ¦ $Q=2{,}0\times3600=7{,}2\times10^3$ C.
+:prop Loi d'Ohm ¦ Pour un conducteur ohmique : $U=RI$. Sa caractéristique $U=f(I)$ est une droite passant par l'origine.
+:def Source réelle de tension ¦ Une vraie pile se comporte comme une source idéale $E$ en série avec une résistance interne $r$ : $U=E-rI$. Plus on lui demande de courant, plus sa tension baisse.
+:fig pile
+## Puissance et énergie
+:prop Puissance, énergie ¦ $P=U\times I$ (en watts) et $E=P\times\Delta t$ (en joules). $1$ kWh $=3{,}6\times10^6$ J.
+:prop Effet Joule ¦ Un conducteur ohmique convertit en chaleur toute l'énergie reçue : $P_J=RI^2$.
+:demo $P_J=RI^2$ ¦ $P=UI$ pour tout dipôle. ¦ Loi d'Ohm : $U=RI$, donc $P=RI\times I=RI^2$.
+:def Rendement ¦ $\eta=\dfrac{P_{\text{utile}}}{P_{\text{reçue}}}$, toujours compris entre 0 et 1.
+:meth Bilan de puissance d'une pile ¦ $U=E-rI$, multiplié par $I$ : $\underbrace{EI}_{\text{totale}}=\underbrace{UI}_{\text{fournie}}+\underbrace{rI^2}_{\text{perdue}}$.
+@app
+= Une charge de 90 C traverse un fil en 30 s. Intensité, en A ? ¦ 3 ¦ $Q/\Delta t$ ¦ $90/30=3$ A.
+= Une résistance de 50 Ω est parcourue par 0,20 A. Puissance dissipée, en W ? ¦ 2 ¦ $RI^2$ ¦ $50\times0{,}04=2{,}0$ W.
+= Une pile a E = 9,0 V et r = 2,0 Ω. Sa tension quand elle débite 0,50 A, en V ? ¦ 8 ¦ $E-rI$ ¦ $9{,}0-1{,}0=8{,}0$ V.
+? Si l'intensité double dans un câble, les pertes par effet Joule sont… ¦ multipliées par 4 ¦ multipliées par 2 ¦ inchangées ¦ divisées par 2 ¦ $RI^2$ ¦ Le carré fait la différence.
+= Un moteur reçoit 200 W et fournit 150 W mécaniques. Rendement, en % ? ¦ 75 ¦ Utile sur reçu. ¦ $150/200=0{,}75$.
+@pb La lampe de poche ¦ Une pile ($E=4{,}5$ V, $r=1{,}5$ Ω) alimente une lampe assimilée à une résistance $R=7{,}5$ Ω.
+- Calcule l'intensité. ¦ $U=RI=E-rI$, donc $I=\frac E{R+r}=\frac{4{,}5}{9{,}0}=0{,}50$ A. ¦ La tension est la même aux bornes de la pile et de la lampe.
+- Quelle est la tension aux bornes de la lampe ? ¦ $U=7{,}5\times0{,}50=3{,}75$ V. ¦ Loi d'Ohm.
+- Fais le bilan de puissance. ¦ Totale : $EI=2{,}25$ W. Reçue par la lampe : $UI=1{,}875$ W. Perdue dans la pile : $rI^2=0{,}375$ W. La somme est bonne. ¦ Trois termes.
+- Calcule le rendement. ¦ $\eta=\frac{1{,}875}{2{,}25}\approx0{,}83$. ¦ Utile sur totale.
+- La pile peut fournir une charge de $5{,}4\times10^3$ C. Quelle est son autonomie ? ¦ $\Delta t=\frac QI=\frac{5400}{0{,}50}=1{,}08\times10^4$ s, soit 3 h. ¦ $I=Q/\Delta t$
+@plus Tirer le maximum d'une pile ¦ On branche une résistance $R$ réglable sur une pile $(E,r)$. Avec $R$ très petite ou très grande, on ne reçoit presque rien. Quelle est la meilleure valeur ? ¦ C'est l'**adaptation d'impédance**, essentielle en radio et en audio. Tu as aussi vu le conflit entre puissance maximale et rendement, qui revient dans les machines thermiques.
+- Montre que la puissance reçue est $P(R)=\dfrac{E^2R}{(R+r)^2}$. ¦ $P=RI^2$ avec $I=\frac E{R+r}$. ¦ Reprends le problème précédent avec des lettres.
+- Montre que $(R+r)^2\geq4Rr$. ¦ $(R+r)^2-4Rr=(R-r)^2\geq0$. ¦ Fais la différence.
+- Déduis-en la puissance maximale et la valeur de $R$. ¦ $P\leq\frac{E^2R}{4Rr}=\frac{E^2}{4r}$, avec égalité pour $R=r$. ¦ Remplace le dénominateur par plus petit que lui.
+- Quel est alors le rendement ? Est-ce un bon choix pour EDF ? ¦ $\eta=\frac R{R+r}=50\,\%$ : la moitié serait perdue. Un réseau électrique cherche au contraire $R\gg r$. ¦ $\eta=\frac{RI^2}{(R+r)I^2}$

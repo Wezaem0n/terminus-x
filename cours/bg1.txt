@@ -1,0 +1,34 @@
+@intro
+Tu as commencé par une seule cellule. Aujourd'hui, tu en as environ 30 000 milliards, et presque toutes portent la même information : deux mètres d'ADN, recopiés à chaque division avec moins d'une erreur par milliard de lettres après correction.
+Ce chapitre raconte comment cette copie se fait, et ce qui arrive quand elle rate. C'est la porte d'entrée de toute la génétique de première année de médecine.
+@cours
+## L'ADN et sa copie
+:def ADN ¦ Double hélice formée de deux brins de **nucléotides**. Quatre bases : A, T, C, G. A s'apparie avec T (2 liaisons hydrogène), C avec G (3). Les deux brins sont complémentaires et de sens opposés (antiparallèles).
+:prop Réplication semi-conservative ¦ Avant chaque division, les deux brins se séparent et chacun sert de modèle. L'**ADN polymérase** ajoute les nucléotides complémentaires. Chaque molécule fille garde un brin ancien et reçoit un brin neuf.
+:rem La preuve ¦ Meselson et Stahl (1958) cultivent des bactéries avec un azote lourd, puis léger. Après une division, tout l'ADN est de densité intermédiaire : un brin lourd, un brin léger.
+## Le cycle cellulaire
+:def Quatre phases ¦ **G1** : la cellule grandit. **S** : elle réplique son ADN. **G2** : elle se prépare. **M** : la mitose. G1, S et G2 forment l'interphase.
+:meth Suivre la quantité d'ADN ¦ Une cellule en G1 contient une quantité $Q$. Elle passe à $2Q$ pendant S, reste à $2Q$ en G2, puis chaque cellule fille reçoit $Q$. Les chromosomes ont une chromatide en G1, deux en G2.
+:def Mitose ¦ **Prophase** : l'ADN se condense, l'enveloppe du noyau disparaît. **Métaphase** : les chromosomes s'alignent à l'équateur. **Anaphase** : les chromatides sœurs se séparent, tirées par le fuseau. **Télophase** : deux noyaux se reforment. Résultat : deux cellules génétiquement identiques.
+:fig adn
+## Mutations
+:def Mutation ¦ Modification de la séquence d'ADN : **substitution**, **insertion** ou **délétion**. Elle est spontanée (erreur de copie) ou favorisée par un agent mutagène : UV, tabac, certains virus.
+:prop Réparation ¦ Des enzymes corrigent la grande majorité des erreurs. Une mutation non réparée dans une cellule **germinale** peut être transmise aux enfants, dans une cellule **somatique** elle ne touche que l'individu.
+:rem Mutation et cancer ¦ Un cancer naît d'une cellule qui accumule des mutations dans des gènes contrôlant la division : des accélérateurs bloqués en marche (oncogènes) et des freins cassés (gènes suppresseurs de tumeurs, comme TP53).
+@app
+? Le brin complémentaire de A T G C C A est… ¦ T A C G G T ¦ A T G C C A ¦ U A C G G U ¦ T A G C C T ¦ A–T et C–G. ¦ L'ADN ne contient pas de U.
+? Une cellule humaine en G2 contient… ¦ 46 chromosomes à deux chromatides ¦ 46 chromosomes à une chromatide ¦ 92 chromosomes ¦ 23 chromosomes ¦ La réplication est faite. ¦ Le nombre de chromosomes ne change pas, seulement celui des chromatides.
+= Un ADN contient 30 % de A. Pourcentage de G ? ¦ 20 ¦ A = T, C = G. ¦ A + T = 60 %, il reste 40 % pour C et G.
+? Les chromatides sœurs se séparent en… ¦ anaphase ¦ prophase ¦ métaphase ¦ phase S ¦ A comme « ascension » vers les pôles. ¦ Le fuseau tire les chromatides.
+= À partir d'une cellule, combien de cellules après 10 divisions ? ¦ 1024 ¦ On double à chaque fois. ¦ $2^{10}$.
+@pb L'expérience de Meselson et Stahl ¦ Des bactéries sont cultivées longtemps sur de l'azote lourd ($^{15}$N), puis transférées sur de l'azote léger ($^{14}$N). On mesure la densité de l'ADN à chaque génération.
+- Quelle est la densité avant le transfert ? ¦ Lourde : les deux brins contiennent $^{15}$N. ¦ Avec quoi les brins ont-ils été fabriqués ?
+- Que prévoit le modèle semi-conservatif après une génération ? ¦ 100 % d'ADN de densité intermédiaire : un brin ancien lourd, un brin neuf léger. ¦ Dessine les brins.
+- Et après deux générations ? ¦ 50 % intermédiaire, 50 % léger. ¦ Répète l'opération.
+- Un modèle « conservatif » (molécule mère intacte, molécule fille toute neuve) prévoit quoi après une génération ? ¦ 50 % lourd, 50 % léger, rien d'intermédiaire. L'expérience l'exclut dès la première génération. ¦ La molécule mère reste entière.
+- Quelle proportion d'ADN intermédiaire après $n$ générations ? ¦ Deux molécules sur $2^n$, soit $\frac{1}{2^{n-1}}$ : les deux brins lourds d'origine ne disparaissent jamais. ¦ Combien de brins lourds au total ?
+@plus Copier des millions d'ADN en deux heures ¦ La PCR recopie un fragment d'ADN en répétant un cycle : 95 °C pour séparer les brins, environ 55 °C pour fixer des amorces, 72 °C pour copier. C'est elle qui a servi à dépister le Covid et qui identifie des suspects. ¦ La PCR est au programme de toutes les études de santé. La version « en temps réel » mesure la quantité de virus grâce au nombre de cycles : c'est une **exponentielle** à l'envers, un logarithme.
+- Combien de copies après 30 cycles, en partant d'une molécule ? ¦ $2^{30}\approx10^9$ : un milliard. ¦ $2^{10}\approx10^3$
+- Pourquoi utiliser la polymérase d'une bactérie des sources chaudes ? ¦ À 95 °C, une enzyme ordinaire est détruite. Celle de *Thermus aquaticus* résiste. ¦ Que devient une protéine chauffée ?
+- Deux patients sont détectés au même seuil, l'un après 20 cycles, l'autre après 30. Compare leurs charges virales. ¦ 10 cycles d'écart : $2^{10}$, soit environ 1 000 fois plus de virus chez le premier. ¦ Qui a besoin de moins de cycles ?
+- Pourquoi ne peut-on pas amplifier à l'infini ? ¦ Les amorces et les nucléotides s'épuisent, l'enzyme s'abîme : la courbe finit par un plateau. ¦ Que consomme chaque copie ?

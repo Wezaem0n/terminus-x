@@ -1,0 +1,32 @@
+@intro
+Dans un même pays, des milliers d'offres d'emploi ne trouvent personne, et des millions de personnes ne trouvent pas d'emploi. Comment est-ce possible ? Parce que « le chômage » n'existe pas : il y a **plusieurs** chômages, et chacun a son remède.
+@cours
+## Mesurer
+:def Chômeur au sens du BIT ¦ Trois conditions : être sans emploi, disponible sous deux semaines, et rechercher activement. **Taux de chômage** : chômeurs / **actifs** (emploi + chômeurs).
+:rem Le halo ¦ Entre emploi et chômage : temps partiel subi, découragés, sous-emploi. Le taux d'emploi (emplois / population en âge de travailler) complète la mesure.
+:ex 27 millions d'emplois et 2,3 millions de chômeurs. Taux de chômage ? ¦ $\frac{2{,}3}{29{,}3}\approx7{,}8\,\%$.
+## Chômage conjoncturel
+:prop La demande manque ¦ Pour **Keynes**, les entreprises embauchent selon la demande qu'elles prévoient. Si elle est trop faible, l'économie peut rester durablement en sous-emploi. Remède : **relance** budgétaire (dépenses, impôts) ou monétaire (taux).
+:def Multiplicateur ¦ $1$ € dépensé par l'État devient un revenu, en partie dépensé à son tour. Avec une propension à consommer $c$ : $k=\frac1{1-c}$. Les importations, l'épargne et les impôts le réduisent.
+:fig multi
+## Chômage structurel
+:prop Les frictions et l'appariement ¦ Trouver le bon poste prend du temps. Les offres et les demandeurs ne correspondent pas toujours : mauvaise région, mauvaise qualification. Remèdes : formation, mobilité, accompagnement.
+:prop Le coût du travail ¦ Pour les néoclassiques, un salaire minimum supérieur à la productivité exclut les moins qualifiés. Remède : allègements de cotisations. Les études montrent des effets variables selon le niveau du salaire minimum.
+:def Salaire d'efficience ¦ Une entreprise peut choisir de payer au-dessus du marché pour motiver, retenir et recruter mieux. Cela crée du chômage sans que personne ne soit irrationnel.
+:rem Les institutions ¦ Protection de l'emploi, indemnisation, syndicats : elles protègent, mais peuvent aussi freiner les embauches. Le Danemark combine flexibilité et sécurité (**flexisécurité**).
+@app
+? Un étudiant sans emploi qui n'en cherche pas est… ¦ inactif ¦ chômeur ¦ actif ¦ en sous-emploi ¦ Trois conditions du BIT. ¦ Il ne recherche pas.
+= 18 millions d'emplois, 2 millions de chômeurs. Taux de chômage, en % ? ¦ 10 ¦ Sur les actifs. ¦ $\frac2{20}$.
+= Propension marginale à consommer de 0,75. Multiplicateur simple ? ¦ 4 ¦ $\frac1{1-c}$ ¦ $\frac1{0{,}25}$.
+? Des postes de soudeurs restent vides alors que des vendeurs sont au chômage. Ce chômage est… ¦ structurel ¦ conjoncturel ¦ volontaire ¦ impossible ¦ Problème d'appariement. ¦ Une relance n'y suffirait pas.
+? Une relance est peu efficace dans un petit pays très ouvert, car… ¦ une partie part en importations ¦ les ménages n'épargnent pas ¦ il n'y a pas d'État ¦ les prix baissent ¦ Où va l'argent dépensé ? ¦ C'est ce qui est arrivé à la relance française de 1981.
+@pb Conseiller un ministre ¦ Le pays X a $10\,\%$ de chômage. Une récession récente en explique $4$ points. $30\,\%$ des chômeurs n'ont aucun diplôme, et $200\,000$ offres ne sont pas pourvues.
+- Distingue les composantes du chômage. ¦ Conjoncturel : 4 points. Structurel : 6 points, dont un problème d'appariement. ¦ Qu'est-ce qui disparaîtrait avec la reprise ?
+- Propose une politique contre la première composante et explique son mécanisme. ¦ Relance budgétaire ou baisse des taux → demande en hausse → production et embauches. ¦ Agir sur la demande.
+- Et deux contre la seconde. ¦ Formation des non-diplômés (qualification), aides à la mobilité ou accompagnement (appariement). Allègement du coût du travail peu qualifié. ¦ Cause par cause.
+- Cite une limite de chaque politique. ¦ Relance : dette, inflation, importations. Formation : effets lents. Allègements : coût budgétaire, effet d'aubaine. ¦ Rien n'est gratuit.
+@plus D'où sort le multiplicateur ? ¦ L'État construit une école pour $100$ M€. Les entreprises et leurs salariés dépensent une part $c$ de ce qu'ils reçoivent, et ainsi de suite. ¦ Le débat sur la taille du multiplicateur n'est pas théorique : en 2013, des économistes du **FMI** ont reconnu l'avoir sous-estimé pendant la crise européenne, et donc sous-estimé le coût de l'austérité.
+- Écris la somme des dépenses avec $c=0{,}8$. ¦ $100(1+0{,}8+0{,}8^2+\dots)$. ¦ Vague après vague.
+- Calcule sa limite. ¦ $\frac{100}{1-0{,}8}=500$ M€. ¦ Somme géométrique.
+- On ajoute un impôt $t=25\,\%$ et une propension à importer $m=0{,}2$ (sur le revenu total). Montre que $k=\frac1{1-c(1-t)+m}$. ¦ À chaque tour, sur $1$ € de revenu, il reste $c(1-t)-m$ dépensé dans le pays : raison $0{,}8\times0{,}75-0{,}2=0{,}4$. ¦ Que reste-t-il après impôt et importations ?
+- Calcule-le et commente. ¦ $k=\frac1{0{,}6}\approx1{,}67$ : trois fois moins. L'ouverture et les impôts amortissent la relance, et amortissent aussi les crises. ¦ Remplace.

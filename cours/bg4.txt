@@ -1,0 +1,33 @@
+@intro
+En ce moment même, des cellules patrouillent dans ton sang, vérifient l'identité de tout ce qu'elles croisent et avalent les intrus. Quand elles sont débordées, elles appellent une armée spécialisée, qui gardera la mémoire de l'ennemi pendant des années.
+@cours
+## L'immunité innée
+:def Immunité innée ¦ Présente dès la naissance, immédiate, identique contre tous les intrus. Elle reconnaît des motifs communs aux microbes.
+:prop Réaction inflammatoire ¦ Quatre signes : **rougeur, chaleur, gonflement, douleur**. Les cellules sentinelles (macrophages, mastocytes) libèrent des médiateurs qui dilatent les vaisseaux et attirent des granulocytes.
+:def Phagocytose ¦ Adhésion, ingestion, digestion, rejet des débris. Réalisée par les macrophages et les granulocytes.
+:rem Le relais ¦ Les **cellules dendritiques** emportent des morceaux de l'intrus, les **antigènes**, jusqu'aux ganglions, et les présentent aux lymphocytes T.
+## L'immunité adaptative
+:def Lymphocytes ¦ **LB** : ils reconnaissent l'antigène entier. **LT** : ils reconnaissent un antigène présenté par une cellule. Chaque lymphocyte ne reconnaît qu'un seul antigène.
+:prop Sélection et expansion clonales ¦ L'antigène « choisit » les rares lymphocytes capables de le reconnaître. Ils se multiplient, puis se spécialisent : cela prend plusieurs jours.
+:prop Trois actions ¦ Les **plasmocytes** (issus des LB) sécrètent des **anticorps**, qui neutralisent l'antigène et facilitent sa phagocytose. Les **LT CD8** deviennent cytotoxiques et tuent les cellules infectées. Les **LT CD4** coordonnent tout grâce aux interleukines.
+:rem Le VIH ¦ Il détruit les LT CD4. Sans chef d'orchestre, l'organisme ne se défend plus contre des infections banales : c'est le sida.
+## Mémoire et vaccination
+:prop Mémoire immunitaire ¦ Des lymphocytes mémoire persistent. Au second contact, la réponse est plus rapide, plus forte et plus longue.
+:fig immun
+:def Vaccin ¦ On présente un antigène inoffensif, souvent avec un **adjuvant** qui stimule l'immunité innée. L'organisme fabrique sa mémoire sans subir la maladie.
+@app
+? La fièvre et le gonflement après une coupure relèvent de… ¦ l'immunité innée ¦ l'immunité adaptative ¦ la mémoire ¦ la vaccination ¦ Réaction immédiate. ¦ C'est la réaction inflammatoire.
+? Les anticorps sont produits par… ¦ les plasmocytes ¦ les macrophages ¦ les LT CD8 ¦ les globules rouges ¦ Des LB spécialisés. ¦ Un plasmocyte en sécrète des milliers par seconde.
+? Une cellule infectée par un virus est surtout détruite par… ¦ les LT cytotoxiques ¦ les anticorps ¦ les plaquettes ¦ les plasmocytes ¦ Le virus est caché à l'intérieur. ¦ Les anticorps n'entrent pas dans la cellule.
+? Un antibiotique contre la grippe est… ¦ inutile, c'est un virus ¦ efficace ¦ un vaccin ¦ un anticorps ¦ Que vise un antibiotique ? ¦ Il agit sur les bactéries, et l'usage inutile favorise les résistances.
+? La réponse secondaire est plus rapide grâce… ¦ aux cellules mémoire ¦ à la fièvre ¦ aux antibiotiques ¦ aux globules rouges ¦ Déjà rencontré. ¦ Elles sont plus nombreuses et réagissent plus vite.
+@pb Lire une courbe de vaccination ¦ On injecte un antigène X au jour 0, puis X et un autre antigène Y au jour 30. Anticorps anti-X : maximum 10 (unités) au jour 14, puis 1 000 au jour 37. Anticorps anti-Y : maximum 10 au jour 44.
+- Décris la réponse à X au jour 0. ¦ Lente (deux semaines) et faible : une réponse primaire. ¦ Délai et intensité.
+- Compare avec la deuxième injection de X. ¦ Maximum en 7 jours au lieu de 14, et 100 fois plus élevé : réponse secondaire, due à la mémoire. ¦ Fais les rapports.
+- Que montre la réponse à Y ? ¦ Elle ressemble à une réponse primaire : la mémoire est **spécifique** de l'antigène. ¦ Y a-t-il eu un premier contact ?
+- Pourquoi certains vaccins demandent-ils un rappel ? ¦ Pour déclencher une réponse secondaire, augmenter les cellules mémoire et prolonger la protection. ¦ Relis la deuxième question.
+@plus L'immunité collective ¦ Un malade contamine en moyenne $R_0$ personnes dans une population sans défense. Quelle part de la population faut-il vacciner pour arrêter une épidémie ? ¦ C'est le point de départ du modèle **SIR**, un système d'équations différentielles utilisé dans toutes les épidémies. Rougeole : $R_0$ entre 12 et 18.
+- Une proportion $p$ est immunisée. Combien de personnes un malade contamine-t-il alors ? ¦ Seulement les non-immunisées : $R=R_0(1-p)$. ¦ Une part des contacts ne risque rien.
+- À quelle condition l'épidémie recule-t-elle ? ¦ $R<1$, donc $p>1-\frac1{R_0}$. ¦ Chaque malade doit en faire moins d'un.
+- Calcule le seuil pour $R_0=3$ et $R_0=15$. ¦ $67\,\%$ et $93\,\%$. ¦ Remplace.
+- Le vaccin est efficace à $95\,\%$. Quelle couverture vaccinale pour la rougeole avec $R_0=15$ ? ¦ $\frac{0{,}933}{0{,}95}\approx98\,\%$ : presque tout le monde. ¦ Vacciné ne veut pas dire immunisé.

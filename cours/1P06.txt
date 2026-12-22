@@ -1,0 +1,35 @@
+@intro
+En haut d'une montagne russe, tu n'as presque pas de vitesse, mais tu as de la hauteur. En bas, c'est l'inverse. Entre les deux, quelque chose s'est transformé sans se perdre.
+Raisonner en **énergie** permet souvent de trouver une vitesse en deux lignes, sans connaître les détails du trajet.
+@cours
+## Énergie cinétique et travail
+:def Énergie cinétique ¦ $E_c=\dfrac12mv^2$, en joules, avec $m$ en kg et $v$ en m/s.
+:def Travail d'une force constante ¦ Sur un déplacement de $A$ à $B$ : $W_{AB}(\vec F)=\vec F\cdot\overrightarrow{AB}=F\times AB\times\cos\alpha$. Positif : moteur. Négatif : résistant. Nul si la force est perpendiculaire au déplacement.
+:prop Théorème de l'énergie cinétique ¦ $E_c(B)-E_c(A)=\sum W_{AB}(\vec F)$ : la variation d'énergie cinétique est la somme des travaux de toutes les forces.
+## Énergie potentielle
+:prop Travail du poids ¦ $W_{AB}(\vec P)=mg(z_A-z_B)$. Il ne dépend que des altitudes, pas du chemin : le poids est une force **conservative**.
+:demo Travail du poids ¦ Dans un repère d'axe $z$ vertical vers le haut : $\vec P(0\,;-mg)$ et $\overrightarrow{AB}(x_B-x_A\,;z_B-z_A)$. ¦ $\vec P\cdot\overrightarrow{AB}=-mg(z_B-z_A)=mg(z_A-z_B)$.
+:def Énergie potentielle de pesanteur ¦ $E_{pp}=mgz$, avec $z$ mesurée depuis une origine choisie.
+## Énergie mécanique
+:def Énergie mécanique ¦ $E_m=E_c+E_{pp}$.
+:prop Conservation ou dissipation ¦ Sans frottements, $E_m$ est constante. Avec des frottements : $E_m(B)-E_m(A)=W_{AB}(\vec f)<0$, l'énergie perdue devient de la chaleur.
+:fig chute
+:ex On lâche une bille de 5,0 m, sans frottements ($g=10$). Vitesse en bas ? ¦ $mgh=\frac12mv^2$, donc $v=\sqrt{2gh}=\sqrt{100}=10$ m/s. La masse n'intervient pas.
+:meth Rédiger ¦ Système, référentiel, bilan des forces, puis : « les frottements sont négligés, donc $E_m(A)=E_m(B)$ ».
+@app
+= Énergie cinétique d'une voiture de 1000 kg à 20 m/s, en J ? ¦ 200000 ¦ $\frac12mv^2$ ¦ $500\times400=2{,}0\times10^5$ J.
+? Si la vitesse double, l'énergie cinétique est… ¦ multipliée par 4 ¦ multipliée par 2 ¦ inchangée ¦ multipliée par 8 ¦ $v^2$ ¦ D'où l'importance des limitations de vitesse.
+= On tire une caisse sur 10 m avec une force de 50 N inclinée de 60°. Travail, en J ? ¦ 250 ¦ $\cos60°=0{,}5$ ¦ $50\times10\times0{,}5$.
+? Le travail de la réaction d'un sol horizontal sans frottement est… ¦ nul ¦ positif ¦ négatif ¦ égal à celui du poids ¦ Quel est l'angle ? ¦ Force perpendiculaire au déplacement.
+= Une bille lâchée sans frottements arrive à 6,0 m/s. De quelle hauteur, en m ($g=10$) ? ¦ 1.8 ¦ $h=\frac{v^2}{2g}$ ¦ $36/20=1{,}8$ m.
+@pb La descente du skieur ¦ Un skieur de $70$ kg part sans vitesse du haut d'une piste de $200$ m de long, pour $50$ m de dénivelé. En bas, il roule à $25$ m/s. $g=9{,}8$ N/kg, origine des altitudes en bas.
+- Calcule son énergie mécanique en haut. ¦ $E_m(A)=0+70\times9{,}8\times50=3{,}43\times10^4$ J. ¦ Pas de vitesse.
+- Calcule-la en bas. ¦ $E_m(B)=\frac12\times70\times25^2\approx2{,}19\times10^4$ J. ¦ $z=0$
+- Y a-t-il des frottements ? ¦ Oui : l'énergie mécanique a diminué de $1{,}24\times10^4$ J. ¦ Compare les deux.
+- Calcule la valeur des frottements, supposée constante. ¦ $-f\times200=-1{,}24\times10^4$, donc $f\approx62$ N. ¦ $W(\vec f)=-f\times AB$
+- Quelle vitesse aurait-il sans frottements ? ¦ $v=\sqrt{2\times9{,}8\times50}\approx31$ m/s, soit environ 113 km/h. ¦ Conservation de l'énergie mécanique.
+@plus Deux voitures et un obstacle ¦ Deux voitures identiques roulent côte à côte, l'une à $110$ km/h, l'autre à $130$ km/h. Un obstacle apparaît, elles freinent au même instant avec la même force $f$. La première s'arrête juste à temps. ¦ Raisonner sur $v^2$ plutôt que sur $v$ est un réflexe de prépa. Avec le **théorème de la puissance cinétique**, tu retrouveras même les équations du mouvement.
+- Exprime la distance de freinage $d$ en fonction de $m$, $v$ et $f$. ¦ $0-\frac12mv^2=-fd$, donc $d=\frac{mv^2}{2f}$. ¦ Théorème de l'énergie cinétique.
+- De quel pourcentage augmente-t-elle entre $110$ et $130$ km/h ? ¦ $\left(\frac{130}{110}\right)^2\approx1{,}40$ : $+40\,\%$, pour une vitesse à peine $18\,\%$ plus grande. ¦ Fais le rapport.
+- À quelle vitesse la seconde voiture percute-t-elle l'obstacle ? Devine avant de calculer. ¦ Les deux ont perdu la même énergie : $130^2-v^2=110^2$, donc $v=\sqrt{4800}\approx69$ km/h. ¦ Sur la même distance, $f$ enlève la même énergie aux deux.
+- Pourquoi l'intuition répond-elle souvent $20$ km/h ? ¦ On soustrait les vitesses, alors que ce sont les **carrés** qui se soustraient. ¦ Qu'est-ce qui est conservé : la différence des $v$ ou des $v^2$ ?

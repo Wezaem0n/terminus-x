@@ -1,0 +1,32 @@
+@intro
+Google, la SNCF d'autrefois, le seul boulanger du village : aucun n'est en concurrence parfaite. Quand on peut **choisir** son prix au lieu de le subir, tout change. Et quand on est deux, le meilleur choix dépend de ce que fait l'autre.
+@cours
+## Le pouvoir de marché
+:def Pouvoir de marché ¦ Capacité d'une entreprise à fixer un prix supérieur à son coût marginal. Structures : **monopole** (un vendeur), **oligopole** (quelques-uns), **concurrence monopolistique** (produits différenciés).
+:prop D'où vient-il ? ¦ **Barrières à l'entrée** : coûts fixes énormes, brevets, licences. **Différenciation** : marque, qualité. **Innovation**. **Effets de réseau** : plus il y a d'utilisateurs, plus le service est utile.
+:def Monopoles ¦ **Naturel** : un seul réseau coûte moins cher que deux (rails). **Légal** : accordé par la loi. **D'innovation** : protégé par un brevet, temporaire.
+## Le monopole fixe son prix
+:prop Règle du monopole ¦ Il produit jusqu'à ce que la **recette marginale** égale le **coût marginal**, puis vend au prix que la demande accepte. Résultat : prix plus élevé, quantité plus faible qu'en concurrence, et une perte pour la collectivité.
+:fig mono
+:ex $P=100-Q$ et $C_m=20$. Prix du monopole ? ¦ Recette : $100Q-Q^2$, recette marginale : $100-2Q=20$, donc $Q=40$ et $P=60$. En concurrence : $P=20$, $Q=80$.
+## L'oligopole et la théorie des jeux
+:def Dilemme du prisonnier ¦ Situation où chacun, en suivant son intérêt, aboutit à un résultat moins bon pour tous que la coopération.
+:def Équilibre de Nash ¦ Situation où aucun joueur n'a intérêt à changer **seul** de stratégie.
+:rem Ententes ¦ Deux entreprises gagneraient à se mettre d'accord sur des prix élevés. Mais chacune a intérêt à tricher : les cartels sont fragiles, et **interdits**.
+:def Politique de la concurrence ¦ Elle surveille les **fusions**, sanctionne les **ententes** et les **abus de position dominante**. Être dominant n'est pas interdit, en abuser l'est. En France : l'Autorité de la concurrence. En Europe : la Commission.
+@app
+? Le prix choisi par un monopole est, comparé à la concurrence… ¦ plus élevé ¦ plus bas ¦ égal ¦ nul ¦ Il limite la quantité. ¦ Et une partie des clients renonce.
+? Un réseau ferré est souvent un monopole naturel car… ¦ les coûts fixes sont énormes ¦ les trains sont rapides ¦ l'État l'aime ¦ il est breveté ¦ Construire deux voies parallèles ? ¦ Un seul réseau coûte moins cher.
+? Un réseau social attire parce que tes amis y sont. C'est… ¦ un effet de réseau ¦ une entente ¦ un brevet ¦ une externalité négative ¦ L'utilité dépend du nombre d'utilisateurs. ¦ Puissante barrière à l'entrée.
+? Un équilibre de Nash est une situation… ¦ que personne n'a intérêt à quitter seul ¦ toujours la meilleure pour tous ¦ où chacun coopère ¦ interdite par la loi ¦ Relis la définition. ¦ Le dilemme du prisonnier montre qu'elle peut être mauvaise pour tous.
+= $P=50-Q$ et $C_m=10$. Quantité choisie par le monopole ? ¦ 20 ¦ Recette marginale $50-2Q$. ¦ $50-2Q=10$.
+@pb La guerre des prix ¦ Deux compagnies, Alpha et Bêta, choisissent un prix haut ou bas. Profits (Alpha ; Bêta), en M€. Haut–Haut : (10 ; 10). Haut–Bas : (2 ; 14). Bas–Haut : (14 ; 2). Bas–Bas : (5 ; 5).
+- Si Bêta choisit Haut, que doit faire Alpha ? Et si Bêta choisit Bas ? ¦ Bas dans les deux cas : $14>10$ et $5>2$. Bas est une stratégie dominante. ¦ Compare colonne par colonne.
+- Quel est l'équilibre de Nash ? ¦ Bas–Bas, (5 ; 5). ¦ La situation est symétrique.
+- Est-ce la meilleure situation pour elles ? Pour les clients ? ¦ Non pour elles : Haut–Haut donnerait 10 chacune. Oui pour les clients, qui paient moins cher. ¦ Deux points de vue.
+- Elles se mettent d'accord en secret. Pourquoi l'accord est-il fragile, et pourquoi est-il interdit ? ¦ Chacune gagne 4 M€ de plus en trichant. Et il s'agit d'une entente, qui nuit aux consommateurs. ¦ Relis la première question.
+@plus Faut-il coopérer si l'on rejoue ? ¦ Les deux compagnies se retrouvent chaque année, sans savoir quand cela s'arrêtera. Peut-être que tricher ne paie plus. ¦ Les tournois informatiques de **Robert Axelrod**, vers 1980, ont montré la force de « donnant-donnant ». Ces **jeux répétés** expliquent les cartels, les traités et une partie de la vie sociale.
+- Un euro reçu l'an prochain vaut $\delta$ aujourd'hui ($0<\delta<1$). Que vaut une rente de $10$ chaque année pour toujours, à partir de maintenant ? ¦ $10(1+\delta+\delta^2+\dots)=\frac{10}{1-\delta}$. ¦ Somme géométrique.
+- Bêta applique : « je coopère, mais si tu triches une fois, je baisse mes prix pour toujours ». Que gagne Alpha en trichant tout de suite ? ¦ $14+5\delta+5\delta^2+\dots=14+\frac{5\delta}{1-\delta}$. ¦ Un gros gain, puis la punition.
+- Pour quels $\delta$ la coopération tient-elle ? ¦ $\frac{10}{1-\delta}\geq14+\frac{5\delta}{1-\delta}\iff10\geq14-9\delta\iff\delta\geq\frac49$. ¦ Multiplie par $1-\delta$.
+- Interprète. ¦ Si les entreprises accordent assez d'importance à l'avenir, une entente peut tenir sans contrat. D'où la surveillance des autorités, même sans preuve écrite. ¦ Que signifie un $\delta$ proche de 1 ?

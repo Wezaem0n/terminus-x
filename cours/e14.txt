@@ -1,0 +1,32 @@
+@intro
+L'argent de ton compte n'est pas dans un coffre. Quand une banque t'accorde un crédit, elle ne prend pas l'argent d'un autre client : elle le **crée**, en quelques touches de clavier. Alors, pourquoi n'en crée-t-elle pas à l'infini ?
+@cours
+## La monnaie
+:prop Trois fonctions ¦ **Unité de compte** (mesurer), **intermédiaire des échanges** (éviter le troc), **réserve de valeur** (garder pour plus tard).
+:def Formes ¦ **Fiduciaire** : pièces et billets. **Scripturale** : dépôts sur les comptes, soit la très grande majorité. La carte et le virement ne sont pas de la monnaie, mais des moyens de la faire circuler.
+:prop Création monétaire ¦ « Les crédits font les dépôts. » Un crédit accordé crée un dépôt nouveau, son remboursement détruit cette monnaie. Il y a création nette si les nouveaux crédits dépassent les remboursements.
+:rem Les limites ¦ Besoin de monnaie **centrale** (retraits, paiements entre banques, réserves obligatoires), réglementation, risque de non-remboursement, demande de crédit.
+## La banque centrale
+:prop Taux directeurs ¦ La BCE fixe le taux auquel les banques se refinancent. Taux en hausse : crédit plus cher, moins de monnaie, inflation freinée. Taux en baisse : l'inverse. Objectif de la BCE : une inflation de 2 % à moyen terme.
+:def Prêteur en dernier ressort ¦ En cas de panique, la banque centrale prête aux banques solvables pour éviter un effondrement en chaîne.
+## Financer l'économie
+:def Capacité ou besoin de financement ¦ Les ménages épargnent plus qu'ils n'investissent : capacité. Les entreprises et l'État ont souvent un besoin.
+:prop Sources de financement ¦ **Interne** : autofinancement (profits gardés). **Externe directe** : actions (part de propriété, dividendes) et obligations (dette, intérêts). **Externe indirecte** : crédit bancaire.
+:def Taux d'intérêt ¦ Prix du temps et du risque. Taux réel ≈ taux nominal − inflation.
+:fig credit
+@app
+? Quand une banque accorde un crédit, elle… ¦ crée de la monnaie ¦ prête l'argent d'un autre ¦ détruit de la monnaie ¦ imprime des billets ¦ Les crédits font les dépôts. ¦ Un simple jeu d'écritures.
+= Un taux nominal de 5 % avec 3 % d'inflation. Taux réel approché, en % ? ¦ 2 ¦ Différence. ¦ $5-3$.
+? Une action est… ¦ une part de propriété ¦ une dette ¦ un crédit ¦ une assurance ¦ Dividendes et droit de vote. ¦ L'obligation, elle, est une dette.
+? Pour freiner l'inflation, la banque centrale… ¦ relève ses taux ¦ baisse ses taux ¦ imprime des billets ¦ baisse les impôts ¦ Rendre le crédit plus cher. ¦ La demande ralentit. Les impôts relèvent de l'État.
+? Quand le taux d'intérêt du marché monte, le prix des obligations déjà émises… ¦ baisse ¦ monte ¦ ne change pas ¦ double ¦ Qui voudrait une vieille obligation à 1 % ? ¦ Elles sont moins attractives que les nouvelles.
+@pb Le bilan d'une banque ¦ Une banque accorde $100\,000$ € de crédit immobilier à Lina, qui paie aussitôt le vendeur, client d'une autre banque. Les réserves obligatoires sont de $1\,\%$ des dépôts.
+- Que se passe-t-il au bilan de la banque au moment du crédit ? ¦ Actif : +100 000 € de créance. Passif : +100 000 € de dépôt. De la monnaie a été créée. ¦ Une créance et une dette.
+- Lina paie. De quoi la banque a-t-elle besoin ? ¦ De 100 000 € de monnaie centrale à transférer à l'autre banque (en pratique, après compensation avec les paiements inverses). ¦ Comment deux banques se paient-elles ?
+- Le crédit est remboursé. Que devient la monnaie créée ? ¦ Elle est détruite : créance et dépôt disparaissent. Les intérêts, eux, sont le revenu de la banque. ¦ Opération inverse.
+- La banque centrale relève ses taux. Explique la chaîne jusqu'aux prix. ¦ Refinancement plus cher → crédits plus chers → moins d'achats et d'investissements → demande en baisse → inflation freinée. Contrepartie : moins d'activité et d'emplois. ¦ Un maillon après l'autre.
+@plus Combien paie-t-on vraiment pour un crédit ? ¦ Tu empruntes $C$ au taux mensuel $t$ et tu rembourses une mensualité constante $M$ pendant $n$ mois. D'où vient la formule des banques ? ¦ C'est une **suite arithmético-géométrique**. La même méthode donne la valeur actuelle d'un investissement, qu'on retrouve partout en finance et à HEC.
+- Soit $C_k$ le capital restant après $k$ mois. Écris la relation de récurrence. ¦ $C_{k+1}=(1+t)C_k-M$. ¦ Intérêts, puis paiement.
+- Trouve son point fixe et exprime $C_k$. ¦ $\ell=\frac Mt$ et $C_k=(1+t)^k\left(C-\frac Mt\right)+\frac Mt$. ¦ $\ell=(1+t)\ell-M$
+- Écris $C_n=0$ et déduis-en $M$. ¦ $M=\frac{Ct}{1-(1+t)^{-n}}$. ¦ Isole $M$.
+- Calcule pour $200\,000$ € sur 20 ans à $0{,}3\,\%$ par mois ($1{,}003^{-240}\approx0{,}487$). Coût total ? ¦ $M=\frac{600}{0{,}513}\approx1\,170$ €. Total payé : environ $280\,700$ €, soit $80\,700$ € d'intérêts. ¦ $n=240$

@@ -1,0 +1,34 @@
+@intro
+Pourquoi un pays doit-il parfois acheter sa propre monnaie en catastrophe ? Pourquoi le dollar, monnaie d'un seul pays, sert-il à acheter le pétrole de presque tous ? L'histoire monétaire du monde tient en trois âges, et chacun est mort de la même maladie.
+@cours
+## Les bases
+:def Balance des paiements ¦ Enregistre les échanges d'un pays avec le reste du monde. **Compte courant** : biens, services, revenus. **Compte financier** : investissements et placements. Un déficit courant est financé par des entrées de capitaux.
+:def Taux de change ¦ Prix d'une monnaie dans une autre. **Appréciation / dépréciation** en changes flottants, **réévaluation / dévaluation** en changes fixes.
+:prop Ce qui le fait bouger ¦ À long terme : les écarts de prix, c'est la **parité de pouvoir d'achat** (PPA). À court terme : les écarts de taux d'intérêt et les anticipations.
+:prop Courbe en J ¦ Après une dévaluation, le solde commercial se dégrade d'abord (importations plus chères), puis s'améliore quand les quantités s'ajustent, si les élasticités sont suffisantes (**Marshall-Lerner**).
+:fig courbeJ
+## Trois systèmes
+:rem Étalon-or (vers 1870–1914) ¦ Chaque monnaie vaut un poids d'or. Changes stables, mais politique monétaire prisonnière. Il ne survit pas à la Grande Guerre, malgré des tentatives dans les années 1920.
+:rem Bretton Woods (1944–1971) ¦ Le dollar est convertible en or (35 dollars l'once), les autres monnaies sont fixées au dollar. Création du FMI et de la Banque mondiale. Keynes et White s'y affrontent, White l'emporte.
+:prop Dilemme de Triffin (1960) ¦ Pour fournir des dollars au monde, les États-Unis doivent être en déficit. Mais plus il y a de dollars, moins on croit à leur convertibilité en or. Nixon la suspend le **15 août 1971**.
+:rem Changes flottants (depuis 1973) ¦ Les accords de la Jamaïque (1976) les officialisent. Forte mobilité des capitaux, crises à répétition : Mexique 1994, Asie 1997, Argentine 2001.
+## L'Europe
+:rem Du SME à l'euro ¦ SME en 1979, crise en 1992–1993 (Soros contre la livre), traité de Maastricht en 1992, euro en 1999, pièces et billets en 2002.
+:def Zone monétaire optimale (Mundell, 1961) ¦ Une monnaie unique convient si les travailleurs sont mobiles, les économies semblables et un budget commun existe. La zone euro ne remplit qu'une partie de ces conditions.
+@app
+? En 1971, Nixon met fin… ¦ à la convertibilité du dollar en or ¦ au FMI ¦ à l'euro ¦ aux changes flottants ¦ 15 août. ¦ C'est la fin de Bretton Woods.
+? Une hausse des taux d'intérêt américains tend à… ¦ apprécier le dollar ¦ déprécier le dollar ¦ ne rien changer ¦ supprimer l'inflation mondiale ¦ Où vont les capitaux ? ¦ Les placements en dollars attirent.
+= Un burger coûte 6 dollars aux États-Unis et 5 € en zone euro. Taux de change de PPA, en dollars pour 1 € ? ¦ 1.2 ¦ Même prix une fois converti. ¦ $\frac65$.
+? Le dilemme de Triffin oppose… ¦ liquidité mondiale et confiance dans le dollar ¦ inflation et chômage ¦ État et marché ¦ or et argent ¦ Déficit nécessaire et dangereux. ¦ Le système portait sa fin en lui.
+? Une zone euro sans mobilité ni budget commun est fragile face… ¦ aux chocs asymétriques ¦ aux chocs identiques ¦ au tourisme ¦ à la baisse des taux ¦ Un pays touché, pas les autres. ¦ Il ne peut plus dévaluer.
+@pb Une dévaluation est-elle efficace ? ¦ Un pays exporte pour $100$ et importe pour $120$ (en monnaie nationale). Il dévalue de $10\,\%$. Élasticité-prix des exportations : $0{,}4$ à court terme, $1{,}2$ à long terme. Des importations : $0{,}2$ puis $0{,}5$. On raisonne en ordres de grandeur.
+- Que deviennent les prix pour les étrangers et pour les résidents ? ¦ Les exportations coûtent environ 10 % de moins aux étrangers, les importations environ 10 % de plus aux résidents. ¦ Deux points de vue.
+- Estime les exportations et importations à court terme. ¦ Exportations : $100\times1{,}04=104$. Importations : $120\times1{,}10\times0{,}98\approx129$. Solde : environ $-25$, pire qu'au départ ($-20$). ¦ Quantité et prix.
+- À long terme ? ¦ Exportations : $100\times1{,}12=112$. Importations : $120\times1{,}10\times0{,}95\approx125$. Solde : $-13$. ¦ Nouvelles élasticités.
+- Quel nom donne-t-on à cette évolution ? Quelle condition est en jeu ? ¦ La courbe en J. Marshall-Lerner : la somme des élasticités doit dépasser 1 (ici $0{,}6$ puis $1{,}7$). ¦ Additionne les élasticités.
+- Pourquoi un pays de la zone euro ne peut-il pas faire ce choix ? Quelle alternative ? ¦ Il n'a plus de monnaie nationale. Il reste la dévaluation **interne** : baisse des salaires et des coûts, lente et douloureuse (Grèce, Espagne après 2010). ¦ Que peut-on baisser d'autre ?
+@plus Gagner de l'argent sans risque ¦ Les taux à un an valent $5\,\%$ aux États-Unis et $2\,\%$ en zone euro. Aujourd'hui, $1$ € $=1{,}00$ dollars. Pourquoi tout le monde n'emprunte-t-il pas en euros pour placer en dollars ? ¦ La **parité des taux d'intérêt** relie finance et macroéconomie. Quand trop de monde parie contre elle en même temps (*carry trade*), le retournement peut être brutal.
+- Tu empruntes $100$ €, tu les convertis et tu places un an. Combien de dollars au bout d'un an ? ¦ $105$ dollars. ¦ $\times1{,}05$
+- Combien d'euros dois-tu rembourser ? ¦ $102$ €. ¦ $\times1{,}02$
+- À quel taux de change futur l'opération ne rapporte-t-elle rien ? ¦ $105$ dollars $=102$ €, soit $1$ € $\approx1{,}03$ dollars. ¦ $\frac{105}{102}$
+- Généralise. ¦ La monnaie au taux le plus élevé doit être **attendue en baisse** d'environ l'écart de taux : $\frac{S_1}{S_0}=\frac{1+i_{US}}{1+i_{EU}}$. Le gain facile est la contrepartie d'un risque de change. ¦ Remplace les nombres par des lettres.

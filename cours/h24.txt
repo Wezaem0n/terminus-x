@@ -1,0 +1,32 @@
+@intro
+Ta carte Vitale, le droit de vote de ta mère, l'élection du président, la fin de la peine de mort : presque tout ce qui organise ta vie de citoyen a été décidé après 1944. Voici comment.
+@cours
+## Reconstruire (1944–1958)
+:fig frise
+:prop Le Gouvernement provisoire ¦ Droit de vote des femmes (ordonnance du **21 avril 1944**, premier vote en avril 1945), **Sécurité sociale** (octobre 1945), nationalisations, comités d'entreprise.
+:rem La Quatrième République (1946–1958) ¦ Croissance, début de la construction européenne (CECA en 1951, traité de Rome en 1957), mais gouvernements instables et guerres coloniales. Elle tombe sur la question algérienne en mai 1958.
+## La Cinquième République
+:prop 1958 et 1962 ¦ Constitution du **4 octobre 1958** : exécutif fort. En 1962, élection du président au **suffrage universel direct**. De Gaulle : indépendance nationale, force de frappe, retrait du commandement intégré de l'OTAN (1966).
+:rem La guerre d'Algérie (1954–1962) ¦ Attentats du FLN, torture, exode des pieds-noirs, abandon et massacre de nombreux harkis. Longtemps appelée « événements », reconnue comme guerre par la loi en 1999.
+:rem Mai 1968 ¦ Révolte étudiante, puis la plus grande grève de l'histoire du pays. De Gaulle quitte le pouvoir en 1969.
+## Une société qui change
+:prop Des droits nouveaux ¦ Contraception (loi Neuwirth, 1967), majorité à 18 ans (1974), IVG (**loi Veil, 1975**), abolition de la peine de mort (**1981**, Badinter), parité (2000), mariage pour tous (2013), IVG dans la Constitution (2024).
+:prop Alternance et cohabitation ¦ **1981** : François Mitterrand, premier président socialiste de la Cinquième. Cohabitations en 1986, 1993 et 1997. Quinquennat depuis 2002.
+:rem Économie ¦ **Trente Glorieuses** (1945–1973), puis crise : chocs pétroliers de 1973 et 1979, chômage de masse. Tournant de la rigueur en 1983.
+:rem Europe ¦ Acte unique (1986), traité de **Maastricht** (1992), euro (1999–2002), rejet du traité constitutionnel par référendum en 2005.
+@app
+? Les Françaises votent pour la première fois en… ¦ 1945 ¦ 1936 ¦ 1958 ¦ 1968 ¦ Ordonnance d'avril 1944. ¦ Aux élections municipales.
+? L'élection du président au suffrage universel direct est décidée en… ¦ 1962 ¦ 1958 ¦ 1946 ¦ 1981 ¦ Par référendum. ¦ Première élection de ce type : 1965.
+? Une cohabitation, c'est… ¦ un président et un gouvernement de camps opposés ¦ deux présidents ¦ une guerre civile ¦ une alliance européenne ¦ 1986, 1993, 1997. ¦ La majorité de l'Assemblée est opposée au président.
+? La loi Veil (1975) concerne… ¦ l'interruption volontaire de grossesse ¦ la peine de mort ¦ le vote des femmes ¦ le divorce ¦ Simone Veil, ministre de la Santé. ¦ Dépénalisation de l'IVG.
+? Les Trente Glorieuses se terminent avec… ¦ le choc pétrolier de 1973 ¦ mai 1968 ¦ l'euro ¦ la chute du mur ¦ Le prix du pétrole quadruple. ¦ Début du chômage de masse.
+@pb Question problématisée ¦ « Comment la Cinquième République a-t-elle stabilisé la vie politique française ? »
+- Pourquoi change-t-on de République en 1958 ? ¦ Instabilité de la Quatrième (plus de 20 gouvernements en 12 ans) et crise algérienne. ¦ Quel était le défaut ?
+- Quels mécanismes renforcent l'exécutif ? ¦ Droit de dissolution, article 49.3, article 16, nomination du Premier ministre, élection directe depuis 1962. ¦ Cherche dans la Constitution.
+- Comment le régime a-t-il résisté aux épreuves ? ¦ Départ de De Gaulle en 1969, alternance de 1981, cohabitations : les institutions ont tenu. ¦ Que se passe-t-il quand le pouvoir change ?
+- Quelles critiques lui adresse-t-on ? ¦ Pouvoir trop concentré, Parlement affaibli, abstention croissante. La stabilité dépend aussi d'une majorité claire à l'Assemblée. ¦ Stable, mais à quel prix ?
+@plus Le vote parfait n'existe pas ¦ Trois candidats, une élection. Selon la règle choisie, le gagnant change, sans qu'aucun électeur ne change d'avis. ¦ Le **théorème d'Arrow** (1951) prouve qu'aucun système de classement collectif ne respecte toutes les conditions raisonnables à la fois. Condorcet l'avait pressenti en 1785.
+- 100 électeurs. 40 classent A > B > C, 35 classent C > B > A, 25 classent B > C > A. Qui gagne à un tour ? ¦ A, avec 40 voix. ¦ Compte les premiers choix.
+- Et à deux tours ? ¦ Second tour A contre C : les 25 électeurs de B votent C. C gagne 60 à 40. ¦ Où vont les voix de B ?
+- Qui bat les deux autres en duel ? ¦ B bat A (60–40) et bat C (65–35) : c'est le gagnant de Condorcet, éliminé au premier tour. ¦ Compare deux à deux.
+- Trois électeurs classent A > B > C, B > C > A, C > A > B. Que se passe-t-il ? ¦ A bat B, B bat C, C bat A : un cercle sans gagnant. C'est le paradoxe de Condorcet. ¦ Fais les trois duels.

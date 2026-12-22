@@ -1,0 +1,34 @@
+@intro
+On connaît plus de cent millions de molécules, la plupart construites avec quatre atomes : C, H, O et N. Impossible de les apprendre une par une.
+Il y a une grammaire : un **squelette** et un **groupe caractéristique**. Le nom dit tout de la formule, et l'inverse aussi.
+@cours
+## Écrire une molécule
+:def Trois formules ¦ **Brute** : $\text{C}_2\text{H}_6\text{O}$. **Semi-développée** : $\text{CH}_3-\text{CH}_2-\text{OH}$. **Développée** : toutes les liaisons. Deux molécules de même formule brute et de formules développées différentes sont **isomères**.
+:meth Le squelette ¦ Cherche la chaîne carbonée la plus longue : 1 C méth-, 2 éth-, 3 prop-, 4 but-, 5 pent-, 6 hex-. Les branches sont des groupes méthyle, éthyle… avec le plus petit numéro possible.
+## Groupes et familles
+:prop Quatre familles à connaître ¦ **Alcool** : $-\text{OH}$ sur un carbone, suffixe **-ol**.
+**Aldéhyde** : $-\text{CHO}$ en bout de chaîne, suffixe **-al**.
+**Cétone** : $\text{C}=\text{O}$ entre deux carbones, suffixe **-one**.
+**Acide carboxylique** : $-\text{COOH}$, **acide …-oïque**.
+:ex Nomme $\text{CH}_3-\text{CO}-\text{CH}_2-\text{CH}_3$. ¦ 4 carbones, groupe C=O entre deux carbones : la butanone.
+:ex Donne la formule du propan-2-ol. ¦ $\text{CH}_3-\text{CH(OH)}-\text{CH}_3$ : 3 carbones, OH sur le deuxième.
+## Spectroscopie infrarouge
+:prop Lire un spectre IR ¦ Chaque liaison absorbe à un nombre d'onde caractéristique. **O–H d'un alcool** : bande large et forte vers 3200–3400 cm⁻¹. **C=O** : bande forte et fine vers 1700 cm⁻¹. **O–H d'un acide** : très large, 2500–3200 cm⁻¹. C–H : 2800–3100 cm⁻¹.
+:fig ir
+:meth Identifier ¦ Large vers 3300 seul : alcool. C=O seul : aldéhyde ou cétone. C=O **et** très large 2500–3200 : acide carboxylique.
+@app
+? $\text{CH}_3-\text{CH}_2-\text{CHO}$ est… ¦ le propanal ¦ la propanone ¦ le propan-1-ol ¦ l'acide propanoïque ¦ Groupe CHO. ¦ 3 carbones et suffixe -al.
+? L'acide du vinaigre, $\text{CH}_3-\text{COOH}$, s'appelle… ¦ acide éthanoïque ¦ acide méthanoïque ¦ éthanol ¦ éthanal ¦ Compte les carbones. ¦ 2 carbones.
+? Le propan-1-ol et le propan-2-ol sont… ¦ isomères ¦ identiques ¦ de formules brutes différentes ¦ des cétones ¦ $\text{C}_3\text{H}_8\text{O}$ ¦ Même formule brute, position de OH différente.
+? Un spectre montre une bande fine à 1715 cm⁻¹ et rien au-dessus de 3100. La molécule peut être… ¦ une cétone ¦ un alcool ¦ un acide carboxylique ¦ un alcane ¦ C=O sans O–H. ¦ Un acide aurait une bande très large.
+= Combien d'atomes d'hydrogène dans le butane, alcane à 4 carbones ? ¦ 10 ¦ $\text{C}_n\text{H}_{2n+2}$ ¦ $2\times4+2$.
+@pb Deux flacons sans étiquette ¦ Deux flacons contiennent des isomères de formule $\text{C}_3\text{H}_6\text{O}$. On sait que l'un est un aldéhyde et l'autre une cétone. Un troisième flacon contient un produit d'oxydation de l'aldéhyde.
+- Écris les formules semi-développées et les noms des deux isomères. ¦ $\text{CH}_3-\text{CH}_2-\text{CHO}$, le propanal, et $\text{CH}_3-\text{CO}-\text{CH}_3$, la propanone (acétone). ¦ Bout de chaîne ou milieu.
+- Leurs spectres IR permettent-ils de les distinguer facilement ? ¦ Pas facilement : les deux ont une bande C=O vers 1700 cm⁻¹ et pas de O–H. ¦ Quelles liaisons ont-ils ?
+- Le troisième flacon donne une bande à 1710 cm⁻¹ et une bande très large de 2500 à 3200 cm⁻¹. Quelle famille ? ¦ Un acide carboxylique : C=O et O–H d'acide. ¦ Deux bandes.
+- Propose son nom. ¦ L'acide propanoïque, $\text{CH}_3-\text{CH}_2-\text{COOH}$ : même squelette que le propanal. ¦ Le nombre de carbones ne change pas.
+@plus Compter les molécules possibles ¦ Combien d'isomères pour une formule brute donnée ? La question a passionné des mathématiciens. ¦ Compter les alcanes, c'est compter des **arbres**, au sens de la théorie des graphes. Cayley s'y est attaqué dès les années 1870, et la chimie a fait avancer les maths.
+- Trouve tous les isomères de $\text{C}_4\text{H}_{10}$, puis de $\text{C}_5\text{H}_{12}$. ¦ $\text{C}_4$ : 2 (butane, méthylpropane). $\text{C}_5$ : 3 (pentane, 2-méthylbutane, 2,2-diméthylpropane). ¦ Raccourcis la chaîne principale, puis place les branches.
+- Combien d'**alcools** de formule $\text{C}_4\text{H}_{10}\text{O}$ (sans tenir compte des images dans un miroir) ? ¦ 4 : butan-1-ol, butan-2-ol, 2-méthylpropan-1-ol, 2-méthylpropan-2-ol. ¦ Pars des deux squelettes et place OH.
+- Une molécule $\text{C}_n\text{H}_m\text{O}_p$ sans cycle ni double liaison vérifie $m=2n+2$. Que se passe-t-il à chaque double liaison ou cycle ajouté ? ¦ On perd 2 H. Le nombre de cycles et doubles liaisons vaut donc $\frac{2n+2-m}2$. ¦ Compare l'éthane et l'éthène.
+- Applique à l'aspirine, $\text{C}_9\text{H}_8\text{O}_4$. ¦ $\frac{20-8}2=6$ : le cycle benzénique compte pour 4 (1 cycle et 3 doubles liaisons), plus deux C=O. ¦ $n=9$, $m=8$

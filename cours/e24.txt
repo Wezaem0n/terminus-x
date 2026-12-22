@@ -1,0 +1,31 @@
+@intro
+En 1637, un oignon de tulipe rare se négocie aux Pays-Bas au prix d'une belle maison. Quelques semaines plus tard, il ne vaut presque plus rien. En 1929 et en 2008, le même mécanisme a mis le monde entier au chômage. Les bulles changent de visage, jamais de structure.
+@cours
+## La bulle
+:def Bulle spéculative ¦ Le prix d'un actif s'écarte durablement de sa valeur fondamentale. On achète **parce que** le prix monte, et le prix monte parce qu'on achète : anticipations **autoréalisatrices**.
+:prop Pourquoi ça gonfle ¦ **Mimétisme**, crédit facile, euphorie. Emprunter pour acheter (effet de levier) multiplie les gains… et les pertes.
+:fig bulle
+:prop Éclatement ¦ Quelques ventes, le doute, puis la panique : chacun veut vendre avant les autres.
+## De la finance à l'économie réelle
+:prop Canaux de transmission ¦ **Effet richesse négatif** : on consomme moins. **Collatéral** : les garanties perdent leur valeur, le crédit se ferme. **Panique bancaire** : les déposants retirent, même une banque saine peut tomber. **Contraction du crédit** : investissement et emploi chutent.
+:rem 1929 ¦ Krach à Wall Street en octobre. Faillites bancaires en chaîne, déflation, protectionnisme. Aux États-Unis, la production chute d'environ 30 % et le chômage atteint 25 % en 1933.
+:rem 2008 ¦ Crédits immobiliers risqués (**subprimes**), transformés en titres (**titrisation**) et vendus dans le monde entier. Faillite de Lehman Brothers le 15 septembre. Les banques ne se prêtent plus. Cette fois, États et banques centrales interviennent massivement.
+## Réguler
+:def Aléa moral ¦ Une banque « trop grosse pour faire faillite » sait qu'on la sauvera : elle prend plus de risques.
+:prop Les instruments ¦ **Ratio de solvabilité** (accords de Bâle) : avoir assez de fonds propres face aux risques. **Supervision** par la banque centrale. Garantie des dépôts (100 000 € par personne et par banque en Europe) pour éviter les paniques.
+@app
+? On achète un actif seulement parce qu'on pense que son prix va monter. C'est… ¦ de la spéculation ¦ de l'épargne de précaution ¦ un crédit ¦ une assurance ¦ Quel est le motif ? ¦ Le revenu de l'actif n'intéresse pas l'acheteur.
+= On achète une action 100 € avec 20 € à soi et 80 € empruntés. Elle perd 10 %. Perte en % de sa mise ? ¦ 50 ¦ Perte de 10 € sur 20 €. ¦ C'est l'effet de levier.
+? Une panique bancaire peut faire tomber une banque saine parce que… ¦ elle n'a pas tous les dépôts en liquide ¦ elle a trop d'argent ¦ l'État l'interdit ¦ les prix montent ¦ Où sont les dépôts ? ¦ Ils ont été transformés en prêts longs.
+? La titrisation a contribué à la crise de 2008 en… ¦ dispersant et cachant les risques ¦ supprimant les risques ¦ baissant les prix ¦ interdisant le crédit ¦ Qui détenait les mauvais crédits ? ¦ Personne ne le savait plus.
+? La garantie des dépôts sert à… ¦ éviter les paniques ¦ augmenter les prix ¦ remplacer les banques ¦ financer l'État ¦ Pourquoi courir retirer son argent ? ¦ Les déposants sont rassurés.
+@pb Deux crises, deux réponses ¦ PIB américain : $-26\,\%$ environ de 1929 à 1933, $-4\,\%$ environ de 2008 à 2009. En 1930–1932, l'État cherche l'équilibre budgétaire et laisse tomber des milliers de banques. En 2008–2009, sauvetages, taux proches de zéro et plan de relance.
+- Quels mécanismes les deux crises ont-elles en commun ? ¦ Bulle financée à crédit, éclatement, panique bancaire, contraction du crédit. ¦ Relis les canaux.
+- Pourquoi la chute a-t-elle été bien plus forte dans les années 1930 ? ¦ Faillites bancaires non stoppées, déflation, protectionnisme (loi Smoot-Hawley), absence de relance au début. ¦ Compare les réponses.
+- Quel reproche peut-on faire au sauvetage de 2008 ? ¦ L'aléa moral : gains privés, pertes supportées par le public. Et une forte hausse des dettes publiques. ¦ Qui a payé ?
+- Propose un plan de paragraphe argumenté : « La régulation peut-elle empêcher les crises ? » ¦ Elle les limite (fonds propres, supervision, garantie des dépôts), mais ne supprime ni le mimétisme ni l'innovation financière qui contourne les règles (finance de l'ombre). ¦ Oui, puis mais.
+@plus Quand courir à la banque est rationnel ¦ Une banque a deux déposants, $100$ € chacun. Elle a investi : $200$ € aujourd'hui deviendront $240$ € demain, mais elle ne récupère que $140$ € si elle vend tout de suite. ¦ C'est le modèle de **Diamond et Dybvig**, prix Nobel 2022 avec Bernanke. Une crise peut naître sans aucune mauvaise nouvelle, simplement parce que chacun la croit possible.
+- Si les deux attendent, que touche chacun ? ¦ $120$ €. ¦ Partage.
+- Si un seul retire, il prend $100$ € et l'autre a le reste. Combien ? ¦ $40$ €. ¦ $140-100$
+- Si les deux retirent ? ¦ $70$ € chacun. ¦ $140/2$
+- Trouve les équilibres de Nash. Conclus. ¦ Deux : tous attendent (120 contre 100), ou tous retirent (70 contre 40). Tout dépend de ce qu'on croit que l'autre fera. Garantir les dépôts supprime le mauvais équilibre. ¦ Que fais-tu si l'autre attend ? s'il retire ?

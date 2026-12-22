@@ -1,0 +1,31 @@
+@intro
+Une baleine n'est pas un poisson, un champignon est plus proche de toi que d'une salade, et les oiseaux sont des dinosaures. Classer le vivant, ce n'est pas ranger ce qui se ressemble : c'est retrouver **qui est cousin de qui**.
+@cours
+## Classer, c'est chercher les parentés
+:def Ancêtre commun ¦ Deux espèces partagent un **caractère dérivé** (nouveauté évolutive) parce qu'elles l'ont hérité d'un même ancêtre. Plus elles en partagent, plus elles sont apparentées.
+:def Arbre phylogénétique ¦ Les branches sont des lignées, chaque nœud un ancêtre commun. On lit la parenté au nœud commun le plus récent, pas à la proximité des noms sur le dessin.
+:meth Qui est le plus proche de qui ? ¦ Remonte chaque branche jusqu'à leur rencontre. Le crocodile rejoint l'oiseau avant de rejoindre le lézard : il est plus proche du pigeon que du lézard.
+## Le règne animal en bref
+:rem Environ 1,5 million d'espèces animales décrites ¦ Plus d'un million sont des insectes. Les vertébrés n'en comptent qu'environ 70 000.
+:prop Les grands groupes ¦ **Éponges** : sans tissus vrais. **Cnidaires** : méduses, coraux. **Mollusques** : escargots, moules, pieuvres. **Annélides** : vers de terre. **Arthropodes** : squelette externe et pattes articulées (insectes, araignées, crustacés). **Échinodermes** : oursins, étoiles de mer. **Vertébrés** : colonne vertébrale.
+:prop Chez les vertébrés ¦ Requins et raies (squelette de cartilage), poissons osseux, amphibiens (peau nue, larve aquatique), mammifères (poils et lait), tortues, lézards et serpents, crocodiles et **oiseaux** (plumes).
+:fig arbreV
+:rem Pièges ¦ L'araignée n'est pas un insecte : 8 pattes au lieu de 6. Le dauphin est un mammifère. La chauve-souris n'est pas un oiseau. « Poisson » et « reptile » ne sont pas de vrais groupes : ils laissent de côté une partie des descendants.
+## Ressembler sans être cousin
+:def Convergence évolutive ¦ Des espèces éloignées, soumises aux mêmes contraintes, prennent des formes semblables. Requin, ichtyosaure et dauphin ont la même silhouette, celle qui glisse dans l'eau.
+@app
+? Le plus proche parent vivant des oiseaux est… ¦ le crocodile ¦ le lézard ¦ la chauve-souris ¦ la tortue ¦ Les archosaures. ¦ Leur ancêtre commun est plus récent.
+? Un animal à 8 pattes, sans antennes, est… ¦ un arachnide ¦ un insecte ¦ un crustacé ¦ un mille-pattes ¦ Araignées, scorpions… ¦ Les insectes ont 6 pattes.
+? Le caractère propre aux mammifères est… ¦ les poils ¦ les quatre pattes ¦ le sang chaud ¦ la colonne vertébrale ¦ Les oiseaux aussi ont le sang chaud. ¦ Poils et lait.
+? La ressemblance entre dauphin et requin est due à… ¦ une convergence ¦ un ancêtre récent ¦ une mutation unique ¦ un croisement ¦ Même contrainte : nager vite. ¦ L'un est mammifère, l'autre non.
+? La pieuvre est cousine… ¦ de l'escargot ¦ de la méduse ¦ du poisson ¦ de l'étoile de mer ¦ Mollusque. ¦ Elle a perdu sa coquille au cours de l'évolution.
+@pb Construire un arbre ¦ On compare : requin, grenouille, lézard, pigeon, chat. Caractères : squelette osseux, quatre membres, amnios (poche d'eau autour de l'embryon), plumes, poils.
+- Quels animaux possèdent chaque caractère ? ¦ Os : tous sauf le requin. Quatre membres : grenouille, lézard, pigeon, chat. Amnios : lézard, pigeon, chat. Plumes : pigeon. Poils : chat. ¦ Procède caractère par caractère.
+- Lequel se sépare le premier ? ¦ Le requin, puis la grenouille. ¦ Celui qui partage le moins de caractères.
+- Le lézard est-il plus proche du pigeon ou du chat ? ¦ Ce tableau ne permet pas de trancher : tous trois ont l'amnios. D'autres données (crâne, ADN) montrent qu'il est plus proche du pigeon. ¦ Quel caractère les départage ?
+- Les ailes de la chauve-souris et du pigeon doivent-elles servir à les regrouper ? ¦ Non : elles sont apparues séparément et sont construites autrement (doigts allongés d'un côté, plumes de l'autre). C'est une convergence. ¦ Hérité ou acquis chacun de son côté ?
+@plus Lire l'heure dans les molécules ¦ Une même protéine accumule des différences au fil du temps, à peu près régulièrement. On peut s'en servir comme d'une horloge. ¦ L'**horloge moléculaire** a servi à dater la séparation de notre lignée et de celle du chimpanzé, vers 6 à 7 millions d'années. Construire le meilleur arbre à partir d'un tableau de distances est un vrai problème d'algorithmique.
+- Nombre de différences dans une protéine : humain–cheval 12, humain–poulet 13, humain–thon 21, humain–levure 45. Que montrent ces nombres ? ¦ L'ordre des parentés : cheval, puis poulet, thon et levure. ¦ Peu de différences = ancêtre récent.
+- La lignée du thon s'est séparée de la nôtre il y a environ $430$ millions d'années. Estime le rythme des changements. ¦ $\frac{21}{430}\approx0{,}05$ différence par million d'années. ¦ Proportionnalité.
+- Estime la date de l'ancêtre commun avec la levure. ¦ $\frac{45}{0{,}05}\approx900$ millions d'années. Les estimations actuelles dépassent le milliard. ¦ Même rythme.
+- Pourquoi cette méthode sous-estime-t-elle les dates anciennes ? ¦ Une même position peut changer plusieurs fois : on ne compte qu'une différence. Il faut corriger avec un logarithme. ¦ Que voit-on si A devient G puis A ?
