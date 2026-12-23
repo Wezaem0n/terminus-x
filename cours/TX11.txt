@@ -10,6 +10,26 @@ En 1998, deux étudiants cherchent à classer les pages du Web. Leur idée : lâ
 fig markov
 # Google est né ainsi ¦ Imagine quelqu'un qui clique au hasard de page en page. Celles où il passe le plus souvent à long terme sont les plus importantes. C'est l'état stable d'une chaîne de Markov avec des milliards d'états.
 * Démonstration ¦ Pour être en $j$ demain, il faut être quelque part aujourd'hui puis passer en $j$ : on additionne tous ces chemins.
+~ Chaîne de Markov ¦ meteo2
+| 0 ¦ Regarde la bille : chaque jour, elle saute ou elle reste, au hasard. S'il fait beau, 80 % de chances que ça dure. S'il pleut, 60 %.
+| 0 ¦ Pour deviner demain, il faut connaître… ¦ ? Seulement aujourd'hui / Toute la semaine ¦ Aucune mémoire au-delà d'un pas : c'est une **chaîne de Markov**.
+| 0 ¦ Il pleut. Quelle chance de beau temps demain ? ¦ ? 0,4 / 0,2 / 0,6 ¦ La flèche qui va de « pluie » à « beau ».
+~ Matrice de transition ¦ transi
+| 0 ¦ On range les flèches dans un tableau. La ligne dit d'où on part, la colonne où on arrive.
+| 1 ¦ Si aujourd'hui il fait beau, on lit la première ligne : $0{,}8$ et $0{,}2$.
+| 2 ¦ Chaque ligne a pour somme… ¦ ? 1 / 0 / ça dépend ¦ Demain, il fera forcément beau **ou** pluie. Les colonnes, elles, n'ont pas cette règle.
+~ Évolution ¦ previs
+| 0,0 ¦ Aujourd'hui, il pleut. Chance de beau : 0. Demain : $0{,}4$. Et après-demain ?
+| 1,0 ¦ Il y a deux chemins : beau puis beau, ou pluie puis beau. $0{,}4\times0{,}8+0{,}6\times0{,}4=$… ¦ ? 0,56 / 0,8 / 0,48 ¦ $0{,}32+0{,}24$. C'est exactement une ligne fois une colonne : $\pi_{n+1}=\pi_nP$.
+| 0,0 ¦ Avance jour après jour. ¦ ! 0,Jour n,0,12,1,>,8 ¦ Ça se stabilise vers $0{,}667$. En formule : $\pi_n=\pi_0P^n$.
+~ Puissances ¦ previs
+| 2,1 ¦ Il fait beau aujourd'hui. Dans 2 jours, chance de beau : $0{,}72$. C'est la première case de… ¦ ? $P^2$ / $2P$ ¦ $0{,}8\times0{,}8+0{,}2\times0{,}4$.
+| 7,1 ¦ Pour une semaine, on calcule $P^7$ à la machine. Une matrice, une puissance, et on a la météo de tous les départs possibles.
+~ Distribution invariante ¦ flux2
+| 0.4 ¦ Cent villes, avec 40 % de beau temps. Chaque jour, des villes passent du beau à la pluie (orange) et d'autres font l'inverse (bleu).
+| 0.2 ¦ Trouve l'équilibre. ¦ ! 0,Part de beau,0,1,0.01,>,0.66 ¦ Autant de départs que d'arrivées : plus rien ne change. C'est la distribution **invariante**.
+| 0.6667 ¦ On la trouve en résolvant $\pi=\pi P$. Ici $0{,}2x=0{,}4(1-x)$, donc $x=$… ¦ ? $\frac23$ / $\frac12$ / $\frac13$ ¦ $0{,}6x=0{,}4$.
+| 0.6667 ¦ D'où qu'on parte, la chaîne s'en approche. PageRank de Google utilise la même idée pour classer les pages.
 @cours
 ## Modèle
 :def Chaîne de Markov ¦ Système qui change d'état au hasard à chaque étape. La probabilité du prochain état ne dépend que de l'état **présent**, pas du passé.

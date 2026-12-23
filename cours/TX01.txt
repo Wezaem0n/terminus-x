@@ -10,6 +10,34 @@ Au XVIᵉ siècle, Cardan et Bombelli cherchent les racines d'une équation du t
 ? $\frac{1+i}{1-i}$ ? ¦ On multiplie par $1+i$ : $\frac{(1+i)^2}{2}=\frac{2i}2=i$.
 # Un tour en quatre pas ¦ $i^1=i$, $i^2=-1$, $i^3=-i$, $i^4=1$, puis ça recommence. Pour $i^{2026}$ : le reste de 2026 divisé par 4 est 2, donc $-1$.
 * Par récurrence ¦ On passe d'une puissance à la suivante en multipliant par $(a+b)$, et on regarde comment les coefficients s'additionnent : comme dans le triangle de Pascal.
+~ Nombre complexe ¦ quart
+| 0 ¦ Sur une droite, multiplier 1 par $-1$ fait un demi-tour. Et si un nombre faisait seulement un **quart** de tour ? On l'appelle $i$.
+| 0 ¦ Multiplie par $i$ deux fois. ¦ ! 0,Nombre de fois,0,4,1,>,2 ¦ Deux quarts de tour font un demi-tour : $i\times i=-1$. Voilà d'où vient $i^2=-1$.
+| 3 ¦ $i^3$ vaut donc… ¦ ? $-i$ / $i$ / 1 ¦ Trois quarts de tour. Et $i^4=1$ : retour au départ.
+| 1 ¦ Un **nombre complexe** mélange les deux : $z=a+ib$. Dans $z=3-5i$, la partie imaginaire est… ¦ ? $-5$ / $-5i$ / 5 ¦ C'est un réel : le nombre devant $i$, avec son signe.
+~ Calculer ¦ devel
+| 0 ¦ $(2+i)(3-2i)$. On développe comme d'habitude, avec un tableau.
+| 1 ¦ Quatre produits. Le dernier est $i\times(-2i)=-2i^2$. Il vaut… ¦ ? 2 / $-2$ / $-2i$ ¦ $i^2=-1$, donc $-2\times(-1)=2$.
+| 2 ¦ Les réels en bleu, les $i$ en orange. On additionne chaque famille.
+| 3 ¦ Réels : $6+2=8$. Et les $i$ ? ¦ ? $-i$ / $-7i$ / $i$ ¦ $-4i+3i$. Résultat : $8-i$.
+~ Conjugué ¦ affixe
+| 3,2,1 ¦ $z=3+2i$ et son reflet dans l'eau, en vert : $\bar z=3-2i$. On change juste le signe devant $i$.
+| 3,2,1 ¦ Bouge $z$ jusqu'à ce que les deux points se touchent. ¦ ! 1,Partie imaginaire,-3,3,0.5,<,0 ¦ $z=\bar z$ seulement quand $z$ est réel.
+| 3,2,1 ¦ $z\bar z=(3+2i)(3-2i)$ vaut… ¦ ? 13 / 5 / $9-4i$ ¦ $3^2+2^2$. Toujours un réel positif : les $i$ ont disparu.
+~ Règles ¦ affixe
+| 2,3,1 ¦ Le conjugué est un reflet. On peut additionner puis refléter, ou refléter puis additionner : même résultat.
+| 2,3,1 ¦ Pareil avec le produit : $\overline{z\,z'}=\bar z\,\bar{z'}$. Donc $\overline{z^2}$ ? ¦ ? $\bar z^2$ / $z^2$ / $-z^2$ ¦ On peut faire passer la barre partout.
+| 0,3,1 ¦ Ici $\bar z=-z$. Alors $z$ est… ¦ ? Imaginaire pur / Réel ¦ Pas de partie réelle : $z=3i$, $\bar z=-3i$.
+~ Diviser ¦ divise
+| 0 ¦ $\dfrac1{3+4i}$ : combien ça fait ? Le $i$ en bas nous bloque.
+| 1 ¦ L'astuce : multiplier en haut et en bas par le conjugué du bas.
+| 2 ¦ En bas, $(3+4i)(3-4i)$ donne… ¦ ? 25 / $9-16$ / 7 ¦ $9+16$. Plus aucun $i$.
+| 3 ¦ $\frac{3-4i}{25}$, c'est-à-dire $0{,}12-0{,}16i$. C'est fini.
+~ Binôme ¦ triangleP
+| 2,1,-1 ¦ $(a+b)^2=1a^2+2ab+1b^2$. Les nombres 1, 2, 1 : c'est la ligne 2 du triangle de Pascal.
+| 3,1,-1 ¦ $(a+b)^3$ ? Ligne 3 : 1, 3, 3, 1. Donc $a^3+3a^2b+\dots$ ¦ ? $3ab^2+b^3$ / $ab^2+b^3$ ¦ La puissance de $a$ baisse, celle de $b$ monte.
+| 4,2,0 ¦ Dans $(a+b)^4$, le nombre devant $a^2b^2$ est… ¦ ? 6 / 4 / 2 ¦ $\binom42$ : on choisit les 2 parenthèses qui donnent $b$.
+| 3,1,-1 ¦ Avec des complexes, c'est pareil : $(1+i)^3=1+3i+3i^2+i^3=1+3i-3-i=-2+2i$.
 @cours
 ## L'ensemble $\mathbb C$
 :def Nombre complexe ¦ $z=a+ib$ avec $a,b$ réels et $i^2=-1$. $a=\text{Re}(z)$, $b=\text{Im}(z)$. $z=z'$ si et seulement si leurs parties réelles et imaginaires sont égales.

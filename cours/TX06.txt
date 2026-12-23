@@ -10,6 +10,27 @@
 ? Un polynôme de degré 3 à coefficients réels a pour racine $1+2i$. Une autre racine ? ¦ $1-2i$, son conjugué. La troisième est forcément réelle.
 * Démonstration ¦ On retire $P(a)$, qui vaut 0, pour faire apparaître des différences $z^k-a^k$, qu'on sait factoriser.
 * Démonstration#2 ¦ Chaque racine permet de sortir un facteur et fait baisser le degré de 1. On ne peut pas le faire plus de $n$ fois.
+~ Coefficients réels ¦ racines2
+| 0,0 ¦ $z^2-2z+c=0$. Avec $c=0$, deux racines réelles : 0 et 2.
+| 0,0 ¦ Augmente $c$. ¦ ! 0,Nombre c,-1,3.5,0.1,>,3 ¦ Les racines se rejoignent en 1, puis s'envolent, l'une en haut, l'autre en bas. Elles sont **conjuguées**.
+| 5,0 ¦ $z^2-2z+5=0$ : $\Delta=-16$. Une racine carrée de $-16$ ? ¦ ? $4i$ / $-4$ / $16i$ ¦ $(4i)^2=-16$.
+| 5,0 ¦ $z=\frac{2\pm4i}2=1\pm2i$. La même formule qu'en première, avec $i\sqrt{-\Delta}$.
+~ Somme et produit ¦ racines2
+| 5,1 ¦ $1+2i$ et $1-2i$. Leur somme : les $i$ s'annulent, il reste 2. C'est $-\frac ba$.
+| 5,1 ¦ Leur produit ? ¦ ? 5 / $1-4i$ / $-3$ ¦ $1^2+2^2$, c'est $\frac ca$.
+| 2,1 ¦ Change $c$ : la somme bouge-t-elle ? ¦ ! 0,Nombre c,-1,3.5,0.1,>,3 ¦ Jamais. Seul le produit suit $c$. Un bon moyen de vérifier tes racines.
+~ $z^n-a^n$ ¦ domino3
+| 0 ¦ Tu connais $z^2-a^2=(z-a)(z+a)$. Et avec des cubes ? On développe $(z-a)(z^2+az+a^2)$, sur deux lignes.
+| 0 ¦ Annule ce qui se compense. ¦ ! 0,Simplifier,0,1,0.1,>,1 ¦ Il ne reste que le premier et le dernier : $z^3-a^3$.
+| 1 ¦ Donc $z^3-8$ se factorise par… ¦ ? $z-2$ / $z-8$ / $z+2$ ¦ $8=2^3$. L'autre facteur est $z^2+2z+4$.
+~ Racine et facteur ¦ racinesn
+| 1 ¦ Un polynôme qui s'annule en $a$. On peut toujours le découper : $P(z)=(z-a)\,Q(z)$.
+| 2 ¦ Pour $P(z)=z^3-1$, une racine évidente ? ¦ ? 1 / 0 / 3 ¦ $1-1=0$. Donc $z^3-1=(z-1)(z^2+z+1)$.
+| 3 ¦ $Q$ a un degré de moins. Si $P$ est de degré 5, $Q$ est de degré… ¦ ? 4 / 5 / 1 ¦ On descend d'une marche à chaque racine trouvée.
+~ Nombre de racines ¦ racinesn
+| 2 ¦ Chaque racine prend un facteur, et chaque facteur coûte 1 degré.
+| 1 ¦ Monte jusqu'à 5 racines. ¦ ! 0,Nombre de racines,1,5,1,>,5 ¦ Il faut un polynôme de degré 5 au moins.
+| 3 ¦ Un polynôme de degré 3 peut-il avoir 4 racines ? ¦ ? Non / Oui ¦ Il faudrait 4 facteurs, donc un degré 4. Degré $n$ : **au plus** $n$ racines.
 @cours
 ## Second degré
 :prop Coefficients réels ¦ $az^2+bz+c=0$ avec $\Delta=b^2-4ac<0$ : deux solutions conjuguées $\frac{-b\pm i\sqrt{-\Delta}}{2a}$.

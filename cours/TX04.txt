@@ -10,6 +10,30 @@ Tu as des timbres à 5 et à 7 centimes. Quels montants peux-tu affranchir ? Et 
 ? $3x=7y$ avec des entiers. Que dire de $x$ ? ¦ 7 divise $3x$ et il est premier avec 3, donc 7 divise $x$ : $x=7k$, et $y=3k$.
 * Démonstration ¦ On montre que les deux paires ont exactement les mêmes diviseurs communs. Donc le plus grand est aussi le même.
 * Gauss par Bézout ¦ Bézout fabrique un 1. On multiplie tout par $c$, et $a$ se met à diviser chaque morceau.
+~ Algorithme d'Euclide ¦ carreaux
+| 84,36,0 ¦ Une pièce de 84 sur 36. On veut le plus grand carreau carré qui la couvre pile.
+| 84,36,0 ¦ Pose à chaque fois le plus grand carré possible. ¦ ! 2,Carrés posés,0,5,1,>,5 ¦ Le dernier carré mesure 12 : c'est le **PGCD** de 84 et 36.
+| 84,36,2 ¦ $84=2\times36+12$. Il reste 12 sur 36. Ce reste, c'est exactement… ¦ ? Une division euclidienne / Une soustraction de plus ¦ Et on recommence avec 36 et 12.
+| 84,36,5 ¦ $36=3\times12+0$. Reste nul, on s'arrête. Le PGCD est le dernier reste **non nul**.
+| 50,35,2 ¦ $\text{PGCD}(50,35)$ ? $50=35+15$, $35=2\times15+5$, $15=3\times5+0$. ¦ ? 5 / 15 / 0 ¦ Le dernier reste non nul.
+~ Premiers entre eux ¦ etoile
+| 12,3,4 ¦ 12 points. On saute de 3 en 3 : on revient vite au départ, et on rate des points.
+| 12,5,0 ¦ Essaie de 5 en 5. ¦ ! 2,Nombre de sauts,0,12,1,>,12 ¦ Tous les points sont touchés ! 5 et 12 sont **premiers entre eux** : leur PGCD est 1.
+| 12,4,3 ¦ 8 et 15 sont-ils premiers entre eux ? ¦ ? Oui / Non ¦ Aucun des deux n'est premier, mais ils n'ont aucun diviseur commun à part 1.
+~ Bézout ¦ sauts
+| 5,7,0,0 ¦ On avance par bonds de 5, on recule par bonds de 7. Peut-on tomber sur 1 ?
+| 5,7,3,0 ¦ Avec 3 bonds en avant, combien en arrière ? ¦ ! 3,Bonds en arrière,0,2,1,>,2 ¦ $3\times5-2\times7=1$. C'est le théorème de **Bézout**.
+| 6,3,3,2 ¦ Et avec des bonds de 6 et de 3 ? ¦ ? Impossible de tomber sur 1 / C'est possible ¦ On reste toujours sur des multiples de 3. Il faut que $a$ et $b$ soient premiers entre eux.
+| 5,7,3,2 ¦ Ça marche dans les deux sens : si $au+bv=1$, alors $a$ et $b$ sont premiers entre eux.
+~ Gauss ¦ briques
+| 60,1 ¦ $60=5\times12$. 4 divise 60. 4 n'a rien en commun avec 5…
+| 5,12 ¦ … donc les briques de 4, qui sont $2\times2$, viennent forcément de… ¦ ? 12 / 5 ¦ C'est le théorème de **Gauss** : si $a\mid bc$ et si $a$, $b$ sont premiers entre eux, alors $a\mid c$.
+| 6,10 ¦ Attention : 4 divise $6\times10=60$, mais 4 ne divise ni 6 ni 10. Pourquoi ? ¦ ? 4 et 6 ont un diviseur commun / 60 est trop grand ¦ Un 2 vient de 6, l'autre de 10. L'hypothèse est indispensable.
+~ Équation $ax+by=c$ ¦ reseau
+| 5,7,1 ¦ $5x+7y=1$ : une droite. On cherche ses points à coordonnées **entières**.
+| 5,7,1 ¦ Une solution : $(3\,;-2)$. Les autres se trouvent en avançant de… ¦ ? 7 à droite et 5 en bas / 5 à droite et 7 en bas ¦ On ajoute $5\times7$ et on enlève $7\times5$ : le total ne change pas.
+| 6,4,3 ¦ $6x+4y=3$ : aucun point entier. À gauche, tout est pair. ¦ ? 2 ne divise pas 3 / La droite est mal tracée ¦ Il faut que le PGCD de $a$ et $b$ divise $c$.
+| 5,7,2 ¦ La recette : vérifier le PGCD, trouver une solution avec Euclide, puis soustraire et utiliser Gauss pour avoir **toutes** les autres.
 @cours
 ## PGCD
 :prop Algorithme d'Euclide ¦ Si $a=bq+r$, alors $\text{PGCD}(a,b)=\text{PGCD}(b,r)$. On divise jusqu'au reste nul : le PGCD est le **dernier reste non nul**.

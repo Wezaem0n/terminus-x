@@ -9,6 +9,39 @@ Une photo est un tableau de nombres. La faire tourner, la flouter, la compresser
 # L'identité et l'inverse ¦ La matrice $I$, avec des 1 sur la diagonale et des 0 ailleurs, ne change rien : c'est le « 1 » des matrices. ¦ L'**inverse** $A^{-1}$ défait ce que fait $A$ : $A\times A^{-1}=I$. Pour une $2\times2$, il existe si $ad-bc\neq0$. Ce nombre s'appelle le **déterminant**.
 # À quoi ça sert ¦ Un système d'équations devient une seule ligne : $AX=B$, donc $X=A^{-1}B$. Et une évolution répétée (populations, itinéraires, images de jeux vidéo) devient une **puissance** de matrice : $U_n=A^nU_0$.
 ? Le système $2x+y=5$, $x+3y=5$ : quelle matrice $A$ ? ¦ $\begin{pmatrix}2&1\\1&3\end{pmatrix}$ : les nombres devant $x$ et $y$, ligne par ligne.
+~ Produit ¦ matprod
+| 0 ¦ Pour remplir la première case : la ligne 1 (bleu) contre la colonne 1 (orange). On multiplie deux à deux, on additionne.
+| 0 ¦ Remplis les quatre cases. ¦ ! 0,Case,0,3,1,>,3 ¦ Toujours pareil : **ligne** de gauche, **colonne** de droite.
+| 2 ¦ Pour que ça marche, il faut autant de colonnes à gauche que de… ¦ ? Lignes à droite / Colonnes à droite ¦ Une ligne de 2 se marie avec une colonne de 2.
+| 3 ¦ Attention, l'ordre compte : en général $AB\neq BA$.
+~ Identité, inverse ¦ deforme
+| 1,0,0,1 ¦ Une matrice peut déformer un dessin. Celle-ci, avec des 1 en diagonale, ne change rien : c'est l'**identité** $I$.
+| 2,0,0,2 ¦ Celle-ci double tout. Pour revenir en arrière, il faut… ¦ ? Diviser par 2 / Multiplier par −2 ¦ Son **inverse** a $\frac12$ sur la diagonale.
+| 0.5,0,0,0.5 ¦ Faire puis défaire, c'est ne rien faire : $AA^{-1}=I$.
+~ Ordre 2 ¦ deforme
+| 1.5,0.5,0.5,1 ¦ $ad-bc$ mesure l'agrandissement des surfaces. Ici, tout est multiplié par $1{,}25$.
+| 1.5,1,0.5,1 ¦ Diminue $a$ jusqu'à annuler $ad-bc$. ¦ ! 0,Nombre a,0.5,2,0.1,<,0.5 ¦ La maison est écrasée sur une droite. Impossible de la redresser : pas d'**inverse**.
+| 2,1,1,1 ¦ Pour $\begin{pmatrix}2&1\\1&1\end{pmatrix}$, $ad-bc$ vaut… ¦ ? 1 / 3 / 2 ¦ $2\times1-1\times1$. Non nul : inversible.
+| 2,1,1,1 ¦ L'inverse : on échange $a$ et $d$, on change le signe de $b$ et $c$, on divise par $ad-bc$. Ici $\begin{pmatrix}1&-1\\-1&2\end{pmatrix}$.
+~ Système ¦ croise
+| 2 ¦ Deux équations, deux droites. La solution est leur croisement. On peut tout écrire d'un coup : $AX=B$.
+| 2 ¦ Fais tourner la droite orange pour perdre la solution. ¦ ! 0,Pente,-1,2,0.1,<,-1 ¦ Droites parallèles : la matrice n'a plus d'inverse.
+| 2 ¦ Si $A$ a un inverse, $AX=B$ donne… ¦ ? $X=A^{-1}B$ / $X=BA^{-1}$ ¦ On multiplie **à gauche** des deux côtés. L'ordre compte.
+~ Transformations du plan ¦ deforme
+| 0.866,-0.5,0.5,0.866 ¦ Une rotation de 30°. La flèche orange montre où va $(1\,;0)$ : c'est la première colonne. La verte, la deuxième.
+| 0,-1,1,0 ¦ Quart de tour. $(1\,;0)$ arrive en… ¦ ? $(0\,;1)$ / $(1\,;0)$ / $(-1\,;0)$ ¦ On le lit dans la première colonne.
+| 1,0,0,1 ¦ Penche la maison. ¦ ! 1,Nombre b,-1,1.5,0.1,>,1 ¦ Le sol ne bouge pas, le toit glisse. La surface reste la même : $ad-bc=1$.
+| 0.5,-0.866,0.866,0.5 ¦ Une rotation de 30° puis encore une de 30° ? On multiplie les deux matrices, et on obtient celle de… ¦ ? 60° / 900° ¦ Enchaîner, c'est multiplier.
+~ Puissances ¦ telesc
+| 1,0 ¦ $A=PDP^{-1}$, avec $D$ diagonale. Pourquoi c'est pratique ?
+| 3,0 ¦ On multiplie $A$ par elle-même. Regarde les $P^{-1}P$ au milieu. ¦ ! 1,Simplifier,0,1,0.1,>,1 ¦ Chacun vaut $I$ et disparaît. Il reste $PD^3P^{-1}$.
+| 4,1 ¦ Et $D^n$ est facile : si $D=\begin{pmatrix}2&0\\0&3\end{pmatrix}$, $D^4$ a sur sa diagonale… ¦ ? 16 et 81 / 8 et 12 ¦ $2^4$ et $3^4$. On met chaque nombre à la puissance.
+| 2,1 ¦ Dans une copie, on le prouve par **récurrence**.
+~ $U_{n+1}=AU_n+C$ ¦ aimant
+| 0 ¦ À chaque étape, un point est transformé puis décalé. Où va-t-il ?
+| 0 ¦ Avance. ¦ ! 0,Étapes n,0,14,1,>,12 ¦ Il tourne autour de $X$, un point qui ne bouge pas.
+| 6 ¦ $X$ ne bouge pas, donc il vérifie… ¦ ? $X=AX+C$ / $X=0$ / $X=C$ ¦ Comme le point fixe des suites arithmético-géométriques.
+| 6 ¦ On regarde l'écart à $X$ : il est juste multiplié par $A$ à chaque fois. Donc $U_n-X=A^n(U_0-X)$.
 @cours
 ## Calculer
 :def Produit ¦ Le coefficient ligne $i$, colonne $j$ de $AB$ est le produit de la ligne $i$ de $A$ par la colonne $j$ de $B$. Il faut autant de colonnes dans $A$ que de lignes dans $B$.

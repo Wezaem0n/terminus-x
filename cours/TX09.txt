@@ -10,6 +10,24 @@ fig racines
 ? Les solutions de $z^4=1$ ? ¦ $1$, $i$, $-1$, $-i$ : un carré.
 ? Comment trouver celles de $z^3=8$ ? ¦ La distance d'abord : $2^3=8$. Puis on multiplie les trois racines de l'unité par 2 : même triangle, deux fois plus grand.
 * Démonstration ¦ Élever à la puissance $n$ multiplie l'angle par $n$. On cherche donc les angles qui, multipliés par $n$, font un nombre entier de tours.
+~ Le quotient magique ¦ quotient
+| 1.2,50 ¦ Trois points. $b-a$ est le trajet de A à B, $c-a$ celui de A à C. On les divise : $\dfrac{c-a}{b-a}$.
+| 1.2,50 ¦ Diviser, c'est diviser les longueurs et soustraire les angles. Le module du quotient est… ¦ ? $\frac{AC}{AB}$ / $\frac{AB}{AC}$ / $BC$ ¦ Et son argument est l'angle entre $\overrightarrow{AB}$ et $\overrightarrow{AC}$.
+| 1.2,50 ¦ Fais un angle droit. ¦ ! 1,Angle en degrés,0,180,5,>,90 ¦ Un seul nombre contient l'angle **et** le rapport des longueurs.
+~ Lire une figure ¦ quotient
+| 1,90 ¦ On calcule le quotient et on trouve $i$. Module 1 : $AC=AB$. Argument 90° : angle droit. Triangle **rectangle isocèle**.
+| 1.4,180 ¦ On trouve un réel, $-1{,}4$. Les points sont… ¦ ? Alignés / Sur un cercle ¦ L'angle est 0 ou 180°.
+| 0.7,90 ¦ On trouve $0{,}7i$. Le triangle est… ¦ ? Rectangle en A / Équilatéral ¦ Imaginaire pur : angle droit, mais longueurs différentes.
+| 1,20 ¦ Fabrique un triangle équilatéral. ¦ ! 1,Angle en degrés,0,60,5,>,60 ¦ Deux côtés égaux et 60° : le quotient est $\text e^{i\pi/3}$.
+~ Racines $n$-ièmes de l'unité ¦ ngone
+| 4,0 ¦ $z^4=1$. Quel angle, répété 4 fois, ramène au départ ? 90°, bien sûr. Mais aussi 0°, 180° et 270°.
+| 3,0 ¦ $z^3=1$ : combien de solutions ? ¦ ? 3 / 1 / 2 ¦ Tu connaissais 1. Les deux autres sont complexes : $j$ et $\bar j$.
+| 3,0 ¦ Monte jusqu'à 6. ¦ ! 0,Nombre n,2,12,1,>,6 ¦ Un hexagone ! Les solutions sont $\text e^{2ik\pi/n}$, régulièrement espacées.
+| 8,0 ¦ Toutes sont sur le cercle de rayon 1, car $|z|^n=1$ donne $|z|=1$.
+~ Polygone et somme ¦ ngone
+| 5,0 ¦ 5 racines : un pentagone régulier. Pour $n\geq3$, elles forment toujours un polygone régulier.
+| 5,1 ¦ On additionne les 5 nombres : on met les flèches bout à bout. On revient au départ. La somme vaut… ¦ ? 0 / 5 / 1 ¦ Toutes les directions s'équilibrent.
+| 3,1 ¦ Essaie avec 8. ¦ ! 0,Nombre n,2,12,1,>,8 ¦ Le chemin se referme toujours. Pour $n=3$ : $1+j+\bar j=0$.
 @cours
 ## Angles et distances
 :prop Le quotient magique ¦ Pour $A,B,C$ distincts deux à deux : $\left|\frac{c-a}{b-a}\right|=\frac{AC}{AB}$ et $\arg\frac{c-a}{b-a}=(\overrightarrow{AB},\overrightarrow{AC})$.
