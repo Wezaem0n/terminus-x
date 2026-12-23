@@ -23,6 +23,77 @@ fig parab
 = Règle du signe ¦ On veut savoir où le trinôme est positif et où il est négatif, sans calculer partout. Pense à la courbe : elle ne change de côté qu'en traversant l'axe, donc aux racines. ¦ « du signe de $a$ » :: positif si $a>0$, négatif si $a<0$ ¦ « entre les racines » :: entre les deux solutions, c'est l'inverse ¦ ex: $x^2+2x-8$, $a=1>0$, racines $-4$ et $2$. Positif avant $-4$, négatif entre $-4$ et $2$, positif après $2$. Test : pour $x=0$ on trouve $-8$, bien négatif. ¦ !: Un doute ? Teste avec $x=0$, c'est gratuit.
 * D'où vient $\Delta$ ? (à connaître) ¦ On refait, avec des lettres, l'astuce du « carré à compléter » que tu as vue plus haut avec des nombres. ¦ On sort $a$ devant pour avoir un $x^2$ tout seul. Développe pour vérifier : $a\times\frac ba=b$. ¦ La moitié de $\frac ba$ est $\frac b{2a}$. En développant $\left(x+\frac b{2a}\right)^2$, on obtient $x^2+\frac bax$ plus un carré en trop, qu'on retire. ¦ On met les deux fractions sur $4a^2$ : $\frac ca=\frac{4ac}{4a^2}$. Le nombre $b^2-4ac$ apparaît tout seul. On lui donne un nom, $\Delta$. ¦ L'expression entre crochets doit valoir 0, puisque $a\neq0$. On passe $\Delta$ de l'autre côté. ¦ On prend la racine des deux côtés, avec $+$ **et** $-$, puis on retire $\frac b{2a}$.
 * En développant ¦ On écrit la même fonction de deux façons, et on compare les nombres un par un. ¦ On développe normalement, puis on regroupe les $x$. ¦ Deux polynômes égaux pour tout $x$ ont les mêmes coefficients : celui de $x$ est $b$, celui tout seul est $c$. Il reste à diviser par $a$.
+~ Trinôme du second degré ¦ ballon
+| 0,0 ¦ Tu lances un ballon droit vers le haut. On filme, et on note sa hauteur à chaque instant.
+| 2,0 ¦ Il monte, de moins en moins vite. Au bout de 2 secondes, il est à 20 mètres et il s'arrête un tout petit instant.
+| 2,1 ¦ Que se passe-t-il ensuite, entre 2 et 4 secondes ? ¦ ? Il redescend, comme un reflet de la montée / Il redescend deux fois plus vite / Il continue de monter ¦ La courbe est symétrique. Elle met autant de temps à descendre qu'à monter.
+| 4,1 ¦ Cette arche s'appelle une **parabole**. Une droite ne sait pas faire demi-tour. Pour tourner, il faut un carré.
+| 1,1 ¦ Ici, la hauteur après $x$ secondes est $-5x^2+20x$. Vérifie avec $x=1$. ¦ ? 15 mètres / 25 mètres / 5 mètres ¦ $-5\times1^2+20\times1=-5+20=15$. C'est bien ce que montre le dessin.
+| 4,1 ¦ Dans $-5x^2+20x$, on lit trois nombres. Devant $x^2$ : $a=-5$. Devant $x$ : $b=20$. Tout seul : rien, donc $c=0$.
+| 4,1 ¦ Le nombre $a$ décide du sens. $a$ négatif : une arche, comme ici. $a$ positif : un sourire. Et $3x^2-5x+2$ ? ¦ ? Un sourire / Une arche ¦ $a=3$ est positif : la courbe est tournée vers le haut.
+| 4,1 ¦ Tu as tout. Un **trinôme du second degré**, c'est $ax^2+bx+c$, avec $a\neq0$. Si $a$ valait 0, il n'y aurait plus de carré, donc plus de demi-tour.
+~ Forme canonique ¦ para
+| 1,0,0,0 ¦ Voici la courbe la plus simple : $x^2$. Son point le plus bas, le **sommet**, est en $(0\,;0)$.
+| 1,3,0,1 ¦ On la fait glisser de 3 vers la droite. Elle s'écrit maintenant $(x-3)^2$.
+| 1,3,0,1 ¦ Bizarre : on va à droite, et pourtant on écrit **moins** 3. Pourquoi ? Cherche quel $x$ donne 0 dans $(x-3)^2$. ¦ ? 3 / −3 / 0 ¦ Un carré n'est jamais négatif. Le plus petit résultat est 0, et on l'obtient avec $x=3$. Le sommet est donc en 3.
+| 1,3,-4,1 ¦ On la descend de 4 : $(x-3)^2-4$. Le sommet est en $(3\,;-4)$. Tu vois : on **lit** le sommet dans la formule.
+| 1,3,-4,1 ¦ À toi. Déplace la courbe jusqu'à écrire $(x-5)^2-4$. ¦ ! 1,Déplacement horizontal,-3,5,0.5,>,5 ¦ Le sommet est en $(5\,;-4)$.
+| 1,-2,1,1 ¦ Et ici, le sommet est en $(-2\,;1)$. Quelle est la formule ? ¦ ? $(x+2)^2+1$ / $(x-2)^2+1$ / $(x+1)^2-2$ ¦ $x-(-2)$, c'est $x+2$. Il s'annule bien pour $x=-2$.
+| 2,3,-5,1 ¦ Dernier réglage : le nombre devant. Avec $2(x-3)^2-5$, la courbe est plus serrée, mais le sommet n'a pas bougé.
+| 2,3,-5,1 ¦ Tout trinôme peut s'écrire comme ça. Prends $2x^2-12x+13$. Le sommet est en $\alpha=-\frac b{2a}=\frac{12}{4}=3$.
+| 2,3,-5,1 ¦ Pour la hauteur $\beta$, on remplace $x$ par 3 : que vaut $2\times9-12\times3+13$ ? ¦ ? −5 / 5 / −13 ¦ $18-36+13=-5$. Donc $2x^2-12x+13=2(x-3)^2-5$. C'est la courbe du dessin.
+| 2,3,-5,1 ¦ Tu as tout. $a(x-\alpha)^2+\beta$ : $a$ ouvre ou serre, $\alpha$ dit où est le sommet, $\beta$ dit à quelle hauteur.
+~ Discriminant ¦ parab
+| 8 ¦ Résoudre $x^2-4x+8=0$, c'est demander : où la courbe touche-t-elle la ligne horizontale ?
+| 8 ¦ Regarde bien. Combien de fois la touche-t-elle ? ¦ ? Jamais / Une fois / Deux fois ¦ Elle passe entièrement au-dessus. L'équation n'a aucune solution.
+| 8 ¦ En bas s'affiche un nombre, $\Delta$. Fais descendre la courbe en baissant $c$, jusqu'à ce qu'elle coupe la ligne en deux points. ¦ ! 0,Valeur de c,-2,8,0.5,<,1 ¦ Deux points blancs, donc deux solutions. Et $\Delta$ est devenu positif.
+| 4 ¦ Entre les deux, il y a un cas très précis : la courbe **frôle** la ligne. Combien vaut $\Delta$ ? ¦ ? 0 / 4 / 16 ¦ Une seule solution, et $\Delta=0$. C'est la frontière entre « aucune » et « deux ».
+| 1 ¦ Donc un seul nombre annonce tout. Négatif : aucune solution. Nul : une. Positif : deux. On l'appelle le **discriminant**, parce qu'il fait le tri.
+| 1 ¦ On le calcule sans rien dessiner : $\Delta=b^2-4ac$. Pour $x^2-4x+1$ : $\Delta=(-4)^2-4\times1\times1=12$.
+| -2 ¦ Essaie avec $x^2-4x-2$. Attention aux signes : $c=-2$. ¦ ? 24 / 8 / −24 ¦ $(-4)^2-4\times1\times(-2)=16+8=24$. Moins par moins donne plus.
+~ Solutions de $ax^2+bx+c=0$ ¦ carre
+| 0,0 ¦ On veut résoudre $x^2+6x=16$. Le problème : $x$ apparaît deux fois. Impossible de l'isoler.
+| 0,0 ¦ L'idée a près de 4 000 ans : dessiner. $x^2$ est un carré de côté $x$. $6x$ est un rectangle, coupé ici en deux morceaux de $3x$.
+| 1,0 ¦ On déplace un des deux morceaux en dessous. On n'a rien ajouté : l'aire vaut toujours $x^2+6x$, donc 16.
+| 1,1 ¦ C'est presque un grand carré. Il manque juste le coin. Quelle est son aire ? ¦ ? 9 / 6 / 3 ¦ Le coin est un petit carré de côté 3 : $3\times3=9$.
+| 1,1 ¦ On ajoute 9 des deux côtés. À gauche, le grand carré est complet : $(x+3)^2$. À droite : $16+9=25$.
+| 1,1 ¦ Maintenant $(x+3)^2=25$, et $x$ n'apparaît plus qu'une fois. Quels nombres ont pour carré 25 ? ¦ ? 5 et −5 / 5 seulement / 12,5 ¦ $5^2=25$ et $(-5)^2=25$ aussi. C'est pour ça qu'il y a **deux** solutions.
+| 1,1 ¦ Donc $x+3=5$, qui donne $x=2$. Ou $x+3=-5$, qui donne $x=-8$. Vérifie : $2^2+6\times2=4+12=16$.
+| 1,1 ¦ Refaire ce dessin à chaque fois serait long. On l'a donc fait une fois pour toutes avec des lettres, et le résultat est la formule : $\dfrac{-b\pm\sqrt\Delta}{2a}$.
+| 1,1 ¦ Teste-la sur la même équation, écrite $x^2+6x-16=0$ : $\Delta=36+64=100$, et $\sqrt{100}=10$. Que donne $\dfrac{-6+10}{2}$ ? ¦ ? 2 / 8 / −2 ¦ On retrouve 2. Et avec le moins : $\frac{-6-10}{2}=-8$. Ce sont les mêmes solutions.
+| 1,1 ¦ Le $\pm$, ce sont le 5 et le −5 de tout à l'heure. Si $\Delta$ est négatif, il faudrait un carré négatif : impossible, donc aucune solution.
+~ Forme factorisée ¦ rac
+| 1,5,1,0,0,0 ¦ Cette courbe coupe la ligne en deux endroits : 1 et 5. Ce sont ses **racines**.
+| 1,5,1,0,1,3 ¦ On cherche une formule qui donne 0 en 1 et 0 en 5. Un produit vaut 0 dès qu'un de ses morceaux vaut 0. Quel produit marche ? ¦ ? $(x-1)(x-5)$ / $(x+1)(x+5)$ / $(x-1)+(x-5)$ ¦ En $x=1$ le premier morceau est nul. En $x=5$, c'est le second.
+| 1,5,1,0,1,3 ¦ Promène le point jusqu'à la racine 5 et surveille le résultat. ¦ ! 5,Valeur de x,0,6,0.5,>,5 ¦ $(5-1)\times(5-5)=4\times0=0$.
+| 1,5,-1,0,0,0 ¦ On retourne la courbe : ${-(x-1)(x-5)}$. Les racines ne bougent pas. Le nombre $a$ devant change la forme, pas les racines.
+| 3,3,1,0,0,0 ¦ Et si les deux racines se rejoignent en 3 ? La formule devient… ¦ ? $(x-3)^2$ / $x-3$ / $(x-3)(x+3)$ ¦ $(x-3)(x-3)$, c'est $(x-3)^2$. C'est le cas $\Delta=0$ : la courbe frôle la ligne.
+| 1,5,1,0,0,0 ¦ Tu as tout. Avec deux racines : ${a(x-x_1)(x-x_2)}$. Si la courbe ne touche jamais la ligne, il n'y a pas de racine, donc pas de factorisation.
+~ Somme et produit des racines ¦ corde
+| 1,6 ¦ Une corde de 6 mètres. Tu la coupes en deux morceaux : 1 et 5. Avec ces morceaux, tu fais les côtés d'un rectangle.
+| 1,6 ¦ La **somme** des morceaux vaut toujours 6. Le **produit**, lui, change selon l'endroit où tu coupes. Trouve une coupe qui donne au moins 8. ¦ ! 0,Premier morceau,0.5,3,0.5,>,2 ¦ 2 et 4 : somme 6, produit 8.
+| 2,6 ¦ Développe maintenant ${(x-2)(x-4)}$. Tu trouves $x^2-6x+8$. Où retrouves-tu la somme et le produit ? ¦ ? 6 devant x, 8 tout seul / 8 devant x, 6 tout seul / Nulle part ¦ Somme $2+4=6$, avec un signe moins devant. Produit $2\times4=8$.
+| 2,6 ¦ Donc un trinôme cache la somme et le produit de ses racines. On peut les lire **sans rien résoudre**.
+| 3,7 ¦ À toi : $x^2-7x+12$. Cherche deux nombres de somme 7 et de produit 12. ¦ ? 3 et 4 / 2 et 6 / 5 et 2 ¦ $3+4=7$ et $3\times4=12$. Ce sont les racines.
+| 3,7 ¦ S'il y a un nombre $a$ devant $x^2$, on divise d'abord tout par $a$. D'où : somme $=-\frac ba$ et produit $=\frac ca$.
+~ Racine évidente ¦ rac
+| 1,5,1,0,1,0 ¦ On veut les racines de $x^2-6x+5$. Avant de sortir $\Delta$, on essaie des nombres faciles : 1, −1, 2, −2.
+| 1,5,1,0,1,1 ¦ On essaie 1 : $1-6+5$. Alors ? ¦ ? Ça fait 0, donc 1 est racine / Ça fait 12 / Ça fait −1 ¦ Une racine trouvée en cinq secondes.
+| 1,5,1,0,1,1 ¦ Pour l'autre, on utilise le produit : 1 fois combien donne 5 ? ¦ ? 5 / 6 / −5 ¦ Le produit des racines vaut $\frac ca=5$. Si l'une est 1, l'autre est 5.
+| 1,5,1,0,1,5 ¦ Vérifie : $25-30+5=0$. C'est bon. Et si aucun nombre facile ne marche, tu reviens à $\Delta$. Tu n'as rien perdu.
+~ Règle du signe ¦ rac
+| 1,5,1,0,0,0 ¦ Parfois, on ne cherche pas où ça vaut 0, mais où c'est **positif** ou **négatif**. Autrement dit : quand la courbe est-elle au-dessus de la ligne ?
+| 1,5,1,1,0,0 ¦ En bleu, elle est au-dessus. En orange, en dessous. Elle ne change de côté qu'en passant par une racine.
+| 1,5,1,1,1,0 ¦ Va chercher un $x$ qui donne un résultat positif, à droite de 5. ¦ ! 5,Valeur de x,0,7,0.5,>,5.5 ¦ Positif. Et à gauche de 1, c'est positif aussi.
+| 1,5,1,1,0,0 ¦ Ici $a=1$ est positif. À l'extérieur des racines : positif. Entre les deux : négatif. L'extérieur a le même signe que $a$.
+| 1,5,-1,1,0,0 ¦ On retourne la courbe : $a=-1$. Entre les racines, c'est maintenant… ¦ ? Positif / Négatif ¦ L'arche passe au-dessus de la ligne entre 1 et 5. L'extérieur est négatif, comme $a$.
+| -1,3,-1,1,0,0 ¦ Résous $-x^2+2x+3\geq0$. Les racines sont −1 et 3. Où est-ce positif ou nul ? ¦ ? Entre −1 et 3, racines comprises / À l'extérieur / Partout ¦ $a$ est négatif, donc c'est positif entre les racines. On écrit $[-1\,;3]$.
+| -1,3,-1,1,0,0 ¦ Tu as tout. **Du signe de $a$, sauf entre les racines.** Et s'il n'y a pas deux racines, la courbe ne traverse jamais la ligne : c'est partout du signe de $a$.
+~ Quelle forme choisir ? ¦ rac
+| 1,5,1,0,0,0 ¦ Une même courbe, trois façons de l'écrire : $x^2-6x+5$, $(x-3)^2-4$ et $(x-1)(x-5)$. Chacune répond **tout de suite** à une question.
+| 1,5,1,0,1,3 ¦ « Quel est le point le plus bas ? » Laquelle prends-tu ? ¦ ? $(x-3)^2-4$ / $x^2-6x+5$ / $(x-1)(x-5)$ ¦ On y lit le sommet : $(3\,;-4)$.
+| 1,5,1,1,0,0 ¦ « Où est-ce que ça vaut 0 ? Où est-ce négatif ? » ¦ ? $(x-1)(x-5)$ / $x^2-6x+5$ / $(x-3)^2-4$ ¦ On y lit les racines, et donc le signe.
+| 1,5,1,0,1,0 ¦ « Combien ça vaut pour $x=0$ ? » Avec $x^2-6x+5$, on lit directement 5. Avant de calculer, demande-toi toujours quelle forme répond à ta question.
 @cours
 ## Forme développée, forme canonique
 :def Trinôme du second degré ¦ C'est une fonction qui s'écrit $f(x)=ax^2+bx+c$, avec $a\neq 0$. Sa courbe est une **parabole** : tournée vers le haut si $a>0$, vers le bas si $a<0$.

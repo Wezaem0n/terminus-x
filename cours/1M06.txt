@@ -24,6 +24,51 @@ fig secante
 * Dérivée de $\frac1x$ (à connaître) ¦ Même méthode. La seule difficulté est de soustraire deux fractions. ¦ On met au même dénominateur $a(a+h)$. En haut, $a-(a+h)=-h$. ¦ Diviser par $h$ fait disparaître le $h$ du haut. ¦ Quand $h$ devient minuscule, $a+h$ devient $a$, donc le bas devient $a^2$.
 * $\sqrt x$ n'est pas dérivable en $0$ (à connaître) ¦ On calcule la pente comme d'habitude, et on constate qu'elle explose au lieu de se stabiliser. ¦ $\frac{\sqrt h}h=\frac{\sqrt h}{\sqrt h\times\sqrt h}=\frac1{\sqrt h}$. ¦ Essaie : $h=0{,}01$ donne 10, $h=0{,}0001$ donne 100. La pente devient infinie : la tangente est debout.
 * Dérivée d'un produit (à connaître) ¦ On veut faire apparaître les pentes de $u$ et de $v$, alors qu'elles sont mélangées. L'astuce : ajouter et retirer la même chose. ¦ Ajouter puis retirer un terme ne change rien, mais permet de couper l'expression en deux morceaux où l'on peut factoriser. ¦ Chaque morceau contient maintenant un taux de variation, celui de $u$ ou celui de $v$. ¦ Les taux deviennent $u'(a)$ et $v'(a)$, et $v(a+h)$ devient $v(a)$.
+~ Taux de variation ¦ skate
+| 0,0.05,2 ¦ Tu descends une pente en skate. Après $t$ secondes, tu as parcouru $t^2$ mètres. Tu vas de plus en plus vite.
+| 1,2,0 ¦ Entre 1 s et 3 s, quelle est ta vitesse **moyenne** ? Tu passes de 1 m à 9 m.
+| 1,2,0 ¦ Combien de mètres, en combien de secondes ? ¦ ? 8 m en 2 s / 9 m en 3 s / 8 m en 3 s ¦ $9-1=8$ mètres et $3-1=2$ secondes. Donc $8\div2=4$ m/s.
+| 1,2,0 ¦ Sur le dessin, c'est la **pente** de la droite bleue : elle monte de 8 quand on avance de 2. Vitesse moyenne et pente, c'est le même calcul.
+| 1,1,0 ¦ Et entre 1 s et 2 s ? Tu passes de 1 m à 4 m. ¦ ? 3 m/s / 4 m/s / 2 m/s ¦ $\frac{4-1}{2-1}=3$.
+| 1,2,0 ¦ Avec des lettres. Départ : $a$. Écart : $h$. Arrivée : $a+h$. Le taux de variation est $\dfrac{f(a+h)-f(a)}h$.
+| 1,2,0 ¦ En haut, « combien on a monté ». En bas, « combien on a avancé ». La droite qui passe par les deux points s'appelle une **sécante**.
+~ Nombre dérivé ¦ skate
+| 1,2,0 ¦ La vitesse moyenne ne dit pas tout. Un compteur, lui, donne ta vitesse **à l'instant** 1 s. Comment fait-on ?
+| 1,2,0 ¦ On ne peut pas prendre un écart de 0 : on diviserait par 0. Alors on prend un écart **de plus en plus petit**.
+| 1,2,0 ¦ Rapproche les deux points, jusqu'à 0,1 s d'écart. Surveille la pente. ¦ ! 1,Écart h,0.05,2,0.05,<,0.1 ¦ 3 ; 2,5 ; 2,2 ; 2,1… Elle se rapproche d'un nombre.
+| 1,0.05,0 ¦ De quel nombre la pente se rapproche-t-elle ? ¦ ? 2 / 1 / 0 ¦ Avec un écart de 0,05, on a 2,05. Plus l'écart est petit, plus on est près de 2.
+| 1,0,1 ¦ Ce nombre, 2, est le **nombre dérivé** en 1. On le note $f'(1)=2$. Ta vitesse à l'instant 1 s est de 2 m/s.
+| 1,0,1 ¦ La droite ne coupe plus la courbe en deux points proches : elle la **touche**. C'est la **tangente**, et sa pente est $f'(1)$.
+| 1,0,1 ¦ Par le calcul : $\frac{(1+h)^2-1}h=\frac{2h+h^2}h=2+h$. Quand $h$ devient minuscule, que reste-t-il ? ¦ ? 2 / 0 / h ¦ $2+h$ se rapproche de 2. Le calcul et le dessin disent la même chose.
+| 1,0,1 ¦ Tu as tout. $f'(a)$ : le nombre dont s'approche le taux de variation quand $h$ tend vers 0. C'est la **pente de la courbe à cet endroit**.
+~ Équation de la tangente ¦ tangente
+| 1,1 ¦ La courbe de $f(x)=x^2+1$, et sa tangente au point d'abscisse 1.
+| 1,12 ¦ On zoome très fort. La courbe et la droite se confondent presque. La tangente, c'est la droite qui **ressemble le plus** à la courbe à cet endroit.
+| 1,1 ¦ Pour écrire une droite, il faut un point et une pente. Le point est sur la courbe. Quelle est sa hauteur ? ¦ ? $f(1)=2$ / $f'(1)=2$ / $1$ ¦ $f(1)=1^2+1=2$. Le point est $(1\,;2)$. $f$ donne la **hauteur**.
+| 1,1 ¦ La pente, c'est $f'(1)$. Ici elle vaut aussi 2, un hasard. $f'$ donne la **pente**.
+| 1,1 ¦ On part du point, à la hauteur 2. Si on avance de 1, de combien monte la droite ? ¦ ? 2 / 1 / 4 ¦ La pente est justement ce qu'on monte quand on avance de 1.
+| 1,1 ¦ Pour aller de 1 à $x$, on avance de $(x-1)$. On monte donc de $2\times(x-1)$. D'où $y=2(x-1)+2$.
+| 1,1 ¦ Avec des lettres : $y=f'(a)(x-a)+f(a)$. La **hauteur de départ** $f(a)$, plus la **pente** fois **ce dont on a avancé**.
+| -1,1 ¦ À toi, au point d'abscisse $-1$. La hauteur est 2, la pente est −2. L'équation ? ¦ ? $y=-2(x+1)+2$ / $y=-2(x-1)+2$ / $y=2(x+1)-2$ ¦ $x-(-1)=x+1$. Attention à ce signe, c'est l'erreur la plus fréquente.
+~ Fonctions de référence ¦ pentes
+| -3,0 ¦ En haut, la courbe de $x^2$. En bas, on note sa **pente** à chaque endroit.
+| 0,0 ¦ Tout en bas de la courbe, en 0, la tangente est horizontale. Sa pente vaut… ¦ ? 0 / 1 / On ne peut pas savoir ¦ Une droite horizontale ne monte pas : pente 0.
+| 0,0 ¦ Avance jusqu'à 2 et note les pentes au passage. ¦ ! 0,Valeur de x,-3,3,0.5,>,2 ¦ En 1, la pente vaut 2. En 2, elle vaut 4.
+| 3,1 ¦ Les points orange sont alignés ! La pente est toujours le **double** de $x$. Donc la dérivée de $x^2$ est… ¦ ? $2x$ / $x^2$ / $2$ ¦ On n'a plus besoin de refaire le calcul à chaque point : $f'(x)=2x$ les donne toutes.
+| 3,1 ¦ Voilà ce qu'est une **fonction dérivée** : une machine qui, pour chaque $x$, donne la pente à cet endroit.
+| 3,1 ¦ Pour $x^n$, il y a une règle simple : la puissance descend devant, et on enlève 1 en haut. $x^3$ devient $3x^2$. Et $x^5$ ? ¦ ? $5x^4$ / $5x^5$ / $4x^5$ ¦ Le 5 descend devant, et $5-1=4$ reste en haut.
+| 3,1 ¦ Et un nombre tout seul, comme 7 ? Sa courbe est une droite horizontale. ¦ ? Sa dérivée est 0 / Sa dérivée est 7 / Sa dérivée est 1 ¦ Elle ne monte jamais, donc sa pente est 0 partout.
+| 3,1 ¦ Il reste deux dérivées à retenir : $\frac1x$ donne $-\frac1{x^2}$, et $\sqrt x$ donne $\frac1{2\sqrt x}$. Les démonstrations sont plus bas.
+~ Règles de calcul ¦ bandes
+| 0,0 ¦ Pour une somme, c'est simple : on dérive chaque morceau. $x^3+x^2$ donne $3x^2+2x$. Un nombre devant reste devant : $5x^2$ donne $5\times2x=10x$.
+| 0,0 ¦ Pour un **produit**, attention. Dessine $u\times v$ : c'est l'aire d'un rectangle.
+| 1,0 ¦ Un court instant plus tard, $u$ et $v$ ont un peu grandi tous les deux. L'aire gagnée, ce sont les deux bandes orange, plus un petit coin.
+| 1,0 ¦ Rends l'accroissement très petit et regarde le coin. ¦ ! 0,Accroissement,0.05,1,0.05,<,0.15 ¦ Le coin disparaît bien plus vite que les bandes. Il ne compte plus.
+| 0.3,0 ¦ Il reste deux bandes. À droite : $u$ grandit et la hauteur est $v$, soit $u'v$. En bas : $v$ grandit et la largeur est $u$, soit… ¦ ? $uv'$ / $u'v'$ / $uv$ ¦ La bande du bas a pour largeur $u$, et $v'$ donne son épaisseur.
+| 0.3,0 ¦ D'où la règle : $(uv)'=u'v+uv'$. **Pas** $u'v'$ : ce serait seulement le coin, justement ce qui ne compte pas.
+| 0.3,0 ¦ Teste sur $x\times x$ : $u=x$, $v=x$, et $u'=v'=1$. Que donne $u'v+uv'$ ? ¦ ? $2x$ / $1$ / $x^2$ ¦ $1\times x+x\times1=2x$. On retrouve la dérivée de $x^2$.
+| 0.3,0 ¦ Pour un quotient $\frac uv$, il y a un **moins** et on divise par $v^2$ : $\dfrac{u'v-uv'}{v^2}$. On commence toujours par dériver celui du haut.
+| 0,0 ¦ Et pour $(3x-1)^2$ ? La dérivée du carré donne $2(3x-1)$. Mais $3x-1$ avance 3 fois plus vite que $x$, donc on multiplie par 3. Résultat ? ¦ ? $6(3x-1)$ / $2(3x-1)$ / $3(3x-1)^2$ ¦ C'est la règle : $g(ax+b)$ a pour dérivée $a\,g'(ax+b)$.
 @cours
 ## Taux de variation et nombre dérivé
 :def Taux de variation ¦ Entre $a$ et $a+h$ (avec $h\neq0$), le taux de variation de $f$ est $$\frac{f(a+h)-f(a)}h.$$ C'est la pente de la sécante passant par les points d'abscisses $a$ et $a+h$.

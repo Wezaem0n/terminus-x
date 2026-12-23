@@ -23,6 +23,80 @@ fig arith
 * Terme général ¦ On empile toutes les marches, de la première à la dernière. ¦ Chaque égalité dit : « le suivant, c'est l'actuel plus $r$ ». On l'écrit $n$ fois. ¦ On ajoute tout ce qui est à gauche et tout ce qui est à droite. $u_1$ est des deux côtés : on le barre. $u_2$ aussi, etc. ¦ À gauche il ne reste que le dernier, $u_n$. À droite, le premier, $u_0$, et $n$ fois $r$.
 * Somme des entiers ¦ L'astuce attribuée à Gauss enfant : écrire la somme à l'endroit et à l'envers. ¦ Changer l'ordre d'une addition ne change pas le résultat, donc c'est bien le même $S$. ¦ Première colonne : $1+n$. Deuxième : $2+(n-1)=n+1$. Toujours pareil ! ¦ On a compté $S$ deux fois, il reste à diviser par 2.
 * Somme des puissances ¦ On fabrique une seconde somme presque identique à la première, pour que tout se simplifie quand on soustrait. ¦ Multiplier par $q$ décale chaque terme d'un cran : $1$ devient $q$, $q$ devient $q^2$… ¦ Tous les termes communs s'annulent. Il ne reste que le premier de $S$ et le dernier de $qS$. ¦ On met $S$ en facteur. On a le droit de diviser, car $q\neq1$.
+~ Suite numérique ¦ pts
+| 0,-1,0 ¦ Tu mets de l'argent dans une boîte. Au départ, 3 €. Puis tu notes ce qu'il y a dedans chaque semaine.
+| 0,4,0 ¦ 3, puis 5, puis 7, puis 9, puis 11… Une **suite**, c'est juste ça : une liste de nombres **dans un ordre**.
+| 0,4,0 ¦ Chaque nombre a une place, écrite en bas. La première place est la place 0. Quel nombre est à la place 2 ? ¦ ? 7 / 5 / 2 ¦ Place 0 : 3. Place 1 : 5. Place 2 : 7. Attention, on commence à compter à 0.
+| 0,4,0 ¦ On l'écrit $u_2=7$. Le petit 2 en bas n'est pas un calcul : c'est le **numéro de la place**. On dit « le terme de rang 2 ».
+| 0,4,0 ¦ Que veut dire $u_4=11$ ? ¦ ? À la place 4, il y a 11 / À la place 11, il y a 4 / 4 fois u fait 11 ¦ Le petit nombre est la place, l'autre est la valeur.
+| 0,7,0 ¦ Et $u_n$ ? C'est le terme à la place $n$, quand on ne veut pas dire laquelle. $(u_n)$, avec des parenthèses, désigne toute la liste.
+~ Deux façons de la donner ¦ pts
+| 1,0,0 ¦ Comment décrire une liste infinie ? Pas en l'écrivant ! Il y a deux façons.
+| 1,4,0 ¦ **Première façon : la formule directe.** Par exemple $u_n=n^2-3$. Tu veux la place 4 ? Tu remplaces $n$ par 4 : $16-3=13$.
+| 1,4,0 ¦ Et la place 100 ? ¦ ? 9 997 / 10 003 / Il faut d'abord calculer les 99 autres ¦ $100^2-3=10\,000-3=9\,997$. Une formule directe saute où elle veut.
+| 0,0,1 ¦ **Deuxième façon : la règle de passage.** On donne le départ, $u_0=3$, et comment aller d'un terme au suivant : « ajoute 2 ».
+| 0,3,1 ¦ On avance marche par marche. En maths, ça s'écrit $u_{n+1}=u_n+2$. $u_n$ est le terme où tu es. $u_{n+1}$ est le **suivant**.
+| 0,3,1 ¦ Essaie : $u_0=1$ et $u_{n+1}=2u_n+3$. Que vaut $u_1$ ? ¦ ? 5 / 4 / 7 ¦ On double le terme, puis on ajoute 3 : $2\times1+3=5$.
+| 0,3,1 ¦ Et $u_2$ ? Pars de 5. ¦ ? 13 / 8 / 10 ¦ $2\times5+3=13$. On repart toujours du dernier terme trouvé.
+| 0,7,1 ¦ Tu as tout. **Explicite** : on saute directement à n'importe quelle place. **Par récurrence** : on avance pas à pas depuis le départ.
+~ Étudier la différence ¦ pts
+| 0,0,1 ¦ Une suite monte-t-elle ou descend-elle ? Le dessin aide, mais il ne montre que quelques termes.
+| 0,7,1 ¦ Regarde les traits verticaux : chacun mesure le saut entre un terme et le suivant. Ici, ils montent tous.
+| 3,7,1 ¦ Là, ils descendent tous. Le saut, c'est « le suivant moins l'actuel » : $u_{n+1}-u_n$. Quel est son signe ici ? ¦ ? Négatif / Positif ¦ De 18 à 16 : $16-18=-2$. Négatif, donc ça descend.
+| 5,7,1 ¦ Et celle-ci ? ¦ ? Ni croissante ni décroissante / Croissante / Décroissante ¦ Un saut vers le bas, un vers le haut. Il faut que **tous** les sauts aillent dans le même sens.
+| 1,7,1 ¦ Voyons un calcul, avec $u_n=n^2-3$. Le suivant : $(n+1)^2-3=n^2+2n+1-3$. On enlève $u_n$. Que reste-t-il ? ¦ ? $2n+1$ / $n^2$ / $1$ ¦ Les $n^2$ et les $-3$ s'en vont. Il reste $2n+1$.
+| 1,7,1 ¦ $2n+1$ est toujours positif quand ${n\geq0}$. Donc **tous** les sauts montent, même ceux qu'on ne dessine pas. La suite est croissante.
+~ Suite arithmétique ¦ pts
+| 0,0,1 ¦ Un taxi : 3 € pour monter, puis 2 € par kilomètre.
+| 0,3,1 ¦ 3, 5, 7, 9… Combien ajoute-t-on à chaque pas ? ¦ ? Toujours 2 / 2, puis 4, puis 6 / Ça dépend du kilomètre ¦ Toujours le même saut. Les points sont alignés.
+| 0,7,1 ¦ Une suite où l'on **ajoute toujours le même nombre** s'appelle une suite **arithmétique**. Ce nombre est la **raison**, notée $r$. Ici $r=2$.
+| 3,7,1 ¦ Et ici : 18, 16, 14… Est-elle arithmétique ? ¦ ? Oui, de raison −2 / Non, car elle descend / Oui, de raison 2 ¦ Enlever 2, c'est ajouter −2. La raison peut être négative.
+| 1,5,1 ¦ Et celle-ci : −3, −2, 1, 6, 13 ? ¦ ? Non / Oui ¦ Les sauts sont 1, 3, 5, 7. Ils changent : elle n'est pas arithmétique.
+| 0,7,1 ¦ En maths : $u_{n+1}=u_n+r$. « Le suivant, c'est l'actuel plus $r$. » C'est exactement ce que tu viens de faire.
+~ Terme général ¦ pts
+| 0,0,1 ¦ Le taxi encore : 3 € au départ, 2 € par kilomètre. Tu fais 50 km. Vas-tu ajouter 2 cinquante fois ?
+| 0,3,1 ¦ Compte les sauts. Pour arriver à la place 3, combien de sauts depuis la place 0 ? ¦ ? 3 / 4 / 2 ¦ De 0 à 1, de 1 à 2, de 2 à 3. Place 3, donc 3 sauts.
+| 0,3,1 ¦ Donc $u_3=3+3\times2=9$. Le départ, plus trois sauts de 2.
+| 0,3,1 ¦ Et pour 50 km ? ¦ ? 3 + 50 × 2 = 103 / 50 × 5 = 250 / 3 + 49 × 2 = 101 ¦ Le départ une fois, puis 50 sauts de 2.
+| 0,7,1 ¦ Avec des lettres : $u_n=u_0+n\times r$. Le départ, plus $n$ sauts de $r$.
+| 0,7,1 ¦ Et si on part d'une autre place ? De la place 4 à la place 7, combien de sauts ? ¦ ? 3 / 7 / 4 ¦ $7-4=3$. C'est le $(n-p)$ de la formule $u_n=u_p+(n-p)r$ : le nombre de sauts entre les deux places.
+~ Suite géométrique ¦ pts
+| 2,0,1 ¦ Une tache de moisissure sur du pain couvre 1 cm². Chaque jour, sa surface est multipliée par 1,6.
+| 2,3,1 ¦ 1, puis 1,6, puis 2,6, puis 4,1 (valeurs arrondies). Que dis-tu des sauts ? ¦ ? Ils grandissent / Ils restent pareils / Ils rétrécissent ¦ On multiplie un nombre de plus en plus gros, donc on gagne de plus en plus.
+| 2,6,1 ¦ Une suite où l'on **multiplie toujours par le même nombre** s'appelle une suite **géométrique**. Ce nombre est encore la **raison**, notée $q$.
+| 4,7,1 ¦ Voici une balle qui rebondit. Chaque rebond atteint 70 % du précédent. Quelle est la raison ? ¦ ? 0,7 / −0,3 / 70 ¦ Prendre 70 %, c'est multiplier par 0,7. Avec $q$ entre 0 et 1, la suite descend vers 0.
+| 4,7,1 ¦ Et la suite 2, 6, 18, 54 ? ¦ ? Géométrique, de raison 3 / Arithmétique, de raison 4 / Ni l'une ni l'autre ¦ $2\times3=6$, $6\times3=18$, $18\times3=54$.
+| 2,6,1 ¦ En maths : $u_{n+1}=q\times u_n$. « Le suivant, c'est l'actuel fois $q$. »
+~ Terme général#2 ¦ epargne
+| 0,1 ¦ Tu places 100 €. Chaque année, la somme est multipliée par 1,1.
+| 2,1 ¦ Après 2 ans : $100\times1{,}1\times1{,}1$, soit 121 €. On a multiplié deux fois.
+| 2,1 ¦ Multiplier deux fois par 1,1, ça s'écrit $1{,}1^2$. Et après 7 ans ? ¦ ? $100\times1{,}1^7$ / $100\times1{,}1\times7$ / $(100\times1{,}1)^7$ ¦ Le départ une seule fois, puis sept multiplications par 1,1.
+| 2,1 ¦ Avance dans le temps jusqu'à au moins 15 ans. ¦ ! 0,Années,0,20,1,>,15 ¦ À 15 ans, la somme a déjà été multipliée par plus de 4.
+| 20,1 ¦ Avec des lettres : $u_n=u_0\times q^n$. Le départ, multiplié $n$ fois par $q$.
+| 20,1 ¦ Compare. Arithmétique : $n$ sauts, donc $+\,n\times r$. Géométrique : $n$ multiplications, donc $\times\,q^n$. C'est la même idée, avec « fois » à la place de « plus ».
+~ Reconnaître une évolution en pourcentage ¦ epargne
+| 0,0 ¦ Deux tirelires avec 100 €. L'orange gagne **10 €** par an. La bleue gagne **10 %** par an.
+| 1,0 ¦ Après un an, qui est devant ? ¦ ? Égalité / La bleue / L'orange ¦ 10 % de 100 €, c'est 10 €. Pour l'instant, c'est pareil.
+| 1,0 ¦ La deuxième année, la bleue gagne 10 % de **110 €**. Combien ? ¦ ? 11 € / 10 € / 20 € ¦ Le pourcentage s'applique à la nouvelle somme, qui a grandi.
+| 1,0 ¦ Fais passer 20 ans et compare. ¦ ! 0,Années,1,20,1,>,20 ¦ 673 € contre 300 €. C'est toute la différence entre multiplier et ajouter.
+| 20,0 ¦ Gagner 10 %, c'est garder 100 % et ajouter 10 % : 110 %, soit $\times1{,}1$. Et gagner 5 % ? ¦ ? × 1,05 / × 1,5 / × 0,05 ¦ $100\,\%+5\,\%=105\,\%=1{,}05$.
+| 20,0 ¦ Et **perdre** 20 % ? ¦ ? × 0,8 / × 0,2 / × 1,1 ¦ Il reste $100\,\%-20\,\%=80\,\%$, donc $\times0{,}8$.
+| 20,0 ¦ Le réflexe : « + 50 € par an » → **arithmétique**. « + 5 % par an » → **géométrique**.
+~ Sommes ¦ marches
+| 4,0,0 ¦ Combien font $1+2+3+4$ ? Dessine-le en escalier : 1 carré, puis 2, puis 3, puis 4.
+| 4,1,0 ¦ Compter un escalier est pénible. Alors on en prend un deuxième, identique, et on le retourne par-dessus. Quelle forme obtient-on ? ¦ ? Un rectangle / Un carré / Un triangle ¦ Un rectangle, et l'aire d'un rectangle est facile.
+| 4,1,0 ¦ Il a 4 colonnes de 5 carrés : 20 carrés. Combien dans **un** escalier ? ¦ ? 10 / 20 / 5 ¦ On a pris deux escaliers, donc on divise par 2. Et $1+2+3+4=10$, c'est bien ça.
+| 4,1,0 ¦ Fais grandir l'escalier jusqu'à 9. ¦ ! 0,Nombre de marches,2,9,1,>,9 ¦ 90 carrés, donc $1+2+\dots+9=45$.
+| 9,1,0 ¦ Pour $n$ marches : $n$ colonnes de $n+1$ carrés, divisé par 2. C'est la formule $\dfrac{n(n+1)}2$.
+| 9,1,0 ¦ À toi : $1+2+\dots+100$ ? ¦ ? 5 050 / 10 100 / 5 000 ¦ $\frac{100\times101}2=5\,050$.
+| 9,0,1 ¦ La deuxième formule, $1+q+\dots+q^n$, a une autre astuce. Prends $S=1+2+4+8+16$ et double tout : $2S=2+4+8+16+32$.
+| 9,1,1 ¦ Fais $2S-S$. Presque tous les nombres sont dans les deux listes et s'annulent. Que reste-t-il ? ¦ ? 32 − 1 / 32 + 1 / 0 ¦ Il reste le dernier de $2S$ et le premier de $S$, donc $S=31$. La formule fait la même chose avec $q$ au lieu de 2.
+~ Chercher un seuil en Python ¦ boucle
+| 0 ¦ 100 € placés à 5 % par an. En quelle année dépasse-t-on 200 € ? On laisse l'ordinateur avancer, année par année.
+| 0 ¦ Il retient deux choses : `u`, la somme, et `n`, le nombre d'années. Au départ : `u = 100` et `n = 0`.
+| 1 ¦ À chaque tour, il se demande : « u est-il encore à 200 ou moins ? » Si oui, il multiplie `u` par 1,05 et ajoute 1 à `n`.
+| 1 ¦ Avance tour par tour jusqu'à ce qu'il s'arrête. ¦ ! 0,Nombre de tours,0,16,1,>,15 ¦ À 14 tours, on est à 198 €. Au 15ᵉ, on dépasse 200. Le programme affiche 15.
+| 15 ¦ `while` veut dire « tant que ». On écrit la condition pour **continuer**, pas pour s'arrêter. Pour chercher quand `u` dépasse 500, on écrit… ¦ ? while u <= 500 / while u > 500 / while u == 500 ¦ On continue tant qu'on n'a **pas encore** dépassé. Avec `u > 500`, la boucle ne démarrerait même pas.
 @cours
 ## Définir une suite
 :def Suite numérique ¦ Une suite $(u_n)$ associe à chaque entier naturel $n$ un réel $u_n$, appelé terme de rang $n$.
