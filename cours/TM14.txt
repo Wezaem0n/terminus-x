@@ -12,6 +12,42 @@ fig integ
 ? Dans $\int x\cos x\,dx$, que faut-il dériver ? ¦ $x$ : il devient 1, et il ne reste que $\int\sin x$.
 * Cas $f$ positive et croissante ¦ On ajoute une fine tranche à l'aire. Elle est coincée entre un rectangle un peu trop petit et un rectangle un peu trop grand.
 * IPP ¦ On part de la dérivée d'un produit et on prend l'intégrale de chaque côté.
+~ Intégrale d'une fonction positive ¦ airef
+| 0,3 ¦ Tu roules à 2 km par minute pendant 3 minutes : 6 km. C'est l'aire du rectangle.
+| 1,2 ¦ Et si la vitesse change ? L'aire sous la courbe donne encore la distance. On la note $\int_0^2x\,dx$.
+| 1,1 ¦ Va jusqu'à 3. ¦ ! 1,Borne b,0,3,0.1,>,3 ¦ Un triangle : $\frac{3\times3}2=4{,}5$.
+| 2,2 ¦ $\int_0^2x^2\,dx$ : pas de formule de géométrie. Le $\int$ est un S allongé, comme… ¦ ? Somme / Surface ¦ Une somme de bandes très fines, de hauteur $f(x)$ et de largeur $dx$.
+~ Théorème fondamental ¦ balai
+| 1.5,0 ¦ On peint sous la courbe, de gauche à droite. En bas, la quantité de peinture utilisée : $F(x)$.
+| 1,0 ¦ Peins jusqu'à 4. ¦ ! 0,x,0,4.5,0.1,>,4 ¦ Quand $f$ est haute, la peinture file vite.
+| 1,0.4 ¦ On ajoute une petite bande. Son aire est à peu près… ¦ ? largeur × $f(x)$ / $f(x)$ seulement ¦ Donc $\frac{F(x+h)-F(x)}h\approx f(x)$.
+| 1,0.1 ¦ Quand la bande devient très fine, il reste $F'(x)=f(x)$. L'aire est une **primitive** de $f$. C'est le lien entre les deux chapitres.
+~ Calcul ¦ airef
+| 2,3 ¦ $\int_0^3x^2\,dx$. Une primitive : $\frac{x^3}3$. On calcule en haut, moins en bas : $\frac{27}3-0=9$.
+| 1,2 ¦ $\int_0^2x\,dx$ ? ¦ ? 2 / 4 / 1 ¦ $\left[\frac{x^2}2\right]_0^2=2-0$.
+| 3,1 ¦ Sous l'axe, l'aire compte en **négatif**.
+| 3,1 ¦ Va jusqu'à ce que l'intégrale soit nulle. ¦ ! 1,Borne b,0,2.9,0.1,>,2 ¦ L'orange et le bleu se compensent. Une intégrale nulle ne veut pas dire que $f$ est nulle.
+~ Règles ¦ coupeaire
+| 2 ¦ **Chasles** : on coupe l'aire en deux morceaux, on additionne.
+| 1 ¦ Déplace la coupe. ¦ ! 0,Coupe c,0.2,3.8,0.1,>,3 ¦ Le total ne change pas.
+| 2 ¦ $\int_0^2f=3$ et $\int_0^5f=10$. Alors $\int_2^5f$ ? ¦ ? 7 / 13 / 30 ¦ $10-3$.
+| 2 ¦ **Linéarité** : $\int(3f+g)=3\int f+\int g$. **Positivité** : si $f$ est sous $g$, son intégrale est plus petite.
+~ Valeur moyenne ¦ aplatir
+| 0 ¦ Un tas de sable entre deux murs. Quelle est sa hauteur moyenne ?
+| 0 ¦ Aplatis-le. ¦ ! 0,Aplatir,0,1,0.05,>,1 ¦ Même quantité de sable, mais à plat. La hauteur du rectangle est la **valeur moyenne**.
+| 1 ¦ Aire $=(b-a)\times$ moyenne. Donc la moyenne est… ¦ ? L'aire divisée par $b-a$ / L'aire multipliée par $b-a$ ¦ $\frac1{b-a}\int_a^bf(x)\,dx$.
+| 0 ¦ C'est comme ça qu'on calcule une température moyenne sur une journée.
+~ Intégration par parties ¦ rectuv
+| 0 ¦ Un rectangle de côtés $u$ et $v$, coupé en deux par une courbe. Deux aires : $\int u'v$ en bleu, $\int uv'$ en orange.
+| 1 ¦ Ensemble, elles remplissent le rectangle. Donc $\int u'v=$… ¦ ? $[uv]-\int uv'$ / $[uv]+\int uv'$ ¦ Le tout moins l'autre morceau.
+| 0 ¦ L'intérêt : échanger une intégrale difficile contre une facile. Pour $\int x\,\text e^x$, on veut faire disparaître… ¦ ? Le $x$, en le dérivant / L'exponentielle ¦ $v=x$ donne $v'=1$. Et $\text e^x$ ne change pas.
+| 1 ¦ $\int_0^1x\,\text e^x\,dx=\big[x\,\text e^x\big]_0^1-\int_0^1\text e^x\,dx=\text e-(\text e-1)=1$.
+~ Trois méthodes ¦ decoupe
+| 0,4 ¦ Sans primitive, on approche l'aire. **Rectangles** : la hauteur est prise au bord gauche. Il manque des triangles.
+| 0,4 ¦ Découpe plus fin. ¦ ! 1,Morceaux,1,40,1,>,30 ¦ L'erreur baisse, mais doucement : deux fois plus de morceaux, deux fois moins d'erreur.
+| 1,4 ¦ **Milieux** : la hauteur est prise au milieu. Ce qui dépasse compense ce qui manque.
+| 2,4 ¦ **Trapèzes** : on relie les points de la courbe. Ici le trapèze est un peu trop grand, car la courbe est… ¦ ? Convexe / Concave ¦ Les cordes passent au-dessus.
+| 2,8 ¦ On vient de doubler les morceaux. L'erreur des trapèzes a été divisée par… ¦ ? 4 / 2 / 8 ¦ De $0{,}083$ à $0{,}021$ : elle est en $\frac1{n^2}$.
 @cours
 ## Aire et intégrale
 :def Intégrale d'une fonction positive ¦ $\int_a^bf(x)\,dx$ est l'aire, en unités d'aire, sous la courbe de $f$ continue et positive, entre $x=a$ et $x=b$.

@@ -11,6 +11,41 @@ fig binom
 # « Au moins un » : pense à l'envers ¦ Calculer « au moins un succès » demanderait d'ajouter plein de cas. Le contraire, « aucun succès », n'en a qu'un : $(1-p)^n$. Donc $P(\text{au moins un})=1-(1-p)^n$.
 ? On lance 4 dés. Probabilité d'avoir au moins un 6 ? ¦ $1-\left(\frac56\right)^4\approx0{,}52$. Un peu plus d'une chance sur deux.
 * La formule ¦ On calcule la probabilité d'**un** chemin, puis on compte combien de chemins ont le bon nombre de succès.
+~ Épreuve de Bernoulli ¦ lancers
+| 1,1,0.7 ¦ Un lancer franc. Il rentre (chance $0{,}7$) ou il rate (chance $0{,}3$). Deux issues : c'est une **épreuve de Bernoulli**.
+| 1,0,0.7 ¦ On compte 1 si ça rentre, 0 sinon. En moyenne, ça fait… ¦ ? 0,7 / 0,5 / 1 ¦ $1\times0{,}7+0\times0{,}3$. L'espérance est $p$.
+| 1,1,0.7 ¦ La variance vaut $p(1-p)$, ici… ¦ ? 0,21 / 0,7 / 0,49 ¦ $0{,}7\times0{,}3$. Si $p=1$, elle est nulle : plus aucun hasard.
+| 1,1,0.17 ¦ Lancer un dé est aussi une épreuve de Bernoulli, si la seule question est « six ou pas ? ».
+~ Schéma de Bernoulli ¦ lancers
+| 4,3,0.7 ¦ On répète 4 fois. Chaque lancer a la même chance, et ne dépend pas des précédents. C'est un **schéma de Bernoulli**.
+| 4,2,0.7 ¦ Tirer 4 cartes **sans** les remettre, est-ce un schéma de Bernoulli ? ¦ ? Non / Oui ¦ Le paquet change à chaque tirage. En remettant la carte, oui.
+| 5,3,0.7 ¦ Deux mots à vérifier et à écrire : **identiques** et **indépendantes**.
+~ Épreuves indépendantes ¦ lancers
+| 2,2,0.7 ¦ Réussir les deux : $0{,}7\times0{,}7=0{,}49$. On multiplie en suivant le chemin.
+| 3,2,0.7 ¦ Réussi, réussi, raté ? ¦ ? $0{,}7\times0{,}7\times0{,}3$ / $0{,}7+0{,}7+0{,}3$ ¦ Environ $0{,}147$. Une somme dépasserait 1, impossible.
+| 1,9,0.7 ¦ Ajoute des lancers tous réussis. ¦ ! 0,Nombre de lancers,1,6,1,>,5 ¦ $0{,}7^5\approx0{,}168$. Une longue série parfaite devient rare.
+~ $\mathcal B(n,p)$ ¦ listesB
+| 2 ¦ 4 lancers, 2 réussis. Mais lesquels ? Voici toutes les possibilités : il y en a 6.
+| 2 ¦ Chaque liste a la même probabilité : $0{,}7^2\times0{,}3^2$. Il y en a $\binom42=6$. Donc… ¦ ? On multiplie par 6 / On divise par 6 ¦ $6\times0{,}0441\approx0{,}265$.
+| 2 ¦ Passe à 3 réussis. ¦ ! 0,Lancers réussis,0,4,1,>,3 ¦ Le raté est 1er, 2e, 3e ou 4e : 4 listes.
+| 3 ¦ La formule se lit : nombre de listes × réussites × échecs. $\binom nk p^k(1-p)^{n-k}$.
+~ Espérance ¦ binb
+| 10,0.7,-1,0 ¦ 10 lancers à $70\,\%$. Chaque barre donne la chance d'en réussir 0, 1, 2…
+| 10,0.7,-1,0 ¦ Combien en moyenne ? ¦ ? 7 / 5 / 10 ¦ $10\times0{,}7$. L'espérance est $np$.
+| 10,0.7,-1,1 ¦ Change la chance jusqu'à $0{,}3$. ¦ ! 1,Chance p,0.1,0.9,0.05,<,0.3 ¦ La colline glisse. Son centre reste à $np$.
+| 40,0.5,-1,1 ¦ Avec $n=40$, la variance est $np(1-p)=10$, et l'écart type $\sqrt{10}\approx3{,}2$ : presque tout est à moins de 7 du centre.
+~ Rédiger ¦ lancers
+| 5,3,0.7 ¦ Au bac, on ne dit pas juste « loi binomiale ». Il faut trois arguments.
+| 5,3,0.7 ¦ **Un**, on répète $n$ fois. **Deux**, de façon identique et indépendante. **Trois**… ¦ ? Deux issues à chaque fois / Le résultat est un entier ¦ Succès ou échec.
+| 5,3,0.7 ¦ Et on finit par : « $X$ compte les succès, donc $X$ suit $\mathcal B(5\,;0{,}7)$. »
+~ Au moins un ¦ aumoins
+| 1 ¦ On lance un dé plusieurs fois. En bleu, la chance d'avoir au moins un six.
+| 4 ¦ Compter 1 six, 2 six, 3 six… c'est long. Plus malin : on regarde le contraire, qui est… ¦ ? Aucun six / Que des six ¦ $\left(\frac56\right)^n$, en orange. Puis 1 moins ça.
+| 4 ¦ Combien de lancers pour dépasser $90\,\%$ ? ¦ ! 0,Lancers,1,15,1,>,13 ¦ 13 lancers. Avec un logarithme, on trouve $12{,}6$.
+~ Problème de seuil ¦ binb
+| 20,0.3,-1,0 ¦ Un restaurant, 20 clients. Chacun prend le plat du jour avec $30\,\%$ de chances. Combien en préparer ?
+| 20,0.3,3,0 ¦ Colorie jusqu'à $95\,\%$. ¦ ! 2,Plats préparés,0,14,1,>,9 ¦ Avec 9 plats, ça suffit au moins 95 fois sur 100.
+| 20,0.3,8,0 ¦ Pourquoi pas 8 ? ¦ ? 0,887 est trop petit / 8 est impair ¦ On ajoute les probabilités une à une et on s'arrête **dès que** le seuil est atteint.
 @cours
 ## Schéma de Bernoulli
 :def Épreuve de Bernoulli ¦ Expérience à deux issues : succès (probabilité $p$) ou échec ($1-p$). La variable qui vaut $1$ ou $0$ suit la **loi de Bernoulli** : espérance $p$, variance $p(1-p)$.

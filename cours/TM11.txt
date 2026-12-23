@@ -9,6 +9,36 @@ fig sincos
 # Résoudre $\cos x=\frac12$ ¦ Question : pour quels angles le point est-il à $\frac12$ à droite ? Trace la verticale à $\frac12$ sur le cercle : elle le coupe en **deux** points, un en haut ($\frac\pi3$) et son symétrique en bas ($-\frac\pi3$). Et on peut faire autant de tours qu'on veut : on ajoute $2k\pi$. ¦ N'oublie jamais le deuxième point. Pour $\sin$, la ligne est horizontale et les deux points sont $a$ et $\pi-a$.
 ? Résous $\sin x=0$ sur $[0;2\pi]$. ¦ Hauteur nulle : à droite et à gauche. $x=0$, $\pi$ et $2\pi$.
 # Paire, impaire ¦ $\cos(-x)=\cos x$ : la courbe est symétrique par rapport à l'axe vertical (**paire**). $\sin(-x)=-\sin x$ : symétrique par rapport à l'origine (**impaire**). Grâce à cela et à la période, étudier un petit morceau suffit pour tout connaître.
+~ Sinus et cosinus ¦ tourne
+| 40,0 ¦ Une grande roue de rayon 1. Le point tourne d'un angle $x$. En bleu, sa position à l'horizontale : $\cos x$. En orange, sa hauteur : $\sin x$.
+| 40,0 ¦ Monte tout en haut. ¦ ! 0,Angle en degrés,0,180,5,>,90 ¦ À $90°$, soit $\frac\pi2$ : $\cos=0$ et $\sin=1$.
+| 60,0 ¦ Le triangle est rectangle, son grand côté mesure 1. Donc $\cos^2x+\sin^2x$ vaut… ¦ ? 1 / 2 / ça dépend de $x$ ¦ C'est Pythagore.
+| 140,0 ¦ À gauche de la roue, le cosinus est… ¦ ? Négatif / Positif ¦ La hauteur, elle, reste positive tant qu'on est en haut.
+~ Symétries ¦ tourne
+| 50,1 ¦ On tourne de $x$ dans un sens, et de $-x$ dans l'autre (en vert). Les deux points sont l'un au-dessus de l'autre.
+| 50,1 ¦ Même position horizontale. Donc $\cos(-x)$ vaut… ¦ ? $\cos x$ / $-\cos x$ ¦ $\cos$ est **paire**.
+| 50,1 ¦ Mais les hauteurs sont opposées. $\sin(-x)$ vaut… ¦ ? $-\sin x$ / $\sin x$ ¦ $\sin$ est **impaire**.
+| 30,0 ¦ Fais un tour complet. ¦ ! 0,Angle en degrés,30,390,10,>,390 ¦ Retour au même point. Les deux fonctions se répètent tous les $2\pi$ : elles sont **périodiques**.
+~ Formules ¦ pentesin
+| 0 ¦ En haut, $\sin$. On se promène dessus et on note la pente en bas.
+| 0 ¦ Avance jusqu'au bout. ¦ ! 0,x,0,6.2,0.1,>,6 ¦ La courbe orange, tu la connais : c'est $\cos$. Donc $\sin'=\cos$.
+| 1.57 ¦ Au sommet de $\sin$, la pente est… ¦ ? 0 / 1 ¦ Et $\cos\frac\pi2=0$. Tout colle.
+| 4 ¦ Pour $\cos$, un signe moins apparaît : $\cos'=-\sin$. Et $(\sin 3x)'$ ? ¦ ? $3\cos3x$ / $\cos3x$ / $-3\cos3x$ ¦ $u'\cos u$ : on multiplie par la dérivée de l'intérieur.
+~ Une limite utile ¦ petitangle
+| 1 ¦ En bleu, l'arc de cercle, de longueur $x$. En orange, la hauteur $\sin x$. Pas tout à fait pareil.
+| 1 ¦ Rends l'angle tout petit. ¦ ! 0,Angle x,0.1,1.2,0.05,<,0.2 ¦ L'arc et la hauteur se confondent. Le quotient tend vers 1.
+| 0.1 ¦ Donc $\sin(0{,}1)$ vaut à peu près… ¦ ? 0,1 / 1 / 0,01 ¦ $0{,}0998$. En physique, $\sin\theta\approx\theta$ sert pour le pendule.
+| 0.2 ¦ Attention, ça ne marche qu'en **radians**. En degrés, $\sin(1°)\approx0{,}017$.
+~ Variations ¦ demitour
+| 0 ¦ Un demi-tour, de 0 à $\pi$. $\cos$ en bleu, $\sin$ en orange.
+| 0 ¦ Avance jusqu'à $\frac\pi2$, environ $1{,}6$. ¦ ! 0,x,0,3.1,0.1,>,1.6 ¦ $\sin$ est au sommet. $\cos$ passe par 0.
+| 2.4 ¦ Sur $[0\,;\pi]$, $\cos$… ¦ ? Descend tout le temps / Monte puis descend ¦ De 1 à $-1$. Sa dérivée $-\sin$ est négative ici.
+| 2.4 ¦ Pourquoi seulement $[0\,;\pi]$ ? Le reste s'obtient par symétrie, puis en répétant tous les $2\pi$.
+~ Équations ¦ tourne
+| 60,1 ¦ $\cos x=\frac12$. Quels points du cercle ? Deux points sur la même verticale : $\frac\pi3$ et $-\frac\pi3$.
+| 30,2 ¦ $\sin x=\frac12$ : cette fois, même hauteur. Le premier est $\frac\pi6$. Le second ? ¦ ? $\pi-\frac\pi6$ / $-\frac\pi6$ ¦ Soit $\frac{5\pi}6$.
+| 30,2 ¦ On ajoute $2k\pi$ aux deux, parce que… ¦ ? On peut faire des tours en plus / Il y a deux points ¦ $k$ est un entier, positif ou négatif.
+| 30,2 ¦ $\sin x\geq\frac12$ : on garde l'arc au-dessus de la ligne pointillée, entre $\frac\pi6$ et $\frac{5\pi}6$.
 @cours
 ## Fonctions
 :def Sinus et cosinus ¦ $\cos x$ et $\sin x$ sont l'abscisse et l'ordonnée du point du cercle trigonométrique associé à $x$. Pour tout $x$ : $\cos^2x+\sin^2x=1$.

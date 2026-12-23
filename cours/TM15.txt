@@ -10,6 +10,35 @@ Tu lances un dé : résultat imprévisible. Tu en lances mille et tu additionnes
 ? 100 mesures d'écart type 5 : écart type de la moyenne ? ¦ $\frac5{\sqrt{100}}=0{,}5$.
 * Par décomposition ¦ Compter les succès, c'est additionner des 0 et des 1. Chaque petit morceau est très simple.
 * Démonstration ¦ La moyenne, c'est la somme divisée par $n$. On sort $\frac1n$, qui devient $\frac1{n^2}$ pour une variance.
+~ Linéarité de l'espérance ¦ empile2
+| 1,1,4,6 ¦ Tu attends le bus 4 minutes en moyenne, puis le métro 6 minutes en moyenne. Au total ? 10 minutes en moyenne.
+| 1,1,4,6 ¦ Et si un jour de grève les retarde tous les deux ? ¦ ? Les moyennes s'ajoutent quand même / On ne peut plus rien dire ¦ L'espérance s'additionne **toujours**, même si $X$ et $Y$ sont liées.
+| 1,1,4,3 ¦ Double le premier trajet. ¦ ! 0,a,1,2,0.1,>,2 ¦ $E(2X+Y)=2\times4+3=11$.
+| 1,1,5,2 ¦ $E(X)=5$ et $E(Y)=2$. $E(3X-Y)$ vaut… ¦ ? 13 / 17 / 9 ¦ $3\times5-2$.
+~ Variance ¦ deuxdes
+| 0 ¦ Un dé. La barre orange montre l'étalement autour de la moyenne. Sa variance : environ $2{,}92$.
+| 1 ¦ Deux dés qu'on additionne. Un grand et un petit se compensent souvent. Les variances s'ajoutent : $5{,}83$.
+| 2 ¦ Un seul dé, qu'on double. La moyenne est la même, 7. Mais la variance est… ¦ ? Plus grande / La même ¦ Rien ne compense : $V(2X)=4V(X)\approx11{,}67$.
+| 1 ¦ $V(X+Y)=V(X)+V(Y)$ demande une condition. Laquelle ? ¦ ? $X$ et $Y$ indépendantes / $X$ et $Y$ positives ¦ L'espérance n'en a pas besoin, la variance si.
+~ Indépendance ¦ quatre
+| 0 ¦ $X=1$ : il pleut (largeur $0{,}6$). $Y=1$ : ton équipe gagne (couleur vive, une fois sur deux). La hauteur est la même des deux côtés : la pluie n'y change rien.
+| 0.15 ¦ Ici, l'équipe gagne plus souvent quand il pleut. $X$ et $Y$ sont… ¦ ? Dépendantes / Indépendantes ¦ Savoir qu'il pleut change la chance de gagner.
+| 0.15 ¦ Rends-les indépendantes. ¦ ! 0,Écart,-0.2,0.2,0.01,<,0 ¦ Le test : $0{,}6\times0{,}5=0{,}3$. La case commune doit être le **produit**.
+| 0 ¦ Il faut le vérifier pour **toutes** les cases. Une seule qui rate, et c'est fini.
+~ Espérance et variance ¦ petitspas
+| 1,0.3 ¦ Un lancer réussi avec $30\,\%$ de chances. En moyenne : $0{,}3$ réussi.
+| 1,0.3 ¦ Ajoute des lancers. ¦ ! 0,Nombre de lancers,1,10,1,>,10 ¦ On met les moyennes bout à bout : $10\times0{,}3=3$. C'est $E(X)=np$.
+| 10,0.3 ¦ La variance d'un lancer est $p(1-p)$. Pour $n$ lancers indépendants ? ¦ ? $np(1-p)$ / $n^2p(1-p)$ ¦ Les variances s'ajoutent, car les lancers sont indépendants.
+| 10,0.5 ¦ L'idée à retenir : couper un problème compliqué en petits morceaux de 0 et de 1.
+~ Échantillon ¦ poignee
+| 1 ¦ Un dé, relancé sans arrêt. La moyenne saute partout.
+| 1 ¦ Prends-en plus. ¦ ! 0,Nombre de dés,1,24,1,>,20 ¦ La moyenne, le point orange, bouge beaucoup moins. Elle tourne autour de $3{,}5$.
+| 8 ¦ Un **échantillon** : plusieurs variables de même loi et… ¦ ? Indépendantes / Égales ¦ $S_n$ est leur somme, $M_n=\frac{S_n}n$ leur moyenne.
+~ Moyenne ¦ resserre
+| 1,0 ¦ Un seul dé : toutes les valeurs ont la même chance.
+| 1,0 ¦ Regarde la moyenne de plusieurs dés. ¦ ! 0,Nombre de dés,1,40,1,>,30 ¦ Une cloche de plus en plus étroite, toujours centrée sur $3{,}5$.
+| 4,0 ¦ $V(M_n)=\frac{V(X)}n$, et l'écart type est divisé par… ¦ ? $\sqrt n$ / $n$ / $n^2$ ¦ L'écart type est la racine de la variance.
+| 16,0 ¦ Pour être 2 fois plus précis, il faut… ¦ ? 4 fois plus de dés / 2 fois plus de dés ¦ $\sqrt4=2$. La précision coûte cher.
 @cours
 ## Somme de variables
 :prop Linéarité de l'espérance ¦ $E(aX+bY)=aE(X)+bE(Y)$, **toujours**, même si $X$ et $Y$ dépendent l'une de l'autre.

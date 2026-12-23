@@ -9,6 +9,32 @@ Un avion a une position et une vitesse : sa trajectoire est une droite avec un *
 # Où le drone touche-t-il le mur ? ¦ On remplace $x,y,z$ du plan par les formules en $t$. Avec notre drone : $2(1+2t)-2+3(3-t)-8=0$, soit $t+1=0$, donc $t=-1$. On remet dans la droite : point $(-1;2;4)$. ¦ Toujours le même geste : injecter la droite dans le plan, trouver $t$, revenir au point.
 ? En remplaçant, tu obtiens $0t+5=0$. Que se passe-t-il ? ¦ Impossible, quel que soit $t$ : la droite ne touche jamais le plan, elle lui est parallèle.
 * L'équation ¦ Même idée que pour une droite du plan en première : le trajet depuis $A$ doit être à angle droit avec le poteau.
+~ Représentation paramétrique ¦ drone
+| 0 ¦ Un drone part de A. Chaque seconde, il fait le même déplacement $\vec u$, en bleu.
+| 0 ¦ Laisse-le voler 4 secondes. ¦ ! 0,Temps t,0,4,0.5,>,4 ¦ $x=-2+t$, $y=-1+0{,}5t$, $z=0{,}5+0{,}5t$. Trois lignes, un seul $t$ : c'est la **représentation paramétrique**.
+| 2 ¦ Dans $x=-2+t$, d'où vient le $-2$ ? ¦ ? Du point de départ / Du vecteur $\vec u$ ¦ Départ sans $t$, direction devant $t$. On lit les deux d'un coup d'œil.
+| 3 ¦ Un point est-il sur la droite ? On cherche $t$ avec $x$, puis on vérifie avec… ¦ ? $y$ et $z$ / Rien, c'est fini ¦ Il faut le **même** $t$ pour les trois lignes.
+~ Équation cartésienne ¦ danplan
+| 1.5 ¦ Un plan, et sa flèche normale $\vec n$, plantée droit. M flotte au-dessus.
+| 1.5 ¦ Pose M sur le plan. ¦ ! 0,Hauteur de M,0,2,0.1,<,0 ¦ $\overrightarrow{AM}$ est couché dans le plan, donc à angle droit avec $\vec n$ : le produit scalaire vaut 0.
+| 0 ¦ On écrit $\vec n\cdot\overrightarrow{AM}=0$ avec $\vec n(a\,;b\,;c)$, on développe, et on trouve $ax+by+cz+d=0$.
+| 0 ¦ Une normale au plan $3x-y+2z-1=0$ ? ¦ ? $(3\,;-1\,;2)$ / $(3\,;1\,;2)$ / $(-1\,;2\,;-1)$ ¦ Les nombres devant $x$, $y$, $z$. Attention au signe.
+| 1.2 ¦ Et $d$ ? On remplace $x$, $y$, $z$ par les coordonnées… ¦ ? D'un point du plan / De $\vec n$ ¦ Il ne reste que $d$ comme inconnue.
+~ Droite et plan ¦ perce
+| 0,0 ¦ Un point avance sur une droite. Va-t-il toucher le plan ?
+| 0,0 ¦ Fais-le avancer jusqu'au plan. ¦ ! 1,Nombre t,0,3.5,0.1,>,3 ¦ On remplace $x$, $y$, $z$ par leurs formules en $t$ dans l'équation du plan. Ici il reste $3-t=0$, donc $t=3$.
+| 1,2 ¦ Autre droite. Il reste $1{,}8=0$. ¦ ? Aucun point commun / Un point commun ¦ C'est impossible, quel que soit $t$ : la droite est **parallèle** au plan.
+| 2,2 ¦ Et s'il reste $0=0$ ? ¦ ? La droite est dans le plan / Aucun point commun ¦ C'est vrai pour tous les $t$ : tous ses points sont dans le plan.
+~ Projeté orthogonal sur un plan ¦ perce
+| 3,0 ¦ M est au-dessus du plan. Quel est le point du plan juste en dessous ?
+| 3,0 ¦ Lâche-le tout droit. ¦ ! 1,Nombre t,0,3,0.1,>,3 ¦ On tombe sur H, le **projeté orthogonal** de M.
+| 3,1.5 ¦ « Tout droit », c'est dans la direction… ¦ ? De la normale $\vec n$ / D'un vecteur du plan ¦ Donc $H=M+t\,\vec n$.
+| 3,3 ¦ La recette : écrire la droite par M dirigée par $\vec n$, la mettre dans l'équation du plan, trouver $t$, remonter à H.
+~ Deux plans ¦ plans2
+| 40 ¦ Deux plans et leurs normales. Les flèches ne sont pas parallèles : les plans…  ¦ ? Se coupent selon une droite / Sont parallèles ¦ Le trait épais, c'est leur droite commune.
+| 0 ¦ Et si $\vec n$ et $\vec{n'}$ sont colinéaires, les plans sont parallèles.
+| 60 ¦ Pour trouver la droite : 2 équations, 3 inconnues. On décide que $z=t$, et on calcule…  ¦ ? $x$ et $y$ avec $t$ / $t$ ¦ On obtient une représentation paramétrique, donc une droite.
+| 60 ¦ Exemple : $x+y=3$ et $x-y+2z=1$. Avec $z=t$ : $x=2-t$ et $y=1+t$. Vérifie, ça marche pour tous les $t$.
 @cours
 ## Droite : un paramètre
 :def Représentation paramétrique ¦ Droite passant par $A(x_A;y_A;z_A)$ et dirigée par $\vec u(a;b;c)$ : $x=x_A+ta$, $y=y_A+tb$, $z=z_A+tc$, avec $t\in\mathbb R$.
