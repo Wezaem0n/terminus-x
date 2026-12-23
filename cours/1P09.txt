@@ -10,6 +10,10 @@ fig rvb
 # Le raisonnement à faire à chaque fois ¦ Quelle lumière **arrive** ? Laquelle est **absorbée** ? Que **reste**-t-il ? ¦ Une tomate rouge éclairée en vert : il arrive du vert, elle l'absorbe, il ne reste rien. Elle paraît **noire**.
 ? Un citron jaune éclairé par une lumière rouge : quelle couleur ? ¦ Le jaune renvoie le rouge et le vert. Il n'arrive que du rouge : il paraît **rouge**.
 ? Un filtre magenta laisse passer rouge et bleu. Que devient une lumière cyan (vert + bleu) ? ¦ Le vert est arrêté, le bleu passe : il reste du **bleu**.
+= Trichromie ¦ L'œil n'a que trois capteurs de couleur. Tout le reste est fabriqué par le cerveau en comparant leurs trois signaux. ¦ rétine :: l'écran au fond de l'œil ¦ cônes :: les capteurs de couleur ¦ ex: Rouge et vert excités autant, bleu éteint : le cerveau dit « jaune ».
+= Synthèse additive ¦ On **ajoute des lumières** : plus on en met, plus c'est clair. ¦ additive :: « qu'on additionne » ¦ ex: Un point blanc sur ton téléphone : les trois petites lampes rouge, verte et bleue sont allumées à fond. ¦ !: Rouge + vert donne **jaune**. Ce n'est pas comme avec la peinture.
+= Couleurs complémentaires ¦ Deux lumières qui, à elles deux, contiennent les trois couleurs : ensemble, elles font du blanc. ¦ cyan :: vert + bleu ¦ magenta :: rouge + bleu ¦ jaune :: rouge + vert ¦ ex: Rouge + cyan = rouge + (vert + bleu) = blanc. ¦ !: Pour trouver la complémentaire, cherche ce qui manque pour faire les trois.
+= Synthèse soustractive ¦ On part du blanc et on **retire** des lumières. Chaque encre en mange une. ¦ soustractive :: « qu'on enlève » ¦ absorber :: garder, donc ne pas renvoyer ¦ ex: Encre jaune + encre cyan : la jaune mange le bleu, la cyan mange le rouge. Il reste le **vert**. ¦ !: Une encre mange sa couleur **complémentaire**.
 @cours
 ## Voir en trois couleurs
 :def Trichromie ¦ La rétine contient trois types de cônes, surtout sensibles au rouge, au vert et au bleu. Le cerveau fabrique toutes les couleurs à partir de ces trois signaux.
