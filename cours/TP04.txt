@@ -10,6 +10,29 @@ fig tir
 # Un électron dans un condensateur : même exercice ! ¦ Entre deux plaques chargées, la force est constante : $\vec F=q\vec E$. Donc $\vec a=\frac{q\vec E}m$ est constante, exactement comme pour la pesanteur. On remplace $\vec g$ et on refait le même calcul. ¦ Attention au signe : un électron ($q<0$) part à l'**opposé** de $\vec E$.
 ? Pourquoi peut-on négliger le poids de l'électron ? ¦ La force électrique est des milliards de fois plus grande.
 * Équations horaires ¦ On connaît l'accélération. En cherchant une primitive, on remonte à la vitesse, puis encore une fois à la position.
+~ Chute libre ¦ lancer2
+| 0,0 ¦ Une balle lancée à 45°. Une fois en l'air, seul son poids agit.
+| 0,0 ¦ Avance dans le temps. ¦ ! 0,Temps (s),0,2.8,0.1,>,2.4 ¦ La flèche bleue ne change **jamais**. La verte rapetisse, s'annule, puis pointe vers le bas.
+| 1.44,0 ¦ Au sommet, la vitesse est… ¦ ? Horizontale / Nulle ¦ Seule $v_y$ est nulle. L'accélération vaut toujours $\vec g$.
+| 1,0 ¦ $m\vec g=m\vec a$. La masse se simplifie. Donc sans air, un marteau et une plume… ¦ ? Tombent ensemble / Tombent l'un après l'autre ¦ Vérifié sur la Lune en 1971.
+~ Énergie ¦ lancer2
+| 0,1 ¦ La même balle, avec son énergie. En orange, l'énergie de vitesse. En bleu, celle de hauteur.
+| 0,1 ¦ Monte jusqu'au sommet. ¦ ! 0,Temps (s),0,2.8,0.1,>,1.4 ¦ L'orange se change en bleu. Le total ne bouge pas.
+| 2.8,1 ¦ À l'arrivée, à la même hauteur qu'au départ, la vitesse est… ¦ ? La même qu'au départ / Plus grande ¦ $\frac12mv^2+mgy$ est constante. Très utile pour éviter les équations.
+~ Condensateur plan ¦ plaques
+| 500,2 ¦ Deux plaques, une tension entre elles. Dans l'espace du milieu, un **champ électrique**, le même partout, du $+$ vers le $-$.
+| 500,4 ¦ Rapproche les plaques. ¦ ! 1,Distance (cm),1,5,0.5,<,1 ¦ Même tension sur moins de distance : le champ est plus fort. $E=\frac Ud$.
+| 300,3 ¦ 300 V sur 3 cm ? ¦ ? 10 000 V/m / 100 V/m / 900 V/m ¦ $300\div0{,}03$. La distance en **mètres** !
+~ Particule chargée ¦ deviee
+| 1,300 ¦ Une charge positive entre deux plaques. Le champ la pousse vers le bas : elle suit une parabole, comme une balle.
+| -1,300 ¦ Et un électron, négatif ? ¦ ? Il part vers la plaque + / Il part vers la plaque − ¦ $\vec F=q\vec E$, avec $q<0$ : la force est à l'opposé du champ.
+| -1,0 ¦ Augmente la tension. ¦ ! 1,Tension (V),0,450,10,>,400 ¦ Plus de champ, plus de déviation. Les vieilles télés dessinaient l'image comme ça.
+| 1,300 ¦ $a=\frac{qE}m$ remplace $g$. Et le poids ? ¦ ? Négligeable / Aussi important ¦ Pour une particule, il est des milliards de fois plus faible.
+~ Accélérer ¦ canon
+| 500 ¦ Des électrons partent de la plaque $-$, sont attirés par la plaque $+$, et sortent par un trou.
+| 500 ¦ Monte la tension. ¦ ! 0,Tension (V),100,5000,100,>,4000 ¦ L'énergie gagnée est $qU$. Avec 4 000 V, l'électron gagne 4 000 **électronvolts**.
+| 500 ¦ Tension 4 fois plus grande. La vitesse est… ¦ ? 2 fois plus grande / 4 fois plus grande ¦ $\frac12mv^2=|q|U$ : il y a un carré.
+| 1000 ¦ On peut mettre plusieurs étages à la suite : c'est un **accélérateur linéaire**.
 @cours
 ## Champ de pesanteur
 :prop Chute libre ¦ Seul le poids agit : $m\vec g=m\vec a$, donc $\vec a=\vec g$, quelle que soit la masse.

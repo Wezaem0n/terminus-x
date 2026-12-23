@@ -10,6 +10,35 @@ fig hist
 # Lequel améliorer ? ¦ Avec $1\,\%$ et $10\,\%$, on obtient $\sqrt{1+100}\approx10{,}05\,\%$. Le petit ne compte presque pas. Inutile d'acheter une règle de luxe si ton chrono est mauvais : on améliore toujours **le plus flou**.
 # Est-ce d'accord avec la théorie ? ¦ On calcule $z=\frac{|x-x_{ref}|}{u}$ : l'écart, compté en nombre d'incertitudes. Moins de 2 : compatible. Plus : soit on a sous-estimé le flou, soit il se passe quelque chose.
 ? $g=9{,}71$ avec $u=0{,}06$. Compatible avec $9{,}81$ ? ¦ $\frac{0{,}10}{0{,}06}\approx1{,}7$. Moins de 2 : oui.
+~ Type A ¦ mesu
+| 1,0 ¦ Tu chronomètres un pendule. Une mesure. Puis une autre, un peu différente…
+| 12,1 ¦ 12 mesures. La meilleure valeur est la **moyenne** (trait orange). La bande montre l'étalement $s$ d'une mesure.
+| 12,2 ¦ Mais la moyenne est plus sûre qu'une mesure seule. Ajoute des mesures. ¦ ! 0,Nombre de mesures,4,60,1,>,40 ¦ La bande se resserre : $u=\frac s{\sqrt n}$.
+| 25,2 ¦ $s=0{,}10$ s et $n=25$. $u$ vaut… ¦ ? 0,02 s / 0,004 s / 0,10 s ¦ $0{,}10\div5$.
+~ Type B ¦ regl
+| 1,0 ¦ Une seule mesure, à la règle. Pas de moyenne possible : on regarde l'instrument.
+| 6,1 ¦ Tout ce qui tombe dans la bande est lu « 23 mm ». La vraie valeur est à moins de $a=0{,}5$ mm.
+| 6,1 ¦ Alors $u=\frac a{\sqrt3}$, soit… ¦ ? 0,29 mm / 0,5 mm / 0,87 mm ¦ $0{,}5\div1{,}73$.
+| 6,1 ¦ Une balance annonce « ± 2 g ». On prend… ¦ ? $a=2$ g / $a=4$ g ¦ La tolérance est déjà une demi-largeur : $u=\frac2{\sqrt3}\approx1{,}2$ g.
+~ Somme et produit ¦ quadra
+| 3,2 ¦ On additionne deux longueurs, chacune un peu floue. Les deux erreurs vont rarement dans le même sens. On ne les additionne donc pas : on fait **Pythagore**.
+| 3,2 ¦ Réduis la plus petite, en bleu. ¦ ! 1,u(b),0.5,3,0.1,<,0.5 ¦ Le total passe de $3{,}6$ à $3{,}04$ seulement. C'est la plus grosse qui commande.
+| 4,3 ¦ $u(a)=4$ et $u(b)=3$. Pour $a+b$ ? ¦ ? 5 / 7 / 1 ¦ $\sqrt{16+9}$. Et pour $a-b$, c'est pareil !
+| 3,1 ¦ Pour un **produit** ou un quotient, même recette, mais avec les pourcentages : $\frac{u(a)}a$ et $\frac{u(b)}b$.
+~ Puissance ¦ gonfle
+| 1,2 ¦ Une longueur, connue à 2 % près.
+| 2,2 ¦ On calcule l'aire du carré. L'erreur se retrouve sur deux côtés : 4 %.
+| 3,2 ¦ Et le volume du cube ? ¦ ? 6 % / 8 % / 2 % ¦ $3\times2$. En général, on multiplie par l'exposant.
+| 2,1 ¦ $T$ est connu à 1 %, et $g$ se calcule avec $T^{-2}$. L'erreur sur $g$ est… ¦ ? 2 % / 1 % / 0,5 % ¦ On prend $|n|$ : le signe ne compte pas.
+~ Écart normalisé ¦ ecartn
+| 1.2 ¦ Ma mesure (bleu) et la valeur du livre (orange). Elles ne sont pas égales. Est-ce grave ?
+| 1.2 ¦ Éloigne la référence jusqu'à ce que ça devienne suspect. ¦ ! 0,Écart en nombre de u,0,4.5,0.1,>,2.1 ¦ On compte l'écart en « nombre de $u$ » : c'est $z$. La limite est 2.
+| 3 ¦ $g=9{,}70$ avec $u=0{,}05$, et la référence est $9{,}81$. $z$ vaut… ¦ ? 2,2 / 0,11 / 5 ¦ $0{,}11\div0{,}05$. Plus de 2 : pas compatible. On cherche une erreur dans le montage.
+~ Écriture ¦ arrond
+| 0 ¦ La calculatrice affiche trop de chiffres.
+| 1 ¦ D'abord $u$ : un ou deux chiffres suffisent.
+| 3 ¦ Ensuite le résultat, au même rang. Et l'unité.
+| 3 ¦ $v=343{,}27$ m/s avec $u=1{,}8$ m/s. On écrit… ¦ ? 343,3 m/s / 343,27 m/s / 340 m/s ¦ $u$ s'arrête aux dixièmes, $v$ aussi.
 @cours
 ## Deux façons d'évaluer
 :def Type A ¦ On répète $n$ fois la mesure. Meilleure estimation : la moyenne. Incertitude-type : $u=\frac s{\sqrt n}$, où $s$ est l'écart type expérimental.

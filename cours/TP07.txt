@@ -9,6 +9,24 @@ fig gaz
 # Un exemple ¦ Volume d'une mole à 20 °C et $10^5$ Pa : $V=\frac{nRT}P=\frac{1\times8{,}31\times293}{10^5}=0{,}0243$ m³, soit environ 24 L. Un grand sac à dos.
 # « Parfait » ? ¦ On suppose que les molécules sont des points et qu'elles ne s'attirent pas. C'est presque vrai quand elles sont loin les unes des autres : aux pressions ordinaires, l'erreur est inférieure à $1\,\%$. À très haute pression, elles se touchent presque, et le modèle lâche.
 ? Pourquoi un aérosol jeté au feu explose-t-il ? ¦ Volume fixe, $T$ monte, donc $P$ monte jusqu'à ce que le métal cède.
+~ Gaz parfait ¦ gazK
+| 1,300 ¦ Un gaz dans une boîte fermée par un piston. Les molécules cognent partout : c'est la **pression**.
+| 1,300 ¦ Appuie sur le piston. ¦ ! 0,Volume,0.4,1.6,0.1,<,0.5 ¦ Deux fois moins de place, deux fois plus de chocs.
+| 1,300 ¦ Et si on chauffe sans bouger le piston ? ¦ ? La pression monte / La pression baisse ¦ Les molécules cognent plus fort et plus souvent.
+| 1,300 ¦ Tout est dans $PV=nRT$. Il fait 27 °C. Dans la formule, on met $T=$… ¦ ? 300 K / 27 / −246 ¦ Toujours en kelvins : on ajoute 273.
+~ Lecture microscopique ¦ gazK
+| 1,300 ¦ Le gaz vu de tout près. Chaque grandeur raconte quelque chose sur les molécules.
+| 1,300 ¦ Chauffe. ¦ ! 1,Température (K),200,600,20,>,560 ¦ Elles vont plus vite. La **température**, c'est leur agitation.
+| 1,300 ¦ La pression, elle, vient… ¦ ? Des chocs sur les parois / Du poids du piston ¦ Des milliards de milliards de petits chocs chaque seconde.
+~ Gaz parfait#2 ¦ idealg
+| 1 ¦ Pour faire simple, on imagine des molécules minuscules, qui ne s'attirent pas entre elles. C'est le **gaz parfait**.
+| 1 ¦ Comprime très fort. ¦ ! 0,Pression,1,9,0.5,>,8 ¦ Serrées les unes contre les autres, leur taille compte. Le modèle devient faux.
+| 1 ¦ Il marche donc bien… ¦ ? À faible pression / À forte pression ¦ L'air de ta chambre est presque un gaz parfait.
+~ Comparer deux états ¦ gazK
+| 1,300 ¦ Un gaz enfermé. On note son état : $P_1$, $V_1$, $T_1$.
+| 0.5,300 ¦ On le comprime. Le nombre de molécules n'a pas changé, donc $\frac{PV}T$ non plus : $\frac{P_1V_1}{T_1}=\frac{P_2V_2}{T_2}$.
+| 1,600 ¦ Même volume. La température passe de 300 K à 600 K. La pression est… ¦ ? Doublée / Divisée par 2 / Inchangée ¦ $V$ se simplifie : $\frac{P_1}{T_1}=\frac{P_2}{T_2}$.
+| 1,300 ¦ Un pneu passe de 20 °C à 40 °C. Sa pression… ¦ ? Augmente un peu / Double ¦ En kelvins, on passe de 293 à 313 : seulement 7 % de plus.
 @cours
 ## L'équation d'état
 :prop Gaz parfait ¦ $PV=nRT$ avec $P$ en Pa, $V$ en m³, $n$ en mol, $T$ en **kelvins** et $R=8{,}314$ J·K⁻¹·mol⁻¹.

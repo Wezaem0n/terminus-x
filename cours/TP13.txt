@@ -10,6 +10,29 @@ fig photo
 # L'électronvolt ¦ Le joule est beaucoup trop gros pour un photon. On utilise l'**électronvolt** : $1$ eV $=1{,}6\times10^{-19}$ J. Un photon visible vaut entre $1{,}5$ et 3 eV. ¦ Raccourci pratique : $E(\text{eV})\approx\frac{1240}{\lambda(\text{nm})}$.
 # Où tu t'en sers ¦ Panneau solaire, capteur de téléphone, porte automatique : un photon arrive, un électron part, un courant circule. Une LED fait l'inverse : un électron perd de l'énergie, un photon sort. ¦ Et la preuve que la lumière est aussi une onde ? Les interférences. Elle est les deux, ou plutôt ni tout à fait l'une, ni tout à fait l'autre.
 * La courbe de Millikan ¦ L'équation d'Einstein est celle d'une droite, $y=ax+b$ : il suffit de lire sa pente et l'endroit où elle coupe l'axe.
+~ Photon ¦ ephoton
+| 620 ¦ La lumière voyage par grains : les **photons**. Celui-ci est rouge.
+| 620 ¦ Va vers les ultraviolets. ¦ ! 0,Longueur d'onde (nm),300,900,10,<,350 ¦ Onde plus serrée, photon plus **énergétique**.
+| 400 ¦ Un photon de 400 nm ? ¦ ? 3,1 eV / 0,32 eV / 840 eV ¦ $1240\div400$. C'est $E=\frac{hc}\lambda$, déjà calculé dans les bonnes unités.
+~ Effet photoélectrique ¦ arrache
+| 650,3,2.3 ¦ De la lumière rouge sur un métal. Rien ne se passe.
+| 650,9,2.3 ¦ On met beaucoup plus de lumière rouge. Et ? ¦ ? Toujours rien / Des électrons sortent ¦ Chaque photon est trop faible. En avoir beaucoup ne change rien.
+| 650,4,2.3 ¦ Change plutôt la couleur. ¦ ! 0,Longueur d'onde (nm),300,700,10,<,500 ¦ Les électrons sont arrachés ! Il existe un **seuil**.
+| 400,9,2.3 ¦ Au-dessus du seuil, plus de lumière donne… ¦ ? Plus d'électrons / Des électrons plus rapides ¦ Un photon, un électron.
+~ Équation d'Einstein ¦ einst
+| 400,2.3 ¦ Un photon donne toute son énergie. Une partie paie la **sortie** du métal. Le reste devient de la vitesse.
+| 400,2.3 ¦ Prends un photon plus énergétique. ¦ ! 0,Longueur d'onde (nm),300,600,10,<,320 ¦ Tout le supplément va dans la vitesse. $h\nu=W_{ext}+E_{c,max}$.
+| 310,2.5 ¦ Photon de 4,0 eV, sortie à 2,5 eV. Il reste… ¦ ? 1,5 eV / 6,5 eV / 1,6 eV ¦ $4{,}0-2{,}5$.
+| 400,2 ¦ La droite démarre à la fréquence seuil. Sa pente est $h$… ¦ ? Pour tous les métaux / Seulement pour ce métal ¦ C'est comme ça que Millikan a mesuré $h$.
+~ Émission et absorption ¦ atome
+| 0,2,0 ¦ Un atome n'a que certains niveaux d'énergie, comme les marches d'un escalier.
+| 0,2,1 ¦ Un photon de 2 eV arrive : juste la hauteur d'une marche. L'atome l'**absorbe** et monte.
+| 0,2.5,1 ¦ Et un photon de 2,5 eV ? ¦ ? Il traverse sans rien faire / L'atome monte à moitié ¦ Il faut l'écart **exact**.
+| 2,3,2 ¦ En redescendant, l'atome **émet** un photon. L'écart est de 3 eV : le photon a… ¦ ? 3 eV / 6 eV ¦ Chaque élément a ses propres couleurs. C'est sa signature.
+~ Cellule photovoltaïque ¦ panneau
+| 1000,20 ¦ Un panneau solaire. Des photons entrent, un courant électrique sort.
+| 1000,20 ¦ Toute la lumière n'est pas convertie. Améliore le panneau. ¦ ! 1,Rendement (%),10,40,1,>,30 ¦ Les meilleurs panneaux de toit font un peu plus de 20 %.
+| 500,20 ¦ Un nuage : 500 W par m². Le panneau de 1,7 m² reçoit 850 W et donne 170 W. Rendement ? ¦ ? 20 % / 34 % / 50 % ¦ $170\div850$. Le rendement ne change pas, c'est la puissance qui baisse.
 @cours
 ## Le photon
 :def Photon ¦ Grain de lumière d'énergie $E=h\nu=\frac{hc}\lambda$, avec $h=6{,}63\times10^{-34}$ J·s. Pratique : $E(\text{eV})\approx\frac{1240}{\lambda(\text{nm})}$.

@@ -10,6 +10,33 @@ fig young
 # L'interfrange ¦ La distance entre deux bandes claires vaut $i=\frac{\lambda D}b$. $D$ : distance à l'écran. $b$ : écart entre les fentes. ¦ En mesurant $i$ avec une règle, on trouve $\lambda$, qui est de l'ordre du demi-millième de millimètre. On mesure l'invisible avec une règle d'écolier.
 ? $\lambda=600$ nm et $\delta=900$ nm : clair ou noir ? ¦ $900=1{,}5\times600$ : un nombre et demi, donc noir.
 * L'interfrange ¦ On calcule la position de deux franges claires voisines, puis on soustrait.
+~ Diffraction ¦ ouvert
+| 7 ¦ Des vagues arrivent sur une grande ouverture. Elles passent presque tout droit.
+| 7 ¦ Resserre l'ouverture. ¦ ! 0,Ouverture (en longueurs d'onde),1,8,0.5,<,1 ¦ L'onde s'étale de tous les côtés. C'est la **diffraction**.
+| 2 ¦ La diffraction est forte quand l'ouverture est… ¦ ? De la taille de la longueur d'onde / Très grande ¦ Voilà pourquoi on entend derrière une porte ouverte, mais on ne voit pas derrière.
+~ Angle caractéristique ¦ fente
+| 100,650,2 ¦ Un laser rouge passe par une fente très fine. Sur l'écran, une tache large, et des petites autour.
+| 100,650,2 ¦ Affine la fente. ¦ ! 0,Largeur de la fente (µm),40,200,10,<,50 ¦ Plus c'est fin, plus ça **s'étale**. $\theta\approx\frac\lambda a$.
+| 100,450,2 ¦ Et avec un laser bleu ? ¦ ? La tache est plus petite / La tache est plus grande ¦ Le bleu a une longueur d'onde plus courte.
+| 100,650,2 ¦ On peut faire l'inverse : mesurer la tache pour trouver l'épaisseur d'un cheveu !
+~ Tache centrale ¦ fente
+| 100,650,1 ¦ L'écran est à 1 m. La tache fait 13 mm.
+| 100,650,1 ¦ Recule l'écran. ¦ ! 2,Distance (m),1,3,0.1,>,2 ¦ Deux fois plus loin, tache deux fois plus large. $L=\frac{2\lambda D}a$.
+| 100,650,2 ¦ D'où vient le 2 ? ¦ ? Un angle θ de chaque côté / Il y a deux fentes ¦ $\theta$ est la **moitié** de l'ouverture.
+~ Conditions ¦ somme2
+| 0,1 ¦ Deux lampes différentes. Leurs ondes se décalent au hasard, sans arrêt. L'œil ne voit rien de spécial.
+| 0,0 ¦ Deux sources **cohérentes** : même fréquence, décalage qui ne change pas. Leur somme est stable.
+| 0,0 ¦ Pour être sûr d'avoir deux sources bien accordées, on… ¦ ? Partage une seule lumière en deux / Achète deux lampes identiques ¦ C'est ce que font deux trous éclairés par un même laser.
+~ Construire ou détruire ¦ somme2
+| 0,0 ¦ Deux ondes arrivent ensemble. Les bosses tombent sur les bosses : onde deux fois plus haute.
+| 0,0 ¦ Décale la verte d'une demi-longueur d'onde. ¦ ! 0,Décalage (en λ),0,2,0.1,>,0.5 ¦ Bosse sur creux : plus rien ! Lumière + lumière = obscurité.
+| 2,0 ¦ $\delta=2\lambda$. On voit… ¦ ? De la lumière / Du noir ¦ Un nombre entier de $\lambda$ : interférences **constructives**.
+| 1.5,0 ¦ $\delta=1{,}5\lambda$ ? ¦ ? Du noir / De la lumière ¦ Entier et demi : **destructives**.
+~ Trous d'Young ¦ franges
+| 0.4,600,2 ¦ Un laser éclaire deux petits trous. Sur l'écran : des bandes, claires et sombres. L'écart entre deux bandes claires est l'**interfrange** $i$.
+| 0.4,600,2 ¦ Rapproche les trous. ¦ ! 0,Écart des trous (mm),0.2,1,0.1,<,0.2 ¦ Les bandes s'écartent. $b$ est en bas de $i=\frac{\lambda D}b$.
+| 0.4,450,2 ¦ On passe à du bleu. L'interfrange… ¦ ? Diminue / Augmente ¦ $i$ est proportionnel à $\lambda$. Mesurer $i$ donne donc la longueur d'onde.
+| 0.4,600,2 ¦ $\lambda=600$ nm, $D=2$ m, $b=0{,}4$ mm. $i$ vaut… ¦ ? 3 mm / 0,3 mm / 12 mm ¦ $\frac{600\times10^{-9}\times2}{0{,}4\times10^{-3}}=3\times10^{-3}$ m.
 @cours
 ## Diffraction
 :def Diffraction ¦ Une onde s'étale quand elle passe par une ouverture dont la taille $a$ n'est pas trop grande devant $\lambda$.

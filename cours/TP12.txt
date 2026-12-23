@@ -10,6 +10,22 @@ fig lunette
 ? Objectif 1 000 mm, oculaire 20 mm ? ¦ $G=50$ : la Lune paraît 50 fois plus large.
 # Grossir n'est pas tout ¦ Un gros objectif récolte plus de lumière et montre des détails plus fins. Un grossissement énorme avec un petit objectif donne une grosse image… floue et sombre. C'est l'arnaque des lunettes de supermarché.
 * $G=\frac{f'_1}{f'_2}$ ¦ La même petite image est vue de deux distances différentes. L'angle est environ « hauteur divisée par distance ».
+~ Deux lentilles ¦ lunafoc
+| 0,40,10,0 ¦ Une lunette, c'est deux lentilles. Devant, vers les étoiles : l'**objectif**. Près de l'œil : l'**oculaire**.
+| 0,40,10,0 ¦ La grande distance focale est celle… ¦ ? De l'objectif / De l'oculaire ¦ Ici 40 cm contre 10 cm.
+~ Afocale ¦ lunafoc
+| 1,40,10,8 ¦ Les rayons d'une étoile arrivent parallèles. Ici, la lentille de l'œil est mal placée : ils ressortent penchés, pas parallèles.
+| 1,40,10,8 ¦ Rapproche l'oculaire. ¦ ! 3,Écart entre les foyers (cm),0,10,1,<,0 ¦ Les deux foyers sont au même endroit : la lumière ressort **parallèle**. L'œil se repose.
+| 1,40,10,0 ¦ La longueur de cette lunette est… ¦ ? 50 cm / 30 cm / 4 cm ¦ $f'_1+f'_2=40+10$.
+~ Parcours ¦ lunafoc
+| 2,40,10,0 ¦ Les rayons arrivent un peu inclinés. L'objectif les rassemble : une petite **image** se forme au foyer (flèche orange).
+| 2,40,10,0 ¦ L'oculaire regarde cette image de tout près, comme… ¦ ? Une loupe / Un miroir ¦ L'image est à son foyer, donc les rayons ressortent parallèles.
+| 2,40,10,0 ¦ La flèche est tête en bas. À travers cette lunette, la Lune est… ¦ ? À l'envers / À l'endroit ¦ Pour l'astronomie, ce n'est pas gênant.
+~ Grossissement ¦ lunette2
+| 40,10 ¦ À gauche, la Lune à l'œil nu. À droite, dans la lunette.
+| 40,10 ¦ Prends un objectif plus long. ¦ ! 0,Focale de l'objectif (cm),20,100,5,>,80 ¦ $G=\frac{f'_1}{f'_2}$ : l'image grossit.
+| 80,20 ¦ Objectif 80 cm, oculaire 20 cm. $G$ vaut… ¦ ? 4 / 100 / 0,25 ¦ $80\div20$.
+| 80,10 ¦ Pour grossir plus sans changer d'objectif, on prend un oculaire de focale… ¦ ? Plus petite / Plus grande ¦ $f'_2$ est en bas de la fraction.
 @cours
 ## La lunette afocale
 :def Deux lentilles ¦ **Objectif** $L_1$ : grande distance focale $f'_1$, tourné vers l'astre. **Oculaire** $L_2$ : petite distance focale $f'_2$, près de l'œil.

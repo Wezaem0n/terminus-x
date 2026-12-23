@@ -10,6 +10,41 @@ Pourquoi le carrelage paraît-il plus froid que le tapis, alors qu'ils sont à l
 fig mur
 # Pourquoi la Terre n'est pas gelée ¦ Elle reçoit de la lumière et rayonne de l'infrarouge. Si tout l'infrarouge s'échappait, il ferait $-18$ °C. Certains gaz (vapeur d'eau, CO₂) en retiennent une partie et la renvoient vers le sol : $+15$ °C. L'effet de serre est vital ; c'est son **augmentation** qui pose problème.
 ? Un café refroidit vite au début puis lentement. Pourquoi ? ¦ Le flux dépend de l'écart avec la pièce. Plus il est proche de la température ambiante, moins il perd.
+~ Énergie interne ¦ marmite
+| 1,20 ¦ De l'eau tiède. Ses molécules gigotent. Toute cette énergie cachée, c'est l'**énergie interne** $U$.
+| 1,20 ¦ Chauffe. ¦ ! 1,Température gagnée (°C),0,80,5,>,60 ¦ Plus elles s'agitent, plus $U$ est grande. $\Delta U=mc\Delta T$.
+| 2,20 ¦ Deux fois plus d'eau, même échauffement. Il faut… ¦ ? 2 fois plus d'énergie / La même énergie ¦ C'est la masse $m$ de la formule.
+| 1,-30 ¦ L'eau refroidit de 30 °C. $\Delta U$ est… ¦ ? Négative / Positive ¦ Elle a perdu de l'énergie. Le signe le dit.
+~ Premier principe ¦ compteU
+| 40,20 ¦ Un compte en banque d'énergie. On peut verser de deux façons : en **poussant** ($W$) ou en **chauffant** ($Q$).
+| 40,20 ¦ Fais baisser le solde. ¦ ! 1,Chaleur Q (J),-90,90,10,<,-60 ¦ $Q$ négatif : le système **donne** de la chaleur.
+| 50,-20 ¦ On comprime un gaz (reçoit 50 J), et il chauffe la pièce (perd 20 J). $\Delta U$ vaut… ¦ ? 30 J / 70 J / −30 J ¦ $\Delta U=W+Q=50-20$.
+| 0,60 ¦ Tout est compté du point de vue du système : ce qui entre est $+$, ce qui sort est $-$.
+~ Trois modes ¦ chaleur3
+| 0 ¦ Une cuillère dans une soupe chaude. L'agitation passe d'un atome à son voisin. Rien ne se déplace : c'est la **conduction**.
+| 1 ¦ Une casserole d'eau. L'eau chaude monte, la froide descend. La matière bouge : c'est la **convection**.
+| 2 ¦ Le Soleil te chauffe à travers le vide. C'est le **rayonnement**.
+| 2 ¦ Tu approches la main sur le côté d'un feu. Tu sens surtout… ¦ ? Le rayonnement / La convection ¦ L'air chaud, lui, part vers le haut.
+~ Flux et résistance ¦ parois
+| 20,0 ¦ Il fait 20 °C dedans, 0 °C dehors. La chaleur s'enfuit par le mur. Le **flux** $\Phi$, c'est l'énergie perdue par seconde.
+| 20,1 ¦ Même épaisseur, mais en laine de verre. Le flux est… ¦ ? 40 fois plus petit / 2 fois plus petit ¦ 4 W au lieu de 160 W. La laine conduit très mal la chaleur.
+| 5,1 ¦ Isole mieux. ¦ ! 0,Épaisseur (cm),5,40,1,>,30 ¦ Plus épais, plus de **résistance** : $R_{th}=\frac e{\lambda S}$.
+| 20,0 ¦ Un mur avec $R=0{,}1$ et de la laine avec $R=5$, l'un sur l'autre ? ¦ ? $R=5{,}1$ / $R=0{,}5$ / $R=4{,}9$ ¦ Les couches s'additionnent, comme des résistances en série.
+~ Équilibre ¦ bilanT
+| 0,0 ¦ Le Soleil envoie 340 W sur chaque m² de Terre, en moyenne. La Terre chauffe, et renvoie des infrarouges.
+| 0,0 ¦ Les nuages et la glace renvoient une partie de la lumière. Ajoute-les. ¦ ! 0,Albédo (%),0,60,5,>,30 ¦ La Terre reçoit moins, donc elle est plus froide. Le vrai albédo est de 30 %.
+| 30,0 ¦ Absorbé : $340\times0{,}7=238$ W. À l'équilibre, la Terre rayonne… ¦ ? 238 W aussi / 340 W / 102 W ¦ Sinon elle chaufferait sans fin. On résout $\sigma T^4=238$.
+| 30,0 ¦ On trouve −18 °C. Il manque quelque chose à notre calcul : l'atmosphère.
+~ Effet de serre ¦ bilanT
+| 30,0 ¦ Sans atmosphère : −18 °C. La Terre serait une boule de glace.
+| 30,0 ¦ Ajoute des gaz à effet de serre. ¦ ! 1,Infrarouge retenu (%),0,95,1,>,78 ¦ Ils renvoient vers le sol une partie des infrarouges. On arrive vers 15 °C.
+| 30,85 ¦ On ajoute encore du CO₂. La température… ¦ ? Monte / Baisse ¦ C'est le réchauffement climatique.
+| 30,78 ¦ Ces gaz laissent passer la lumière du Soleil, mais absorbent… ¦ ? Les infrarouges du sol / La lumière visible ¦ La chaleur entre facilement et sort difficilement.
+~ Refroidissement ¦ tasse
+| 0,15 ¦ Un thé à 90 °C dans une pièce à 20 °C. Au début, il refroidit très vite.
+| 0,15 ¦ Laisse passer le temps. ¦ ! 0,Temps (min),0,60,1,>,40 ¦ Plus il est proche de 20 °C, plus il refroidit lentement. La perte est proportionnelle à l'**écart**.
+| 15,15 ¦ Au bout de $\tau$ (15 min), l'écart de 70 °C est tombé à 37 %, soit 26 °C. Le thé est à… ¦ ? 46 °C / 26 °C / 64 °C ¦ $20+26$. On repart de la température de la pièce.
+| 15,30 ¦ Une grande théière a un $\tau$ plus grand. Elle refroidit… ¦ ? Plus lentement / Plus vite ¦ $\tau=\frac{mc}{hS}$ : beaucoup d'eau, peu de surface.
 @cours
 ## Premier principe
 :def Énergie interne ¦ $U$ : énergie microscopique (agitation et interactions). Pour un solide ou un liquide : $\Delta U=mc\Delta T$.

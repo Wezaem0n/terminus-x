@@ -9,6 +9,33 @@ fig force
 # La recette de tous les exercices ¦ **1.** Le système : de qui parle-t-on ? ¦ **2.** Le référentiel. ¦ **3.** Les forces subies, avec un dessin. ¦ **4.** $\sum\vec F=m\vec a$. ¦ **5.** On projette sur des axes : on regarde ce qui se passe horizontalement, puis verticalement.
 # Exemple ¦ Un ascenseur de 500 kg est tiré par un câble avec 6 000 N. Poids : $500\times9{,}8=4\,900$ N vers le bas. Force totale : $1\,100$ N vers le haut. Accélération : $\frac{1100}{500}=2{,}2$ m/s² vers le haut.
 ? S'il monte à vitesse **constante**, que vaut la tension du câble ? ¦ $4\,900$ N, exactement le poids. Vitesse constante, donc force totale nulle. Peu importe qu'il monte.
+~ Centre de masse ¦ marteau
+| 0 ¦ Un marteau lancé en l'air. Son mouvement a l'air impossible à décrire.
+| 0 ¦ Fais apparaître la trace d'un point bien choisi. ¦ ! 0,Trace,0,1,0.1,>,1 ¦ Ce point suit une belle parabole. C'est le **centre de masse** $G$.
+| 1 ¦ Où est $G$ dans ce marteau ? ¦ ? Près de la tête / Au milieu du manche ¦ Là où il y a le plus de masse. En physique, on suit $G$ et on oublie la rotation.
+~ Référentiel galiléen ¦ bus
+| 0 ¦ Une balle posée dans un bus, à vitesse constante. Elle ne bouge pas. Tout est normal.
+| 1 ¦ Le bus freine. La balle part vers l'avant, alors que… ¦ ? Personne ne l'a poussée / Quelqu'un l'a poussée ¦ Dans ce bus, le principe d'inertie est faux. Il n'est **pas galiléen**.
+| 1 ¦ Vue du trottoir, la balle continue juste tout droit pendant que le bus ralentit. Le sol, lui, est un bon référentiel **galiléen** pour nos expériences.
+~ Première loi ¦ palet
+| 0.6 ¦ Un palet sur le bitume. Il ralentit, parce qu'une force le freine.
+| 0.6 ¦ Enlève les frottements. ¦ ! 0,Frottement,0,1,0.05,<,0 ¦ Il glisse pour toujours, à la même vitesse. Pas besoin de force pour **continuer**.
+| 0 ¦ Une sonde spatiale, loin de tout, moteurs éteints. Elle… ¦ ? Garde sa vitesse / S'arrête peu à peu ¦ Somme des forces nulle, donc $\vec v_G$ constant.
+| 0 ¦ Dans l'autre sens : un parachutiste descend tout droit à vitesse constante. Donc les forces… ¦ ? Se compensent / Sont nulles ¦ Le poids et l'air s'équilibrent exactement.
+~ Deuxième loi ¦ chariot
+| 6,2 ¦ On pousse 2 kg avec 6 N pendant 1 s : la vitesse augmente de 3 m/s. L'accélération est donc 3 m/s².
+| 12,2 ¦ La règle : $\sum\vec F=m\,\vec a$. Avec 12 N ? ¦ ? 6 m/s² / 24 m/s² / 3 m/s² ¦ $12\div2$.
+| 12,6 ¦ Allège le chariot pour doubler son accélération. ¦ ! 1,Masse (kg),1,8,1,<,3 ¦ Deux fois moins de masse, deux fois plus d'accélération.
+| 6,2 ¦ La force donne l'accélération, pas la vitesse. On peut aller vers la droite avec une force vers la gauche : on… ¦ ? Freine / Recule tout de suite ¦ C'est ce qui arrive à chaque freinage.
+~ Troisième loi ¦ patins
+| 6,6 ¦ Deux patineurs se repoussent. Chacun pousse l'autre avec la même force.
+| 4,8 ¦ L'un est deux fois plus lourd. Qui subit la plus grande force ? ¦ ? Les deux pareil / Le plus léger / Le plus lourd ¦ $\vec F_{A/B}=-\vec F_{B/A}$, **toujours**.
+| 4,8 ¦ Pourtant le léger part plus vite. Même force, mais moins de masse, donc plus… ¦ ? D'accélération / De force ¦ C'est la deuxième loi qui explique la différence.
+~ Le plan à suivre ¦ etapes
+| 1 ¦ Un palet glisse sur une pente, sans frottement. On suit toujours les mêmes étapes.
+| 1 ¦ Déroule le plan. ¦ ! 0,Étape,1,5,1,>,5 ¦ Système, référentiel, forces, deuxième loi, projection. Dans cet ordre.
+| 5 ¦ Pourquoi choisir l'axe $x$ le long de la pente ? ¦ ? L'accélération est dessus / C'est plus joli ¦ Et la réaction $\vec R$ disparaît du calcul.
+| 5 ¦ On trouve $a=g\sin\alpha$. La masse… ¦ ? N'intervient pas / Double l'accélération ¦ Elle se simplifie des deux côtés.
 @cours
 ## Cadre
 :def Centre de masse ¦ Point $G$ où l'on peut concentrer la masse du système. Son mouvement est le plus simple : lance un marteau, $G$ décrit une parabole pendant que le reste tourne.

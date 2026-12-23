@@ -9,6 +9,28 @@ Dans une voiture à vitesse constante, tu ne sens rien. Au démarrage, au freina
 fig frenet
 # Un repère qui voyage avec toi ¦ Pour un mouvement circulaire, on utilise deux directions attachées au mobile : une **le long** de la route (tangente $\vec t$), une vers le **centre** (normale $\vec n$). C'est le repère de **Frenet**. ¦ Le long de la route, $\frac{dv}{dt}$ : est-ce que j'accélère ou freine ? Vers le centre, $\frac{v^2}R$ : est-ce que je tourne ?
 ? Un vélo tourne sur un cercle de 20 m à 10 m/s, sans changer d'allure. Accélération ? ¦ $\frac{100}{20}=5$ m/s², vers le centre.
+~ Position, vitesse, accélération ¦ piste
+| 0 ¦ Une voiture sur un circuit. Sa **position** est une flèche, de l'origine jusqu'à elle.
+| 1 ¦ La **vitesse** est aussi une flèche. Elle est toujours… ¦ ? Le long de la piste / Vers le centre ¦ Tangente au chemin. C'est la dérivée de la position.
+| 2 ¦ L'**accélération** (orange) montre comment la flèche bleue change. Dans les virages, elle pointe vers l'intérieur.
+| 2 ¦ On dérive chaque coordonnée. Si $x=3t^2$, alors $a_x$ vaut… ¦ ? 6 / $6t$ / 3 ¦ $\dot x=6t$, puis $\ddot x=6$.
+~ Rectiligne ¦ rectil
+| 0,6 ¦ Une voiture filmée chaque seconde. Les points sont régulièrement espacés : vitesse constante, accélération nulle.
+| 0,2 ¦ Accélère. ¦ ! 0,Accélération a,0,3,0.5,>,2 ¦ Les points s'écartent de plus en plus. La vitesse monte en ligne droite : $v=at+v_0$.
+| 2,2 ¦ Pour la position, on cherche une primitive de $2t+2$. Avec $x_0=0$ ? ¦ ? $t^2+2t$ / $2t^2+2t$ / 2 ¦ $x=\frac12at^2+v_0t+x_0$. À 4 s : $16+8=24$ m.
+~ Repère de Frenet ¦ virage2
+| 10,2,16 ¦ Dans un virage, on découpe l'accélération en deux. En vert : la vitesse augmente. En orange : la direction change.
+| 10,0,16 ¦ Roule plus vite. ¦ ! 0,Vitesse (m/s),5,16,1,>,14 ¦ L'orange grandit très vite : $\frac{v^2}R$, avec un carré.
+| 10,-2,16 ¦ Le vert pointe vers l'arrière. Le mobile… ¦ ? Freine / Accélère / Fait demi-tour ¦ $\frac{dv}{dt}$ est négatif.
+| 10,0,8 ¦ Virage deux fois plus serré, même vitesse. L'orange est… ¦ ? Deux fois plus grand / Deux fois plus petit ¦ On divise par un $R$ plus petit.
+~ Circulaire uniforme ¦ virage2
+| 9,0,14 ¦ Un manège : la vitesse ne change jamais de valeur. Accélération nulle ? ¦ ? Non / Oui ¦ La **direction** de la vitesse change sans arrêt.
+| 9,0,14 ¦ L'accélération pointe toujours vers le centre : elle est **centripète**. Sa valeur est $\frac{v^2}R$.
+| 10,0,10 ¦ 10 m/s sur un rayon de 10 m ? ¦ ? 10 m/s² / 1 m/s² / 100 m/s² ¦ $100\div10$. Presque autant que la pesanteur !
+~ Des coordonnées à la nature du mouvement ¦ anglea
+| 30 ¦ La vitesse en bleu, l'accélération en orange. L'orange tire plutôt vers l'avant : le mobile accélère.
+| 30 ¦ Tourne l'accélération jusqu'à ce qu'elle ne change plus la valeur de la vitesse. ¦ ! 0,Angle en degrés,0,180,5,>,90 ¦ À 90°, elle fait seulement tourner. C'est le mouvement circulaire uniforme.
+| 150 ¦ On calcule $\vec a\cdot\vec v$ et on trouve $-6$. Le mouvement est… ¦ ? Ralenti / Accéléré / Uniforme ¦ Le signe du produit scalaire donne la réponse.
 @cours
 ## Trois vecteurs
 :def Position, vitesse, accélération ¦ $\overrightarrow{OM}(x;y;z)$, $\vec v=\frac{d\overrightarrow{OM}}{dt}$ de coordonnées $(\dot x;\dot y;\dot z)$, $\vec a=\frac{d\vec v}{dt}$ de coordonnées $(\ddot x;\ddot y;\ddot z)$. $v$ en m·s⁻¹, $a$ en m·s⁻².

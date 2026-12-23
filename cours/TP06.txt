@@ -10,6 +10,24 @@ Un avion de 500 tonnes tient en l'air. Un porte-avions en acier flotte. Un pomme
 fig venturi
 ? Même hauteur, vitesse plus grande : que fait la pression ? ¦ Elle baisse.
 * D'où vient-elle ¦ On prend un cube, le cas le plus simple, et on compare la pression sur le dessous et sur le dessus.
+~ Énoncé ¦ bouchon
+| 0.5 ¦ Un cube de bois dans l'eau. Le poids tire vers le bas, l'eau pousse vers le haut. C'est la **poussée d'Archimède**.
+| 0.5 ¦ Alourdis le cube jusqu'à ce qu'il coule. ¦ ! 0,Densité d,0.2,1.8,0.1,>,1.2 ¦ La poussée est limitée : une fois tout le cube sous l'eau, elle ne grandit plus.
+| 0.9 ¦ La poussée est égale au poids… ¦ ? De l'eau déplacée / Du cube ¦ $\Pi=\rho_{fluide}Vg$. On prend la masse volumique du **fluide**, pas celle de l'objet.
+| 0.9 ¦ Un glaçon a une densité de $0{,}9$. La partie sous l'eau est… ¦ ? 90 % / 10 % / 50 % ¦ Voilà pourquoi on ne voit que la pointe d'un iceberg.
+~ Débit volumique ¦ etrangle
+| 1,0 ¦ De l'eau coule dans un tuyau. Le **débit** est le volume qui passe chaque seconde.
+| 1,0 ¦ Resserre la sortie. ¦ ! 0,Section de sortie,0.3,1,0.05,<,0.5 ¦ Autant d'eau doit sortir qu'il en entre. Avec moins de place, elle va plus vite.
+| 0.5,0 ¦ $S_1v_1=S_2v_2$. Section 4 fois plus petite : la vitesse est… ¦ ? 4 fois plus grande / 2 fois plus grande ¦ C'est ce que tu fais avec ton pouce sur un tuyau d'arrosage.
+~ Relation de Bernoulli ¦ perceR
+| 1 ¦ Un réservoir percé. À quelle vitesse sort l'eau ?
+| 1 ¦ Perce plus bas. ¦ ! 0,Profondeur du trou (m),0.5,4.5,0.1,>,4 ¦ Plus d'eau au-dessus, jet plus rapide.
+| 2 ¦ Bernoulli dit : $P+\frac12\rho v^2+\rho gz$ reste constant. À la surface et au trou, la pression est la même : celle de l'air. Donc la hauteur se change en… ¦ ? Vitesse / Pression ¦ On trouve $v=\sqrt{2gz}$, comme pour une balle qui tombe.
+| 2 ¦ C'est une conservation de l'énergie, pour un fluide sans frottement.
+~ Effet Venturi ¦ etrangle
+| 1,1 ¦ Deux petits tubes mesurent la pression. Même hauteur d'eau, donc même pression.
+| 1,1 ¦ Resserre. ¦ ! 0,Section de sortie,0.3,1,0.05,<,0.5 ¦ Là où l'eau va vite, le tube descend : la pression est **plus faible**.
+| 0.4,1 ¦ Un coup de vent violent passe au-dessus d'un toit. La pression au-dessus… ¦ ? Diminue, et le toit se soulève / Augmente, et le toit s'écrase ¦ C'est l'effet Venturi.
 @cours
 ## Poussée d'Archimède
 :prop Énoncé ¦ Un corps immergé subit une force verticale vers le haut, égale au poids du fluide déplacé : $\Pi=\rho_{fluide}Vg$, où $V$ est le volume **immergé**.

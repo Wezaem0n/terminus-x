@@ -10,6 +10,24 @@ fig rc
 ? $R=1\,000$ Ω, $C=0{,}001$ F. Au bout de combien de temps est-il chargé ? ¦ $\tau=1$ s, donc environ 5 s.
 ? À la décharge, que vaut la tension après $\tau$ ? ¦ $37\,\%$ de la valeur de départ : il a perdu 63 %.
 * Équation de la charge ¦ On écrit que la tension de la pile se partage entre la résistance et le condensateur, puis on reconnaît une équation différentielle connue.
+~ Capacité ¦ reserve
+| 4,5 ¦ Deux plaques face à face. On branche une pile : des charges s'entassent, $+$ d'un côté, $-$ de l'autre.
+| 4,5 ¦ Augmente la tension. ¦ ! 0,Tension (V),0,12,1,>,10 ¦ Plus de tension, plus de charges : $q=Cu_C$.
+| 6,10 ¦ La **capacité** $C$ dit combien il en stocke par volt. 10 µF sous 6 V ? ¦ ? 60 µC / 1,7 µC / 16 µC ¦ $10\times6$.
+| 6,5 ¦ Le courant, c'est la vitesse à laquelle les charges arrivent : $i=\frac{dq}{dt}$. Si la tension ne bouge plus, $i$ vaut… ¦ ? 0 / $C\times u_C$ ¦ Plus rien n'arrive, le courant est nul.
+~ Décharge ¦ rcuit
+| 0,1,0,2 ¦ Un condensateur chargé. On le relie à une résistance : il se vide.
+| 0,1,0,2 ¦ Avance dans le temps. ¦ ! 0,Temps (en τ),0,5,0.1,>,3 ¦ Très vite au début, puis de plus en plus lentement. C'est une exponentielle : $u_C=E\,\text e^{-t/\tau}$.
+| 1,1,0,2 ¦ Au bout de $\tau$, il reste… ¦ ? 37 % / 63 % / 50 % ¦ $\text e^{-1}\approx0{,}37$.
+~ Temps caractéristique ¦ rcuit
+| 0,0,0,1 ¦ Maintenant, on charge. La tension monte vers $E$.
+| 0,0,0,2 ¦ Va jusqu'à une charge presque complète. ¦ ! 0,Temps (en τ),0,5,0.1,>,5 ¦ À $\tau$ : 63 %. À $5\tau$ : plus de 99 %. On considère que c'est fini.
+| 1,0,0,1.5 ¦ $\tau=RC$. $R=1\,000$ Ω et $C=1\,000$ µF ? ¦ ? 1 s / 1 000 s / 1 ms ¦ $10^3\times10^{-3}$. Attention aux µF : $10^{-6}$ F.
+| 1,0,0,4 ¦ On met une résistance plus grande. La charge est… ¦ ? Plus lente / Plus rapide ¦ Moins de courant, donc plus de temps.
+~ Lire $\tau$ ¦ rcuit
+| 1,0,0,2 ¦ **Première façon.** On cherche où la courbe vaut 63 % de $E$. On descend : $\tau=2$ s.
+| 1,0,1,2 ¦ **Deuxième façon.** On trace la tangente au départ. Elle coupe la ligne $E$ à $t=\tau$.
+| 1,1,1,3 ¦ En décharge, la tangente coupe l'axe du bas à $\tau$. Sur cette courbe, $\tau$ vaut… ¦ ? 3 s / 1 s / 9 s ¦ Et on vérifie : à 3 s, il reste bien 37 %.
 @cours
 ## Le condensateur
 :def Capacité ¦ $q=Cu_C$, avec $q$ en coulombs et $C$ en farads. Courant et charge : $i=\frac{dq}{dt}=C\frac{du_C}{dt}$.
