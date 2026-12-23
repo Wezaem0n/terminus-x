@@ -18,6 +18,52 @@ fig chute
 = Énergie mécanique ¦ L'énergie de vitesse plus l'énergie de hauteur. ¦ $E_c$ :: vitesse ¦ $E_{pp}$ :: hauteur (« potentielle de pesanteur ») ¦ ex: Un oiseau : 30 J de vitesse et 50 J de hauteur, soit $E_m=80$ J.
 = Conservation ou dissipation ¦ Sans frottement, ce qu'on perd en hauteur, on le gagne en vitesse : le total ne change pas. Avec frottement, une partie devient chaleur. ¦ constante :: même valeur en $A$ et en $B$ ¦ $W_{AB}(\vec f)$ :: travail des frottements, **négatif** ¦ ex: En haut : 100 J. En bas : 70 J. Les frottements ont pris 30 J, donc $W(\vec f)=-30$ J. ¦ !: N'écris $E_m(A)=E_m(B)$ que si l'énoncé dit « sans frottements ».
 * Travail du poids ¦ Le travail est un produit scalaire, donc on le calcule avec les coordonnées. ¦ Le poids n'a pas de partie horizontale : sa première coordonnée est 0. Le moins veut dire « vers le bas ». ¦ $0\times(\dots)$ disparaît : le déplacement horizontal ne compte pas. Et $-(z_B-z_A)=z_A-z_B$.
+~ Énergie cinétique ¦ ecin
+| 10,1 ¦ Une voiture d'une tonne à 10 m/s, soit 36 km/h. Parce qu'elle bouge, elle possède une énergie : 50 kJ.
+| 10,2 ¦ Un camion deux fois plus lourd, à la même vitesse. Son énergie est… ¦ ? Double / Quadruple / Pareille ¦ La masse compte une fois.
+| 20,1 ¦ Retour à la voiture, mais deux fois plus vite. L'énergie passe de 50 à 200 kJ : elle est multipliée par… ¦ ? 4 / 2 / 3 ¦ La vitesse est **au carré** : $E_c=\frac12mv^2$.
+| 10,1 ¦ Accélère jusqu'à multiplier l'énergie de départ par 9. ¦ ! 0,Vitesse (m/s),0,30,1,>,30 ¦ 3 fois plus vite, 9 fois plus d'énergie. Au freinage, il faut 9 fois plus de distance.
+| 20,1 ¦ Attention aux unités : la masse en **kg**, la vitesse en **m/s**. Pour passer de km/h à m/s, on divise par 3,6. ¦ ? 72 km/h = 20 m/s / 72 km/h = 259 m/s ¦ $72\div3{,}6=20$.
+~ Travail d'une force constante ¦ halage
+| 0 ¦ Tu tires une luge avec 50 N, sur 10 m, dans le sens de la marche. Tu lui donnes $50\times10=500$ J. C'est le **travail** de ta force.
+| 60 ¦ Maintenant tu tires en biais, vers le haut. Seule l'ombre de la force sur le sol fait avancer. Elle vaut la moitié ici, donc… ¦ ? 250 J / 500 J / 1 000 J ¦ On multiplie par $\cos60°=0{,}5$.
+| 0 ¦ Redresse la corde jusqu'à ce que ta force ne serve plus à rien. ¦ ! 0,Angle en degrés,0,180,5,>,90 ¦ À 90°, le travail est nul. Porter un sac à plat ne lui donne pas d'énergie.
+| 180 ¦ Et si on tire vers l'arrière ? ¦ ? Le travail est négatif / Le travail est nul ¦ La force retire de l'énergie : on dit qu'elle est **résistante**. C'est ce que font les frottements.
+| 60 ¦ La formule résume tout : $W=F\times AB\times\cos\alpha$.
+~ Théorème de l'énergie cinétique ¦ cagnotte
+| 40,0,0 ¦ Pense à une cagnotte d'énergie de mouvement. Au départ, un vélo a 40 J.
+| 40,50,0 ¦ Le cycliste pédale : sa force apporte 50 J.
+| 40,50,20 ¦ Les frottements retirent 20 J. Il reste… ¦ ? 70 J / 110 J / 30 J ¦ $40+50-20=70$. On fait juste les comptes.
+| 40,50,20 ¦ C'est tout le théorème : énergie à l'arrivée moins énergie au départ, c'est la somme des travaux.
+| 40,30,0 ¦ Augmente les frottements jusqu'à ce que le vélo s'arrête. ¦ ! 2,Travail des frottements (J),0,70,1,>,70 ¦ Tout ce qu'il avait, $40+30$, a été mangé. Plus d'énergie, plus de vitesse.
+~ Travail du poids ¦ sentier
+| 0,10 ¦ Un sac de 10 N descend de A, à 30 m, jusqu'à B, à 10 m. Le poids lui donne $10\times20=200$ J.
+| 1,10 ¦ Même départ, même arrivée, mais un sentier qui zigzague. Le poids donne… ¦ ? Pareil / Plus / Moins ¦ Ce qui est gagné en descendant trop est perdu en remontant.
+| 2,10 ¦ Et tout droit vers le bas, puis à plat ? Toujours 200 J. À plat, le poids ne travaille pas.
+| 2,10 ¦ Seule compte la différence de hauteur. $W=mg(z_A-z_B)$. On dit que le poids est une force **conservative**.
+| 0,20 ¦ Si on **monte** de B vers A, le travail du poids est… ¦ ? Négatif / Positif / Nul ¦ Le poids tire vers le bas pendant qu'on monte : il résiste.
+~ Énergie potentielle de pesanteur ¦ etage
+| 1,0 ¦ Un livre de 10 N posé à 1 m de haut. S'il tombe, il rendra 10 J. Cette énergie en réserve s'appelle énergie **potentielle**.
+| 1,0 ¦ Monte le livre jusqu'à avoir 30 J en réserve. ¦ ! 0,Hauteur (m),0,3,0.1,>,3 ¦ $E_{pp}=mgz$ : 3 fois plus haut, 3 fois plus d'énergie.
+| 3,1 ¦ On peut choisir où est le zéro. Si on le met sur la table, l'énergie devient… ¦ ? 20 J / 30 J / 10 J ¦ Le livre est à 2 m au-dessus de la table.
+| 0,1 ¦ Le livre par terre, le zéro sur la table : l'énergie est négative. Est-ce grave ? ¦ ? Non / Oui ¦ Seules les **différences** d'énergie comptent. Choisis le zéro le plus pratique, souvent le point le plus bas.
+~ Énergie mécanique ¦ rampe
+| -1,0 ¦ Un skateur en haut d'une rampe, à l'arrêt. Toute son énergie est en hauteur.
+| -0.5,0 ¦ Il descend : la hauteur se change en vitesse.
+| 0,0 ¦ Tout en bas. Où est passée l'énergie ? ¦ ? Tout est en vitesse / Elle a disparu / Moitié moitié ¦ C'est là qu'il va le plus vite.
+| 0.6,0 ¦ Il remonte. Regarde la barre : les deux morceaux changent, mais le total… ¦ ? Reste le même / Augmente / Diminue ¦ Ce total s'appelle l'énergie **mécanique** : $E_m=E_c+E_{pp}$.
+~ Conservation ou dissipation ¦ rampe
+| -1,0 ¦ Sans aucun frottement, jusqu'où remonte-t-il de l'autre côté ? ¦ ? À la même hauteur / Plus haut / Moins haut ¦ L'énergie mécanique se conserve, donc il retrouve toute sa hauteur.
+| 1,0 ¦ Le voilà en face, pile à la même hauteur.
+| 0,0.3 ¦ En vrai, ça frotte. Une partie grise apparaît : de la **chaleur**.
+| 0.85,0.3 ¦ Il s'arrête avant le haut. L'énergie a-t-elle disparu ? ¦ ? Non, elle a chauffé les roues et l'air / Oui ¦ L'énergie totale est toujours là. Mais l'énergie **mécanique** a baissé.
+| -1,0.3 ¦ Fais avancer le skateur jusqu'en bas et lis ce qui reste. ¦ ! 0,Position,-1,0.8,0.1,>,0 ¦ 85 % : les frottements ont pris 15 % en chemin. $E_m(B)-E_m(A)=W(\vec f)$, un nombre négatif.
+~ Rédiger ¦ rampe
+| -1,0 ¦ Le problème type : une rampe de 5 m de haut, sans frottements. Quelle vitesse en bas ?
+| -1,0 ¦ **1.** On présente : système le skateur, sol comme référentiel, forces : poids et réaction de la rampe.
+| -1,0 ¦ **2.** On écrit la phrase clé. Laquelle ? ¦ ? « Frottements négligés, donc l'énergie mécanique se conserve » / « Le skateur va vite » ¦ C'est elle qui donne les points.
+| 0,0 ¦ **3.** En haut tout est en hauteur, en bas tout est en vitesse : $mgh=\frac12mv^2$.
+| 0,0 ¦ **4.** La masse se simplifie : $v=\sqrt{2gh}=\sqrt{2\times10\times5}$. Donc… ¦ ? 10 m/s / 100 m/s / 50 m/s ¦ $\sqrt{100}=10$. Léger ou lourd, même vitesse en bas.
 @cours
 ## Énergie cinétique et travail
 :def Énergie cinétique ¦ $E_c=\dfrac12mv^2$, en joules, avec $m$ en kg et $v$ en m/s.

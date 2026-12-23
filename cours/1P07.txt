@@ -14,6 +14,35 @@ fig onde
 = Célérité et retard ¦ La célérité, c'est la vitesse de l'onde. Le retard, c'est le temps qu'elle met pour arriver jusqu'à toi. ¦ $d$ :: la distance parcourue par l'onde ¦ $\Delta t$ :: la durée du trajet ¦ $\tau$ (« tau ») :: le retard ¦ ex: Le son à 340 m/s, un spectateur à 170 m : $\tau=\frac{170}{340}=0{,}5$ s. ¦ !: Pour un écho, l'onde fait l'aller **et** le retour : divise par 2 à la fin.
 = Deux périodes ¦ Une onde se répète de deux façons : dans le temps (on reste sur place et on attend) et dans l'espace (on fige l'image et on se déplace). ¦ $T$ :: durée d'une répétition, en secondes ¦ $\lambda$ (« lambda ») :: distance d'une répétition, en mètres ¦ $f=\frac1T$ :: nombre de répétitions par seconde, en hertz ¦ ex: Une vague passe toutes les 4 s, et les crêtes sont espacées de 20 m : $T=4$ s, $f=0{,}25$ Hz, $\lambda=20$ m. ¦ !: Des secondes sur l'axe : c'est $T$. Des mètres : c'est $\lambda$.
 = Relation fondamentale ¦ C'est « distance = vitesse × temps », pour une seule répétition. ¦ $v$ :: la vitesse de l'onde ¦ $v\times T$ :: le chemin fait pendant une période ¦ ex: Avec les vagues ci-dessus : $v=\frac\lambda T=\frac{20}4=5$ m/s. ¦ !: $\frac vf$ et $v\times T$ sont la même chose, puisque $f=\frac1T$.
+~ Onde mécanique progressive ¦ pulse
+| 1,0 ¦ Une longue corde. On donne un coup de poignet à gauche : une bosse apparaît.
+| 4,0 ¦ La bosse avance. Et le point orange, attaché à la corde ? ¦ ? Il n'a pas encore bougé / Il avance avec la bosse ¦ La bosse n'est pas encore arrivée à lui.
+| 1,0 ¦ Fais avancer la bosse jusqu'au point orange. ¦ ! 0,Chemin fait par la bosse (m),0,10,0.2,>,6 ¦ Il monte, puis il redescendra. Il ne part pas avec elle.
+| 9,0 ¦ La bosse est passée, le point est revenu à sa place. L'onde transporte… ¦ ? De l'énergie / De la matière / Des bouts de corde ¦ Comme une « ola » dans un stade : la vague tourne, les gens restent à leur place.
+| 5,1 ¦ Voici un ressort : la zone serrée avance, et chaque spire bouge **dans le même sens** que l'onde. C'est une onde longitudinale, comme le son. Sur la corde, elle était transversale.
+~ Célérité et retard ¦ orage
+| 0,1020 ¦ Un éclair tombe à 1 020 m de toi. Tu vois la lumière tout de suite. Le son, lui, part à 340 m/s.
+| 1,1020 ¦ Après 1 s, le son a fait 340 m. Il n'est pas encore arrivé.
+| 1,1020 ¦ Avance le temps jusqu'au BOUM. ¦ ! 0,Temps (s),0,5,0.1,>,3 ¦ 3 secondes : c'est le **retard** ${\tau=\frac dv}$, soit ${\frac{1\,020}{340}}$.
+| 0,1700 ¦ Un autre orage, à 1 700 m. Le retard ? ¦ ? 5 s / 3 s / 10 s ¦ $\frac{1\,700}{340}=5$.
+| 5,1700 ¦ Dans l'eau, le son va à 1 500 m/s. Un sonar entend l'écho du fond après 0,4 s. Le son a fait 600 m, donc le fond est à… ¦ ? 300 m / 600 m / 1 200 m ¦ Piège classique : le son a fait l'aller **et** le retour.
+~ Deux périodes ¦ sinu
+| 2,0,0 ¦ On secoue la corde sans arrêt : une vague régulière. Si on prend une photo, le même motif se répète.
+| 2,0,1 ¦ La longueur d'un motif, sur la photo, est la **longueur d'onde** $\lambda$. Ici ? ¦ ? 2 m / 4 m / 1 m ¦ D'un sommet au sommet suivant.
+| 4,1,0 ¦ Changement de point de vue : on regarde **un seul point** et on note sa hauteur au fil du temps. L'axe est maintenant en secondes.
+| 4,1,1 ¦ La durée d'un motif est la **période** $T$. Ici 4 s.
+| 4,1,1 ¦ La fréquence $f=\frac1T$ dit combien de motifs passent par seconde. Ici ? ¦ ? 0,25 Hz / 4 Hz / 0,4 Hz ¦ $\frac14=0{,}25$ : un quart de motif chaque seconde.
+~ Relation fondamentale ¦ cadence
+| 170,340 ¦ Un haut-parleur vibre 170 fois par seconde. Le son part à 340 m/s dans l'air.
+| 170,340 ¦ En 1 seconde, 170 motifs se partagent 340 m. Un motif mesure donc… ¦ ? 2 m / 0,5 m / 170 m ¦ $\lambda=\frac vf=\frac{340}{170}=2$.
+| 170,340 ¦ Monte la fréquence jusqu'à avoir des motifs de 1 m. ¦ ! 0,Fréquence (Hz),170,680,10,>,340 ¦ Son plus aigu, motifs plus courts.
+| 680,1500 ¦ Même genre de son, mais dans l'eau, où il va plus vite. À fréquence égale, les motifs sont… ¦ ? Plus longs / Plus courts / Pareils ¦ $\frac{1\,500}{680}\approx2{,}2$ m. La fréquence dépend du haut-parleur, la vitesse dépend du milieu.
+| 340,340 ¦ Une autre façon de le dire : pendant une période $T$, l'onde avance d'une longueur d'onde. $\lambda=v\times T$.
+~ Lire un graphique ¦ sinu
+| 3,1,0 ¦ Le piège du bac : deux courbes qui se ressemblent. Première chose à regarder ? ¦ ? L'unité de l'axe horizontal / La hauteur de la courbe ¦ Tout dépend de l'axe : des mètres ou des secondes.
+| 3,1,1 ¦ Ici l'axe est en **secondes**. Le motif donne… ¦ ? La période T / La longueur d'onde λ ¦ Des secondes, donc une durée : $T=3$ s.
+| 3,0,1 ¦ Même dessin, mais l'axe est en **mètres**. Le motif donne la longueur d'onde : $\lambda=3$ m.
+| 1.5,0,2 ¦ Quand les motifs sont petits, on en mesure plusieurs et on divise. Deux motifs font 3 m, donc un motif… ¦ ? 1,5 m / 3 m / 6 m ¦ L'erreur de lecture est divisée aussi : c'est plus précis.
 @cours
 ## Onde progressive
 :def Onde mécanique progressive ¦ Propagation d'une perturbation dans un milieu matériel, avec transport d'énergie mais sans transport global de matière. Transversale (corde) ou longitudinale (son).

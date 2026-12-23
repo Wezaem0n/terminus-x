@@ -12,6 +12,25 @@ fig lentille
 ? Un objet est à 30 cm devant la lentille. Que vaut $\overline{OA}$ ? ¦ $-30$ cm. Il est à gauche.
 = Vocabulaire ¦ Quatre repères à placer sur le dessin, toujours les mêmes. ¦ $O$ :: le milieu de la lentille : les rayons y passent tout droit ¦ $F'$ :: le point où se rejoignent des rayons arrivés parallèles à l'axe, de l'autre côté ¦ $F$ :: le même, du côté d'où vient la lumière ¦ $f'$ :: la distance $OF'$ ; petite = lentille puissante ¦ $\overline{OF'}$ :: la barre veut dire « avec un signe » : positif dans le sens de la lumière ¦ ex: Une loupe concentre le soleil à 10 cm : $f'=10$ cm $=0{,}10$ m.
 = Conjugaison et grandissement ¦ La première formule dit **où** est l'image. La seconde dit **sa taille et son sens**. ¦ $\overline{OA}$ :: position de l'objet, **négative** (il est avant la lentille) ¦ $\overline{OA'}$ :: position de l'image ¦ $\gamma$ (« gamma ») :: taille de l'image divisée par celle de l'objet, avec un signe ¦ $\overline{AB}$, $\overline{A'B'}$ :: hauteur de l'objet et de l'image ¦ ex: $f'=10$, $\overline{OA}=-30$. On isole : $\frac1{\overline{OA'}}=\frac1{10}+\frac1{-30}=\frac{3-1}{30}=\frac1{15}$. Donc $\overline{OA'}=15$ cm. $\gamma=\frac{15}{-30}=-0{,}5$ : renversée (signe moins), deux fois plus petite. ¦ !: À la fin, on trouve $\frac1{\overline{OA'}}$. Il faut encore **retourner** la fraction.
+~ Vocabulaire ¦ lent
+| 30,0 ¦ Une loupe, vue de côté : la double flèche verticale. Des rayons du Soleil arrivent bien parallèles.
+| 30,0 ¦ Ils se rejoignent tous en un point : le **foyer image** $F'$. C'est là qu'on peut brûler une feuille !
+| 30,0 ¦ La distance entre le centre $O$ et $F'$ est la **distance focale** $f'$. Ici elle vaut… ¦ ? 10 cm / 20 cm / 5 cm ¦ Plus elle est courte, plus la lentille est puissante.
+| 30,0 ¦ De l'autre côté, à la même distance, il y a le **foyer objet** $F$. Les deux sont symétriques par rapport à $O$.
+| 30,1 ¦ Un rayon qui passe par le centre $O$… ¦ ? Continue tout droit / Est dévié vers F′ / Est arrêté ¦ C'est le rayon le plus facile à tracer.
+~ Construire une image ¦ lent
+| 30,1 ¦ L'objet est la flèche AB. On veut trouver l'image de B. Premier rayon : par $O$, tout droit.
+| 30,2 ¦ Deuxième rayon : il part parallèle à l'axe. Il ressort par… ¦ ? F′ / F / O ¦ Comme les rayons du Soleil : parallèle avant, par $F'$ après.
+| 30,2 ¦ Les deux rayons se croisent. C'est là qu'est l'image de B.
+| 30,3 ¦ Un troisième pour vérifier : par $F$, il ressort parallèle. Il passe au même endroit.
+| 30,4 ¦ On ajoute la flèche de l'image. Comment est-elle ? ¦ ? Renversée et plus petite / Droite et plus grande ¦ C'est ce qui se passe dans ton œil : l'image y est à l'envers, et le cerveau la redresse.
+| 30,4 ¦ Approche l'objet jusqu'à ce que l'image soit aussi grande que lui. ¦ ! 0,Distance de l'objet (cm),16,30,1,<,20 ¦ À 20 cm, deux fois la distance focale : même taille.
+~ Conjugaison et grandissement ¦ lent
+| 30,4 ¦ On peut aussi calculer. Les distances ont un signe : à gauche de $O$ c'est négatif, à droite positif. Objet à 30 cm devant : $\overline{OA}=-30$.
+| 30,4 ¦ La formule $\frac1{\overline{OA'}}-\frac1{\overline{OA}}=\frac1{f'}$ donne $\frac1{\overline{OA'}}=\frac1{10}-\frac1{30}=\frac1{15}$. L'image est à… ¦ ? 15 cm derrière / 20 cm derrière / 15 cm devant ¦ Positif, donc derrière la lentille : on peut la recevoir sur un écran. Elle est **réelle**.
+| 30,4 ¦ Le grandissement $\gamma=\frac{\overline{OA'}}{\overline{OA}}=\frac{15}{-30}=-0{,}5$. Le signe moins veut dire… ¦ ? Renversée / Plus petite / Floue ¦ Et $0{,}5$ veut dire deux fois plus petite.
+| 5,4 ¦ On colle l'objet à 5 cm, plus près que le foyer : c'est l'effet **loupe**. Les rayons ne se croisent plus, on les prolonge en pointillés.
+| 5,4 ¦ Ici $\gamma=2$. L'image est… ¦ ? Droite et 2 fois plus grande / Renversée et 2 fois plus grande ¦ Elle est du même côté que l'objet : impossible à mettre sur un écran. On dit qu'elle est **virtuelle**.
 @cours
 ## Lentille mince convergente
 :def Vocabulaire ¦ **Centre optique** $O$ : un rayon qui y passe n'est pas dévié. **Foyer image** $F'$ : les rayons parallèles à l'axe y convergent. **Foyer objet** $F$ : symétrique de $F'$. **Distance focale** : $f'=\overline{OF'}$, en mètres.

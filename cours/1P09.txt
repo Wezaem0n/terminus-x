@@ -14,6 +14,34 @@ fig rvb
 = Synthèse additive ¦ On **ajoute des lumières** : plus on en met, plus c'est clair. ¦ additive :: « qu'on additionne » ¦ ex: Un point blanc sur ton téléphone : les trois petites lampes rouge, verte et bleue sont allumées à fond. ¦ !: Rouge + vert donne **jaune**. Ce n'est pas comme avec la peinture.
 = Couleurs complémentaires ¦ Deux lumières qui, à elles deux, contiennent les trois couleurs : ensemble, elles font du blanc. ¦ cyan :: vert + bleu ¦ magenta :: rouge + bleu ¦ jaune :: rouge + vert ¦ ex: Rouge + cyan = rouge + (vert + bleu) = blanc. ¦ !: Pour trouver la complémentaire, cherche ce qui manque pour faire les trois.
 = Synthèse soustractive ¦ On part du blanc et on **retire** des lumières. Chaque encre en mange une. ¦ soustractive :: « qu'on enlève » ¦ absorber :: garder, donc ne pas renvoyer ¦ ex: Encre jaune + encre cyan : la jaune mange le bleu, la cyan mange le rouge. Il reste le **vert**. ¦ !: Une encre mange sa couleur **complémentaire**.
+~ Trichromie ¦ cones
+| 1,0,0 ¦ Au fond de ton œil, trois sortes de capteurs, les **cônes** : un pour le rouge, un pour le vert, un pour le bleu. Ici, seul le rouge réagit.
+| 1,1,0 ¦ Le rouge et le vert réagissent autant. Le cerveau conclut… ¦ ? Jaune / Marron / Violet ¦ Le jaune n'a pas de capteur à lui : c'est ton cerveau qui le fabrique.
+| 1,0.6,0.1 ¦ Beaucoup de rouge, un peu moins de vert : orange. Des millions de couleurs, avec seulement trois nombres.
+| 1,1,1 ¦ Les trois à fond ? ¦ ? Blanc / Noir / Gris foncé ¦ Et aucun signal donne le noir. En vrai, chaque cône réagit un peu aux couleurs voisines : ce dessin est simplifié.
+~ Synthèse additive ¦ spots
+| 1,1,1,1.6 ¦ Trois projecteurs sur un mur noir : rouge, vert, bleu. On ajoute des **lumières**.
+| 1,1,1,1 ¦ On les rapproche. Rouge et vert ensemble donnent du… ¦ ? Jaune / Marron / Bleu ¦ Vert et bleu donnent du cyan. Rouge et bleu donnent du magenta.
+| 1,1,1,1 ¦ Et au centre, là où les trois se mélangent ? ¦ ? Du blanc / Du noir ¦ Plus on ajoute de lumière, plus c'est clair. D'où le nom : synthèse **additive**.
+| 1,1,1,1 ¦ Superpose complètement les trois ronds. ¦ ! 3,Écartement,0,1.6,0.1,<,0 ¦ Ton écran fait exactement ça : trois minuscules lampes par point.
+| 1,0,1,1 ¦ On éteint le vert. Il reste rouge, bleu, et au milieu du magenta.
+~ Couleurs complémentaires ¦ paire
+| 0,1 ¦ Une lumière rouge et une lumière cyan. Le cyan, c'est vert + bleu.
+| 0,0.4 ¦ On les superpose. Au milieu on a rouge + vert + bleu, donc… ¦ ? Du blanc / Du violet / Du noir ¦ Deux couleurs qui font du blanc ensemble sont **complémentaires**.
+| 1,0.4 ¦ Le vert. Sa complémentaire, c'est tout ce qui lui manque : rouge + bleu, donc… ¦ ? Magenta / Cyan / Jaune ¦ Vert + magenta = blanc.
+| 2,0.4 ¦ Et le bleu ? Il lui manque rouge + vert : le jaune.
+~ Synthèse soustractive ¦ filtre
+| 0,0,0 ¦ Une lumière blanche, c'est du rouge, du vert et du bleu ensemble. Rien ne les gêne : on voit du blanc.
+| 1,0,0 ¦ On met un filtre cyan. Quelle lumière bloque-t-il ? ¦ ? Le rouge / Le vert / Le bleu ¦ Sa complémentaire. Un filtre n'ajoute rien, il **enlève**.
+| 0,1,1 ¦ Un filtre magenta bloque le vert, un jaune bloque le bleu. Avec les deux, il reste… ¦ ? Du rouge / Du jaune / Du blanc ¦ C'est comme ça qu'une imprimante fait du rouge, sans encre rouge.
+| 1,1,1 ¦ Les trois filtres ensemble ? ¦ ? Du noir / Du blanc ¦ Tout est bloqué. Avec la peinture, plus on mélange, plus c'est sombre : synthèse **soustractive**.
+| 1,0,1 ¦ Cyan et jaune : ils bloquent le rouge et le bleu. Il reste le vert. Comme à l'école, bleu clair et jaune font du vert !
+~ Trouver la couleur perçue ¦ objet
+| 1,1,1,2 ¦ Un citron au soleil. Il reçoit rouge, vert et bleu. Il garde le bleu et renvoie le reste : on voit du jaune.
+| 1,1,1,1 ¦ Une tomate rouge en lumière blanche. Que renvoie-t-elle ? ¦ ? Seulement le rouge / Seulement le vert / Tout ¦ Elle absorbe le vert et le bleu.
+| 0,1,0,1 ¦ La même tomate, éclairée seulement en **vert**. ¦ ? Elle paraît noire / Elle paraît verte / Elle reste rouge ¦ Le vert est absorbé, et il n'y a pas de rouge à renvoyer. Rien n'arrive à l'œil.
+| 0,1,0,0 ¦ Une feuille blanche en lumière verte ? ¦ ? Verte / Blanche / Noire ¦ Le blanc renvoie tout ce qu'il reçoit : ici, du vert.
+| 1,0,0,2 ¦ Toujours la même méthode : **1.** ce qui arrive, **2.** on enlève ce qui est absorbé, **3.** on additionne le reste. Citron jaune en lumière rouge ? ¦ ? Rouge / Jaune / Noir ¦ Le jaune renvoie le rouge et le vert. Il ne reçoit que du rouge.
 @cours
 ## Voir en trois couleurs
 :def Trichromie ¦ La rétine contient trois types de cônes, surtout sensibles au rouge, au vert et au bleu. Le cerveau fabrique toutes les couleurs à partir de ces trois signaux.

@@ -14,6 +14,28 @@ fig niveaux
 = Énergie d'un photon ¦ Chaque grain de lumière transporte une énergie fixée par sa couleur. ¦ $h$ :: la constante de Planck, un nombre minuscule donné dans l'énoncé ¦ $h\nu$ :: grande fréquence, grande énergie ¦ $\frac{hc}\lambda$ :: la même chose, si on connaît la longueur d'onde ¦ eV :: une petite unité d'énergie, pratique pour les atomes ¦ ex: $\lambda=500$ nm : $E=\frac{6{,}63\times10^{-34}\times3\times10^8}{500\times10^{-9}}\approx4{,}0\times10^{-19}$ J, soit $2{,}5$ eV. ¦ !: $\lambda$ est **en bas** : plus elle est grande, plus l'énergie est petite.
 = Niveaux d'énergie ¦ Un atome est comme quelqu'un sur un escalier : il est sur une marche ou sur une autre, jamais entre deux. ¦ quantifiée :: qui ne peut prendre que certaines valeurs ¦ fondamental :: la marche du bas, l'état normal ¦ excité :: toutes les marches au-dessus ¦ ex: Niveaux $-13{,}6$ eV et $-3{,}4$ eV : l'atome peut avoir l'une ou l'autre, jamais $-8$ eV. ¦ !: Les énergies sont négatives : $-13{,}6$ est plus **bas** que $-3{,}4$.
 = Absorption et émission ¦ Pour monter une marche, l'atome avale un photon. En redescendant, il en recrache un. Son énergie doit être exactement la hauteur de la marche. ¦ $|\Delta E|$ :: l'écart entre les deux niveaux, sans signe ¦ $h\nu$ :: l'énergie du photon ¦ ex: De $-13{,}6$ à $-3{,}4$ : il faut un photon de $10{,}2$ eV. Avec $10$ eV, rien ne se passe. ¦ !: Un photon n'est jamais avalé à moitié, et l'atome ne « garde pas la monnaie ».
+~ Célérité, longueur d'onde, fréquence ¦ spectre
+| -6.3 ¦ La lumière est une onde, comme une vague. La longueur d'un motif est $\lambda$. Pour la lumière visible, c'est minuscule : environ 500 nm, cent fois moins qu'un cheveu.
+| -1 ¦ Avec des motifs de 10 cm, on ne voit plus rien, mais c'est la **même** onde. À quoi sert-elle ? ¦ ? Au Wi-Fi et au téléphone / À voir la nuit ¦ Micro-ondes, radio, lumière, rayons X : une seule famille.
+| -10 ¦ À l'autre bout, les rayons X, avec des motifs de la taille d'un atome.
+| -10 ¦ Allonge les motifs jusqu'à arriver dans l'infrarouge. ¦ ! 0,Puissance de 10 de λ,-11,-2,0.1,>,-6 ¦ L'infrarouge commence vers 800 nm, juste après le rouge.
+| -6.3 ¦ Toutes vont à la même vitesse dans le vide : 300 000 km/s. Donc $\lambda=\frac c\nu$. Si $\lambda$ est plus petite, la fréquence $\nu$ est… ¦ ? Plus grande / Plus petite / La même ¦ Des motifs plus courts, donc plus de motifs par seconde.
+~ Énergie d'un photon ¦ grain
+| 650 ¦ La lumière arrive par petits paquets, les **photons**. Voici un photon rouge.
+| 450 ¦ Un photon bleu. Sa longueur d'onde est plus courte, et son énergie… ¦ ? Plus grande / Plus petite / Pareille ¦ $E=\frac{hc}\lambda$ : on divise par $\lambda$, donc plus $\lambda$ est petite, plus $E$ est grande.
+| 650 ¦ Raccourcis la longueur d'onde jusqu'à entrer dans l'ultraviolet. ¦ ! 0,Longueur d'onde (nm),300,900,10,<,390 ¦ Chaque photon ultraviolet est assez fort pour abîmer ta peau. D'où la crème solaire.
+| 620 ¦ Pour calculer vite : $E$ en eV vaut environ $\frac{1240}{\lambda}$, avec $\lambda$ en nm. Pour 620 nm ? ¦ ? 2 eV / 0,5 eV / 620 eV ¦ L'électronvolt est une unité à la taille des atomes : $1{,}6\times10^{-19}$ J.
+~ Niveaux d'énergie ¦ atome
+| 0,0,0 ¦ Un atome imaginaire, avec des nombres simples. Son électron ne peut avoir que certaines énergies, comme les barreaux d'une échelle.
+| 0,0,0 ¦ Peut-il avoir une énergie de $-5$ eV ? ¦ ? Non / Oui ¦ Pas de barreau à cet endroit. On dit que l'énergie est **quantifiée**.
+| 0,0,0 ¦ Le barreau le plus bas est l'état **fondamental**. C'est là que l'électron se repose.
+| 2,0,0 ¦ Ici il est plus haut. On dit que l'atome est… ¦ ? Excité / Fondamental / Cassé ¦ Il ne va pas y rester : il redescendra vite.
+~ Absorption et émission ¦ atome
+| 0,2,1 ¦ Un photon de 2 eV arrive. De $-6$ à $-4$, il y a justement 2 eV. L'électron l'avale et monte.
+| 0,2.5,1 ¦ Un photon de 2,5 eV. ¦ ? Il traverse sans rien faire / L'électron monte un peu plus haut ¦ Il faudrait un barreau à $-3{,}5$. Il n'y en a pas : c'est tout ou rien.
+| 0,1,1 ¦ Trouve l'énergie qui envoie l'électron sur le barreau le plus haut. ¦ ! 1,Énergie du photon (eV),1,6,0.5,>,5 ¦ $-1-(-6)=5$ eV. Exactement l'écart, ni plus ni moins.
+| 2,3,2 ¦ Quand l'électron redescend, il rend l'énergie sous forme d'un photon. De $-3$ à $-6$, le photon a… ¦ ? 3 eV / 9 eV / 6 eV ¦ L'écart entre les deux barreaux : $|\Delta E|=h\nu$.
+| 3,2,2 ¦ Chaque atome a ses propres barreaux, donc ses propres couleurs. C'est ainsi qu'on sait de quoi sont faites les étoiles.
 @cours
 ## La lumière est une onde
 :prop Célérité, longueur d'onde, fréquence ¦ Les ondes électromagnétiques se propagent même dans le vide, à $c=3{,}00\times10^8$ m/s : $$\lambda=\frac c\nu$$ avec $\lambda$ en mètres et la fréquence $\nu$ en hertz.
