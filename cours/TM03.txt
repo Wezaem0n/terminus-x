@@ -11,6 +11,35 @@ fig asympt
 # Les fonctions emboîtées ¦ $\text e^{-x^2}$ quand $x\to+\infty$ : d'abord l'intérieur, $-x^2\to-\infty$. Puis l'extérieur : $\text e^{\text{(très négatif)}}\to0$. On avance de l'intérieur vers l'extérieur, une étape à la fois.
 ? Limite de $\frac{x^3}{\text e^x}$ en $+\infty$ ? ¦ $0$ : l'exponentielle gagne toujours.
 * $\frac{\text e^x}x\to+\infty$ ¦ On compare $\text e^x$ à quelque chose de plus simple, mais déjà plus fort que $x$ : ici $\frac{x^2}4$. L'astuce est de couper $x$ en deux.
+~ Limite finie en $+\infty$ ¦ tuyau
+| 1 ¦ On avance très loin vers la droite. La courbe s'écrase sur la ligne pointillée, à hauteur 2.
+| 1 ¦ On trace un tuyau autour de 2, à 1 près. À partir de $x=3$, la courbe est dedans et n'en sort plus.
+| 1 ¦ Resserre le tuyau à 0,2 près. ¦ ! 0,Largeur du tuyau,0.15,1,0.05,<,0.2 ¦ Il faut aller plus loin, jusqu'à $x=15$, mais elle finit par y entrer quand même.
+| 0.15 ¦ On écrit $f(x)\to2$ si ça marche pour **tous** les tuyaux, même très fins. La ligne $y=2$ s'appelle… ¦ ? Asymptote horizontale / Tangente / Axe de symétrie ¦ C'est la même idée que pour les suites.
+~ Références ¦ refs
+| 0,2 ¦ Quelques limites à connaître par cœur, ou plutôt par dessin. Ici $x^2$.
+| 0,-5 ¦ Quand $x$ part vers $-\infty$, $x^2$ va vers… ¦ ? $+\infty$ / $-\infty$ / 0 ¦ Un carré est positif. Pour une puissance **paire**, ça monte des deux côtés.
+| 4,-2.4 ¦ Et $x^3$, vers $-\infty$ ? ¦ ? $-\infty$ / $+\infty$ / 0 ¦ Puissance impaire : elle garde le signe.
+| 1,5 ¦ La racine monte aussi vers $+\infty$, mais lentement. Elle n'a pas de plafond.
+| 2,-4 ¦ L'exponentielle, vers $-\infty$ : elle s'écrase sur… ¦ ? 0 / $-\infty$ / 1 ¦ $e^{-4}\approx0{,}018$. Et vers $+\infty$, elle explose.
+| 3,5 ¦ Enfin $\frac1x$ : 1 gâteau partagé entre énormément de gens. Chacun reçoit presque 0.
+~ Limite infinie en $a$ ¦ gouffre
+| 2 ¦ La fonction $\frac1x$. On va s'approcher de 0, où il est interdit d'aller.
+| 2 ¦ Approche-toi jusqu'à 0,1. ¦ ! 0,x,0.1,2,0.05,<,0.1 ¦ $1\div0{,}1=10$. Plus $x$ est petit, plus le résultat est grand.
+| 0.09 ¦ On peut dépasser n'importe quel nombre. On écrit $\frac1x\to+\infty$ quand $x\to0^+$. La ligne orange est une… ¦ ? Asymptote verticale / Asymptote horizontale ¦ La courbe la longe sans jamais la toucher.
+| -0.09 ¦ De l'autre côté, avec $x$ négatif ? ¦ ? $-\infty$ / $+\infty$ / 0 ¦ On note $0^-$. Toujours regarder de quel côté on arrive.
+| -0.09 ¦ Pour un quotient dont le bas tend vers 0, cherche le **signe du bas**. C'est lui qui décide entre $+\infty$ et $-\infty$.
+~ Composée ¦ chaine
+| 1 ¦ Une fonction dans une autre : $e^{1/x}$. On suit le chemin étage par étage.
+| 1 ¦ Fais grandir $x$ jusqu'à 500. ¦ ! 0,x,1,600,1,>,500 ¦ $x$ part à droite, $\frac1x$ va vers 0, et $e^{1/x}$ va vers 1.
+| 600 ¦ On fait les limites **dans l'ordre** : d'abord l'intérieur. $\frac1x\to0$. Puis on demande : que fait $e^y$ quand $y\to0$ ? ¦ ? Il va vers 1 / Il va vers 0 / Il va vers l'infini ¦ $e^0=1$.
+| 600 ¦ Pour la copie : « $\frac1x\to0$ et $e^y\to1$ quand $y\to0$, donc par **composition** $e^{1/x}\to1$. »
+~ Croissances comparées ¦ course
+| 3,3 ¦ Une course : $e^x$ contre $x^3$. Au début, $x^3$ est devant. C'est joué ?
+| 3,3 ¦ Laisse la course continuer. ¦ ! 0,Distance,3,14,0.5,>,12 ¦ L'exponentielle double, l'autre s'essouffle. À la fin, il n'y a plus photo.
+| 14,3 ¦ On écrit : $\frac{e^x}{x^3}\to$… ¦ ? $+\infty$ / 0 / 1 ¦ Le haut écrase le bas.
+| 14,5 ¦ Même contre $x^5$, elle finit par passer devant. Contre **n'importe quelle** puissance.
+| 14,3 ¦ Donc pour $x^2-e^x$ en $+\infty$, qui gagne ? ¦ ? L'exponentielle : $-\infty$ / Le carré : $+\infty$ / Égalité : 0 ¦ On met $e^x$ en facteur pour le prouver.
 @cours
 ## À l'infini
 :def Limite finie en $+\infty$ ¦ $f(x)\to\ell$ quand $x\to+\infty$ si tout intervalle ouvert contenant $\ell$ contient $f(x)$ dès que $x$ est assez grand. La droite $y=\ell$ est **asymptote horizontale**.

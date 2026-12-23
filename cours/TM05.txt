@@ -11,6 +11,45 @@ fig pascal
 ? Combien de mots (même sans sens) avec les lettres de CHAT ? ¦ $4!=24$ : toutes différentes, l'ordre compte.
 * La formule ¦ On compte la même chose de deux façons : ranger $k$ objets d'un coup, ou bien les choisir puis les ranger. Les deux comptes sont égaux.
 * Relation de Pascal ¦ On regarde une personne précise, Alice. Soit elle est dans le groupe, soit elle n'y est pas.
+~ Additif et multiplicatif ¦ repas
+| 3,4,0 ¦ Au restaurant : 3 entrées, 4 plats. Tu prends **un seul** plat, au choix dans toute la carte. ¦ ? 7 possibilités / 12 possibilités ¦ Une entrée OU un plat : on **additionne**.
+| 3,4,1 ¦ Maintenant tu prends une entrée **et** un plat. Chaque trait est un menu. ¦ ? 12 menus / 7 menus / 64 menus ¦ Pour chaque entrée, 4 plats : $3\times4$. ET : on **multiplie**.
+| 2,2,1 ¦ Ajoute des plats pour arriver à 10 menus. ¦ ! 1,Nombre de plats,2,5,1,>,5 ¦ $2\times5=10$.
+| 3,4,1 ¦ Retiens : **ou**, on additionne (si les cas s'excluent). **Et**, on multiplie.
+~ $k$-uplet ¦ cadenas
+| 10,1 ¦ Un cadenas à une roue, avec les chiffres de 0 à 9 : 10 codes.
+| 10,3 ¦ Trois roues. À chaque roue, 10 choix. ¦ ? 1 000 codes / 30 codes / 300 codes ¦ $10\times10\times10=10^3$.
+| 10,4 ¦ On peut répéter un chiffre : 7073 est permis. Et l'ordre compte. Une telle liste de $k$ éléments est un **$k$-uplet**. Il y en a $n^k$.
+| 2,4 ¦ 4 pièces lancées, pile ou face à chaque fois. Combien de résultats ? ¦ ? 16 / 8 / 24 ¦ $2^4=16$. Attention au sens : (choix) puissance (nombre de fois).
+~ Arrangements, permutations ¦ podium
+| 8,1 ¦ 8 coureurs. Combien de gagnants possibles ? 8.
+| 8,2 ¦ Et pour la deuxième place ? Le premier est déjà pris. ¦ ? 7 choix / 8 choix / 6 choix ¦ On ne peut pas être premier et deuxième.
+| 8,3 ¦ Le podium complet : $8\times7\times6$ possibilités. À chaque place, un choix de moins. C'est un **arrangement**.
+| 4,4 ¦ Si on classe **tout le monde**, à 4 : $4\times3\times2\times1$. ¦ ? 24 / 10 / 16 ¦ On l'écrit $4!$, « factorielle 4 ». C'est une **permutation**.
+| 8,3 ¦ En formule : $\frac{8!}{5!}$. Le $5!$ du bas efface les coureurs qui ne sont pas sur le podium.
+~ Combinaison ¦ equipe
+| 0 ¦ On choisit 2 personnes parmi A, B, C, D. En comptant l'ordre : $4\times3=12$ listes.
+| 0 ¦ Mais pour former une **équipe**, AB et BA… ¦ ? C'est la même équipe / Ce sont deux équipes ¦ On a compté chaque équipe deux fois.
+| 1 ¦ On regroupe : 12 listes, chaque équipe apparaît 2 fois. Il reste… ¦ ? 6 équipes / 12 équipes / 10 équipes ¦ $12\div2=6$. On note $\binom42=6$, « 2 parmi 4 ».
+| 1 ¦ Pour des équipes de 3, chaque équipe serait comptée $3!=6$ fois. En général on divise par $k!$ : $\binom nk=\frac{n!}{k!(n-k)!}$.
+~ À connaître ¦ triangleP
+| 4,2,0 ¦ Un triangle de nombres. Ligne 4, position 2 (on compte à partir de 0) : c'est $\binom42=6$.
+| 4,2,1 ¦ Chaque nombre est la **somme** des deux au-dessus : $3+3=6$. C'est la relation de **Pascal**.
+| 5,2,1 ¦ Pourquoi ? On choisit 2 personnes parmi 5, dont Alice. Ou bien Alice est prise (4 façons), ou bien non (6 façons). Total ? ¦ ? 10 / 24 / 5 ¦ OU : on additionne.
+| 6,1,0 ¦ Regarde la symétrie : ligne 6, le 6 de gauche et le 6 de droite. Choisir 1 personne sur 6, c'est comme… ¦ ? Choisir les 5 qui restent / Choisir 6 personnes ¦ $\binom nk=\binom n{n-k}$.
+| 6,3,1 ¦ À toi : $10+10$, ça donne $\binom63=20$. Avec ce triangle, plus besoin de la formule pour les petits nombres.
+~ Nombre de parties ¦ ouinon
+| 1 ¦ Avec une personne, combien de groupes possibles ? Deux : elle vient, ou personne ne vient.
+| 2 ¦ Avec deux personnes : vide, A, B, AB. ¦ ? 4 groupes / 3 groupes / 2 groupes ¦ On n'oublie pas le groupe vide.
+| 3 ¦ Pour chaque personne on répond **oui** ou **non**. Avec 3 personnes : $2\times2\times2=8$.
+| 1 ¦ Combien de personnes pour avoir 16 groupes ? ¦ ! 0,Nombre de personnes,1,4,1,>,4 ¦ $2^4=16$. Chaque personne en plus **double** le nombre de groupes.
+| 4 ¦ Et si on range ces groupes par taille ? 1, 4, 6, 4, 1 : c'est la ligne 4 du triangle de Pascal. Leur somme vaut $2^4$.
+~ Quel outil ? ¦ outil
+| 1,1 ¦ Deux questions, toujours les mêmes. **L'ordre compte-t-il ?** Puis **peut-on répéter ?**
+| 1,1 ¦ Un mot de passe : l'ordre compte, on peut répéter une lettre. C'est $n^k$.
+| 1,0 ¦ Un podium : l'ordre compte, mais… ¦ ? On ne peut pas répéter / On peut répéter ¦ Donc $n(n-1)\ldots$
+| 0,0 ¦ Une main de 5 cartes : l'ordre dans lequel on les reçoit… ¦ ? Ne compte pas / Compte ¦ Donc $\binom{32}5$ avec un jeu de 32 cartes.
+| 0,0 ¦ À toi : on élit 3 délégués **de même rang** dans une classe de 30. ¦ ? 3 parmi 30 / 30 × 29 × 28 / 30³ ¦ Même rang : l'ordre ne compte pas. S'il y avait président, trésorier, secrétaire, ce serait $30\times29\times28$.
 @cours
 ## Deux principes
 :prop Additif et multiplicatif ¦ Cas qui s'excluent : on **additionne**. Choix successifs : on **multiplie**. $\text{Card}(A\times B)=\text{Card}(A)\times\text{Card}(B)$.

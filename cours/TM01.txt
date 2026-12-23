@@ -10,6 +10,41 @@ Ce chapitre rassemble les outils qui servent partout ailleurs. Tu peux y revenir
 # Bijection : chacun sa chaise ¦ Une fonction associe à chaque $x$ une valeur. Si chaque valeur d'arrivée est atteinte **une et une seule** fois, comme des élèves qui occupent toutes les chaises, un par chaise, on parle de **bijection**. On peut alors revenir en arrière sans hésiter.
 ? $x\mapsto x^2$ sur tous les réels est-elle une bijection vers $[0;+\infty[$ ? ¦ Non : 9 vient de $3$ **et** de $-3$. Deux élèves pour une chaise.
 * $1+2+\dots+n=\frac{n(n+1)}2$ ¦ Les dominos : on vérifie que le premier tombe, puis que chacun fait tomber le suivant.
+~ Quantificateurs ¦ amour
+| 0 ¦ Quatre élèves, quatre livres. Un trait veut dire « aime ». Chaque élève en aime au moins un.
+| 0 ¦ On écrit : $\forall$ élève, $\exists$ un livre qu'il aime. Le symbole $\forall$ se lit « pour tout », et $\exists$ « il existe ».
+| 1 ¦ Autre classe : tout le monde aime **le même** livre. Est-ce la même phrase ? ¦ ? Non / Oui ¦ On écrit $\exists$ un livre, $\forall$ élève. Le livre est choisi **avant** les élèves.
+| 0 ¦ Retour au premier dessin. Y a-t-il un livre aimé de tous ? ¦ ? Non / Oui ¦ Chacun a le sien. L'ordre des deux symboles change tout.
+~ Négation ¦ negat
+| 0 ¦ « Toutes les lampes sont allumées. » C'est vrai.
+| 0 ¦ Éteins juste ce qu'il faut pour que la phrase devienne fausse. ¦ ! 0,Lampes éteintes,0,8,1,>,1 ¦ Une seule suffit ! Pas besoin de tout éteindre.
+| 1 ¦ Le contraire de « toutes sont allumées » est donc… ¦ ? Il en existe une éteinte / Toutes sont éteintes ¦ $\forall$ devient $\exists$, et on retourne ce qu'on dit.
+| 3 ¦ Essaie : le contraire de « pour tout $x$, $x^2>x$ ». ¦ ? Il existe x tel que x² ≤ x / Pour tout x, x² ≤ x ¦ Et c'est vrai : avec $x=\frac12$, $x^2=\frac14$. Un seul exemple détruit un « pour tout ».
+| 1 ¦ Même genre avec « ou » : le contraire de « il pleut **ou** il vente » est « il ne pleut pas **et** il ne vente pas ».
+~ Contraposée ¦ contra
+| 0 ¦ « Si c'est un chat, alors c'est un animal. » La zone des chats est **dans** celle des animaux.
+| 2 ¦ Le point sort de la zone des animaux. Peut-il être un chat ? ¦ ? Non / Oui ¦ « Si ce n'est pas un animal, ce n'est pas un chat. » C'est la **contraposée** : toujours vraie en même temps que la phrase de départ.
+| 1 ¦ Ici, c'est un animal. Est-ce forcément un chat ? ¦ ? Non / Oui ¦ C'est peut-être un chien. « Si animal alors chat » est la **réciproque** : une autre phrase, fausse ici.
+| 2 ¦ À quoi ça sert ? Parfois la contraposée est plus facile à prouver. On prouve l'une, on a l'autre gratuitement.
+~ Principe de récurrence ¦ dominos
+| 0,1 ¦ Une infinité de dominos. Comment être sûr qu'ils tomberont tous ? Il suffit de deux choses.
+| 1,1 ¦ **Un :** le premier tombe. C'est l'**initialisation**.
+| 3,1 ¦ **Deux :** quand un domino tombe, il fait tomber le suivant. C'est l'**hérédité**.
+| 0,1 ¦ Pousse le premier et regarde. ¦ ! 0,Temps,0,9,0.1,>,9 ¦ Tous tombent. Chaque domino, c'est une phrase $P(n)$ : la vérité passe de l'une à l'autre.
+| 0,0 ¦ Les dominos sont bien placés, mais personne ne pousse le premier. ¦ ? Rien ne tombe / Ils tombent quand même ¦ Sans initialisation, la preuve ne vaut rien. Ne l'oublie jamais.
+| 4,1 ¦ Pour rédiger l'hérédité : « **Supposons** $P(n)$ vraie pour un certain $n$. Montrons $P(n+1)$. » Puis on se sert de $P(n)$ pour y arriver.
+~ Composée, bijection ¦ machine
+| 4,0 ¦ Une fonction est une machine. On entre 4, elle fait « fois 2, plus 3 », il sort 11.
+| 4,2 ¦ On branche une deuxième machine derrière. C'est la **composée** $g\circ f$. Laquelle travaille en premier ? ¦ ? f / g ¦ On lit de droite à gauche : $g(f(x))$. $f$ est la plus proche de $x$.
+| 4,1 ¦ Et si la deuxième défait le travail de la première ? On retombe sur 4. C'est la **réciproque** $f^{-1}$.
+| 1,1 ¦ Change le nombre de départ jusqu'à 6 et regarde la fin. ¦ ! 0,Nombre de départ,0,6,0.5,>,6 ¦ On retrouve toujours le départ : $f$ est une **bijection**. Chaque sortie vient d'une seule entrée.
+| 3,1 ¦ Pour défaire « fois 2, plus 3 », on fait… ¦ ? − 3 puis ÷ 2 / ÷ 2 puis − 3 ¦ Dans l'ordre inverse, comme les chaussures avant les chaussettes. $f^{-1}(y)=\frac{y-3}2$.
+~ Construire et parcourir ¦ cellules
+| -1,5 ¦ Une **liste** Python : des cases rangées dans l'ordre. Ici, les carrés de 0 à 4.
+| 0,5 ¦ Les cases sont numérotées à partir de… ¦ ? 0 / 1 ¦ `L[0]` est la première case. Le piège numéro un en Python.
+| 3,5 ¦ `L[3]` vaut donc… ¦ ? 9 / 4 / 3 ¦ C'est la quatrième case.
+| -1,6 ¦ `L.append(25)` ajoute une case à la fin, en vert.
+| -1,5 ¦ Pour fabriquer la liste d'un coup : `[k**2 for k in range(5)]`. Et `range(5)` donne… ¦ ? 0, 1, 2, 3, 4 / 1, 2, 3, 4, 5 ¦ 5 nombres, en partant de 0. Le 5 n'y est pas.
 @cours
 ## Logique
 :def Quantificateurs ¦ $\forall$ se lit « pour tout » et $\exists$ « il existe ». L'ordre compte : « pour tout élève, il existe un livre qu'il aime » n'est pas « il existe un livre que tous les élèves aiment ».

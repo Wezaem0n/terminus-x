@@ -27,7 +27,7 @@ function traduit(v){if(typeof v!="string")return v;const cle=nom+v;if(cle in mem
  if(L<.012)r=a==null?t.bg:v;else if(L<.035&&vif<30)r=t.pan;else if(vif<34&&L>.3)r=ecrit(t.rgb.split(",").map(x=>+x+(1-L)*110),a);else r=ecrit(fonce(c),a);
  if(Object.keys(memo).length>3000)for(const k in memo)delete memo[k];return memo[cle]=r}
 // ces figures montrent de la vraie lumière ou une vraie scène : elles gardent leur fond sombre
-const SCENE=new Set(["rvb","young","anneaux","points","contraste","maillard","pixels","lune","spots","cones","paire","filtre","objet","spectre","grain","uvvis","flamme"]);
+const SCENE=new Set(["rvb","young","anneaux","points","contraste","maillard","pixels","lune","spots","cones","paire","filtre","objet","spectre","grain","uvvis","flamme","negat"]);
 const sombre=f=>!T[nom].clair||SCENE.has(f);
 const P=typeof CanvasRenderingContext2D=="undefined"?null:CanvasRenderingContext2D.prototype,D=P&&Object.fromEntries(["fillStyle","strokeStyle"].map(k=>[k,Object.getOwnPropertyDescriptor(P,k)]));
 // branche la traduction sur le dessin d'une figure ; x.garde : couleurs déjà prêtes pour l'ambiance

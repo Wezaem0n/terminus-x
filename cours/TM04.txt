@@ -11,6 +11,32 @@ fig convexe
 # Le point d'inflexion ¦ C'est l'endroit où l'on passe du bol à la cloche. En voiture, c'est l'instant où ton volant est tout droit entre un virage à gauche et un virage à droite. Là, $f''$ s'annule **en changeant de signe**.
 ? $f(x)=x^3$ : où est-elle convexe ? ¦ $f'(x)=3x^2$, $f''(x)=6x$. Positive pour $x\geq0$ : bol à droite, cloche à gauche, inflexion en 0.
 * $f''\geq0$ ⇒ au-dessus des tangentes ¦ On étudie l'**écart** entre la courbe et sa tangente. Si cet écart a pour minimum 0, il est toujours positif.
+~ Formule ¦ engrenage
+| 2,3 ¦ Trois roues qui s'entraînent. $u$ tourne 2 fois plus vite que $x$. Et $g$ tourne 3 fois plus vite que $u$.
+| 2,3 ¦ La dernière tourne donc combien de fois plus vite que la première ? ¦ ? 6 fois / 5 fois / 3 fois ¦ Les vitesses se **multiplient**.
+| 2,3 ¦ La dérivée est une vitesse. Pour une fonction dans une autre, on multiplie : $(g\circ u)'=u'\times g'(u)$.
+| 2,3 ¦ Exemple : $e^{2x}$. L'intérieur $u=2x$ a pour dérivée 2. Donc la dérivée est… ¦ ? $2e^{2x}$ / $e^{2x}$ / $2xe^{2x}$ ¦ L'exponentielle ne change pas, on multiplie par $u'$.
+| 2,3 ¦ Et $(x^2+1)^3$ ? L'extérieur donne $3(\ldots)^2$, l'intérieur donne $2x$. ¦ ? $6x(x^2+1)^2$ / $3(x^2+1)^2$ / $(2x)^3$ ¦ On oublie souvent le $2x$. C'est lui, la roue du milieu.
+~ Convexe, concave ¦ secan
+| 1,-2,2.5,0 ¦ Une courbe en forme de bol. On tend une corde entre deux points : la courbe passe en dessous. Elle est **convexe**.
+| 1,-2.5,0,0 ¦ Prends deux autres points, au hasard. La courbe est encore sous la corde ? ¦ ? Oui / Non ¦ Il faut que ce soit vrai pour **toutes** les cordes.
+| -1,-2,2,0 ¦ Une courbe en forme de dôme. La corde est en dessous : la courbe est… ¦ ? Concave / Convexe ¦ Un truc : con**v**exe, comme le creux du v. Con**c**ave, comme une cave voûtée.
+~ Caractérisations ¦ secan
+| 1,-2,2,1 ¦ Le bol, avec sa tangente. La courbe est… ¦ ? Au-dessus de sa tangente / En dessous ¦ Sous les cordes, au-dessus des tangentes.
+| 1,-2,2,1 ¦ Fais glisser le point vers la droite et surveille la pente. ¦ ! 1,Position,-2,2,0.1,>,2 ¦ De $-2$ à $2$ : la pente augmente tout le temps.
+| 1,1,2,1 ¦ La pente, c'est $f'$. Convexe veut donc dire : $f'$ est… ¦ ? Croissante / Positive / Nulle ¦ Attention, $f'$ peut être négative ! Ce qui compte, c'est qu'elle **monte**.
+| 1,1,2,1 ¦ Et $f'$ croissante, ça se lit sur **sa** dérivée : $f''\geq0$. C'est le test qu'on utilise dans les exercices.
+| 1,1,2,1 ¦ $f(x)=x^2-5x$. On dérive deux fois : $2x-5$, puis $2$. ¦ ? Convexe partout / Concave partout / Ça dépend de x ¦ $2$ est toujours positif.
+~ Une inégalité gratuite ¦ ecartexp
+| 1.2 ¦ La courbe de $e^x$ et sa tangente en 0, qui est $y=x+1$.
+| 1.2 ¦ L'exponentielle est convexe, donc au-dessus de sa tangente. Sans aucun calcul : $e^x\ldots x+1$. ¦ ? $\geq$ / $\leq$ / $=$ ¦ Une inégalité vraie pour tous les $x$, gratuite.
+| 1.2 ¦ Trouve le seul endroit où l'écart est nul. ¦ ! 0,x,-2,1.2,0.1,<,0 ¦ En 0, là où la tangente touche.
+| -1.5 ¦ De l'autre côté aussi, l'écart est positif. Retiens l'astuce : **convexe + tangente = inégalité**.
+~ Point d'inflexion ¦ virage
+| -1.5,0 ¦ Une route vue du ciel. En vert, on tourne d'un côté. En bleu, de l'autre.
+| -1.5,0 ¦ Roule jusqu'à l'endroit où le volant est droit. ¦ ! 0,Position,-1.8,1.8,0.1,>,0 ¦ C'est le **point d'inflexion** : la courbure change de sens, et la courbe traverse sa tangente.
+| 1.2,0 ¦ Pour le trouver, on cherche où $f''$… ¦ ? S'annule en changeant de signe / S'annule / Est maximale ¦ Ici $f''(x)=6x$ : négatif avant 0, positif après.
+| 0,1 ¦ Le piège : $x^4$. Ici aussi $f''(0)=0$. Y a-t-il un changement de virage ? ¦ ? Non / Oui ¦ $f''=12x^2$ reste positif des deux côtés. Un zéro ne suffit pas.
 @cours
 ## Dérivée d'une composée
 :prop Formule ¦ $(g\circ u)'=u'\times(g'\circ u)$. En particulier : $(\text e^u)'=u'\text e^u$, $(u^n)'=nu'u^{n-1}$, $(\sqrt u)'=\frac{u'}{2\sqrt u}$ (là où $u>0$).

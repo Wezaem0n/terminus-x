@@ -10,6 +10,47 @@ Pour poser une étagère, il te faut un angle droit avec le mur **dans toutes le
 ? Un point $M$ du plan $P$ a pour projeté sur $P$… ? ¦ Lui-même. Il y est déjà, sa distance au plan est 0.
 * Deux droites suffisent ¦ Toute flèche du plan est un mélange de deux flèches. Si le poteau est à angle droit avec ces deux-là, il l'est avec tous les mélanges.
 * Le plus court chemin ¦ Tout autre chemin est l'hypoténuse d'un triangle rectangle, donc plus long.
+~ Dans l'espace ¦ somme
+| 40,0 ¦ Deux flèches de l'espace, de longueurs 3 et 2. Il y a toujours un plan qui les contient toutes les deux : on dessine dedans, comme en première.
+| 40,0 ¦ Le produit scalaire : longueur × longueur × cosinus de l'angle.
+| 40,0 ¦ Écarte-les jusqu'à ce qu'il s'annule. ¦ ! 0,Angle en degrés,0,180,5,>,90 ¦ À 90°, il vaut 0. C'est **le** test de l'angle droit.
+| 120,0 ¦ Au-delà de 90°, il est… ¦ ? Négatif / Positif / Nul ¦ Les flèches se tournent le dos.
+| 90,0 ¦ Avec des coordonnées : $xx'+yy'+zz'$. Pour $\vec u(1\,;2\,;3)$ et $\vec v(4\,;1\,;-2)$ ? ¦ ? 0 / 12 / 6 ¦ $4+2-6=0$ : elles sont orthogonales, sans rien dessiner.
+~ Norme et distance ¦ boite3
+| 2,2,0.5,1 ¦ Une boîte. Quelle est la longueur de la grande diagonale, en orange ?
+| 2,2,1,1 ¦ Pythagore deux fois : d'abord au sol, $2^2+2^2=8$. Puis en montant : $8+1^2=9$. La diagonale mesure… ¦ ? 3 / 9 / 5 ¦ $\sqrt9=3$.
+| 2,2,1,1 ¦ En une fois : $\sqrt{x^2+y^2+z^2}$. C'est la **norme** du vecteur.
+| 2,2,1,1 ¦ Pour une distance $AB$ : on calcule $\overrightarrow{AB}$, puis sa norme. Avec $\overrightarrow{AB}(1\,;-2\,;2)$ ? ¦ ? 3 / 1 / 5 ¦ $\sqrt{1+4+4}=3$. Au carré, le signe disparaît.
+~ Polarisation ¦ somme
+| 60,1 ¦ On met les deux flèches bout à bout. Quelle est la longueur de la somme, en orange ?
+| 90,1 ¦ À angle droit, c'est Pythagore : $9+4=13$.
+| 60,1 ¦ Sinon, il y a un morceau en plus : $\|\vec u+\vec v\|^2=9+2\,\vec u\cdot\vec v+4$. Ça ressemble à… ¦ ? $(a+b)^2$ / $(a+b)(a-b)$ ¦ L'identité remarquable, avec le produit scalaire à la place de $ab$.
+| 0,1 ¦ Tourne $\vec v$ jusqu'à ce que le carré de la somme vaille 1. ¦ ! 0,Angle en degrés,0,180,5,>,180 ¦ Les flèches sont opposées : $3-2=1$.
+| 60,1 ¦ L'intérêt : si on connaît les trois longueurs, on trouve le produit scalaire, donc l'angle.
+~ Droites orthogonales ¦ posit
+| 0 ¦ Ces deux droites se coupent à angle droit : elles sont perpendiculaires.
+| 2 ¦ Celles-ci ne se touchent pas. Mais l'une est horizontale, l'autre verticale. Leurs directions font… ¦ ? Un angle droit / Un angle de 45° / Aucun angle ¦ On les dit **orthogonales**, même sans se couper.
+| 2 ¦ Pour le prouver, on prend un vecteur directeur de chacune et on calcule… ¦ ? Leur produit scalaire / Leur somme ¦ S'il vaut 0, elles sont orthogonales.
+~ Droite et plan ¦ mat
+| 25,0 ¦ Un mât planté dans le sol. Il est bien à angle droit avec la droite verte. Est-il vertical ? ¦ ? Non / Oui ¦ Il penche vers la droite bleue. Une seule droite ne suffit pas.
+| 25,0 ¦ Redresse-le. ¦ ! 0,Inclinaison vers u,-10,25,1,<,0 ¦ Angle droit avec **deux** droites qui se croisent : il est vertical, et donc orthogonal à **toutes** les droites du sol.
+| 0,0 ¦ Et si les deux droites du sol étaient parallèles ? ¦ ? Ça ne suffirait pas / Ça suffirait ¦ Elles donneraient deux fois la même information. Il faut qu'elles soient **sécantes**.
+| 0,0 ¦ Pourquoi ça marche ? Toute direction du sol est un mélange $a\vec u+b\vec v$. Si $\vec n\cdot\vec u=0$ et $\vec n\cdot\vec v=0$, alors le mélange donne aussi 0.
+~ Vecteur normal ¦ plans2
+| 0 ¦ Un vecteur **normal**, c'est une flèche plantée tout droit dans un plan. Ici, les deux plans sont à plat, l'un sur l'autre.
+| 40 ¦ On relève le plan orange. Sa flèche… ¦ ? Tourne du même angle / Ne bouge pas ¦ La flèche dit comment le plan est orienté.
+| 40 ¦ Relève-le jusqu'à ce que les plans soient perpendiculaires, comme un mur et un sol. ¦ ! 0,Angle en degrés,0,90,5,>,90 ¦ Les deux flèches sont à angle droit aussi. On calcule $\vec n\cdot\vec{n'}=0$.
+| 0 ¦ Et si les deux flèches ont la même direction, les plans sont… ¦ ? Parallèles / Perpendiculaires ¦ Un plan entier, résumé par une seule flèche. Très pratique.
+~ Distance minimale ¦ ombre3
+| 3 ¦ Une mouche M vole à 3 m du sol. Elle veut se poser au plus vite.
+| 3 ¦ Rapproche le point d'atterrissage N jusqu'au plus court. ¦ ! 0,Distance entre N et H,0,3,0.1,<,0 ¦ Le plus court, c'est tout droit vers le bas, en H : le **projeté orthogonal**.
+| 2 ¦ La preuve : le triangle MHN est rectangle en H. $MN^2=MH^2+HN^2$, donc MN est… ¦ ? Toujours au moins MH / Parfois plus petit que MH ¦ On ajoute un carré, qui n'est jamais négatif.
+| 0 ¦ La distance d'un point à un plan, c'est donc $MH$.
+~ Projeter $M$ sur la droite $(A,\vec u)$ ¦ projd
+| 1.6 ¦ Un chemin tout droit, et toi en M. Où le rejoindre pour marcher le moins possible ?
+| 1.6 ¦ Fais glisser le point jusqu'à ce que le produit scalaire s'annule. ¦ ! 0,Nombre t,0,2,0.05,<,1 ¦ Angle droit : c'est le point $H$ le plus proche.
+| 1 ¦ Sans tâtonner : on écrit $H=A+t\vec u$, et on demande $\overrightarrow{MH}\cdot\vec u=0$. C'est une équation en… ¦ ? t / x / M ¦ Une seule inconnue.
+| 1 ¦ Elle donne $t=\dfrac{\overrightarrow{AM}\cdot\vec u}{\|\vec u\|^2}$. Ici $\overrightarrow{AM}(2\,;4)$ et $\vec u(3\,;1)$ : $\frac{6+4}{9+1}$. ¦ ? t = 1 / t = 10 / t = 0,1 ¦ La même formule marche dans l'espace, avec une coordonnée de plus.
 @cours
 ## Produit scalaire
 :def Dans l'espace ¦ Même définition que dans le plan : $\vec u\cdot\vec v=\|\vec u\|\|\vec v\|\cos(\vec u,\vec v)$. En repère orthonormé : $xx'+yy'+zz'$.

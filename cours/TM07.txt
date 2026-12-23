@@ -8,6 +8,42 @@ Un drone, un jeu vidéo, un IRM : tout se passe en trois dimensions. Bonne nouve
 ? $(1;2;3)$ et $(2;4;5)$ sont-ils colinéaires ? ¦ $1\to2$ et $2\to4$ : fois 2. Mais $3\to5$ : non. Pas colinéaires.
 # La nouveauté qui surprend ¦ Dans un plan, deux droites non parallèles se croisent toujours. Dans l'espace, **non** : pense à une route et à un pont qui passe au-dessus. Ni parallèles, ni sécantes : elles sont **non coplanaires**. C'est le piège du chapitre.
 ? Comment prouver que trois points $A$, $B$, $C$ sont alignés ? ¦ On montre que $\overrightarrow{AB}$ et $\overrightarrow{AC}$ sont colinéaires.
+~ Combinaison linéaire ¦ trio
+| 1,0,0 ¦ Deux flèches sur le sol, $\vec u$ en bleu et $\vec v$ en vert. Avec elles, on va se déplacer.
+| 1.5,1,0 ¦ « Une fois et demie $\vec u$, puis une fois $\vec v$ » : on arrive au bout de la flèche orange. On écrit $\vec w=1{,}5\,\vec u+\vec v$. C'est une **combinaison linéaire**.
+| 1,1,0 ¦ Avance jusqu'à $2\vec u$. ¦ ! 0,Nombre de u,-1,2,0.1,>,2 ¦ En réglant les deux nombres, on atteint tous les points du sol.
+| 1,1,1.8 ¦ Et ce $\vec w$, qui s'envole ? Peut-on le fabriquer avec $\vec u$ et $\vec v$ ? ¦ ? Non / Oui ¦ On reste collé au sol. Trois vecteurs sont **coplanaires** quand l'un s'obtient avec les deux autres : ici, ils ne le sont pas.
+~ Base ¦ boite3
+| 2,2.5,1.5,0 ¦ Pour aller de A à B dans une pièce, il faut trois nombres : combien vers l'avant, combien sur le côté, combien vers le haut.
+| 2,2.5,1.5,0 ¦ Trois vecteurs dans trois directions vraiment différentes forment une **base**. Pourquoi pas deux ? ¦ ? On resterait dans un plan / Ce serait trop long ¦ Il manquerait la hauteur.
+| 2,2.5,1.5,0 ¦ Et trois vecteurs coplanaires ? ¦ ? Ce n'est pas une base / C'est une base ¦ Trois flèches au sol ne font toujours pas monter. Il faut qu'ils soient **non coplanaires**.
+| 2,2.5,1.5,0 ¦ Dans une base, chaque vecteur s'écrit d'une **seule** façon : ses coordonnées. On ajoute un point de départ, et on a un repère.
+~ Coordonnées ¦ boite3
+| 2,1,2,0 ¦ $A(1\,;1\,;0)$ et $B(3\,;2\,;2)$. Pour aller de A à B : $3-1=2$, puis $2-1=1$, puis $2-0=2$.
+| 2,1,2,0 ¦ On fait toujours… ¦ ? Arrivée moins départ / Départ moins arrivée ¦ $\overrightarrow{AB}(x_B-x_A\,;\,y_B-y_A\,;\,z_B-z_A)$. Exactement comme dans le plan, avec un nombre de plus.
+| 2,1,1,0 ¦ Monte B jusqu'à une troisième coordonnée de 2,5. ¦ ! 2,Hauteur,0.5,2.5,0.1,>,2.5 ¦ Seul $z$ change : on est monté tout droit.
+| 2,1,2,0 ¦ Le milieu, c'est la moyenne de chaque coordonnée. Milieu de $A(1\,;1\,;0)$ et $B(3\,;2\,;2)$ ? ¦ ? (2 ; 1,5 ; 1) / (4 ; 3 ; 2) / (1 ; 0,5 ; 1) ¦ $\frac{1+3}2$, $\frac{1+2}2$, $\frac{0+2}2$.
+~ Droite, plan ¦ droplan
+| 0,0,0 ¦ Une droite dans l'espace : un point de départ A, et une direction $\vec u$.
+| 0,0,0 ¦ Déplace M le long de la droite. ¦ ! 1,Nombre t,-2,3,0.1,>,3 ¦ Un seul nombre $t$ suffit pour dire où est M : $\overrightarrow{AM}=t\,\vec u$.
+| 1,2,1.5 ¦ Pour un **plan**, il faut deux directions, donc deux nombres : $\overrightarrow{AM}=s\,\vec u+t\,\vec v$.
+| 1,2,1.5 ¦ Si $\vec u$ et $\vec v$ étaient dans la même direction, on obtiendrait… ¦ ? Une droite / Un plan / Un point ¦ D'où la condition : $\vec u$ et $\vec v$ **non colinéaires**.
+~ Positions relatives ¦ posit
+| 0 ¦ Dans un cube, on trouve toutes les situations. Ici, deux droites **sécantes** : elles se touchent.
+| 1 ¦ Deux droites **parallèles** : même direction, elles ne se rencontrent jamais.
+| 2 ¦ La nouveauté de l'espace. Ces deux droites ne se touchent pas. Sont-elles parallèles ? ¦ ? Non / Oui ¦ L'une est horizontale, l'autre verticale. Comme un pont au-dessus d'une route. On dit **non coplanaires**.
+| 5 ¦ Deux plans : le sol et le plafond, parallèles.
+| 6 ¦ Ou le sol et un mur. Ils se coupent selon… ¦ ? Une droite / Un point / Rien ¦ C'est la plinthe ! Jamais un point tout seul.
+~ Parallélisme ¦ posit
+| 3 ¦ Le bord du plafond est parallèle au sol. Pourtant, il n'est pas **dans** le sol.
+| 3 ¦ Comment le prouver ? On cherche dans le sol une direction identique. Si $\vec d$ s'écrit $s\vec u+t\vec v$, avec $\vec u$ et $\vec v$ dirigeant le plan, alors la droite est… ¦ ? Parallèle au plan / Perpendiculaire au plan / Sécante au plan ¦ Elle avance sans jamais monter ni descendre.
+| 4 ¦ Ici la droite transperce le sol. Sa direction peut-elle s'écrire avec deux directions du sol ? ¦ ? Non / Oui ¦ Elle monte, et aucune direction du sol ne monte.
+| 3 ¦ Dernière vérification : si un point de la droite est dans le plan, elle est entièrement dedans. On dit quand même qu'elle est parallèle.
+~ Montrer que quatre points sont coplanaires ¦ trio
+| 1.5,0.5,0 ¦ Quatre points A, B, C, D. Sont-ils sur la même table ? On pose $\vec u=\overrightarrow{AB}$, $\vec v=\overrightarrow{AC}$ et $\vec w=\overrightarrow{AD}$.
+| 1.5,0.5,0 ¦ Si $\vec w=s\vec u+t\vec v$, alors D est… ¦ ? Sur la table / Au-dessus / On ne sait pas ¦ On l'atteint sans quitter le plan.
+| 1.5,0.5,1.5 ¦ Repose D sur la table. ¦ ! 2,Hauteur de D,-0.5,1.5,0.1,<,0 ¦ Là, les quatre points sont coplanaires.
+| 1.5,0.5,0 ¦ En pratique : **trois** équations, une par coordonnée, et **deux** inconnues. Deux équations donnent $s$ et $t$. La troisième… ¦ ? Sert à vérifier / Ne sert à rien ¦ Si elle est juste, coplanaires. Sinon, non.
 @cours
 ## Vecteurs
 :def Combinaison linéaire ¦ $\vec w=a\vec u+b\vec v$. Deux vecteurs sont **colinéaires** si l'un est multiple de l'autre. Trois vecteurs sont **coplanaires** si l'un est combinaison linéaire des deux autres.

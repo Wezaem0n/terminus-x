@@ -8,6 +8,47 @@ Ce matin il faisait 5 °C, à midi 14 °C. Il y a donc eu un instant où il fais
 # La trouver : le jeu du plus ou moins ¦ Entre 1 et 2 ? J'essaie le milieu : $f(1{,}5)=4{,}875$, trop petit. Donc entre $1{,}5$ et 2. Milieu : $f(1{,}75)\approx7{,}1$, trop grand. Entre $1{,}5$ et $1{,}75$. À chaque essai, l'intervalle est coupé en deux. C'est la **dichotomie**. En 10 étapes, il est mille fois plus petit.
 fig dicho
 ? $f$ est continue sur $[0;3]$, $f(0)=-2$ et $f(3)=4$. Que peux-tu dire de $f(x)=0$ ? ¦ Il y a **au moins** une solution entre 0 et 3. Pour dire « exactement une », il faudrait savoir que $f$ est strictement croissante.
+~ Continuité ¦ crayon
+| 0,0.3 ¦ Un crayon dessine une courbe. Suis-le jusqu'au bout. ¦ ! 1,Avancée du crayon,0.3,6,0.1,>,6 ¦ On n'a jamais levé le crayon : la fonction est **continue**.
+| 1,2.8 ¦ Une autre. Pour l'instant, rien à signaler.
+| 1,5.5 ¦ En $x=3$, le crayon a dû… ¦ ? Se lever / Ralentir ¦ Il y a un saut. La fonction n'est pas continue en 3.
+| 1,5.5 ¦ Avec les limites : juste avant 3, $f(x)$ s'approchait du point orange. Mais $f(3)$ est ailleurs. **Continue** veut dire : $f(x)\to f(a)$ quand $x\to a$, sans surprise à l'arrivée.
+~ Fonctions continues ¦ crayon
+| 0,6 ¦ Polynômes, racine, exponentielle, sinus : tout ce que tu connais se trace d'un seul trait, là où c'est défini.
+| 0,6 ¦ Et si on les additionne, multiplie ou compose ? ¦ ? Ça reste continu / Ça crée des sauts ¦ Pour un quotient, il faut juste que le bas ne soit pas nul.
+| 2,5.5 ¦ L'exception célèbre : la **partie entière**. $2{,}99$ donne 2, et $3$ donne 3. Elle saute à chaque entier, comme un escalier.
+| 2,5.5 ¦ Est-elle continue en $2{,}5$ ? ¦ ? Oui / Non ¦ En plein milieu d'une marche, tout est calme. Les sauts ne sont qu'aux entiers.
+~ Dérivable ⇒ continue ¦ coin2
+| 1 ¦ Deux fonctions continues. À gauche $|x|$, avec un coin. À droite $x^2$, bien lisse.
+| 1 ¦ Zoome sur 0. ¦ ! 0,Zoom,1,12,0.5,>,10 ¦ À droite, la courbe devient une droite : elle a une tangente, elle est **dérivable**. À gauche, le coin reste un coin.
+| 12 ¦ $|x|$ est donc… ¦ ? Continue mais pas dérivable en 0 / Dérivable mais pas continue / Ni l'un ni l'autre ¦ On la trace sans lever le crayon, mais elle n'a pas de tangente au coin.
+| 12 ¦ Dans l'autre sens, ça marche : si elle est dérivable, elle est continue. Lisse, donc sans saut.
+~ Suites et continuité ¦ toile
+| 0 ¦ Une suite : on prend un nombre, on ajoute 2, on prend la racine, et on recommence. On part de 0.
+| 0 ¦ Avance dans l'escalier. ¦ ! 0,Nombre d'étapes,0,8,1,>,6 ¦ L'escalier se coince au croisement de la courbe et de la droite $y=x$.
+| 8 ¦ Au croisement, $f(\ell)=\ell$ : le nombre ressort inchangé. On l'appelle un… ¦ ? Point fixe / Point d'inflexion / Maximum ¦ Si $f$ est continue et si la suite converge, elle ne peut aller **que** là.
+| 8 ¦ Pour trouver la limite, on résout $\sqrt{2+\ell}=\ell$. ¦ ? $\ell=2$ / $\ell=0$ / $\ell=4$ ¦ $\sqrt{2+2}=2$. Attention : il faut d'abord prouver que la suite converge.
+~ TVI ¦ tvi
+| 2.5,0 ¦ La courbe part de $a$, en bas, et arrive en $b$, plus haut, sans lever le crayon. Doit-elle couper la ligne orange ? ¦ ? Oui, forcément / Non, pas forcément ¦ Pour monter d'un étage à l'autre, il faut passer par toutes les hauteurs. C'est le **théorème des valeurs intermédiaires**.
+| 3.2,0 ¦ Baisse la ligne et regarde le nombre de solutions. ¦ ! 0,Hauteur k,2,3.2,0.1,<,2.6 ¦ Trois solutions ! Le théorème dit « **au moins une** », pas « une seule ».
+| 2.4,2 ¦ Ici la courbe a un saut. ¦ ? La ligne peut passer dans le trou / Il y a toujours une solution ¦ Sans la **continuité**, plus de garantie.
+| 2.5,0 ¦ Les deux conditions à écrire : $f$ est continue sur $[a\,;b]$, et $k$ est entre $f(a)$ et $f(b)$.
+~ Corollaire ¦ tvi
+| 2.5,1 ¦ Cette fois la courbe ne fait que **monter**. Combien de fois coupe-t-elle la ligne ? ¦ ? Une seule / Au moins une / Trois ¦ Une fois passée au-dessus, elle ne redescend plus.
+| 1.5,1 ¦ Monte et descends la ligne : toujours 1 solution. ¦ ! 0,Hauteur k,1,4.8,0.1,>,4 ¦ Continue + **strictement monotone** : solution unique.
+| 2.5,1 ¦ La rédaction : « $f$ est continue et strictement croissante sur $[0\,;1]$, $f(0)=0$ et $f(1)=2$. Or $1$ est entre $0$ et $2$, donc $f(x)=1$ a une **unique** solution. »
+| 2.5,1 ¦ Quel mot est souvent oublié ? ¦ ? Continue / Unique ¦ Sans lui, le point est perdu.
+~ Dichotomie ¦ moitie
+| 0 ¦ On sait qu'il y a une solution entre 0 et 1, mais où ? On joue à « plus grand, plus petit ».
+| 1 ¦ On coupe au milieu et on garde la moitié où $f$ change de signe. L'intervalle est deux fois plus petit.
+| 1 ¦ Continue jusqu'à 7 coupes. ¦ ! 0,Nombre de coupes,0,9,1,>,7 ¦ La solution est coincée dans un intervalle de moins d'un centième.
+| 9 ¦ Après 10 coupes, l'intervalle est divisé par… ¦ ? 1 024 / 20 / 100 ¦ $2^{10}=1\,024$. Environ 3 décimales pour 10 étapes : pas rapide, mais infaillible.
+~ Newton et sécante ¦ newton
+| 0 ¦ On cherche où la courbe coupe l'axe, c'est-à-dire $\sqrt2$. On part de 3, un peu au hasard.
+| 1 ¦ **Newton** : on glisse le long de la tangente jusqu'à l'axe. On est déjà bien plus près.
+| 1 ¦ Recommence depuis là, jusqu'à la quatrième étape. ¦ ! 0,Étape,0,5,1,>,4 ¦ $1{,}414214$ : six décimales justes en quatre étapes !
+| 5 ¦ À chaque étape, le nombre de décimales justes… ¦ ? Double à peu près / Augmente d'une ¦ C'est bien plus rapide que la dichotomie. Mais si on part mal, Newton peut se perdre.
+| 5 ¦ Et si on ne sait pas dériver ? La méthode de la **sécante** remplace la tangente par la droite qui passe par les deux derniers points.
 @cours
 ## Continuité
 :def Continuité ¦ $f$ est continue en $a$ si $f(x)\to f(a)$ quand $x\to a$. Elle est continue sur $I$ si elle l'est en tout point : on trace sa courbe sans lever le crayon.
