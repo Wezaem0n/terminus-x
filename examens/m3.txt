@@ -1,0 +1,35 @@
+@infos Sujet 3 ¦ Lecture graphique, deux salaires, une kermesse
+@auto
+= Calcule $5-3\times(2-4)^2$. ¦ -7 ¦ $(2-4)^2=4$, puis $5-12=-7$.
+~ Développe et réduis $(3x+1)(x-2)$. ¦ $3x^2-5x-2$ ¦ $3x^2-6x+x-2$.
+= Une population augmente de 10 % deux années de suite. Hausse globale, en % ? ¦ 21 ¦ $1{,}1^2=1{,}21$.
+= Après une baisse de 20 %, un article coûte 60 €. Prix de départ, en euros ? ¦ 75 ¦ $\frac{60}{0{,}8}=75$.
+= Dans une classe de 30 élèves, il y a 12 filles. Quel pourcentage cela fait-il ? ¦ 40 ¦ $\frac{12}{30}=\frac4{10}$.
+~ Résous $x^2=20$. ¦ $x=2\sqrt5$ ou $x=-2\sqrt5$ ¦ $\sqrt{20}=\sqrt{4\times5}=2\sqrt5$. N'oublie pas la solution négative.
+= Convertis 2,5 m² en cm². ¦ 25000 ¦ $1$ m² $=100\times100=10\,000$ cm².
+= Quel est l'antécédent de 7 par $f(x)=2x-5$ ? ¦ 6 ¦ $2x-5=7$, donc $2x=12$.
+~ Pour quelles valeurs de $x$ a-t-on $-2x+6\geq0$ ? ¦ $x\leq3$ ¦ $-2x\geq-6$, on divise par $-2$ : le sens change.
+= Calcule $\frac{2^7}{2^4}$. ¦ 8 ¦ $2^3$.
+= Un élève a 12 (coefficient 2) et 15 (coefficient 1). Moyenne ? ¦ 13 ¦ $\frac{24+15}3=\frac{39}3$.
+= On lance un dé équilibré. Probabilité d'obtenir au moins 5 ? ¦ 1/3 ¦ Deux cas favorables, 5 et 6, sur six.
+@ex Une courbe et sa tangente ¦ La figure montre la courbe $\mathcal C$ d'une fonction $f$ dérivable sur $[0;4]$ et sa tangente $T$ au point d'abscisse 2.
+fig exam3
+**Partie A : lecture graphique**
+- 0.5 ¦ Lis $f(1)$ et $f'(1)$. ¦ La courbe passe par le point $(1;5)$, donc $f(1)=5$. En ce point, elle a un sommet : la tangente est horizontale, donc $f'(1)=0$.
+- 0.5 ¦ Lis le coefficient directeur de $T$. Que représente-t-il ? ¦ $T$ passe par $(2;3)$ et $(3;0)$ : quand on avance de 1, on descend de 3. Son coefficient directeur est $-3$, donc $f'(2)=-3$.
+- 0.5 ¦ Combien l'équation $f(x)=3$ a-t-elle de solutions dans $[0;4]$ ? ¦ La droite horizontale $y=3$ coupe $\mathcal C$ en trois points : il y a trois solutions, dont $x=2$.
+**Partie B : étude** On admet maintenant que $f(x)=x^3-6x^2+9x+1$.
+- 1 ¦ Calcule $f'(x)$ et montre que $f'(x)=3(x-1)(x-3)$. ¦ $f'(x)=3x^2-12x+9=3(x^2-4x+3)$. Or $(x-1)(x-3)=x^2-4x+3$. Donc $f'(x)=3(x-1)(x-3)$.
+- 1.5 ¦ Dresse le tableau de variations de $f$ sur $[0;4]$. ¦ $f'$ est un trinôme de racines $1$ et $3$ avec $a=3>0$ : positif à l'extérieur des racines, négatif entre elles. $f$ croît sur $[0;1]$ de $f(0)=1$ à $f(1)=5$, décroît sur $[1;3]$ jusqu'à $f(3)=27-54+27+1=1$, puis croît sur $[3;4]$ jusqu'à $f(4)=64-96+36+1=5$.
+- 0.5 ¦ Retrouve par le calcul l'équation de $T$. ¦ $f(2)=8-24+18+1=3$ et $f'(2)=3\times1\times(-1)=-3$. Donc $T:y=-3(x-2)+3=-3x+9$.
+- 1.5 ¦ Montre que $f(x)-(-3x+9)=(x-2)^3$. Déduis-en la position de $\mathcal C$ par rapport à $T$. ¦ $f(x)+3x-9=x^3-6x^2+12x-8$. Et $(x-2)^3=(x-2)(x^2-4x+4)=x^3-4x^2+4x-2x^2+8x-8=x^3-6x^2+12x-8$. Les deux expressions sont égales. $(x-2)^3$ est du signe de $x-2$ : $\mathcal C$ est en dessous de $T$ sur $[0;2]$ et au-dessus sur $[2;4]$. La courbe traverse sa tangente en $x=2$.
+@ex Deux contrats ¦ Lina reçoit deux propositions de salaire mensuel. Contrat A : 1 800 € la première année, puis 40 € de plus chaque année. Contrat B : 1 700 € la première année, puis une hausse de 3 % par an. On note $a_n$ et $b_n$ les salaires mensuels après $n$ années, avec $a_0=1800$ et $b_0=1700$.
+- 1 ¦ Donne la nature de chaque suite et exprime $a_n$ et $b_n$ en fonction de $n$. ¦ On ajoute 40 chaque année : $(a_n)$ est arithmétique de raison 40, $a_n=1800+40n$. Augmenter de $3\,\%$ revient à multiplier par $1{,}03$ : $(b_n)$ est géométrique de raison $1{,}03$, $b_n=1700\times1{,}03^n$.
+- 1 ¦ Compare les salaires après 10 ans. On donne $1{,}03^{10}\approx1{,}34$. ¦ $a_{10}=1800+400=2200$ €. $b_{10}\approx1700\times1{,}34=2278$ €. Après 10 ans, le contrat B donne un meilleur salaire mensuel.
+- 1 ¦ Calcule la somme totale gagnée avec le contrat A pendant les 10 premières années ($n$ de 0 à 9, 12 mois par an). ¦ $a_0+\dots+a_9=10\times1800+40\times(0+1+\dots+9)$. Or $1+\dots+9=\frac{9\times10}2=45$. La somme vaut $18\,000+1\,800=19\,800$. Sur 12 mois : $12\times19\,800=237\,600$ €.
+- 1 ¦ Complète les lignes 4 et 5 pour que le programme affiche le nombre d'années à partir duquel le contrat B dépasse le contrat A.\n```\na = 1800\nb = 1700\nn = 0\nwhile ............ :\n    a = ........\n    b = 1.03 * b\n    n = n + 1\nprint(n)\n``` ¦ On continue **tant que** B ne dépasse pas A. Ligne 4 : `while b <= a:`. Ligne 5 : `a = a + 40`. La boucle s'arrête dès que $b_n>a_n$, et $n$ contient alors le nombre d'années cherché.
+@ex La kermesse ¦ Un sac contient 10 tickets indiscernables au toucher : 1 rapporte 20 €, 3 rapportent 5 €, les autres ne rapportent rien. Le joueur paie 4 €, puis tire un ticket au hasard. $X$ est son gain net, en euros.
+- 1 ¦ Détermine la loi de $X$. ¦ On retire la mise de 4 €. $X$ vaut $16$ avec la probabilité $\frac1{10}$, $1$ avec la probabilité $\frac3{10}$ et $-4$ avec la probabilité $\frac6{10}$. La somme des probabilités vaut bien 1.
+- 1 ¦ Calcule $E(X)$. Le jeu est-il favorable au joueur ? ¦ $E(X)=16\times0{,}1+1\times0{,}3-4\times0{,}6=1{,}6+0{,}3-2{,}4=-0{,}5$. L'espérance est négative : en moyenne, le joueur perd 50 centimes par partie. Le jeu lui est défavorable.
+- 0.5 ¦ Quel prix du ticket rendrait le jeu équitable ? ¦ En baissant le prix de $0{,}50$ €, tous les gains augmentent de $0{,}50$ € et l'espérance devient nulle. Le jeu est équitable à $3{,}50$ €.
+- 1.5 ¦ Un joueur joue deux fois, en remettant le ticket entre les deux tirages. Calcule la probabilité qu'il tire au moins un ticket gagnant (20 € ou 5 €). ¦ À chaque tirage, la probabilité de ne rien gagner est $0{,}6$. Les tirages sont indépendants, car on remet le ticket. La probabilité de deux tickets perdants est $0{,}6^2=0{,}36$. Celle d'avoir au moins un ticket gagnant est donc $1-0{,}36=0{,}64$.

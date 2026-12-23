@@ -1,0 +1,33 @@
+@infos Sujet 5 ¦ Nombres impairs, sport et musique, rectangle maximal
+@auto
+= Calcule $(-2)^3+3^2$. ¦ 1 ¦ $-8+9$.
+~ Réduis $5x-(2x-3)$. ¦ $3x+3$ ¦ Le signe moins change les deux signes : $5x-2x+3$.
+= 18 représente 30 % d'un nombre. Lequel ? ¦ 60 ¦ $\frac{18}{0{,}3}=60$.
+= Un stock baisse de 50 %, puis encore de 50 %. Évolution globale, en % ? ¦ -75 ¦ $0{,}5\times0{,}5=0{,}25$ : il reste $25\,\%$.
+= Une facture de 250 € augmente de 8 %. Nouveau montant, en euros ? ¦ 270 ¦ $8\,\%$ de 250 font 20.
+= Résous $\frac x3=\frac52$. ¦ 15/2 ¦ $x=3\times\frac52$.
+= Aire d'un triangle de base 6 cm et de hauteur 5 cm, en cm² ? ¦ 15 ¦ $\frac{6\times5}2$.
+= Une droite passe par $(0;4)$ et $(2;0)$. Coefficient directeur ? ¦ -2 ¦ $\frac{0-4}{2-0}$.
+~ Simplifie $\sqrt{12}+\sqrt{27}$. ¦ $5\sqrt3$ ¦ $2\sqrt3+3\sqrt3$.
+= Après 4 notes, un élève a 11 de moyenne. Il obtient 16. Nouvelle moyenne ? ¦ 12 ¦ $\frac{44+16}5=\frac{60}5$.
+= On lance deux fois une pièce équilibrée. Probabilité d'obtenir deux fois pile ? ¦ 1/4 ¦ $\frac12\times\frac12$.
+~ On a $F=1{,}8C+32$. Exprime $C$ en fonction de $F$. ¦ $C=\frac{F-32}{1{,}8}$ ¦ On retire 32, puis on divise par $1{,}8$.
+@ex Des carrés et des impairs ¦ On considère la suite $(u_n)$ définie par $u_0=1$ et, pour tout entier naturel $n$, $u_{n+1}=u_n+2n+3$.
+- 1 ¦ Calcule $u_1$, $u_2$ et $u_3$. ¦ $u_1=u_0+2\times0+3=4$. $u_2=u_1+2\times1+3=9$. $u_3=u_2+2\times2+3=16$.
+- 0.5 ¦ La suite est-elle arithmétique ? géométrique ? ¦ $u_1-u_0=3$ et $u_2-u_1=5$ : les différences ne sont pas constantes, elle n'est pas arithmétique. $\frac{u_1}{u_0}=4$ et $\frac{u_2}{u_1}=\frac94$ : les quotients ne sont pas constants, elle n'est pas géométrique.
+- 0.5 ¦ Étudie le sens de variation de $(u_n)$. ¦ $u_{n+1}-u_n=2n+3>0$ pour tout entier naturel $n$ : la suite est strictement croissante.
+- 1.5 ¦ Quelle formule conjectures-tu pour $u_n$ ? Vérifie que la suite $w_n=(n+1)^2$ a le même premier terme et la même relation de récurrence. ¦ On observe $1,4,9,16$ : on conjecture $u_n=(n+1)^2$. $w_0=1=u_0$. De plus $w_{n+1}-w_n=(n+2)^2-(n+1)^2=n^2+4n+4-n^2-2n-1=2n+3$, donc $w_{n+1}=w_n+2n+3$. Même départ et même règle : les deux suites sont égales, et $u_n=(n+1)^2$.
+- 0.5 ¦ À partir de quel rang a-t-on $u_n\geq1000$ ? On donne $31^2=961$ et $32^2=1024$. ¦ On cherche $(n+1)^2\geq1000$ avec $n+1>0$. $31^2=961$ ne suffit pas, $32^2=1024$ convient : $n+1=32$, donc $n=31$. La suite étant croissante, c'est vrai à partir du rang 31.
+- 1 ¦ Déduis-en la valeur de la somme $1+3+5+\dots+99$. ¦ D'après la relation de récurrence, $u_n=1+3+5+\dots+(2n+1)$ : on part de 1 et on ajoute les impairs suivants. Pour finir à 99, il faut $2n+1=99$, donc $n=49$. La somme vaut $u_{49}=50^2=2500$.
+@ex Sport et musique ¦ Dans un lycée de 200 élèves, 120 pratiquent un sport, 50 jouent d'un instrument et 30 font les deux. On choisit un élève au hasard. $S$ : « il pratique un sport », $I$ : « il joue d'un instrument ».
+- 1 ¦ Dresse le tableau croisé des effectifs. ¦ Sport et instrument : 30. Sport sans instrument : $120-30=90$. Instrument sans sport : $50-30=20$. Ni l'un ni l'autre : $200-30-90-20=60$. Totaux : 120 avec sport, 80 sans ; 50 avec instrument, 150 sans.
+- 0.5 ¦ Calcule $P(S\cup I)$. ¦ $P(S\cup I)=\frac{30+90+20}{200}=\frac{140}{200}=0{,}7$.
+- 0.5 ¦ Calcule $P_S(I)$. ¦ Parmi les 120 sportifs, 30 jouent d'un instrument : $P_S(I)=\frac{30}{120}=0{,}25$.
+- 1 ¦ Les événements $S$ et $I$ sont-ils indépendants ? Interprète. ¦ $P(I)=\frac{50}{200}=0{,}25=P_S(I)$. Les événements sont donc indépendants : dans ce lycée, faire du sport ne change pas la probabilité de jouer d'un instrument.
+- 1 ¦ On choisit deux élèves au hasard et de façon indépendante (le même peut être choisi deux fois). Calcule la probabilité que chacun des deux pratique au moins une des deux activités. ¦ Pour un élève, la probabilité de pratiquer au moins une activité est $P(S\cup I)=0{,}7$. Les deux choix sont indépendants, donc la probabilité cherchée est $0{,}7\times0{,}7=0{,}49$.
+@ex Le plus grand rectangle ¦ La figure montre la parabole d'équation $y=12-x^2$. Pour $x\in[0;2\sqrt3]$, on place un rectangle dont deux sommets sont $(-x;0)$ et $(x;0)$, et les deux autres sur la parabole. On note $A(x)$ son aire.
+fig exam5
+- 1 ¦ Montre que $A(x)=24x-2x^3$. ¦ La largeur du rectangle est $x-(-x)=2x$. Sa hauteur est l'ordonnée du point d'abscisse $x$ de la parabole, soit $12-x^2$. Donc $A(x)=2x(12-x^2)=24x-2x^3$.
+- 1.5 ¦ Étudie les variations de $A$ sur $[0;2\sqrt3]$. ¦ $A'(x)=24-6x^2=6(4-x^2)=6(2-x)(2+x)$. Sur $[0;2\sqrt3]$, $2+x>0$ : $A'(x)$ est du signe de $2-x$. $A$ est croissante sur $[0;2]$ et décroissante sur $[2;2\sqrt3]$.
+- 1 ¦ Quelles sont les dimensions du rectangle d'aire maximale ? Quelle est cette aire ? ¦ Le maximum est atteint pour $x=2$. La largeur est $2\times2=4$, la hauteur $12-4=8$, et l'aire $A(2)=48-16=32$ unités d'aire.
+- 1.5 ¦ Vérifie que $A(x)-18=-2(x-3)(x^2+3x-3)$. Déduis-en les valeurs de $x$ pour lesquelles l'aire vaut 18. ¦ $(x-3)(x^2+3x-3)=x^3+3x^2-3x-3x^2-9x+9=x^3-12x+9$. En multipliant par $-2$ : $-2x^3+24x-18=A(x)-18$. L'aire vaut 18 si $x=3$ ou $x^2+3x-3=0$. Pour ce trinôme, $\Delta=9+12=21$ et les racines sont $\frac{-3\pm\sqrt{21}}2$. La racine avec le signe moins est négative, donc on la rejette. Les solutions sont $x=3$ et $x=\frac{-3+\sqrt{21}}2\approx0{,}8$, toutes deux dans $[0;2\sqrt3]$.

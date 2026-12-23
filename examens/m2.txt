@@ -1,0 +1,32 @@
+@infos Sujet 2 ¦ Contrôle qualité, vrai ou faux, médicament
+@auto
+= Calcule $\left(\frac23\times\frac98\right)\div\frac32$. ¦ 1/2 ¦ $\frac23\times\frac98=\frac34$, puis $\frac34\times\frac23=\frac12$.
+~ Factorise $6x^2-9x$. ¦ $3x(2x-3)$ ¦ $3x$ est facteur commun.
+= Un nombre augmenté de 25 % donne 100. Quel est ce nombre ? ¦ 80 ¦ $\frac{100}{1{,}25}=80$.
+= Dans un club, 40 % des membres sont mineurs, et 30 % des mineurs sont débutants. Quel pourcentage du club sont des mineurs débutants ? ¦ 12 ¦ $0{,}4\times0{,}3=0{,}12$.
+= Quel coefficient multiplicateur correspond à une baisse de 7 % ? ¦ 0.93 ¦ $1-0{,}07$.
+~ Résous $(x-4)(2x+5)=0$. ¦ $x=4$ ou $x=-\frac52$ ¦ Un produit est nul si l'un des facteurs est nul.
+= Convertis 72 km/h en m/s. ¦ 20 ¦ $\frac{72000}{3600}=20$. On divise par $3{,}6$.
+~ Donne l'équation réduite de la droite de coefficient directeur 3 passant par $A(2;1)$. ¦ $y=3x-5$ ¦ $1=3\times2+p$, donc $p=-5$.
+= $\sqrt{50}=a\sqrt2$. Que vaut $a$ ? ¦ 5 ¦ $50=25\times2$.
+= Médiane de la série 3 ; 8 ; 8 ; 10 ; 15 ; 21 ? ¦ 9 ¦ Six valeurs : on prend la moyenne de la 3ᵉ et de la 4ᵉ, $\frac{8+10}2$.
+= $P(A)=0{,}35$. Que vaut $P(\overline A)$ ? ¦ 0.65 ¦ $1-0{,}35$.
+~ On a $V=\pi r^2h$ avec $r>0$ et $h>0$. Exprime $r$ en fonction de $V$ et $h$. ¦ $r=\sqrt{\frac V{\pi h}}$ ¦ $r^2=\frac V{\pi h}$, puis la racine, car $r>0$.
+@ex Deux machines ¦ Une usine produit des pièces avec deux machines. La machine A en fabrique 60 %, la machine B le reste. 2 % des pièces de A et 5 % des pièces de B sont défectueuses. On choisit une pièce au hasard. On note $A$ : « la pièce vient de A » et $D$ : « la pièce est défectueuse ».
+- 0.5 ¦ Représente la situation par un arbre pondéré. ¦ Premier niveau : $P(A)=0{,}6$ et $P(\overline A)=0{,}4$. Puis $P_A(D)=0{,}02$ et $P_A(\overline D)=0{,}98$ ; $P_{\overline A}(D)=0{,}05$ et $P_{\overline A}(\overline D)=0{,}95$.
+- 1 ¦ Montre que $P(D)=0{,}032$. ¦ $A$ et $\overline A$ forment une partition de l'univers. D'après la formule des probabilités totales, $P(D)=P(A)P_A(D)+P(\overline A)P_{\overline A}(D)=0{,}6\times0{,}02+0{,}4\times0{,}05=0{,}012+0{,}020=0{,}032$.
+- 1 ¦ La pièce est défectueuse. Quelle est la probabilité qu'elle vienne de A ? Donne une fraction irréductible. ¦ $P_D(A)=\frac{P(A\cap D)}{P(D)}=\frac{0{,}012}{0{,}032}=\frac{12}{32}=\frac38$.
+- 0.5 ¦ Les événements $A$ et $D$ sont-ils indépendants ? ¦ $P_A(D)=0{,}02$ alors que $P(D)=0{,}032$. Ces nombres sont différents, donc $A$ et $D$ ne sont pas indépendants.
+- 1.5 ¦ Une pièce correcte rapporte 5 €, une pièce défectueuse coûte 20 €. $X$ est le gain, en euros, pour une pièce. Donne la loi de $X$, calcule son espérance et interprète. ¦ $X$ prend les valeurs $5$ et $-20$, avec $P(X=-20)=0{,}032$ et $P(X=5)=1-0{,}032=0{,}968$. $E(X)=5\times0{,}968-20\times0{,}032=4{,}84-0{,}64=4{,}2$. Sur un grand nombre de pièces, l'usine gagne en moyenne $4{,}20$ € par pièce.
+- 0.5 ¦ On choisit trois pièces, de façon indépendante. Exprime la probabilité qu'au moins une soit défectueuse, sans la calculer. ¦ L'événement contraire est « les trois pièces sont correctes », de probabilité $0{,}968^3$ par indépendance. La probabilité cherchée est $1-0{,}968^3$.
+@ex Vrai ou faux ¦ Pour chaque affirmation, dis si elle est vraie ou fausse **en justifiant**. Une réponse sans justification ne rapporte rien.
+- 1 ¦ « $\cos\frac{5\pi}6=\frac{\sqrt3}2$. » ¦ **Fausse.** $\frac{5\pi}6=\pi-\frac\pi6$ et $\cos(\pi-x)=-\cos x$. Donc $\cos\frac{5\pi}6=-\cos\frac\pi6=-\frac{\sqrt3}2$.
+- 1 ¦ « Pour tout réel $x$, $2x^2-4x+5>0$. » ¦ **Vraie.** $\Delta=(-4)^2-4\times2\times5=16-40=-24<0$. Le trinôme n'a pas de racine, il garde le signe de $a=2>0$. Il est donc strictement positif pour tout réel $x$.
+- 1 ¦ « L'ensemble des points $M(x;y)$ tels que $x^2+y^2-6x+2y+6=0$ est le cercle de centre $\Omega(3;-1)$ et de rayon 2. » ¦ **Vraie.** $x^2-6x=(x-3)^2-9$ et $y^2+2y=(y+1)^2-1$. L'équation devient $(x-3)^2+(y+1)^2-10+6=0$, soit $(x-3)^2+(y+1)^2=4=2^2$.
+- 1 ¦ « $(u_n)$ est la suite arithmétique de premier terme $u_0=3$ et de raison 4. Son cinquantième terme vaut 203. » ¦ **Fausse.** Le premier terme est $u_0$, donc le cinquantième est $u_{49}=3+49\times4=199$. (203 est $u_{50}$, le 51ᵉ terme.)
+@ex Un médicament ¦ La concentration d'un médicament dans le sang, en mg/L, $t$ heures après la prise est $f(t)=10t\,\text e^{-0{,}5t}$ pour $t\in[0;+\infty[$. On donne $\text e^{-1}\approx0{,}37$ et $\text e^{1{,}5}\approx4{,}5$.
+- 1.5 ¦ Montre que $f'(t)=(10-5t)\,\text e^{-0{,}5t}$. ¦ $f=u\times v$ avec $u(t)=10t$, $u'(t)=10$, $v(t)=\text e^{-0{,}5t}$ et $v'(t)=-0{,}5\,\text e^{-0{,}5t}$. Donc $f'(t)=10\,\text e^{-0{,}5t}+10t\times(-0{,}5)\,\text e^{-0{,}5t}=(10-5t)\,\text e^{-0{,}5t}$.
+- 1 ¦ Dresse le tableau de variations de $f$. ¦ Une exponentielle est strictement positive, donc $f'(t)$ est du signe de $10-5t$ : positif si $t\leq2$, négatif si $t\geq2$. $f$ est croissante sur $[0;2]$ puis décroissante sur $[2;+\infty[$, avec $f(0)=0$ et $f(2)=20\,\text e^{-1}$.
+- 0.5 ¦ À quel moment la concentration est-elle maximale ? Donne une valeur approchée de ce maximum. ¦ Elle est maximale 2 heures après la prise et vaut $20\,\text e^{-1}\approx20\times0{,}37=7{,}4$ mg/L.
+- 1 ¦ Détermine la tangente $T$ à la courbe au point d'abscisse 0 et montre que la courbe est en dessous de $T$. ¦ $f(0)=0$ et $f'(0)=10$, donc $T:y=10t$. Pour $t\geq0$, $-0{,}5t\leq0$ donc $\text e^{-0{,}5t}\leq1$. En multipliant par $10t\geq0$ : $f(t)\leq10t$. La courbe est en dessous de $T$ sur $[0;+\infty[$.
+- 1 ¦ La concentration est-elle plus forte au bout d'une heure ou de quatre heures ? ¦ $f(1)=10\,\text e^{-0{,}5}$ et $f(4)=40\,\text e^{-2}$. $\frac{f(4)}{f(1)}=4\,\text e^{-2+0{,}5}=\frac4{\text e^{1{,}5}}\approx\frac4{4{,}5}<1$. Donc $f(4)<f(1)$ : elle est plus forte au bout d'une heure.

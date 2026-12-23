@@ -72,7 +72,7 @@ input[type=range]{grid-column:1/-1;-webkit-appearance:none;appearance:none;width
 </style>
 <section id="v-carnet" class="vue" hidden><div class="in"></div></section>
 <style>
-nav button{white-space:nowrap;padding:0 4px;font-size:16px}#v-culture h1{font-size:clamp(46px,14vw,70px)}
+nav{gap:2px;padding-left:8px;padding-right:8px}nav button{white-space:nowrap;padding:0 2px;font-size:15px}#v-examen{background:rgba(12,12,17,.86)}#v-examen h1{font-size:clamp(42px,12vw,64px)}#v-examen h2{margin-top:18px;scroll-margin-top:80px;color:var(--hi)}#v-examen h2 small,#v-examen .q h3 small{font:600 15px/1.2 "Instrument Sans",sans-serif;color:var(--mu);margin-left:6px}.exo{display:grid;gap:14px}.nx{color:var(--hi)!important}.chro{position:sticky;top:calc(env(safe-area-inset-top) + 8px);z-index:3;display:flex;justify-content:space-between;align-items:center;min-height:48px;padding:8px 18px;border-radius:14px;background:#262530}.chro b{font:700 24px/1 "Saira Condensed",sans-serif;font-variant-numeric:tabular-nums}.chro.fin{background:#5a2330}.rc{width:100%;min-height:50px;border:0;border-radius:12px;background:#08080c;color:#fff;font:600 18px "Instrument Sans",sans-serif;padding:0 14px}.lg{justify-self:stretch;text-align:center;min-height:52px}#v-culture h1{font-size:clamp(46px,14vw,70px)}
 .cg{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}.ct{display:grid;gap:6px;align-content:start;padding:14px 14px 16px;border-radius:18px;background:rgba(24,24,33,.88);transition:transform .15s}.ct:active{transform:scale(.97)}.ct b{font:700 21px/1.1 "Saira Condensed","Arial Narrow",sans-serif}.ct small{color:var(--mu);font-size:14px}
 .cst{width:100%;aspect-ratio:1.25;display:block;overflow:visible}.cst.gr{max-width:230px;margin:0 auto}.cst line{stroke:rgba(241,239,244,.16);stroke-width:.8}.cst line.on{stroke:var(--hi);stroke-width:1.3;stroke-dasharray:100;animation:trait 1s calc(var(--i)*70ms) both}.cst path{fill:rgba(241,239,244,.3)}.cst path.on{fill:var(--hi);animation:scin 3.2s calc(var(--i)*310ms) infinite}
 @keyframes trait{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}@keyframes scin{0%,100%{transform:scale(1)}50%{transform:scale(1.35)}}
@@ -87,7 +87,8 @@ nav button{white-space:nowrap;padding:0 4px;font-size:16px}#v-culture h1{font-si
 @media (prefers-reduced-motion:reduce){.crt,.cst *,.sec,.rep{animation:none!important}}
 </style>
 <section id="v-culture" class="vue" hidden></section>
-<nav><button data-v="ciel">Univers</button><button data-v="culture">Culture G</button><button data-v="sprint">Sprint</button><button data-v="carnet">Carnet</button></nav>
+<section id="v-examen" class="vue" hidden></section>
+<nav><button data-v="ciel">Univers</button><button data-v="culture">Culture G</button><button data-v="examen">Examen</button><button data-v="sprint">Sprint</button><button data-v="carnet">Carnet</button></nav>
 <script src="katex/katex.min.js"></script>
 <script src="programme.js"></script><script src="lecons.js"></script><script src="figures.js"></script><script src="culture.js"></script><script src="savoir.js"></script><script src="lexique.js"></script><script src="espace.js"></script><script src="app.js"></script>
 </body></html>

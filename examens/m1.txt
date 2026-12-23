@@ -1,0 +1,33 @@
+@infos Sujet 1 ¦ Suites, géométrie repérée, coût moyen
+@auto
+= Calcule $\frac34-\frac23+1$. ¦ 13/12 ¦ $\frac9{12}-\frac8{12}+\frac{12}{12}=\frac{13}{12}$.
+~ Développe et réduis $(2x-3)^2$. ¦ $4x^2-12x+9$ ¦ $a^2-2ab+b^2$ avec $a=2x$ et $b=3$.
+= Un article coûte 80 €. Son prix augmente de 15 %. Nouveau prix, en euros ? ¦ 92 ¦ $80\times1{,}15=92$.
+= 45 élèves sur 180 sont internes. Quel pourcentage cela représente-t-il ? ¦ 25 ¦ $\frac{45}{180}=\frac14=25\,\%$.
+= Un prix baisse de 20 %, puis augmente de 20 %. Taux d'évolution global, en % ? ¦ -4 ¦ $0{,}8\times1{,}2=0{,}96$ : une baisse de $4\,\%$.
+~ Résous $3x-7>5x+1$. ¦ $x<-4$ ¦ $-2x>8$. On divise par $-2$, négatif : le sens change.
+= $f(x)=x^2-3x+1$. Calcule $f(-2)$. ¦ 11 ¦ $4+6+1=11$.
+= Coefficient directeur de la droite passant par $A(1;2)$ et $B(4;-4)$ ? ¦ -2 ¦ $\frac{-4-2}{4-1}=\frac{-6}3=-2$.
+~ Factorise $x^2-49$. ¦ $(x-7)(x+7)$ ¦ Différence de deux carrés.
+= Calcule $\frac{10^5\times10^{-2}}{10}$. ¦ 100 ¦ $10^{5-2-1}=10^2$.
+= Moyenne de la série 4 ; 7 ; 9 ; 12 ; 18 ? ¦ 10 ¦ $\frac{50}5=10$.
+~ On a $v=\frac dt$. Exprime $t$ en fonction de $d$ et $v$. ¦ $t=\frac dv$ ¦ $v\times t=d$, puis on divise par $v$.
+@ex Les abonnés d'une médiathèque ¦ Une médiathèque compte 2 000 abonnés en 2026. Chaque année, 20 % des abonnés ne se réinscrivent pas et 600 nouveaux s'inscrivent. On note $u_n$ le nombre d'abonnés en $2026+n$. Ainsi $u_0=2000$.
+- 0.5 ¦ Calcule $u_1$ et $u_2$. ¦ En 2027 : il reste $80\,\%$ de 2 000, soit 1 600, plus 600 nouveaux. $u_1=2200$. En 2028 : $u_2=0{,}8\times2200+600=2360$.
+- 0.5 ¦ Justifie que, pour tout entier naturel $n$, $u_{n+1}=0{,}8u_n+600$. ¦ Perdre $20\,\%$ des abonnés revient à multiplier leur nombre par $1-0{,}2=0{,}8$. On ajoute ensuite les 600 nouveaux. Donc $u_{n+1}=0{,}8u_n+600$.
+- 1 ¦ On pose $v_n=u_n-3000$. Montre que $(v_n)$ est géométrique. Précise sa raison et son premier terme. ¦ $v_{n+1}=u_{n+1}-3000=0{,}8u_n+600-3000=0{,}8u_n-2400$. On factorise par $0{,}8$ : $v_{n+1}=0{,}8(u_n-3000)=0{,}8v_n$. La suite $(v_n)$ est donc géométrique de raison $0{,}8$, et $v_0=2000-3000=-1000$.
+- 1 ¦ Déduis-en que $u_n=3000-1000\times0{,}8^n$. ¦ Pour tout $n$, $v_n=v_0\times0{,}8^n=-1000\times0{,}8^n$. Or $u_n=v_n+3000$, donc $u_n=3000-1000\times0{,}8^n$.
+- 1 ¦ Étudie le sens de variation de $(u_n)$. ¦ $u_{n+1}-u_n=-1000\times0{,}8^{n+1}+1000\times0{,}8^n=1000\times0{,}8^n(1-0{,}8)=200\times0{,}8^n$. Ce nombre est strictement positif, donc $(u_n)$ est strictement croissante.
+- 1 ¦ On exécute le programme ci-dessous. Que représente la valeur affichée ? Détermine-la, sachant que $0{,}8^7\approx0{,}21$ et $0{,}8^8\approx0{,}17$.\n```\nu = 2000\nn = 0\nwhile u < 2800:\n    u = 0.8 * u + 600\n    n = n + 1\nprint(n)\n``` ¦ Le programme affiche le plus petit entier $n$ tel que $u_n\geq2800$, c'est-à-dire le nombre d'années nécessaires pour atteindre 2 800 abonnés. $u_n\geq2800$ équivaut à $1000\times0{,}8^n\leq200$, soit $0{,}8^n\leq0{,}2$. C'est faux pour $n=7$ et vrai pour $n=8$. Comme la suite $(0{,}8^n)$ est décroissante, la valeur affichée est **8** : l'objectif est atteint en 2034.
+@ex Un triangle dans un repère ¦ Dans un repère orthonormé, on donne $A(-1;2)$, $B(5;4)$ et $C(3;-2)$.
+- 0.5 ¦ Calcule $\overrightarrow{AB}\cdot\overrightarrow{AC}$. ¦ $\overrightarrow{AB}(6;2)$ et $\overrightarrow{AC}(4;-4)$. Donc $\overrightarrow{AB}\cdot\overrightarrow{AC}=6\times4+2\times(-4)=16$.
+- 0.5 ¦ Le triangle $ABC$ est-il rectangle en $A$ ? Justifie. ¦ Non : le produit scalaire $\overrightarrow{AB}\cdot\overrightarrow{AC}$ vaut $16$, il n'est pas nul. Les droites $(AB)$ et $(AC)$ ne sont donc pas perpendiculaires.
+- 1 ¦ Montre que la hauteur issue de $C$ a pour équation $3x+y-7=0$. ¦ Cette hauteur est perpendiculaire à $(AB)$ : $\overrightarrow{AB}(6;2)$ en est un vecteur normal, donc aussi $\vec n(3;1)$. Son équation s'écrit $3x+y+c=0$. Elle passe par $C(3;-2)$ : $9-2+c=0$, donc $c=-7$. On obtient bien $3x+y-7=0$.
+- 1 ¦ Une équation de $(AB)$ est $x-3y+7=0$. Détermine les coordonnées de $H$, projeté orthogonal de $C$ sur $(AB)$. ¦ $H$ est l'intersection de $(AB)$ et de la hauteur issue de $C$. De $3x+y-7=0$ on tire $y=7-3x$. On remplace : $x-3(7-3x)+7=0$, soit $10x-14=0$ et $x=1{,}4$. Puis $y=7-4{,}2=2{,}8$. Donc $H(1{,}4;2{,}8)$.
+- 1 ¦ Calcule l'aire du triangle $ABC$. ¦ $AB=\sqrt{6^2+2^2}=\sqrt{40}$. $\overrightarrow{CH}(-1{,}6;4{,}8)$, donc $CH=\sqrt{2{,}56+23{,}04}=\sqrt{25{,}6}$. Aire $=\frac{AB\times CH}2=\frac{\sqrt{40\times25{,}6}}2=\frac{\sqrt{1024}}2=\frac{32}2=16$ unités d'aire.
+@ex Un coût moyen ¦ Une artisane fabrique $x$ kilogrammes de savon par jour. Le coût moyen d'un kilogramme, en euros, est modélisé sur $[0;+\infty[$ par $f(x)=\dfrac{x^2+3}{x+1}$. On note $\mathcal C$ sa courbe.
+- 1.5 ¦ Montre que, pour tout $x\geq0$, $f'(x)=\dfrac{(x-1)(x+3)}{(x+1)^2}$. ¦ $f=\frac uv$ avec $u(x)=x^2+3$, $u'(x)=2x$, $v(x)=x+1$ et $v'(x)=1$. Donc $f'(x)=\frac{2x(x+1)-(x^2+3)}{(x+1)^2}=\frac{x^2+2x-3}{(x+1)^2}$. Or $(x-1)(x+3)=x^2+3x-x-3=x^2+2x-3$, d'où le résultat.
+- 1 ¦ Étudie les variations de $f$ sur $[0;+\infty[$. ¦ Pour $x\geq0$, on a $(x+1)^2>0$ et $x+3>0$. Donc $f'(x)$ est du signe de $x-1$ : négatif sur $[0;1]$, positif sur $[1;+\infty[$. $f$ est décroissante sur $[0;1]$, puis croissante sur $[1;+\infty[$.
+- 0.5 ¦ Quel est le coût moyen minimal ? Pour quelle production ? ¦ Le minimum est atteint en $x=1$ et vaut $f(1)=\frac42=2$. Le coût moyen minimal est de 2 € par kilogramme, pour 1 kg fabriqué par jour.
+- 1 ¦ Détermine l'équation de la tangente $T$ à $\mathcal C$ au point d'abscisse $0$, puis la position de $\mathcal C$ par rapport à $T$. ¦ $f(0)=3$ et $f'(0)=-3$, donc $T:y=-3x+3$. Ensuite $f(x)-(-3x+3)=\frac{x^2+3-(3-3x)(x+1)}{x+1}=\frac{x^2+3-(3-3x^2)}{x+1}=\frac{4x^2}{x+1}$. Pour $x\geq0$, ce quotient est positif ou nul : $\mathcal C$ est au-dessus de $T$.
+- 1 ¦ Pour quelles productions le coût moyen ne dépasse-t-il pas 3 € ? ¦ Pour $x\geq0$, $x+1>0$, donc $f(x)\leq3$ équivaut à $x^2+3\leq3x+3$, soit $x(x-3)\leq0$. Ce trinôme a pour racines $0$ et $3$, avec $a=1>0$ : il est négatif entre ses racines. Il faut donc produire au plus 3 kg par jour.
