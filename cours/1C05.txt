@@ -1,5 +1,15 @@
 @intro
 Le sel disparaît dans l'eau, l'huile refuse de s'y mélanger, et le savon réconcilie les deux. Trois comportements, une seule cause : **qui attire qui**, à l'échelle des molécules.
+@zero
+# Pourquoi l'huile et l'eau ne se mélangent-elles pas ? ¦ Et pourquoi le sel disparaît-il dans l'eau, mais pas dans l'huile ? Une seule question derrière tout ça : **qui attire qui ?** Les molécules sont des petits aimants plus ou moins forts.
+# Trois sortes de colle ¦ **Entre ions** : un ion positif et un ion négatif s'attirent très fort. C'est ce qui tient un grain de sel. ¦ **Van der Waals** : une attraction faible entre toutes les molécules. Plus elles sont grosses, plus elle est forte. ¦ **La liaison hydrogène** : plus forte que la précédente. Elle apparaît quand un H accroché à O, N (ou F) est attiré par un O, N (ou F) d'une molécule voisine. L'eau en est remplie. ¦ Ces colles agissent **entre** les molécules. Ne les confonds pas avec les liaisons **dans** la molécule, bien plus solides.
+# Chauffer, c'est décoller ¦ Pour faire bouillir un liquide, il faut séparer les molécules. Colle forte : température élevée. L'eau bout à 100 °C, le méthane, de taille proche, à $-161$ °C. La différence, ce sont les liaisons hydrogène.
+# Dissoudre du sel ¦ Les molécules d'eau ont un côté positif et un côté négatif. Elles entourent les ions du cristal, les détachent un par un (**dissociation**), les enveloppent d'une bulle d'eau (**solvatation**), et ils partent se promener (**dispersion**). ¦ $\text{NaCl}_{(s)}\to\text{Na}^+_{(aq)}+\text{Cl}^-_{(aq)}$ : (s) veut dire solide, (aq) « entouré d'eau ».
+# Une formule peut en cacher deux ¦ $\text{CaCl}_2$ libère **un** $\text{Ca}^{2+}$ et **deux** $\text{Cl}^-$. Donc si on dissout $0{,}1$ mol/L, on a $0{,}1$ mol/L de calcium, mais $0{,}2$ mol/L de chlorure.
+? On dissout $0{,}3$ mol/L de $\text{Na}_2\text{SO}_4$. Concentration en $\text{Na}^+$ ? ¦ $0{,}6$ mol/L : chaque unité libère deux ions sodium.
+# Qui se ressemble s'assemble ¦ Les molécules **polaires** se mélangent avec les polaires (alcool et eau), les **apolaires** avec les apolaires (huile et essence). ¦ Le savon triche : une tête qui aime l'eau, une longue queue qui aime la graisse. La queue se plante dans la tache, la tête reste dans l'eau, et le rinçage emporte tout.
+# L'extraction ¦ On veut sortir une substance de l'eau ? On ajoute un liquide qui **ne se mélange pas** à l'eau et dans lequel la substance se plaît mieux. On agite, on laisse reposer : deux étages. Il suffit de garder le bon. Le moins dense flotte.
+? L'éther flotte sur l'eau et dissout très bien un parfum. Où est le parfum après agitation ? ¦ Dans l'étage du haut, avec l'éther.
 @cours
 ## Ce qui tient les solides
 :def Solide ionique ¦ Empilement régulier de cations et d'anions, maintenu par l'attraction électrique. Il est globalement neutre : $\text{NaCl}$, $\text{CaCl}_2$.

@@ -1,6 +1,16 @@
 @intro
 Tes cheveux se dressent quand tu enlèves un bonnet, et la Lune tourne autour de la Terre. Deux phénomènes sans rapport ? Les deux forces ont pourtant **la même formule**, à une constante près.
 L'autre idée du chapitre est celle de **champ** : plutôt que de dire « la Terre attire la pomme », on dit que la Terre modifie l'espace autour d'elle, et que la pomme réagit à cette modification.
+@zero
+# Pousser sans toucher ¦ Un ballon frotté sur tes cheveux attire des bouts de papier **à distance**. La Lune soulève la mer **à distance**. Deux forces différentes, mais une même forme de loi.
+# La charge électrique ¦ La matière contient des particules **chargées** : les protons (positifs) et les électrons (négatifs). En général il y en a autant : l'objet est neutre. En frottant, on arrache des électrons : un objet en a trop (négatif), l'autre pas assez (positif). ¦ Deux charges de **même signe se repoussent**, de **signes opposés s'attirent**. La charge se mesure en coulombs (C).
+# De quoi dépend la force ? ¦ De deux choses de bon sens. **Combien il y a de charge** : deux fois plus de charge, deux fois plus de force. **La distance** : plus on est loin, plus c'est faible. Et là, surprise : deux fois plus loin, la force est divisée par **quatre**, pas par deux.
+# Pourquoi quatre ? ¦ Pense à une bombe de peinture. À 10 cm du mur, elle fait une petite tache. À 20 cm, la tache est deux fois plus large **et** deux fois plus haute : quatre fois plus grande, donc quatre fois plus pâle. La force s'étale de la même façon. Voilà le $d^2$ dans la formule : $F=k\frac{|q_1q_2|}{d^2}$.
+fig coul
+? La distance est multipliée par 3. Par combien la force est-elle divisée ? ¦ Par $3^2=9$.
+# La gravitation : la même, avec des masses ¦ $F=G\frac{m_1m_2}{d^2}$. Deux différences : elle **attire toujours** (il n'y a pas de masse négative), et elle est ridiculement faible. Toute la Terre tire sur un trombone, et un petit aimant gagne.
+# Le champ : une carte ¦ Au lieu de recalculer la force pour chaque objet, on dessine une **carte** : en chaque endroit, une flèche dit « voici la force qu'on subirait ici, **par unité** de charge (ou de masse) ». C'est un **champ**. ¦ Tu en connais un : près du sol, $g=9{,}8$ N/kg. Cela veut dire « chaque kilo subit 9,8 N ». Pour ta force, tu multiplies par ta masse : $P=mg$. Pour une charge, c'est pareil : $F=qE$.
+? En un point, $E=200$ N/C. Force sur une charge de $0{,}01$ C ? ¦ $F=qE=0{,}01\times200=2$ N.
 @cours
 ## Charges et force électrique
 :def Charge électrique ¦ Elle se mesure en coulombs (C). La plus petite charge isolée est $e=1{,}6\times10^{-19}$ C : le proton porte $+e$, l'électron $-e$. Électriser un corps, c'est lui ajouter ou lui retirer des **électrons**.

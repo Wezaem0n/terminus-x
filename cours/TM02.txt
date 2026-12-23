@@ -1,5 +1,14 @@
 @intro
 Tu avances de la moitié de la distance qui te sépare du mur. Puis encore de la moitié. Puis encore… Tu n'arrives jamais, et pourtant tu es aussi près du mur que tu veux. C'est exactement ce que veut dire **tendre vers** : le chapitre fondateur de toute l'analyse.
+@zero
+# Où va la suite ? ¦ $1$ ; $\frac12$ ; $\frac13$ ; $\frac14$… Les nombres diminuent. Vers quoi ? Vers 0. Ils ne l'atteignent jamais, mais ils s'en approchent **autant qu'on veut**. On dit que la suite a pour **limite** 0.
+# « Autant qu'on veut » : le jeu du défi ¦ Tu affirmes que $\frac1n$ tend vers 0. Un adversaire te défie : « Reste à moins de $0{,}01$ ! » Tu réponds : « À partir du rang 101, c'est fait, et pour toujours. » Il dit $0{,}0001$ ? Tu réponds 10 001. Si tu peux gagner **chaque** défi, la limite est prouvée. La définition du cours n'est que ce jeu, écrit avec des symboles.
+fig limsuite
+# Trois destins ¦ La suite se rapproche d'un nombre : elle **converge**. Elle dépasse tout ce qu'on peut imaginer : elle tend vers $+\infty$. Ou elle n'arrive jamais à se décider, comme $1,-1,1,-1…$ : pas de limite.
+# $\infty$ n'est pas un nombre ¦ $+\infty$ veut dire « ça dépasse tout ». On peut raisonner : grand + grand = très grand. Mais grand **moins** grand ? $n^2-n$ explose, $n-n^2$ plonge, $(n+3)-n$ reste à 3. On ne peut rien dire d'avance : c'est une **forme indéterminée**.
+# La technique : trouver le plus fort ¦ $\frac{3n^2+5n}{n^2+1}$. Pour $n=1000$ : $3\,000\,000$ contre $5\,000$. Le $n^2$ écrase tout. On le met donc en facteur en haut et en bas : $\frac{n^2(3+5/n)}{n^2(1+1/n^2)}=\frac{3+5/n}{1+1/n^2}\to\frac31=3$.
+? Limite de $\frac{2n+7}{n^2}$ ? ¦ $0$. En bas, le $n^2$ grandit beaucoup plus vite que le $2n$ d'en haut.
+# Coincé ! ¦ Une suite qui monte toujours, mais reste sous un plafond, n'a pas le choix : elle doit se stabiliser quelque part. C'est la **convergence monotone**. Elle dit qu'il y a une limite, mais **pas laquelle** : le plafond n'est pas forcément la limite. ¦ Autre coincement : si $u_n$ est prise entre deux suites qui vont au même endroit, elle y va aussi. C'est le théorème des **gendarmes**.
 @cours
 ## Définitions
 :def Limite finie ¦ $u_n\to\ell$ si tout intervalle ouvert contenant $\ell$ contient tous les termes de la suite à partir d'un certain rang. On dit que la suite **converge**. La limite est alors unique.

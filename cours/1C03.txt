@@ -1,6 +1,15 @@
 @intro
 Comment connaître la quantité d'eau oxygénée dans un vieux flacon ? On la fait réagir, goutte à goutte, avec une espèce dont on connaît la concentration, et on s'arrête **pile** quand il n'en reste plus.
 C'est un titrage : la méthode d'analyse la plus simple, et l'une des plus précises.
+@zero
+# Trouver ce qu'on ne voit pas ¦ Tu as un sac de billes rouges fermé. Tu y verses des billes bleues une à une, et chaque bleue emporte une rouge. Tant que les bleues disparaissent, il reste des rouges. Dès qu'une bleue **reste**, il n'y a plus de rouge. Il te suffit d'avoir compté les bleues. Voilà un **titrage**.
+# Les deux solutions ¦ Celle dont on cherche la concentration est la solution **titrée**. Elle est dans le bécher. Celle qu'on connaît est la solution **titrante**. Elle est dans la **burette**, un long tube gradué avec un robinet, qui permet de verser goutte à goutte et de lire le volume.
+# L'équivalence ¦ C'est l'instant précis où les deux réactifs ont **entièrement** disparu ensemble, sans reste. Avant : il reste du titré. Après : le titrant s'accumule. ¦ Comment la voir ? Souvent, par un changement de couleur. Le permanganate est violet, mais il se décolore en réagissant. Tant qu'il réagit, le bécher reste incolore. La première goutte qui garde sa couleur signale l'équivalence.
+fig titrage
+# Le calcul, lentement ¦ Réaction « 1 pour 1 ». Bécher : 20 mL de solution inconnue. Burette : $0{,}10$ mol/L. Équivalence à 12 mL. ¦ **1.** Combien ai-je versé ? $n=c\times V=0{,}10\times0{,}012=0{,}0012$ mol (en litres !). ¦ **2.** À l'équivalence, 1 pour 1 : il y avait donc $0{,}0012$ mol dans le bécher. ¦ **3.** Concentration : $\frac{0{,}0012}{0{,}020}=0{,}060$ mol/L.
+# Si la recette n'est pas « 1 pour 1 » ¦ Pour $\text{MnO}_4^-+5\,\text{Fe}^{2+}\to\dots$, chaque permanganate consomme **5** ions fer. Donc il y avait 5 fois plus de fer que de permanganate versé. On écrit $\frac{n(\text{Fe}^{2+})}5=\frac{n(\text{MnO}_4^-)}1$. ¦ Réflexe : chaque quantité est divisée par **son** coefficient.
+? 1 mol de A réagit avec 2 mol de B. On a versé $0{,}03$ mol de B. Combien de A dans le bécher ? ¦ $\frac{0{,}03}2=0{,}015$ mol.
+# Pourquoi c'est mieux qu'une couleur ¦ Un titrage consomme l'échantillon, mais il ne demande pas d'appareil ni de gamme de comparaison : un robinet et une réaction rapide, totale, et bien connue suffisent.
 @cours
 ## Principe
 :def Titrer ¦ Déterminer une quantité de matière en utilisant une réaction chimique avec une solution **titrante** de concentration connue. Cette réaction doit être totale, rapide et unique.

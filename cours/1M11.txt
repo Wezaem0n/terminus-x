@@ -1,6 +1,16 @@
 @intro
 Certaines choses grandissent d'autant plus vite qu'elles sont déjà grandes : une colonie de bactéries, une rumeur, une dette. D'autres s'éteignent d'autant plus lentement qu'il en reste peu : un café qui refroidit, un noyau radioactif.
 En maths, cela s'écrit : **la dérivée est proportionnelle à la fonction**. Cherchons la plus simple de toutes, celle qui est exactement égale à sa propre dérivée. Il n'y en a qu'une qui vaut $1$ en $0$. C'est l'exponentielle, sans doute la fonction la plus importante de toutes.
+@zero
+# Quelque chose qui pousse tout seul ¦ Plus il y a de lapins, plus il naît de lapins. Plus tu as d'argent placé, plus il rapporte. Ici, la **vitesse** à laquelle ça grandit dépend de **combien il y en a déjà**. ¦ Cherche la fonction la plus simple de ce genre : à chaque instant, sa vitesse est exactement **égale** à sa valeur. En langage de dérivée : $f'=f$.
+# Construisons-la ¦ On part de $f(0)=1$. Sa pente en 0 vaut donc 1. On avance d'un petit pas $0{,}1$ en suivant cette pente : on arrive à $1{,}1$. Maintenant la pente vaut $1{,}1$ : pas suivant, $1{,}1+0{,}11=1{,}21$. Puis $1{,}331$… À chaque pas, on **multiplie** par $1{,}1$. ¦ Avec des pas minuscules, on obtient une vraie courbe, qui monte de plus en plus vite. C'est la fonction **exponentielle**, notée $\exp$.
+fig expo
+# Le nombre $\text e$ ¦ Arrivé à $x=1$, on trouve environ $2{,}718$. Ce nombre est si important qu'il a un nom : $\text e$, comme $\pi$ a le sien. ¦ Et comme avancer revient à multiplier, la fonction se comporte comme une **puissance** : $\exp(2)=\text e\times\text e=\text e^2$. On écrit donc $\exp(x)=\text e^x$.
+# Les règles ? Celles des puissances ¦ $2^3\times2^4=2^7$ : on ajoute les exposants. Pareil ici : $\text e^3\times\text e^4=\text e^7$. ¦ $\text e^0=1$. ¦ $\text e^{-2}=\frac1{\text e^2}$ : un exposant négatif donne une fraction, **pas** un nombre négatif.
+? Simplifie $\frac{\text e^5\times\text e^2}{\text e^4}$. ¦ $\text e^{5+2-4}=\text e^3$.
+# Toujours positive ¦ $\text e^x$ n'est jamais nul et jamais négatif. Pour $x$ très négatif, il devient minuscule ($\text e^{-10}\approx0{,}00005$) mais reste au-dessus de zéro. C'est très pratique : dans une étude de signe, l'exponentielle ne gêne jamais.
+# Quand ça décroît ¦ Un café qui refroidit, un médicament qui s'élimine : la quantité **diminue** d'autant plus vite qu'il y en a. C'est $\text e^{-kx}$. Exponentielle ne veut donc pas toujours dire « qui explose ».
+? Résous $\text e^{2x-6}=1$. ¦ $1=\text e^0$. Deux exponentielles sont égales quand leurs exposants le sont : $2x-6=0$, donc $x=3$.
 @cours
 ## Définition
 :def Fonction exponentielle ¦ Il existe une unique fonction $f$ dérivable sur $\mathbb R$ telle que $f'=f$ et $f(0)=1$. On la note $\exp$. (Existence et unicité sont admises.)

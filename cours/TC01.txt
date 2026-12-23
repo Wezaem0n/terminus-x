@@ -1,5 +1,13 @@
 @intro
 Une piqûre d'ortie, un détartrant, un médicament contre les brûlures d'estomac : la même particule en est responsable, le proton $\text H^+$. Un acide le donne, une base le prend. Toute la chimie acide-base est une histoire de ballon qu'on se passe.
+@zero
+# Un proton qui change de main ¦ Un ion $\text H^+$, c'est un hydrogène sans son électron : un **proton** tout seul. Beaucoup de réactions consistent à passer ce proton d'une molécule à une autre. ¦ Qui **donne** : un **acide**. Qui **prend** : une **base**.
+# Les couples ¦ L'acide éthanoïque (celui du vinaigre) $\text{CH}_3\text{COOH}$ donne $\text H^+$ et devient $\text{CH}_3\text{COO}^-$. Celui-ci peut le reprendre : c'est une base. Les deux forment un **couple** : $\text{CH}_3\text{COOH}/\text{CH}_3\text{COO}^-$. L'acide s'écrit à gauche : c'est celui qui a **un H de plus**. ¦ Si tu as vu l'oxydoréduction, c'est la même histoire, avec des protons au lieu des électrons.
+? Quelle est la base conjuguée de $\text{NH}_4^+$ ? ¦ On enlève un $\text H^+$ : $\text{NH}_3$. La charge passe de $+1$ à 0.
+# Une réaction = deux couples ¦ Un proton ne se promène jamais seul : si l'un donne, un autre prend. ¦ Vinaigre + ammoniac : $\text{CH}_3\text{COOH}+\text{NH}_3\to\text{CH}_3\text{COO}^-+\text{NH}_4^+$. Un seul $\text H^+$ a sauté. Compte les charges : 0 à gauche, $-1+1=0$ à droite.
+# L'eau joue sur les deux tableaux ¦ Face à un acide, elle prend un proton : elle devient $\text H_3\text O^+$. Face à une base, elle en donne un : il reste $\text{HO}^-$. Une espèce capable des deux est **amphotère**. ¦ $\text H_3\text O^+$ est l'ion oxonium : c'est lui qui rend une solution acide.
+? Écris la réaction de $\text{NH}_3$ avec l'eau. ¦ L'ammoniac est une base, il prend : $\text{NH}_3+\text H_2\text O\rightleftharpoons\text{NH}_4^++\text{HO}^-$.
+# Quel H part ? ¦ Dans $\text{CH}_3\text{COOH}$, il y a 4 H, mais un seul s'en va : celui accroché à l'**oxygène**. L'oxygène tire si fort sur les électrons que cet H tient mal. Ceux accrochés au carbone ne bougent pas.
 @cours
 ## Donner et recevoir
 :def Acide et base (Brønsted) ¦ Un **acide** peut céder un ion $\text H^+$. Une **base** peut en capter un.

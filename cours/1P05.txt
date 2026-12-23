@@ -1,6 +1,15 @@
 @intro
 La batterie de ton téléphone chauffe quand tu le charges. Cette chaleur est de l'énergie perdue, et c'est la même raison qui fait qu'on transporte l'électricité sous 400 000 volts.
 Derrière tout circuit, il y a des charges qui circulent et une question : **où va l'énergie ?**
+@zero
+# Un fil, c'est un tuyau ¦ L'électricité, ce sont des **électrons** qui se déplacent dans un métal. Compare avec de l'eau dans un tuyau : ¦ **L'intensité $I$** est le débit : combien de charges passent par seconde. En ampères (A). ¦ **La tension $U$** est la différence de hauteur entre deux points : c'est elle qui donne envie à l'eau de couler. En volts (V). ¦ Une tension existe donc **entre deux points**, une intensité **à travers** un fil.
+# La résistance ¦ Un tuyau étroit freine l'eau. Un composant qui freine les charges a une **résistance** $R$, en ohms (Ω). Plus on pousse fort (tension), plus ça passe ; plus ça freine, moins ça passe : $U=R\times I$. C'est la loi d'**Ohm**. ¦ Exemple : $R=100$ Ω, $U=5$ V. Alors $I=\frac5{100}=0{,}05$ A.
+? Une lampe reçoit 12 V et laisse passer $0{,}5$ A. Sa résistance ? ¦ $R=\frac UI=\frac{12}{0{,}5}=24$ Ω.
+# Pourquoi un fil chauffe ¦ Les électrons bousculent les atomes du métal, qui vibrent davantage : ça chauffe. C'est l'**effet Joule**. Gênant dans un ordinateur, voulu dans un grille-pain.
+# Puissance et énergie : ne pas confondre ¦ La **puissance** est un débit d'énergie : combien **par seconde**. En watts : $P=U\times I$. ¦ L'**énergie** est le total : puissance × durée. ¦ Un radiateur de 2 000 W pendant 1 h consomme autant qu'une lampe de 10 W pendant 200 h. Ta facture compte l'énergie, en kilowattheures (kWh) : 1 000 W pendant 1 h.
+# Une vraie pile n'est pas parfaite ¦ Une pile « 4,5 V » ne donne $4{,}5$ V que si rien n'est branché. Dès qu'elle débite, elle se freine elle-même : elle a une petite résistance interne $r$. Sa tension baisse : $U=E-r\times I$. ¦ Plus tu demandes de courant, plus elle s'écroule. C'est pour cela que les phares faiblissent quand la voiture démarre.
+fig pile
+# Le rendement ¦ Un moteur reçoit 100 J et en rend 80 en mouvement ; les 20 autres chauffent. Rendement : $80\,\%$. C'est toujours **ce que je veux** divisé par **ce que je paie**.
 @cours
 ## Courant et tension
 :def Intensité ¦ Le courant est un déplacement de porteurs de charge : électrons dans un métal, ions dans une solution. L'intensité est un débit de charges : $I=\dfrac Q{\Delta t}$, en ampères (1 A = 1 C/s).

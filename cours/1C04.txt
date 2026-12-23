@@ -1,6 +1,15 @@
 @intro
 L'eau est liquide, le dioxyde de carbone est un gaz. Les deux molécules ont pourtant trois atomes. Ce qui les sépare, c'est leur **forme** : l'une est coudée, l'autre droite.
 Avec un crayon, un schéma de Lewis et une règle simple (les électrons se repoussent), tu vas prévoir la forme des molécules.
+@zero
+# Pourquoi les atomes se tiennent la main ¦ Un atome est entouré d'électrons rangés en couches. La couche extérieure est celle qui compte. Presque tous les atomes « veulent » **8 électrons** autour d'eux (2 pour l'hydrogène), parce que c'est une situation très stable. S'il leur en manque, ils les **partagent**.
+# Une liaison : deux électrons en commun ¦ Chacun apporte un électron, et les deux comptent pour les deux. On dessine un trait : H–H. C'est une liaison **covalente**, ou doublet **liant**. ¦ Les électrons extérieurs qui ne servent pas à une liaison restent par deux : ce sont les doublets **non liants**.
+# Construire un schéma de Lewis ¦ Prenons l'eau, $\text H_2\text O$. ¦ **1.** Électrons extérieurs : O en a 6, chaque H en a 1. Total 8, donc **4 doublets**. ¦ **2.** On relie O aux deux H : 2 doublets utilisés. ¦ **3.** Il en reste 2 : on les pose sur O. ¦ **4.** On vérifie : O est entouré de 4 doublets, soit 8 électrons. Chaque H en a 2. Parfait.
+? Combien de doublets pour l'ammoniac $\text{NH}_3$ ? (N a 5 électrons extérieurs) ¦ $5+3=8$ électrons, donc 4 doublets : 3 liaisons N–H et 1 doublet non liant sur N.
+# La forme : des ballons attachés ¦ Attache quatre ballons ensemble : ils se repoussent et s'écartent le plus possible. Les doublets font pareil, car ils sont tous négatifs. Quatre doublets pointent vers les sommets d'un **tétraèdre** (une pyramide à base triangulaire). ¦ Mais on ne « voit » que les atomes. Pour l'eau, deux des quatre directions sont occupées par des doublets invisibles : il reste une molécule **coudée**, en V.
+fig molec
+# Tirer la couverture à soi ¦ Dans une liaison O–H, l'oxygène attire plus fort les électrons partagés : il est plus **électronégatif**. Il devient un peu négatif, et H un peu positif. La liaison est **polarisée**. ¦ Et la molécule entière ? Dans l'eau, en V, les deux H sont du même côté : un côté positif, un côté négatif. Elle est **polaire**. Dans le $\text{CO}_2$, tout droit, les deux effets tirent en sens opposés et s'annulent : **apolaire**. C'est comme un tir à la corde à égalité.
+? $\text{CH}_4$ est un tétraèdre parfaitement régulier. Polaire ou apolaire ? ¦ Apolaire : tout est symétrique, rien ne tire d'un côté plutôt que de l'autre.
 @cours
 ## Schéma de Lewis
 :def Doublets ¦ Les électrons de valence se regroupent en doublets **liants** (une liaison entre deux atomes) ou **non liants** (portés par un seul atome).

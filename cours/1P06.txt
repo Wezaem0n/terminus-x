@@ -1,6 +1,15 @@
 @intro
 En haut d'une montagne russe, tu n'as presque pas de vitesse, mais tu as de la hauteur. En bas, c'est l'inverse. Entre les deux, quelque chose s'est transformé sans se perdre.
 Raisonner en **énergie** permet souvent de trouver une vitesse en deux lignes, sans connaître les détails du trajet.
+@zero
+# L'énergie, une monnaie ¦ L'énergie ne se voit pas, mais elle se **compte**. Elle change de forme (vitesse, hauteur, chaleur, électricité) sans jamais disparaître. Comme de l'argent qu'on change d'une devise à l'autre. Unité : le joule (J). Soulever une pomme de 1 m coûte environ 1 J.
+# L'énergie de vitesse ¦ Tout ce qui bouge a une énergie **cinétique** : $E_c=\frac12mv^2$. ¦ Le carré change tout. À 100 km/h, tu as **quatre** fois plus d'énergie qu'à 50. Il faut donc quatre fois plus de distance pour s'arrêter. Ce n'est pas une opinion de la sécurité routière, c'est ce petit 2.
+? Une balle de $0{,}5$ kg à 4 m/s. Énergie cinétique ? ¦ $\frac12\times0{,}5\times4^2=4$ J. On met la vitesse au carré **avant** de multiplier.
+# Le travail : l'énergie donnée par une force ¦ Tu pousses un chariot sur 10 m : tu lui donnes de l'énergie. Cette énergie transférée s'appelle un **travail**, noté $W$. Force dans le sens du déplacement : $W=F\times d$, positif. En sens contraire (frottement) : négatif, elle en retire. Perpendiculaire : zéro, elle n'aide ni ne freine. ¦ Porter un sac en marchant à plat ne « travaille » pas, au sens de la physique, même si ton bras n'est pas d'accord.
+# L'énergie de hauteur ¦ Une pomme en haut d'un arbre ne bouge pas, mais elle **peut** tomber : elle a de l'énergie en réserve, dite **potentielle** : $E_p=mgz$, avec $z$ la hauteur. On choisit soi-même où est $z=0$, souvent le sol.
+# L'échange ¦ Quand la pomme tombe, la réserve se change en vitesse. Le total $E_c+E_p$ s'appelle l'énergie **mécanique**. Sans frottement, il ne change pas. ¦ Exemple : une chute de 5 m. En haut : $E_p=m\times9{,}8\times5=49m$ et $E_c=0$. En bas : $E_p=0$, donc $\frac12mv^2=49m$. La masse disparaît : $v^2=98$, $v\approx9{,}9$ m/s. Une seule ligne, sans connaître la trajectoire.
+fig chute
+? Une bille descend un toboggan de 3 m de haut avec des frottements. En bas, $E_c$ est-elle égale à l'énergie de départ ? ¦ Non, elle est plus petite. La différence a chauffé la bille et le toboggan : elle n'est pas perdue, elle a changé de forme.
 @cours
 ## Énergie cinétique et travail
 :def Énergie cinétique ¦ $E_c=\dfrac12mv^2$, en joules, avec $m$ en kg et $v$ en m/s.

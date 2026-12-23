@@ -1,5 +1,14 @@
 @intro
 Dans une voiture à vitesse constante, tu ne sens rien. Au démarrage, au freinage et **dans les virages**, tu sens quelque chose. Ce que ton corps détecte n'est pas la vitesse : c'est l'accélération.
+@zero
+# Trois flèches pour décrire un mouvement ¦ Où es-tu ? Le **vecteur position**. Vers où et à quelle allure ? Le **vecteur vitesse** $\vec v$. Comment cette vitesse change-t-elle ? Le **vecteur accélération** $\vec a$. ¦ Chacun est la **dérivée** du précédent : la vitesse dit comment la position change, l'accélération comment la vitesse change.
+# Accélérer, ce n'est pas seulement aller plus vite ¦ En physique, tu accélères aussi quand tu **freines** (la flèche raccourcit) et quand tu **tournes** (elle change de direction). Dans une voiture, tu le sens à chaque fois : tu es poussé en avant, ou sur le côté.
+# Un calcul ¦ Position : $x(t)=3t^2+2t$ (en mètres). Vitesse : $v=6t+2$. Accélération : $a=6$ m/s². « 6 mètres par seconde, par seconde » : chaque seconde, la vitesse gagne 6 m/s.
+? $x(t)=5t$ et $y(t)=-4t^2$. Donne la vitesse et l'accélération. ¦ $\vec v(5;-8t)$, $\vec a(0;-8)$. Horizontalement, rien ne change ; verticalement, ça accélère vers le bas.
+# Le virage ¦ Sur un manège à vitesse constante, la flèche vitesse garde sa longueur mais tourne. L'accélération pointe vers le **centre**, et vaut $\frac{v^2}R$. Plus vite, ou virage plus serré : plus d'accélération. Deux fois plus vite : **quatre** fois plus.
+fig frenet
+# Un repère qui voyage avec toi ¦ Pour un mouvement circulaire, on utilise deux directions attachées au mobile : une **le long** de la route (tangente $\vec t$), une vers le **centre** (normale $\vec n$). C'est le repère de **Frenet**. ¦ Le long de la route, $\frac{dv}{dt}$ : est-ce que j'accélère ou freine ? Vers le centre, $\frac{v^2}R$ : est-ce que je tourne ?
+? Un vélo tourne sur un cercle de 20 m à 10 m/s, sans changer d'allure. Accélération ? ¦ $\frac{100}{20}=5$ m/s², vers le centre.
 @cours
 ## Trois vecteurs
 :def Position, vitesse, accélération ¦ $\overrightarrow{OM}(x;y;z)$, $\vec v=\frac{d\overrightarrow{OM}}{dt}$ de coordonnées $(\dot x;\dot y;\dot z)$, $\vec a=\frac{d\vec v}{dt}$ de coordonnées $(\ddot x;\ddot y;\ddot z)$. $v$ en m·s⁻¹, $a$ en m·s⁻².

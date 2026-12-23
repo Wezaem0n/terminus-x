@@ -1,6 +1,15 @@
 @intro
 Une sonde spatiale coupe ses moteurs et continue pendant des années. Une voiture coupe son moteur et s'arrête. La différence n'est pas dans l'objet, mais dans **les forces qui agissent**.
 L'idée à retenir va contre l'intuition : une force ne donne pas la vitesse, elle **change** la vitesse.
+@zero
+# La grande erreur d'Aristote ¦ On croit souvent que « pour avancer, il faut une force ». Pousse un livre : il s'arrête dès que tu lâches. Mais pousse un palet sur la glace : il continue tout seul. Ce qui arrête le livre, c'est le **frottement**. ¦ La vérité : une force ne sert pas à **maintenir** un mouvement, elle sert à le **changer**.
+# La vitesse est une flèche ¦ Dire « 50 km/h » ne suffit pas : vers où ? Le **vecteur vitesse** $\vec v$ est une flèche : sa direction est celle du mouvement, sa longueur dit à quel point on va vite. ¦ Une voiture qui tourne à 50 km/h constants change donc de vitesse, au sens de la flèche : la direction change.
+# La différence entre deux flèches ¦ $\Delta\vec v$ (« delta v ») est la flèche qu'il faut **ajouter** à l'ancienne vitesse pour obtenir la nouvelle. Pour la construire : dessine les deux flèches en partant du même point, et relie le **bout de l'ancienne au bout de la nouvelle**.
+# La règle ¦ $\Delta\vec v$ pointe toujours **dans la même direction que la force totale**. Et elle est d'autant plus grande que la force est grande, que la masse est petite, et que ça dure longtemps. En formule : $m\frac{\Delta\vec v}{\Delta t}=\sum\vec F$. ¦ $\sum\vec F$ veut dire « la somme de toutes les forces ».
+fig force
+# Trois situations ¦ **Balle lâchée** : la force (son poids) est vers le bas, $\Delta\vec v$ aussi : elle accélère. ¦ **Balle lancée en l'air** : même force vers le bas, mais elle monte : la flèche vitesse raccourcit, elle ralentit, puis repart vers le bas. ¦ **Virage** : la force est vers l'intérieur du virage. La flèche tourne.
+? Un cycliste roule tout droit à vitesse constante. Que vaut la somme des forces ? ¦ Zéro. Sa flèche vitesse ne change pas, donc $\Delta\vec v=\vec0$. Il pédale seulement pour compenser les frottements.
+# Avec des nombres ¦ Un chariot de 2 kg subit 6 N pendant 1 s. $\Delta v=\frac{F\,\Delta t}m=\frac{6\times1}2=3$ m/s. Il gagne 3 m/s chaque seconde. Avec 6 kg, il ne gagnerait que 1 m/s : la **masse**, c'est la résistance au changement.
 @cours
 ## Vecteur variation de vitesse
 :def Vecteur vitesse ¦ Au point $M_i$ d'un enregistrement, $\vec v_i\approx\dfrac{\overrightarrow{M_iM_{i+1}}}{\Delta t}$. Il est tangent à la trajectoire et dans le sens du mouvement.

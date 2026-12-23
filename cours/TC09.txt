@@ -1,5 +1,14 @@
 @intro
 Le taxol, un anticancéreux, venait de l'écorce d'un if centenaire : il fallait abattre des arbres pour une seule patiente. Les chimistes ont appris à le fabriquer à partir des aiguilles. Une synthèse, c'est un itinéraire : court, sûr et économe.
+@zero
+# Rappel : lire une molécule ¦ Une chaîne de carbones, et des groupes qui décident du comportement : alcool ($-\text{OH}$), aldéhyde et cétone ($\text C=\text O$), acide ($-\text{COOH}$). Nouveaux cette année : **ester** ($-\text{COO}-$, odeurs de fruits), **amine** ($-\text{NH}_2$), **amide** ($-\text{CO}-\text{NH}-$, le lien des protéines).
+# Le problème du chimiste ¦ Tu veux fabriquer un parfum. La réaction existe, mais elle est lente et s'arrête aux deux tiers. Deux questions différentes : aller plus **vite**, et aller plus **loin**.
+# Plus vite ¦ On chauffe, on ajoute un catalyseur. Rappel : cela ne change pas la quantité finale.
+# Plus loin ¦ La réaction s'arrête quand l'équilibre est atteint. On triche en le **déséquilibrant** : ¦ on met un réactif **en excès** (le moins cher), ou on **retire un produit** au fur et à mesure (par distillation, par exemple). ¦ Imagine un seau percé : tant que l'eau s'échappe, il ne se remplit jamais, et le robinet continue de couler.
+? Pour un ester, on enlève l'eau formée. Effet sur le rendement ? ¦ Il augmente : le quotient de réaction reste petit, la réaction continue.
+# Protéger ¦ Tu veux transformer un groupe, mais un autre, plus fragile, réagirait aussi. On lui met un **bouchon** (protection), on fait la réaction, puis on retire le bouchon (déprotection). Comme le ruban de masquage quand on peint un mur.
+# Des chaînes géantes ¦ Accroche des milliers de petites molécules identiques bout à bout : tu obtiens un **polymère**. La petite brique est le **monomère**. Plastique, nylon, mais aussi ADN et amidon.
+? Une synthèse a trois étapes de rendement 80 % chacune. Rendement total ? ¦ $0{,}8^3=0{,}51$. On multiplie : la moitié est perdue. D'où l'intérêt d'une synthèse courte.
 @cours
 ## Les molécules
 :prop Familles ¦ Alcool $-\text{OH}$, aldéhyde $-\text{CHO}$, cétone $\text C=\text O$, acide carboxylique $-\text{COOH}$, ester $-\text{COO}-$, amine $-\text{NH}_2$, amide $-\text{CO}-\text N-$, halogénoalcane $-\text X$.

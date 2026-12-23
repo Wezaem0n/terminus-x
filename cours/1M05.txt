@@ -2,6 +2,16 @@
 Une suite, c'est une liste de nombres rangés, avec une règle : l'épargne d'un compte année après année, une population de bactéries heure après heure, le nombre de coups d'une partie de casse-tête.
 Tu connais les fonctions, où $x$ varie en continu. Ici, on avance **par étapes** : $n=0,1,2,3\ldots$ C'est le langage des algorithmes et de tout ce qui se répète.
 Deux familles suffisent pour commencer : celles où l'on **ajoute** toujours le même nombre, et celles où l'on **multiplie** toujours par le même nombre. La différence entre les deux est immense.
+@zero
+# Une suite, c'est une liste numérotée ¦ Ton argent de poche mois après mois, le nombre d'abonnés chaque jour : ce sont des listes de nombres **rangés**. Une **suite** est une liste qui ne s'arrête jamais. ¦ On note $u_0$ le premier nombre, $u_1$ le suivant, puis $u_2$… Le petit nombre en bas s'appelle l'**indice** : c'est un numéro de place, pas une multiplication.
+# $u_n$ et $u_{n+1}$ ¦ $u_n$ veut dire « le nombre à la place $n$ », pour un $n$ quelconque. $u_{n+1}$ est **celui d'après**. ¦ Ne confonds pas avec $u_n+1$, qui veut dire « j'ajoute 1 au nombre ». Si $u_3=10$ et $u_4=15$, alors pour $n=3$ : $u_{n+1}=15$, mais $u_n+1=11$.
+# Deux façons de donner une suite ¦ **Par une formule directe** : $u_n=3n+2$. Pour $u_{100}$, je remplace : $302$. Immédiat. ¦ **De proche en proche** : $u_0=2$ et $u_{n+1}=u_n+3$. Cela se lit « pour avoir le suivant, ajoute 3 ». Pour $u_{100}$, il faudrait calculer les 100 d'avant. On dit définie **par récurrence**.
+? $u_0=1$ et $u_{n+1}=2u_n+1$. Calcule $u_1$, $u_2$, $u_3$. ¦ $u_1=2\times1+1=3$. $u_2=2\times3+1=7$. $u_3=2\times7+1=15$. À chaque fois, on repart du résultat précédent.
+# Ajouter toujours pareil ¦ Tu mets 20 € par mois dans une tirelire qui contient 50 € : $50, 70, 90, 110…$ On ajoute toujours le même nombre, appelé la **raison** $r$. C'est une suite **arithmétique**. ¦ Après $n$ mois, tu as ajouté $n$ fois 20 : $u_n=50+20n$. Voilà d'où sort la formule $u_n=u_0+nr$.
+# Multiplier toujours pareil ¦ Une vidéo a 100 vues et ce nombre double chaque jour : $100,200,400,800…$ On **multiplie** toujours par le même nombre $q$ : suite **géométrique**. ¦ Après $n$ jours, on a multiplié $n$ fois par 2 : $u_n=100\times2^n$. ¦ Augmenter de $5\,\%$, c'est multiplier par $1{,}05$. Baisser de $20\,\%$, c'est multiplier par $0{,}80$. Les pourcentages répétés donnent toujours du géométrique.
+fig arith
+# Comment les reconnaître ? ¦ $5,8,11,14$ : je calcule les **différences** : $3,3,3$. Arithmétique. ¦ $2,6,18,54$ : les différences changent ($4,12,36$), mais les **quotients** sont constants : $3,3,3$. Géométrique. ¦ $1,4,9,16$ : ni l'un ni l'autre. La plupart des suites ne sont ni l'une ni l'autre.
+? Un prix de 200 € baisse de 10 % par an. Quel prix après 3 ans ? ¦ $200\times0{,}9^3=145{,}80$ €. Ce n'est pas $-30\,\%$ (140 €), car chaque baisse se calcule sur un prix déjà réduit.
 @cours
 ## Définir une suite
 :def Suite numérique ¦ Une suite $(u_n)$ associe à chaque entier naturel $n$ un réel $u_n$, appelé terme de rang $n$.

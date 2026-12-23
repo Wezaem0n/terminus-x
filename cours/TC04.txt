@@ -1,5 +1,15 @@
 @intro
 Le diamant se transforme spontanément en graphite. Rassure-toi : il lui faudra des milliards d'années. Une réaction **possible** n'est pas forcément une réaction **rapide**. La cinétique répond à la question : en combien de temps ?
+@zero
+# Certaines réactions traînent ¦ Une allumette brûle en une seconde. Un clou rouille en des années. Une réaction peut être possible et pourtant très lente. La **cinétique** étudie sa vitesse.
+# Une réaction, c'est une rencontre ¦ Pour réagir, deux molécules doivent se **cogner**, et assez **fort**. Tout s'explique avec cela : ¦ **Chauffer** : molécules plus rapides, chocs plus nombreux et plus violents. ¦ **Concentrer** : plus de monde, plus de rencontres. ¦ C'est pour cela que ton frigo ralentit la pourriture.
+# Le catalyseur : un raccourci ¦ Une montagne sépare deux vallées. Le **catalyseur** creuse un tunnel : on passe plus vite, mais on arrive **au même endroit**. Il participe, puis ressort intact. Un pot catalytique, une enzyme de ta salive en sont.
+? Un catalyseur donne-t-il plus de produit ? ¦ Non. Même quantité à la fin, simplement plus tôt.
+# Mesurer une vitesse ¦ On trace la concentration du réactif au fil du temps. Elle descend vite, puis de moins en moins : il reste moins de molécules à cogner. La vitesse, c'est la **pente** (avec un signe moins, puisque ça descend).
+fig decroit
+# La demi-vie ¦ Le **temps de demi-réaction** $t_{1/2}$ : la durée pour consommer la moitié. ¦ Dans certaines réactions, dites d'**ordre 1**, il est toujours le même : 100, 50, 25, 12,5… à intervalles réguliers. La vitesse y est proportionnelle à ce qui reste, donc c'est une exponentielle décroissante : $[\text R]=[\text R]_0\text e^{-kt}$. ¦ Pour le vérifier, on trace $\ln[\text R]$ : si c'est une droite, c'est gagné.
+? 80 mmol/L au départ, ordre 1, $t_{1/2}=10$ min. Après 30 min ? ¦ Trois moitiés : $80\to40\to20\to10$ mmol/L.
+# Le film au ralenti ¦ L'équation ne montre que le début et la fin. En vrai, tout se passe en plusieurs petites étapes : le **mécanisme**. Une flèche courbe y montre un doublet d'électrons qui part d'un endroit riche vers un endroit pauvre.
 @cours
 ## Accélérer
 :prop Facteurs cinétiques ¦ La réaction va plus vite si on augmente la **température** ou la **concentration** des réactifs.

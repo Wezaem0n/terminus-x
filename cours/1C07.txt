@@ -1,5 +1,15 @@
 @intro
 L'arôme de banane d'un bonbon n'a jamais vu de banane : il sort d'un ballon chauffé pendant une heure. Fabriquer une molécule, c'est une recette en quatre temps : **transformer, isoler, purifier, vérifier**.
+@zero
+# Fabriquer une molécule, comme cuisiner ¦ Une **synthèse** consiste à fabriquer une espèce à partir d'autres. L'aspirine, le nylon, un arôme de banane : tout suit les mêmes quatre étapes. Pense à un gâteau : cuire, démouler, nettoyer, goûter.
+# 1. Faire réagir ¦ Beaucoup de réactions sont lentes à froid. On chauffe donc. Problème : les liquides s'évaporent. ¦ Solution, le chauffage **à reflux** : on pose au-dessus du ballon un tube refroidi par de l'eau. Les vapeurs montent, touchent la paroi froide, redeviennent liquides et **retombent**. On chauffe des heures sans rien perdre. Le haut reste **ouvert**, sinon la pression ferait tout sauter.
+fig reflux
+# 2. Isoler ¦ À la fin, le produit est mélangé à ce qui n'a pas réagi, au solvant et à d'autres produits. ¦ Il est **solide** ? On filtre. Il est **liquide** et ne se mélange pas à l'eau ? On utilise une ampoule à décanter : deux étages, un robinet. Il est **dissous** ? On l'extrait avec un autre solvant.
+# 3. Purifier ¦ Il reste des impuretés. Pour un solide : la **recristallisation**. On le dissout à chaud, on laisse refroidir lentement : il recristallise presque pur, les impuretés restent dans le liquide. Pour un liquide : la **distillation**, qui sépare selon la température d'ébullition.
+# 4. Vérifier ¦ A-t-on le bon produit ? Est-il pur ? On mesure sa **température de fusion** : un solide pur fond d'un coup, à une valeur connue. Ou on fait une chromatographie : une seule tache, c'est bon signe.
+? Ton solide fond entre 118 et 128 °C au lieu de 135 °C. Que penses-tu ? ¦ Il est impur : la fusion est étalée et trop basse.
+# Le rendement ¦ On espère 10 g, on en récupère 7. Rendement : $\frac7{10}=70\,\%$. ¦ Le « 10 g » se **calcule** : on cherche le réactif limitant (celui qui manque en premier), puis combien il peut donner de produit au maximum. ¦ Un rendement n'atteint jamais $100\,\%$ : on perd un peu à chaque transvasement. S'il dépasse $100\,\%$, ton produit est probablement mouillé.
+? Maximum possible : $0{,}20$ mol d'un produit de 50 g/mol. On obtient 6 g. Rendement ? ¦ Masse maximale : $0{,}20\times50=10$ g. Rendement : $60\,\%$.
 @cours
 ## Les étapes
 :def 1. Transformation ¦ On mélange les réactifs, souvent avec un catalyseur, et on chauffe pour accélérer.

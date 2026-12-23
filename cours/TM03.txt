@@ -1,5 +1,15 @@
 @intro
 Que devient la température d'un café qu'on oublie sur la table ? Et l'éclairage d'une lampe dont on s'approche de plus en plus ? Les limites de fonctions parlent des **bords** : l'infini, et les points interdits.
+@zero
+# La même question, avec une courbe ¦ Pour une suite, on demandait : que se passe-t-il très loin ? Pour une fonction, on peut aussi demander : que se passe-t-il **près** d'un point interdit ?
+# Loin : l'asymptote horizontale ¦ $f(x)=2+\frac1x$. Pour $x=10$ : $2{,}1$. Pour $x=1000$ : $2{,}001$. La courbe se couche sur la droite $y=2$ sans l'atteindre. Cette droite est une **asymptote horizontale**.
+# Près d'un point interdit ¦ $f(x)=\frac1{x-2}$. On ne peut pas prendre $x=2$. Mais on peut s'en approcher. ¦ Par la **droite** : $x=2{,}001$ donne $\frac1{0{,}001}=1000$. Ça monte à l'infini. ¦ Par la **gauche** : $x=1{,}999$ donne $\frac1{-0{,}001}=-1000$. Ça plonge. ¦ La droite verticale $x=2$ est une **asymptote verticale**, comme un mur que la courbe longe.
+fig asympt
+# Le réflexe « 1 sur petit » ¦ Diviser par un nombre minuscule donne un nombre énorme. Toute la difficulté est le **signe** : le petit nombre est-il positif ($0^+$) ou négatif ($0^-$) ?
+? Limite de $\frac{-3}{x-5}$ quand $x\to5$ avec $x>5$ ? ¦ $x-5$ est petit et positif. $-3$ divisé par un petit positif : $-\infty$.
+# Le classement des forts ¦ Quand deux termes se battent à l'infini, il y a un ordre : le logarithme est plus faible que les puissances de $x$, elles-mêmes plus faibles que l'**exponentielle**. Donc $\frac{\text e^x}{x^{10}}\to+\infty$, même si $x^{10}$ a l'air impressionnant au début. ¦ C'est ce qu'on appelle les **croissances comparées**.
+# Les fonctions emboîtées ¦ $\text e^{-x^2}$ quand $x\to+\infty$ : d'abord l'intérieur, $-x^2\to-\infty$. Puis l'extérieur : $\text e^{\text{(très négatif)}}\to0$. On avance de l'intérieur vers l'extérieur, une étape à la fois.
+? Limite de $\frac{x^3}{\text e^x}$ en $+\infty$ ? ¦ $0$ : l'exponentielle gagne toujours.
 @cours
 ## À l'infini
 :def Limite finie en $+\infty$ ¦ $f(x)\to\ell$ quand $x\to+\infty$ si tout intervalle ouvert contenant $\ell$ contient $f(x)$ dès que $x$ est assez grand. La droite $y=\ell$ est **asymptote horizontale**.

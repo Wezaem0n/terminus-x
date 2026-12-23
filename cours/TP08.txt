@@ -1,5 +1,15 @@
 @intro
 Pourquoi le carrelage paraît-il plus froid que le tapis, alors qu'ils sont à la même température ? Parce que tes pieds ne sentent pas la température : ils sentent la **vitesse** à laquelle l'énergie s'en va.
+@zero
+# Température et chaleur : pas pareil ¦ Une étincelle est à 1 000 °C et ne te brûle presque pas. Une baignoire à 45 °C, si. La **température** mesure l'agitation des molécules. L'énergie totale dépend aussi de **combien** il y en a.
+# L'énergie interne ¦ C'est la somme de toute cette agitation microscopique, notée $U$. On ne peut la changer que de deux façons : en **travaillant** dessus ($W$ : frotter, comprimer) ou en **chauffant** ($Q$ : contact avec du plus chaud). D'où le premier principe : $\Delta U=W+Q$. C'est un compte en banque : ce qui entre moins ce qui sort.
+# Chauffer de l'eau ¦ $Q=m\times c\times\Delta T$ : combien il y en a, à quel point la matière est difficile à chauffer ($c$), et de combien on la chauffe. L'eau a un $c$ énorme : 4 180 J pour 1 kg et 1 °C. C'est pour cela que la mer se réchauffe lentement.
+? Énergie pour chauffer 2 kg d'eau de 20 à 70 °C ? ¦ $2\times4\,180\times50=418\,000$ J.
+# Trois façons de voyager pour la chaleur ¦ **Conduction** : de proche en proche, comme une cuillère dans la soupe. **Convection** : la matière chaude se déplace, comme l'air au-dessus d'un radiateur. **Rayonnement** : par la lumière, même dans le vide, comme le Soleil. ¦ Toujours du chaud vers le froid.
+# Un mur est comme un frein ¦ Le **flux** $\Phi$ est l'énergie qui traverse par seconde. Il est poussé par la différence de température et freiné par la **résistance thermique** : $\Phi=\frac{\Delta T}{R}$. Mur épais ou bon isolant : grand $R$. C'est la loi d'Ohm, avec la chaleur à la place du courant.
+fig mur
+# Pourquoi la Terre n'est pas gelée ¦ Elle reçoit de la lumière et rayonne de l'infrarouge. Si tout l'infrarouge s'échappait, il ferait $-18$ °C. Certains gaz (vapeur d'eau, CO₂) en retiennent une partie et la renvoient vers le sol : $+15$ °C. L'effet de serre est vital ; c'est son **augmentation** qui pose problème.
+? Un café refroidit vite au début puis lentement. Pourquoi ? ¦ Le flux dépend de l'écart avec la pièce. Plus il est proche de la température ambiante, moins il perd.
 @cours
 ## Premier principe
 :def Énergie interne ¦ $U$ : énergie microscopique (agitation et interactions). Pour un solide ou un liquide : $\Delta U=mc\Delta T$.

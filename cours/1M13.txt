@@ -1,6 +1,15 @@
 @intro
 Un jeu vidéo doit savoir, soixante fois par seconde, si une balle touche un mur ou un personnage. Il ne « voit » pas la figure : il calcule avec des équations.
 C'est l'idée de Descartes : traduire la géométrie en algèbre. Une droite devient une équation, un cercle aussi, et « se couper » devient « résoudre un système ». Avec le produit scalaire, tu as tout ce qu'il faut pour gérer les perpendiculaires.
+@zero
+# De la figure au calcul ¦ Descartes a eu une idée simple : si chaque point a des coordonnées, une figure devient une **équation**. Dire « le point $(x;y)$ est sur la droite » revient à dire « $x$ et $y$ vérifient telle égalité ».
+# Une droite par ce qui lui est perpendiculaire ¦ Pour décrire une droite, il suffit d'un point et d'une flèche **perpendiculaire** à la droite. Cette flèche s'appelle un **vecteur normal**. ¦ Un point $M$ est sur la droite exactement quand le trajet $\overrightarrow{AM}$ fait un angle droit avec la flèche. Et tu sais détecter un angle droit : le produit scalaire vaut **zéro**.
+# Faisons-le ¦ Droite passant par $A(1;2)$, perpendiculaire à $\vec n(3;4)$. ¦ Je prends un point quelconque $M(x;y)$. Le trajet : $\overrightarrow{AM}(x-1\,;y-2)$. ¦ Angle droit : $3(x-1)+4(y-2)=0$. ¦ Je développe : $3x+4y-11=0$. ¦ Regarde : les nombres devant $x$ et $y$ sont **3 et 4**, les coordonnées de la flèche. C'est toujours vrai, et cela permet de lire la flèche directement dans l'équation.
+? Quel vecteur est perpendiculaire à la droite $5x-2y+7=0$ ? ¦ $\vec n(5;-2)$ : on lit les nombres devant $x$ et $y$.
+# Un cercle, c'est une distance constante ¦ Être sur le cercle de centre $(2;1)$ et de rayon 3, c'est être à distance 3 du centre. La distance vient de Pythagore : $(x-2)^2+(y-1)^2=3^2$. Voilà l'équation d'un cercle, sans rien à apprendre. ¦ Attention : on lit $(x-2)$, mais le centre est à $+2$. Les signes sont inversés.
+? Centre et rayon de $(x+4)^2+y^2=25$ ? ¦ Centre $(-4;0)$, rayon $5$ (car $5^2=25$).
+# Quand le cercle est déguisé ¦ $x^2+y^2-6x+2y=6$ est aussi un cercle, mais développé. On refait les carrés, comme pour le second degré : $x^2-6x=(x-3)^2-9$ et $y^2+2y=(y+1)^2-1$. Donc $(x-3)^2+(y+1)^2=16$ : centre $(3;-1)$, rayon 4.
+# Le projeté : le pied de la perpendiculaire ¦ Tu es dans un champ et tu veux rejoindre la route au plus court. Tu marches perpendiculairement à la route. L'endroit où tu arrives s'appelle le **projeté orthogonal**. Pour le calculer : la droite qui part de toi avec la direction $\vec n$, puis son intersection avec la route.
 @cours
 Dans tout le chapitre, le repère est orthonormé.
 ## Droites et vecteur normal

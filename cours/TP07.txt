@@ -1,5 +1,14 @@
 @intro
 Vérifie la pression de tes pneus après un long trajet : elle a augmenté. L'air n'est pas entré, il s'est réchauffé. Pression, volume, température et quantité de matière sont liés par une formule unique, valable pour tous les gaz.
+@zero
+# Décrire un gaz avec quatre nombres ¦ Un ballon contient des milliards de milliards de molécules. On ne les suit pas une par une. Quatre grandeurs suffisent : la pression $P$, le volume $V$, la quantité $n$ (en moles) et la température $T$.
+# Raisonner avant la formule ¦ Plus de molécules : plus de chocs, $P$ monte. ¦ Moins de place : plus de chocs, $P$ monte. ¦ Plus chaud : molécules plus rapides, chocs plus forts, $P$ monte. ¦ Tout cela tient en une ligne : $PV=nRT$. $R=8{,}31$ est un simple facteur de conversion.
+fig gaz
+# Le piège des unités ¦ La température **doit** être en kelvins : on ajoute 273 aux degrés Celsius. Pourquoi ? Zéro kelvin, c'est l'arrêt de l'agitation : une vraie origine. 20 °C n'est pas « deux fois plus chaud » que 10 °C : c'est 293 K contre 283 K. ¦ $P$ en pascals, $V$ en mètres cubes (1 L = $0{,}001$ m³).
+? Une bouteille fermée passe de 27 °C à 327 °C. La pression ? ¦ $300$ K à $600$ K : la température double, donc la pression **double**.
+# Un exemple ¦ Volume d'une mole à 20 °C et $10^5$ Pa : $V=\frac{nRT}P=\frac{1\times8{,}31\times293}{10^5}=0{,}0243$ m³, soit environ 24 L. Un grand sac à dos.
+# « Parfait » ? ¦ On suppose que les molécules sont des points et qu'elles ne s'attirent pas. C'est presque vrai quand elles sont loin les unes des autres : aux pressions ordinaires, l'erreur est inférieure à $1\,\%$. À très haute pression, elles se touchent presque, et le modèle lâche.
+? Pourquoi un aérosol jeté au feu explose-t-il ? ¦ Volume fixe, $T$ monte, donc $P$ monte jusqu'à ce que le métal cède.
 @cours
 ## L'équation d'état
 :prop Gaz parfait ¦ $PV=nRT$ avec $P$ en Pa, $V$ en m³, $n$ en mol, $T$ en **kelvins** et $R=8{,}314$ J·K⁻¹·mol⁻¹.

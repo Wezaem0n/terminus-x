@@ -1,5 +1,14 @@
 @intro
 Même concentration, deux acides : l'un attaque le métal, l'autre assaisonne ta salade. La différence tient à une question : quelle part des molécules cède **vraiment** son proton ? Un seul nombre répond : le p$K_a$.
+@zero
+# Fort ou concentré ? ¦ On les confond toujours. **Concentré** : il y en a beaucoup dans l'eau. **Fort** : chaque molécule donne son proton sans hésiter. On peut avoir un acide faible très concentré, et un acide fort très dilué.
+# Fort, faible ¦ Acide **fort** (chlorhydrique) : dans l'eau, **toutes** les molécules donnent leur $\text H^+$. Donc $[\text H_3\text O^+]=c$, et $\text{pH}=-\log c$. ¦ Acide **faible** (vinaigre) : seules quelques-unes le font, disons 1 sur 100, et un équilibre s'installe. Il reste surtout des molécules intactes. À concentration égale, son pH est plus haut.
+# Le $\text pK_a$ : la note de force ¦ L'équilibre d'un acide faible a une constante, $K_a$. Comme c'est un nombre minuscule, on prend $\text pK_a=-\log K_a$. ¦ **Petit** $\text pK_a$ : acide plutôt fort. **Grand** : acide timide. Vinaigre $4{,}8$ ; ion ammonium $9{,}2$. Le vinaigre donne donc plus volontiers.
+? À même concentration, $\text pK_a=3$ ou $\text pK_a=7$ : lequel a le pH le plus bas ? ¦ $\text pK_a=3$ : plus fort, il libère plus de $\text H_3\text O^+$.
+# Qui domine à ce pH ? ¦ La relation $\text{pH}=\text pK_a+\log\frac{[\text{base}]}{[\text{acide}]}$ dit tout. ¦ $\text{pH}=\text pK_a$ : moitié-moitié. ¦ $\text{pH}<\text pK_a$ : milieu acide, plein de protons, la forme **acide** (avec son H) domine. ¦ $\text{pH}>\text pK_a$ : la forme **basique**.
+fig predom
+? Le vinaigre ($\text pK_a=4{,}8$) dans ton sang (pH $7{,}4$) : quelle forme ? ¦ $7{,}4>4{,}8$ : la forme basique, l'éthanoate, à plus de 99 %.
+# La solution tampon ¦ Mélange un acide faible et sa base en quantités proches. On ajoute de l'acide ? La base l'avale. De la base ? L'acide la neutralise. Le pH ne bouge presque pas. Ton sang en dépend : quelques dixièmes de pH de trop et la vie est en danger.
 @cours
 ## Force
 :def Acide fort, acide faible ¦ **Fort** : réaction totale avec l'eau, $\text{pH}=-\log\frac c{c^0}$ (si $c$ n'est pas trop petite). **Faible** : réaction limitée, le pH est plus élevé. Même idée pour les bases.

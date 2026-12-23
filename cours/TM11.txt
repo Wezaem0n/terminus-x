@@ -1,5 +1,14 @@
 @intro
 La marée, le son, la lumière, la durée des jours : tout ce qui se répète peut se décrire avec des sinus. Et leur dérivée est… un autre sinus, un peu décalé. C'est pour cela qu'ils sont partout en physique.
+@zero
+# Ce qui se répète ¦ Marées, jours, battements, sons : beaucoup de choses reviennent. Tu connais déjà $\cos$ et $\sin$ comme les coordonnées d'un point qui tourne sur un cercle de rayon 1. Ici, on les regarde comme des **fonctions**.
+# Du cercle à la vague ¦ Fais tourner le point et note sa hauteur à chaque instant. Tu traces une vague entre $-1$ et $1$ : c'est la courbe de $\sin$. Après un tour ($2\pi$), tout recommence : la fonction est **périodique**.
+fig sincos
+# Sa pente ¦ Au départ ($x=0$), le point monte à toute vitesse : la pente de $\sin$ vaut 1. Tout en haut, il cesse de monter : pente 0. Or $1$ puis $0$, ce sont les valeurs du **cosinus**. D'où $\sin'=\cos$. ¦ Et $\cos'=-\sin$ : au départ, le point est tout à droite et commence à reculer. D'où le signe moins.
+? Dérive $\sin(3x)$. ¦ $3\cos(3x)$. Le 3 vient de l'intérieur : le point tourne trois fois plus vite.
+# Résoudre $\cos x=\frac12$ ¦ Question : pour quels angles le point est-il à $\frac12$ à droite ? Trace la verticale à $\frac12$ sur le cercle : elle le coupe en **deux** points, un en haut ($\frac\pi3$) et son symétrique en bas ($-\frac\pi3$). Et on peut faire autant de tours qu'on veut : on ajoute $2k\pi$. ¦ N'oublie jamais le deuxième point. Pour $\sin$, la ligne est horizontale et les deux points sont $a$ et $\pi-a$.
+? Résous $\sin x=0$ sur $[0;2\pi]$. ¦ Hauteur nulle : à droite et à gauche. $x=0$, $\pi$ et $2\pi$.
+# Paire, impaire ¦ $\cos(-x)=\cos x$ : la courbe est symétrique par rapport à l'axe vertical (**paire**). $\sin(-x)=-\sin x$ : symétrique par rapport à l'origine (**impaire**). Grâce à cela et à la période, étudier un petit morceau suffit pour tout connaître.
 @cours
 ## Fonctions
 :def Sinus et cosinus ¦ $\cos x$ et $\sin x$ sont l'abscisse et l'ordonnée du point du cercle trigonométrique associé à $x$. Pour tout $x$ : $\cos^2x+\sin^2x=1$.

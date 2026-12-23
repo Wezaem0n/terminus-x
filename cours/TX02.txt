@@ -1,5 +1,14 @@
 @intro
 Quel jour de la semaine seras-tu dans mille jours ? Pas besoin de calendrier : $1000=7\times142+6$, donc six jours plus loin. Compter « à un tour près », c'est faire des congruences, et ton numéro de carte bancaire en dépend.
+@zero
+# Les restes ¦ Partager 17 bonbons entre 5 enfants : 3 chacun, reste 2. $17=5\times3+2$. C'est la **division euclidienne**. Le reste est toujours **positif et plus petit** que le diviseur. Tout ce chapitre s'intéresse… au reste.
+# Diviser, au sens strict ¦ « 5 **divise** 20 » veut dire que ça tombe juste : $20=5\times4$. On écrit $5\mid20$. Attention au sens : le petit divise le grand.
+# L'horloge ¦ Il est 10 h. Dans 5 heures, il sera 3 h, pas 15 h. Tu viens de faire de l'arithmétique **modulo 12** : on enlève les tours complets et on ne garde que le reste. ¦ $15$ et $3$ ont le même reste dans la division par 12. On dit qu'ils sont **congrus** : $15\equiv3\ [12]$.
+? $29\equiv?\ [7]$ ¦ $29=4\times7+1$, donc $29\equiv1\ [7]$.
+# On peut remplacer avant de calculer ¦ Quel est le reste de $29\times30$ dans la division par 7 ? Inutile de calculer 870 : $29\equiv1$ et $30\equiv2$, donc $29\times30\equiv2$. On remplace chaque nombre par son petit frère. Ça marche pour $+$, $-$, $\times$ et les puissances. **Pas** pour la division.
+# La puissance géante ¦ Reste de $2^{100}$ par 7 ? On cherche une puissance qui retombe sur 1 : $2^3=8\equiv1$. Or $100=3\times33+1$. Donc $2^{100}=(2^3)^{33}\times2\equiv1\times2=2$. ¦ Un nombre de 31 chiffres, traité en une ligne.
+? Dernier chiffre de $3^{50}$ ? ¦ On travaille modulo 10. $3^2=9\equiv-1$, donc $3^{50}=(3^2)^{25}\equiv(-1)^{25}=-1\equiv9$.
+# Pourquoi la règle du 9 marche ¦ $10\equiv1\ [9]$, donc $100\equiv1$, $1000\equiv1$… Chaque chiffre compte pour lui-même. Le nombre et la **somme de ses chiffres** ont donc le même reste par 9.
 @cours
 ## Divisibilité
 :def Diviseur ¦ $a$ divise $b$ ($a\mid b$) s'il existe un entier $k$ tel que $b=ka$.

@@ -1,5 +1,14 @@
 @intro
 La vitesse de refroidissement d'un café est proportionnelle à l'écart avec la pièce. Cette phrase ne donne pas la température, elle donne une **relation entre une fonction et sa dérivée**. Retrouver la fonction, c'est résoudre une équation différentielle : le langage dans lequel la physique est écrite.
+@zero
+# Retrouver la fonction à partir de sa pente ¦ Tu connais la vitesse d'une voiture à chaque instant. Peux-tu retrouver sa position ? C'est dériver **à l'envers**. Une fonction $F$ dont la dérivée est $f$ s'appelle une **primitive** de $f$.
+# Pourquoi « une » et pas « la » ? ¦ $x^2$ a pour dérivée $2x$. Mais $x^2+5$ et $x^2-100$ aussi : une constante disparaît quand on dérive. Il y a donc une infinité de primitives, toutes décalées les unes des autres. ¦ Avec la voiture : la vitesse ne dit pas d'où tu es **parti**. Il faut une information de plus, la **condition initiale**.
+? Trouve la primitive $F$ de $f(x)=3x^2$ telle que $F(0)=4$. ¦ $F(x)=x^3+C$, et $F(0)=C=4$. Donc $F(x)=x^3+4$.
+# Vérifier est gratuit ¦ Tu crois qu'une primitive de $\text e^{2x}$ est $\frac12\text e^{2x}$ ? Dérive-la : $\frac12\times2\text e^{2x}=\text e^{2x}$. Gagné. On devine, on dérive, on corrige.
+# Une équation dont l'inconnue est une fonction ¦ « La vitesse de croissance est proportionnelle à la quantité » s'écrit $y'=ay$. Ici, on ne cherche pas un nombre mais une **fonction**. C'est une **équation différentielle**. ¦ Quelle fonction est proportionnelle à sa dérivée ? L'exponentielle : $y=C\text e^{ax}$. Vérifie : $y'=aC\text e^{ax}=ay$.
+fig expo
+# Avec un $b$ : le café ¦ Un café à 80 °C dans une pièce à 20 °C. Il refroidit d'autant plus vite qu'il est loin de 20. Équation : $y'=-0{,}1(y-20)=-0{,}1y+2$. ¦ **1.** Où s'arrête-t-il ? Quand $y'=0$, à $y=20$. C'est la solution **constante**. ¦ **2.** L'**écart** à 20 décroît en exponentielle : $y=20+C\text e^{-0{,}1t}$. ¦ **3.** Au départ, $80=20+C$, donc $C=60$. ¦ Toute équation $y'=ay+b$ se résout ainsi : l'équilibre, plus un écart exponentiel.
+? $y'=-2y+10$. Vers quelle valeur va $y$ ? ¦ $y'=0$ donne $y=5$. Et comme l'écart est en $\text e^{-2t}$, il disparaît : $y\to5$.
 @cours
 ## Primitives
 :def Primitive ¦ $F$ est une primitive de $f$ sur $I$ si $F'=f$. Toute fonction continue sur un intervalle en admet.

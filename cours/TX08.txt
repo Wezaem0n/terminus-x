@@ -1,5 +1,14 @@
 @intro
 Ils sont les atomes des nombres : tout entier se fabrique avec eux, d'une seule façon. On en connaît une infinité, on ne sait pas prévoir le suivant, et toute la sécurité d'Internet repose sur la difficulté de les retrouver.
+@zero
+# Les briques des nombres ¦ $12=2\times2\times3$. On ne peut pas casser plus. 2 et 3 sont des nombres **premiers** : exactement deux diviseurs, 1 et eux-mêmes. ¦ 1 n'est pas premier : il n'a qu'un seul diviseur. Et tout entier plus grand que 1 se casse en premiers **d'une seule façon**. Ce sont les atomes des nombres.
+# Est-il premier ? ¦ Pour tester 97, inutile d'essayer jusqu'à 96. S'il était égal à $a\times b$, le plus petit des deux ne dépasserait pas $\sqrt{97}\approx9{,}8$. On essaie 2, 3, 5, 7. Aucun ne marche : 97 est premier.
+? 91 est-il premier ? ¦ Non : $91=7\times13$. Le piège préféré des profs.
+# Il y en a une infinité ¦ Euclide : imagine qu'on les ait **tous** dans une liste. Multiplie-les tous, et ajoute 1. Ce nombre a pour reste 1 quand on le divise par n'importe lequel de la liste. Donc son diviseur premier n'y est pas. La liste était incomplète. ¦ Un des plus beaux raisonnements des maths, et il tient en quatre lignes.
+# Le crible ¦ Pour trouver tous les premiers jusqu'à 100 : écris les nombres, barre les multiples de 2, puis de 3, de 5, de 7. Ceux qui restent sont premiers.
+# Le petit théorème de Fermat ¦ Prends un premier $p$, et un nombre $a$ qui n'est pas un multiple de $p$. Alors $a^{p-1}$ a **toujours** pour reste 1 dans la division par $p$. ¦ Essaie : $p=5$, $a=2$ : $2^4=16=3\times5+1$. Reste 1. ¦ Pour les puissances géantes, c'est une baguette magique : l'exposant se réduit d'un coup.
+? Reste de $3^{20}$ par 7 ? ¦ Fermat : $3^6\equiv1$. $20=6\times3+2$. Donc $3^{20}\equiv3^2=9\equiv2$.
+# Tes messages en dépendent ¦ Multiplier deux premiers de 300 chiffres est instantané. Retrouver les deux à partir du résultat est, aujourd'hui, hors de portée. Le système RSA repose sur ce déséquilibre, et sur Fermat.
 @cours
 ## Nombres premiers
 :def Nombre premier ¦ Entier $\geq2$ dont les seuls diviseurs positifs sont $1$ et lui-même.

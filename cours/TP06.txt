@@ -1,5 +1,14 @@
 @intro
 Un avion de 500 tonnes tient en l'air. Un porte-avions en acier flotte. Un pommeau de douche aspire le rideau. Trois énigmes, une seule idée : la **pression** n'est pas la même partout.
+@zero
+# Pourquoi un bateau en acier flotte-t-il ? ¦ Dans l'eau, la pression est plus forte en bas qu'en haut (rappel : chaque mètre d'eau ajoute son poids). Le dessous du bateau est donc poussé plus fort que le dessus. Résultat : une force vers le **haut**, la **poussée d'Archimède**.
+# Combien ? ¦ Exactement le **poids de l'eau dont tu as pris la place** : $\Pi=\rho_{fluide}\times V\times g$, où $V$ est le volume **immergé**. ¦ Une bille d'acier prend peu de place : peu de poussée, elle coule. Le même acier en forme de coque prend la place d'énormément d'eau : il flotte.
+? Un glaçon flotte. Que vaut la poussée ? ¦ Exactement son poids : il est immobile, les deux forces se compensent.
+# L'eau qui coule : ce qui entre sort ¦ Un tuyau s'étrécit. Chaque seconde, il doit passer autant d'eau au bout qu'au début. Là où c'est étroit, elle est obligée d'aller **plus vite**. C'est le tuyau d'arrosage qu'on pince. ¦ **Débit** = section × vitesse : $D=S\times v$. Constant tout le long.
+? La section est divisée par 3. Et la vitesse ? ¦ Multipliée par 3.
+# Bernoulli : l'énergie de l'eau ¦ Pour accélérer dans le rétrécissement, l'eau a besoin d'énergie. Où la prend-elle ? Dans sa pression. Donc là où ça va **vite**, la pression est **faible**. Ça paraît à l'envers, et pourtant : souffle entre deux feuilles de papier, elles se rapprochent. ¦ La formule $P+\frac12\rho v^2+\rho gz=$ constante est un partage : pression, vitesse, hauteur. Si l'une monte, une autre baisse.
+fig venturi
+? Même hauteur, vitesse plus grande : que fait la pression ? ¦ Elle baisse.
 @cours
 ## Poussée d'Archimède
 :prop Énoncé ¦ Un corps immergé subit une force verticale vers le haut, égale au poids du fluide déplacé : $\Pi=\rho_{fluide}Vg$, où $V$ est le volume **immergé**.

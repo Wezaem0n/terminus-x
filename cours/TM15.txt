@@ -1,5 +1,13 @@
 @intro
 Tu lances un dé : résultat imprévisible. Tu en lances mille et tu additionnes : tu peux parier sur $3\,500$ à 150 près et gagner presque à coup sûr. Additionner des hasards **réduit** le hasard. Voici pourquoi.
+@zero
+# Ajouter des hasards ¦ Tu lances un dé, puis un autre. Total moyen ? $3{,}5+3{,}5=7$. L'**espérance** (la moyenne à long terme) d'une somme est la somme des espérances. **Toujours**, même si les deux hasards sont liés.
+# La dispersion, elle, est plus délicate ¦ La **variance** mesure à quel point on s'éloigne de la moyenne. Quand on ajoute deux hasards **indépendants**, un gros résultat de l'un est souvent compensé par un petit de l'autre. Les variances s'ajoutent, mais les écarts types **non**. ¦ Deux dés d'écart type $1{,}71$ : l'écart type du total est $\sqrt{1{,}71^2+1{,}71^2}\approx2{,}42$, pas $3{,}42$.
+# Lancer deux dés n'est pas doubler un dé ¦ Doubler un dé : 12 arrive une fois sur 6. Lancer deux dés : 12 arrive une fois sur 36. Même moyenne, 7. Mais doubler ne laisse aucune chance à la compensation : c'est bien plus dispersé.
+? Écart type de $X$ : 3. Celui de $2X$ ? Celui de $X+Y$, avec $Y$ indépendante de même loi ? ¦ $2X$ : $6$. $X+Y$ : $\sqrt{9+9}\approx4{,}2$.
+# Couper un problème en petits morceaux ¦ $X$ : nombre de buts sur 10 tirs. Écris $X=X_1+\dots+X_{10}$, où chaque $X_i$ vaut 1 si le tir $i$ est marqué, 0 sinon. Chaque morceau est très simple : espérance $p$. Donc $E(X)=10p$. Aucune formule compliquée. ¦ C'est l'astuce la plus utile du chapitre : remplacer un gros hasard par une somme de tout petits.
+# La moyenne se calme ¦ Fais la moyenne de $n$ mesures indépendantes. Son espérance ne change pas, mais son écart type est divisé par $\sqrt n$. Voilà pourquoi on répète les mesures et pourquoi un sondage de 1 000 personnes est plus sûr qu'un de 10. ¦ Mais à cause de la racine, pour être **2 fois** plus précis, il faut **4 fois** plus de données.
+? 100 mesures d'écart type 5 : écart type de la moyenne ? ¦ $\frac5{\sqrt{100}}=0{,}5$.
 @cours
 ## Somme de variables
 :prop Linéarité de l'espérance ¦ $E(aX+bY)=aE(X)+bE(Y)$, **toujours**, même si $X$ et $Y$ dépendent l'une de l'autre.

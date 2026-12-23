@@ -1,5 +1,14 @@
 @intro
 Un jeu de 52 cartes bien mélangé : il y a presque certainement un ordre que personne n'a jamais vu depuis que les cartes existent. Il y a $52!\approx8\times10^{67}$ ordres possibles. Compter sans énumérer, c'est l'art de ce chapitre.
+@zero
+# Compter sans énumérer ¦ Combien de codes à 4 chiffres ? De mains de poker ? De tirages du loto ? Trop pour les écrire. Le **dénombrement** est l'art de compter sans faire la liste.
+# Choisir l'un PUIS l'autre : on multiplie ¦ 3 tee-shirts et 4 pantalons : pour **chaque** tee-shirt, 4 choix. $3\times4=12$ tenues. Un code à 4 chiffres : $10\times10\times10\times10=10\,000$. ¦ Choisir l'un OU l'autre : on **ajoute**. Un dessert parmi 5 glaces ou 3 gâteaux : 8 possibilités.
+# Est-ce qu'on remet ? Est-ce que l'ordre compte ? ¦ Ce sont les deux questions à poser à chaque fois. ¦ **Podium** de 8 coureurs : l'ordre compte, et on ne peut pas être deux fois sur le podium. $8\times7\times6=336$. ¦ Ranger 5 livres sur une étagère : $5\times4\times3\times2\times1=120$. On note $5!$ (« factorielle 5 »).
+# Quand l'ordre ne compte pas ¦ Choisir 3 délégués parmi 8 : Ana-Bob-Carl et Carl-Ana-Bob forment le **même** groupe. Le calcul $8\times7\times6=336$ a compté chaque groupe plusieurs fois. Combien ? Autant que de façons de ranger 3 personnes : $3!=6$. ¦ On divise donc : $\frac{336}6=56$. On note $\binom83=56$ et on lit « 3 parmi 8 ». C'est une **combinaison**.
+? Au loto, on choisit 2 numéros parmi 10. Combien de grilles ? ¦ $\frac{10\times9}2=45$. On divise par 2, car $\{3;7\}$ et $\{7;3\}$ sont la même grille.
+# Le triangle de Pascal ¦ Pour choisir 3 personnes parmi 8, regarde Ana. Ou bien elle est prise : il en reste 2 à choisir parmi 7. Ou bien non : 3 parmi 7. Donc $\binom83=\binom72+\binom73$. Chaque nombre est la somme des deux au-dessus de lui.
+fig pascal
+? Combien de mots (même sans sens) avec les lettres de CHAT ? ¦ $4!=24$ : toutes différentes, l'ordre compte.
 @cours
 ## Deux principes
 :prop Additif et multiplicatif ¦ Cas qui s'excluent : on **additionne**. Choix successifs : on **multiplie**. $\text{Card}(A\times B)=\text{Card}(A)\times\text{Card}(B)$.

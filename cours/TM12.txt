@@ -1,5 +1,15 @@
 @intro
 Tu réponds au hasard à un QCM de 10 questions. Quelle chance d'avoir la moyenne ? Chaque question est un petit pari, toujours le même, et indépendant des autres. Quand on compte les succès, une seule loi apparaît : la **loi binomiale**.
+@zero
+# Une expérience, encore et encore ¦ Tu tires 10 penaltys. À chaque fois tu as $80\,\%$ de chances de marquer. Quelle est la probabilité d'en mettre **exactement 8** ? Voilà le problème du chapitre.
+# Une épreuve à deux issues ¦ Succès (probabilité $p$) ou échec ($1-p$). C'est une **épreuve de Bernoulli**. Si on la répète $n$ fois, toujours dans les mêmes conditions et sans que les tirs s'influencent (**indépendance**), on a un **schéma de Bernoulli**.
+# Commençons petit ¦ 3 tirs, $p=0{,}8$. Probabilité d'en marquer exactement 2 ? ¦ Un chemin possible : marqué, marqué, raté. $0{,}8\times0{,}8\times0{,}2=0{,}128$. ¦ Mais le raté peut être en 1ᵉʳ, en 2ᵉ ou en 3ᵉ : **3 chemins**, tous de même probabilité. Total : $3\times0{,}128=0{,}384$.
+# La formule, enfin comprise ¦ $P(X=k)=\binom nk\times p^k\times(1-p)^{n-k}$. ¦ $p^k$ : les $k$ succès. $(1-p)^{n-k}$ : les échecs. $\binom nk$ : le nombre de chemins, c'est-à-dire de façons de placer les succès. Rien d'autre.
+? 8 buts sur 10 avec $p=0{,}8$ : quel calcul ? ¦ $\binom{10}8\times0{,}8^8\times0{,}2^2=45\times0{,}168\times0{,}04\approx0{,}30$.
+# Moyenne ¦ 10 tirs à $80\,\%$ : on s'attend à 8 buts. En général, l'espérance est $np$. La courbe en barres fait une cloche autour de cette valeur.
+fig binom
+# « Au moins un » : pense à l'envers ¦ Calculer « au moins un succès » demanderait d'ajouter plein de cas. Le contraire, « aucun succès », n'en a qu'un : $(1-p)^n$. Donc $P(\text{au moins un})=1-(1-p)^n$.
+? On lance 4 dés. Probabilité d'avoir au moins un 6 ? ¦ $1-\left(\frac56\right)^4\approx0{,}52$. Un peu plus d'une chance sur deux.
 @cours
 ## Schéma de Bernoulli
 :def Épreuve de Bernoulli ¦ Expérience à deux issues : succès (probabilité $p$) ou échec ($1-p$). La variable qui vaut $1$ ou $0$ suit la **loi de Bernoulli** : espérance $p$, variance $p(1-p)$.

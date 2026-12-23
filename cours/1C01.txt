@@ -1,6 +1,16 @@
 @intro
 Un médecin lit « 1 g/L de glucose », un chimiste « 5,5 mmol/L ». C'est la même chose, dans deux langues. La première pèse, la seconde **compte les molécules**, et c'est elle qui permet de prévoir une réaction.
 Et pour compter des molécules dans une solution colorée, un rayon de lumière suffit.
+@zero
+# Le problème du chimiste ¦ Une recette dit « 2 œufs pour 1 bol de farine ». Une réaction dit « 2 molécules pour 1 ». Mais une goutte d'eau en contient plus de $10^{21}$ : impossible de compter à la main.
+# La mole : une douzaine géante ¦ On vend les œufs par **douzaines**. Les chimistes comptent par paquets de $6{,}02\times10^{23}$ : ce paquet s'appelle une **mole**. Pourquoi ce nombre bizarre ? Il est choisi pour qu'une mole de carbone pèse 12 g : une quantité pratique à manipuler. ¦ « Quantité de matière » veut simplement dire « nombre de moles ». On la note $n$.
+# Peser pour compter ¦ Si une douzaine d'œufs pèse 600 g et que tu as 1 800 g, tu as 3 douzaines. Tu as **divisé**. Pareil ici : la **masse molaire** $M$ est la masse d'une mole, en g/mol. Alors $n=\frac mM$. ¦ Eau : $M=2\times1+16=18$ g/mol. Un verre de 180 g contient $\frac{180}{18}=10$ moles.
+fig mole
+? Combien de moles dans 88 g de CO₂ ? (C : 12, O : 16) ¦ $M=12+2\times16=44$ g/mol. $n=\frac{88}{44}=2$ mol.
+# La concentration : à quel point c'est chargé ¦ Un sirop peut être léger ou fort. La **concentration** $c$ dit combien de moles il y a **par litre** : $c=\frac nV$. ¦ $0{,}5$ mol dans 2 L : $c=0{,}25$ mol/L. ¦ Quand tu ajoutes de l'eau, le nombre de moles ne change pas, mais il est étalé dans plus de volume : la concentration baisse. C'est une **dilution**.
+# Mesurer avec une couleur ¦ Plus un sirop est concentré, plus il est foncé. Un appareil, le spectrophotomètre, mesure cette « noirceur » : c'est l'**absorbance** $A$. Deux fois plus concentré, deux fois plus d'absorbance : $A=k\times c$. ¦ En pratique : on mesure des solutions **connues**, on trace une droite, puis on y lit la concentration **inconnue**. C'est un dosage par étalonnage.
+fig beer
+? $A=0{,}8$ pour $4$ mmol/L. Une solution donne $A=0{,}2$. Sa concentration ? ¦ Quatre fois moins d'absorbance, donc quatre fois moins : $1$ mmol/L.
 @cours
 ## Compter en moles
 :prop Trois façons de trouver $n$ ¦ Solide ou liquide : $n=\dfrac mM$. Gaz : $n=\dfrac V{V_m}$ avec $V_m\approx24$ L/mol à 20 °C. Soluté : $n=C\times V$. Volumes en litres.

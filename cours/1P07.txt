@@ -1,6 +1,15 @@
 @intro
 Compte les secondes entre l'éclair et le tonnerre, divise par trois : tu as la distance de l'orage en kilomètres. Avec la même idée, on localise un séisme et on voit un bébé avant sa naissance.
 Une onde transporte de l'**énergie sans transporter de matière** : dans un stade, la ola fait le tour, mais chacun reste à sa place.
+@zero
+# La ola ¦ Dans un stade, la ola fait le tour des gradins. Mais personne ne quitte sa place : chacun se lève puis se rassoit. Ce qui voyage, c'est le **mouvement**, pas les gens. Voilà une **onde** : une perturbation qui se propage sans transporter de matière. ¦ Vague, son, séisme, corde qu'on secoue : même idée.
+# La vitesse et le retard ¦ L'onde avance à une vitesse $v$. Un point à la distance $d$ est touché plus tard : c'est le **retard** $\tau=\frac dv$. ¦ L'éclair et le tonnerre partent ensemble. Le son met environ 3 secondes par kilomètre. Si tu comptes 6 secondes, l'orage est à 2 km.
+? Le son va à 340 m/s. Une falaise renvoie ton cri après 2 s. À quelle distance est-elle ? ¦ Le son fait l'aller **et** le retour : $340\times2=680$ m, donc la falaise est à 340 m.
+# Quand ça se répète ¦ Secoue la corde régulièrement : une vague suit l'autre. L'onde est **périodique**. ¦ **Période $T$** : durée entre deux vagues, en un point donné. En secondes. ¦ **Fréquence $f$** : nombre de vagues par seconde. En hertz (Hz). C'est l'inverse : $f=\frac1T$.
+# Deux périodes, et c'est là qu'on se perd ¦ Prends une **photo** de la corde : tu vois des bosses espacées. La distance entre deux bosses est la **longueur d'onde** $\lambda$ (« lambda »), en mètres. ¦ Maintenant, **filme un seul point** : il monte et descend. La durée d'un aller-retour est la période $T$, en secondes. ¦ Avant de lire un graphique, regarde l'axe horizontal : des mètres, c'est $\lambda$ ; des secondes, c'est $T$.
+fig onde
+# Le lien ¦ Pendant une période, l'onde avance d'une longueur d'onde exactement. Vitesse = distance ÷ durée, donc $v=\frac\lambda T=\lambda\times f$. ¦ La vitesse dépend du **milieu**. Donc si tu augmentes la fréquence, la longueur d'onde diminue pour compenser.
+? Une note à 170 Hz dans l'air (340 m/s). Longueur d'onde ? ¦ $\lambda=\frac vf=\frac{340}{170}=2$ m.
 @cours
 ## Onde progressive
 :def Onde mécanique progressive ¦ Propagation d'une perturbation dans un milieu matériel, avec transport d'énergie mais sans transport global de matière. Transversale (corde) ou longitudinale (son).

@@ -1,6 +1,16 @@
 @intro
 À 300 m de profondeur, l'eau appuie sur un hublot avec la force d'un camion chargé. Et pourtant, l'air au-dessus de ta tête appuie lui aussi sur toi : environ 10 tonnes par mètre carré, sans que tu le sentes.
 Ce chapitre relie deux échelles : les **molécules** qui s'agitent et cognent, et ce que mesure un manomètre.
+@zero
+# Un fluide, c'est une foule qui court ¦ Un **fluide** est un liquide ou un gaz : ça coule. Dedans, des milliards de molécules filent dans tous les sens et se cognent. Dans l'air, elles vont à environ 500 m/s, plus vite qu'un avion.
+# La pression : des chocs ¦ Chaque molécule qui rebondit sur un mur le pousse un tout petit peu. Des milliards de chocs par seconde donnent une poussée continue : la **pression**. ¦ La même force sur une petite surface fait plus de dégâts : une punaise s'enfonce, un pouce non. D'où $P=\frac FS$ : force divisée par surface. Unité : le pascal (Pa), un newton par mètre carré.
+? Un livre appuie avec 20 N sur $0{,}04$ m². Pression ? ¦ $\frac{20}{0{,}04}=500$ Pa.
+# Serrer un gaz ¦ Bouche une seringue et pousse. Le volume diminue, les molécules ont moins de place : elles cognent plus souvent. La pression monte. ¦ Moitié moins de place, deux fois plus de chocs : pression **double**. Autrement dit, $P\times V$ ne change pas. C'est la loi de **Mariotte**. Elle demande que la température reste la même (sinon la vitesse des molécules change) et que rien ne fuie.
+# Un calcul ¦ 60 mL d'air à $1{,}0$ bar, réduits à 20 mL. $P_1V_1=1{,}0\times60=60$. Donc $P_2\times20=60$, soit $P_2=3{,}0$ bar. Trois fois moins de volume, trois fois plus de pression : le résultat était prévisible.
+# Pourquoi ça fait mal aux oreilles au fond de la piscine ¦ Au fond, tu portes le poids de toute l'eau **au-dessus** de toi. Plus tu descends, plus la colonne est haute. Tous les 10 m, la pression augmente d'environ 1 bar. ¦ La formule compte juste ce poids : $\Delta P=\rho\times g\times h$, avec $\rho$ (« rhô ») la masse d'un mètre cube de fluide, et $h$ la profondeur.
+fig prof
+# Le plus surprenant ¦ Seule la **hauteur** d'eau compte, pas la largeur. À 2 m sous la surface d'un puits étroit ou d'un océan, la pression est la même. ¦ Et elle pousse **dans toutes les directions**, pas seulement vers le bas.
+? Un barrage retient un lac de 30 m de profondeur. Où doit-il être le plus épais ? ¦ En bas : c'est là que la pression de l'eau est la plus forte.
 @cours
 ## Du microscopique au macroscopique
 :def Trois grandeurs ¦ **Masse volumique** $\rho=\frac mV$ : à quel point les molécules sont serrées. **Température** : leur agitation. **Pression** : l'effet de leurs chocs sur les parois.

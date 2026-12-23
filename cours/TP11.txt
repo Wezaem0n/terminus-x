@@ -1,5 +1,14 @@
 @intro
 Le flash de ton téléphone, un défibrillateur, l'écran tactile sous ton doigt : trois objets, un seul composant. Le condensateur stocke des charges et les rend quand on veut, avec un temps qu'on choisit.
+@zero
+# Un réservoir de charges ¦ Un **condensateur** : deux plaques de métal face à face, séparées par un isolant. Les charges arrivent sur une plaque et ne peuvent pas traverser. Elles s'accumulent. Quand on branche autre chose, elles repartent d'un coup : c'est le flash de l'appareil photo.
+# La capacité ¦ Un seau large demande beaucoup d'eau pour monter d'un centimètre. De même, la **capacité** $C$ dit combien de charge il faut pour gagner un volt : $q=C\times U$. En farads (F). ¦ Le courant est le débit de charge : $i=\frac{dq}{dt}=C\frac{du}{dt}$.
+# Pourquoi la charge ralentit ¦ Branche une pile, une résistance et un condensateur vide. Au début, il est vide : le courant se précipite. Plus il se remplit, plus il **repousse** les charges qui arrivent. Le courant diminue, la tension monte de plus en plus lentement, et tend vers celle de la pile sans jamais tout à fait l'atteindre.
+fig rc
+# En équation ¦ La pile fournit $E$, partagée entre la résistance et le condensateur : $E=Ri+u$. Comme $i=C\frac{du}{dt}$ : $RC\frac{du}{dt}+u=E$. ¦ Tu reconnais une équation différentielle, la même que pour le café qui refroidit : une valeur finale, plus un écart exponentiel. $u=E(1-\text e^{-t/RC})$.
+# Le temps caractéristique ¦ $\tau=RC$ (« tau »), en secondes. Après $\tau$ : $63\,\%$ de la charge. Après $5\tau$ : plus de $99\,\%$, on considère que c'est fini. Grande résistance ou grand réservoir : plus long.
+? $R=1\,000$ Ω, $C=0{,}001$ F. Au bout de combien de temps est-il chargé ? ¦ $\tau=1$ s, donc environ 5 s.
+? À la décharge, que vaut la tension après $\tau$ ? ¦ $37\,\%$ de la valeur de départ : il a perdu 63 %.
 @cours
 ## Le condensateur
 :def Capacité ¦ $q=Cu_C$, avec $q$ en coulombs et $C$ en farads. Courant et charge : $i=\frac{dq}{dt}=C\frac{du_C}{dt}$.

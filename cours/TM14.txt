@@ -1,5 +1,15 @@
 @intro
 Quelle est l'aire sous une courbe ? Pendant deux mille ans, il a fallu une astuce par figure. Puis Newton et Leibniz découvrent que ce problème est l'inverse d'un autre, celui des tangentes. Deux questions sans rapport, une seule réponse : c'est le **théorème fondamental**.
+@zero
+# L'aire sous une courbe, à quoi bon ? ¦ Si une voiture roule à 50 km/h pendant 2 h, la distance est $50\times2$ : c'est l'**aire** d'un rectangle. Si la vitesse varie, la distance reste l'aire sous la courbe de vitesse. Aire = accumulation.
+# Découper en tranches ¦ On ne connaît pas la formule de l'aire sous une courbe bizarre. Mais on connaît celle d'un rectangle. On en met plein, très fins. Plus ils sont fins, plus l'erreur est petite. ¦ L'écriture $\int_a^bf(x)\,dx$ raconte exactement cela : la somme (le $\int$ est un S étiré) de rectangles de hauteur $f(x)$ et de largeur minuscule $dx$, entre $a$ et $b$. On l'appelle une **intégrale**.
+fig integ
+# Le miracle ¦ Ajouter des milliers de rectangles est pénible. Or il existe un raccourci : **trouver une primitive** $F$. Alors $\int_a^bf(x)\,dx=F(b)-F(a)$. ¦ Pourquoi ? Appelle $A(x)$ l'aire jusqu'à $x$. Quand tu avances d'un tout petit $h$, tu ajoutes une tranche de hauteur $f(x)$ : l'aire gagne $f(x)\times h$. Donc la **vitesse** à laquelle l'aire grandit est $f(x)$. Autrement dit, $A'=f$ : l'aire est une primitive.
+# Un calcul ¦ $\int_0^3x^2\,dx$. Primitive : $\frac{x^3}3$. En 3 : $\frac{27}3=9$. En 0 : $0$. Aire : 9.
+? $\int_1^2(4x+1)\,dx$ ? ¦ Primitive : $2x^2+x$. En 2 : $10$. En 1 : $3$. Résultat : $7$.
+# Aire et signe ¦ Si la courbe est **sous** l'axe, l'intégrale est négative. Comme une vitesse négative : tu recules. Pour une vraie aire, il faut donc découper et changer les signes là où $f<0$.
+# L'intégration par parties ¦ Pour $\int x\,\text e^x\,dx$, pas de primitive évidente. On part de la dérivée d'un produit : $(uv)'=u'v+uv'$. En intégrant : $\int u'v=[uv]-\int uv'$. ¦ On échange une intégrale contre une autre, qu'on espère plus simple. Ici on dérive $x$ (il devient 1, bon débarras) et on intègre $\text e^x$ (il ne change pas).
+? Dans $\int x\cos x\,dx$, que faut-il dériver ? ¦ $x$ : il devient 1, et il ne reste que $\int\sin x$.
 @cours
 ## Aire et intégrale
 :def Intégrale d'une fonction positive ¦ $\int_a^bf(x)\,dx$ est l'aire, en unités d'aire, sous la courbe de $f$ continue et positive, entre $x=a$ et $x=b$.

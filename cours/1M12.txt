@@ -1,6 +1,16 @@
 @intro
 Une grande roue, une marée, une note de musique, le courant de ta prise : tout ce qui **revient périodiquement** se décrit avec un point qui tourne sur un cercle.
 Au collège, sinus et cosinus vivaient dans un triangle rectangle, avec des angles entre $0°$ et $90°$. On les libère : ils deviennent définis pour n'importe quel réel, même $-1000$. Il faut pour cela une nouvelle unité d'angle, bien plus naturelle que le degré : le radian.
+@zero
+# Pourquoi changer d'unité ? ¦ Le degré est une invention humaine : 360, car les Babyloniens aimaient ce nombre. Les mathématiciens préfèrent une mesure naturelle : **la longueur de chemin parcouru sur un cercle de rayon 1**. C'est le **radian**.
+# Le tour complet ¦ Un cercle de rayon 1 a pour périmètre $2\pi$, soit environ $6{,}28$. Donc un tour complet $=2\pi$ radians. ¦ Un demi-tour $=\pi$. Un quart de tour $=\frac\pi2$. ¦ Pour convertir, retiens seulement $180°=\pi$ et fais une règle de trois : $60°=\frac{180}3$, donc $\frac\pi3$.
+? Combien de radians pour $30°$ ? Et $45°$ ? ¦ $30=\frac{180}6$ donc $\frac\pi6$. $45=\frac{180}4$ donc $\frac\pi4$.
+# Enrouler la droite ¦ Imagine une ficelle graduée, attachée au point le plus à droite du cercle. Tu l'enroules vers le **haut** (sens inverse des aiguilles d'une montre) pour les nombres positifs, vers le bas pour les négatifs. Chaque nombre tombe sur un point du cercle. ¦ Si tu fais un tour de plus, tu retombes au même endroit : $x$ et $x+2\pi$ donnent le même point.
+# Cosinus et sinus : une adresse ¦ Ce point a deux coordonnées. L'horizontale s'appelle $\cos x$, la verticale $\sin x$. C'est tout ! ¦ **Cosinus** : combien je suis à droite. **Sinus** : combien je suis en haut. ¦ Exemple : un quart de tour amène tout en haut, au point $(0;1)$. Donc $\cos\frac\pi2=0$ et $\sin\frac\pi2=1$. Tu n'as rien appris par cœur, tu as regardé.
+fig cercleq
+# Et le triangle du collège ? ¦ C'est la même chose. Trace la verticale depuis le point : tu obtiens un triangle rectangle dont l'hypoténuse est le rayon, 1. Le côté adjacent est $\cos$, l'opposé est $\sin$. Pythagore donne aussitôt $\cos^2x+\sin^2x=1$.
+? Sans calculatrice : $\cos\pi$ et $\sin\pi$ ? ¦ Un demi-tour mène tout à gauche, au point $(-1;0)$. Donc $\cos\pi=-1$ et $\sin\pi=0$.
+# Des symétries, pas des formules ¦ Que devient le point pour $-x$ ? On tourne dans l'autre sens : même position horizontale, verticale opposée. Donc $\cos(-x)=\cos x$ et $\sin(-x)=-\sin x$. Fais toujours un petit cercle au brouillon : il te redonne toutes les formules.
 @cours
 ## Radian et enroulement
 :def Cercle trigonométrique ¦ C'est le cercle de centre $O$ et de rayon $1$, parcouru dans le sens inverse des aiguilles d'une montre (sens direct).

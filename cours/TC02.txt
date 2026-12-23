@@ -1,5 +1,14 @@
 @intro
 Combien de sucre dans ce sirop, de fer dans ce comprimé, d'ions dans cette eau ? On peut le savoir **sans rien détruire**, en mesurant une grandeur physique qui dépend de la concentration : une couleur, une conductivité, un pH.
+@zero
+# Trois façons de mesurer une concentration ¦ On ne voit pas les ions. Mais on peut mesurer quelque chose qui **dépend** d'eux : une tension (pH), une couleur (absorbance), un courant (conductivité). Puis on remonte à la concentration.
+# Le pH, un compteur de zéros ¦ La concentration en $\text H_3\text O^+$ varie de 1 à $0{,}00000000000001$ mol/L. Illisible. On garde l'exposant et on change le signe : $10^{-3}$ mol/L donne pH 3. ¦ $\text{pH}=-\log[\text H_3\text O^+]$, et dans l'autre sens $[\text H_3\text O^+]=10^{-\text{pH}}$.
+# Ce qu'il faut sentir ¦ pH **petit** = **beaucoup** de $\text H_3\text O^+$ = acide. Un point de pH de moins, c'est **dix fois** plus acide. Le cola (pH 2,5) est environ 30 000 fois plus acide que l'eau pure (pH 7).
+? $[\text H_3\text O^+]=10^{-5}$ mol/L. pH ? Et si on dilue 100 fois un acide fort ? ¦ pH 5. Dilué 100 fois : $10^{-7}$… mais là l'eau elle-même compte : le pH s'approche de 7 sans le dépasser.
+# La couleur ¦ Rappel de première : l'**absorbance** est proportionnelle à la concentration (loi de Beer-Lambert, $A=\varepsilon\ell c$). Solution deux fois plus concentrée, deux fois plus sombre. On trace une droite avec des solutions connues, on lit l'inconnue.
+fig beer
+# Le courant ¦ Une solution qui contient des ions conduit l'électricité ; l'eau pure presque pas. Plus il y a d'ions, plus elle conduit. ¦ La **conductivité** $\sigma$ additionne la contribution de chaque ion : sa concentration × son talent personnel $\lambda$ (loi de Kohlrausch). $\text H_3\text O^+$ et $\text{HO}^-$ sont les champions, très loin devant.
+? Pour les calculs, en quelle unité mettre la concentration dans la loi de Kohlrausch ? ¦ En mol/**m³** : on multiplie par 1 000 la valeur en mol/L.
 @cours
 ## pH
 :def pH ¦ $\text{pH}=-\log\frac{[\text H_3\text O^+]}{c^0}$, avec $c^0=1$ mol/L. Donc $[\text H_3\text O^+]=c^010^{-\text{pH}}$.

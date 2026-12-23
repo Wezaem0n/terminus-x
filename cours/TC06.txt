@@ -1,5 +1,14 @@
 @intro
 Dans une bouteille d'eau gazeuse fermée, rien ne semble se passer. Pourtant des milliards de molécules de $\text{CO}_2$ sortent et rentrent à chaque seconde. Un équilibre chimique n'est pas un arrêt : c'est un match nul permanent.
+@zero
+# Des réactions qui ne vont pas au bout ¦ Mélange un acide et un alcool : ils forment un ester parfumé. Attends un mois : il reste encore de l'acide et de l'alcool. Pourquoi ? Parce que le produit se **redécompose** en même temps.
+# Deux tapis roulants ¦ Au début, la réaction directe va vite. Peu à peu, les produits s'accumulent et la réaction inverse accélère. À un moment, les deux vont à la **même vitesse**. Plus rien ne semble bouger : c'est l'**équilibre**. Mais dessous, tout continue. On dit qu'il est **dynamique**. On écrit $\rightleftharpoons$.
+# Un nombre pour savoir où on en est ¦ Le **quotient de réaction** : $Q_r=\frac{\text{produits}}{\text{réactifs}}$, chaque concentration à la puissance de son coefficient. Au début, pas de produit : $Q_r=0$. Il augmente. ¦ L'équilibre est atteint quand $Q_r$ vaut une valeur précise, la **constante d'équilibre** $K$. Elle ne dépend que de la température.
+fig equil
+# Prédire le sens ¦ $Q_r<K$ : pas encore assez de produits, on **avance**. ¦ $Q_r>K$ : trop de produits, on **recule**. ¦ $Q_r=K$ : on ne bouge plus. ¦ $K$ énorme ($10^{10}$) : presque tout réagit. $K$ minuscule : presque rien.
+? $K=4$ et $Q_r=10$. Que se passe-t-il ? ¦ $Q_r$ est trop grand : la réaction va dans le sens inverse, des produits disparaissent.
+# La pile : une réaction qu'on détourne ¦ Du zinc et des ions cuivre échangent des électrons. Si on les mélange, ça chauffe, c'est perdu. Si on les **sépare**, les électrons sont obligés de passer par un fil : on a du **courant**. ¦ Le **pont salin** laisse passer des ions pour que les charges restent équilibrées. Sans lui, plus rien ne circule.
+? Quand une pile est-elle « morte » ? ¦ Quand $Q_r=K$ : la réaction est à l'équilibre, plus aucune raison de bouger.
 @cours
 ## Équilibre
 :def Réaction non totale ¦ La réaction directe et la réaction inverse ont lieu en même temps : $\text{aA}+\text{bB}\rightleftharpoons\text{cC}+\text{dD}$. À l'équilibre, leurs vitesses sont égales. **Taux d'avancement** : $\tau=\frac{x_f}{x_{max}}$.

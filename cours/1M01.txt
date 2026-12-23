@@ -1,6 +1,14 @@
 @intro
 « Tous les élèves de la classe ont un téléphone. » Combien d'élèves faut-il trouver pour prouver que c'est faux ? Un seul. Cette règle toute simple, le **contre-exemple**, t'évitera beaucoup d'erreurs.
 Ce chapitre est ta boîte à outils : les mots de la logique, les ensembles et les listes en Python. Reviens-y quand tu en as besoin.
+@zero
+# De quoi parle ce chapitre ? ¦ En maths, on doit **prouver** ce qu'on dit. Pour cela, il faut des mots très précis. Dans la vie, « tous les profs sont sévères » se dit à la légère. En maths, cette phrase veut dire : tous, sans une seule exception.
+# Un ensemble, c'est un sac ¦ Un **ensemble** est une collection d'objets. On l'écrit entre accolades : $A=\{2;4;6\}$. L'ordre ne compte pas, et on n'écrit pas deux fois le même objet. ¦ $4\in A$ se lit « 4 appartient à A » : 4 est dans le sac. $5\notin A$ : 5 n'y est pas.
+# Deux sacs à la fois ¦ Prends les élèves qui font du foot ($F$) et ceux qui font de la musique ($M$). ¦ $F\cap M$ (« F **inter** M ») : ceux qui font les **deux**. ¦ $F\cup M$ (« F **union** M ») : ceux qui font **au moins un** des deux. ¦ $\overline F$ (« F barre ») : ceux qui ne font **pas** de foot. ¦ Astuce : $\cup$ ressemble à un bol, on y met tout.
+? $A=\{1;2;3\}$ et $B=\{3;4\}$. Que valent $A\cap B$ et $A\cup B$ ? ¦ $A\cap B=\{3\}$ : le seul élément commun. $A\cup B=\{1;2;3;4\}$ : tout, sans répéter le 3.
+# « Si… alors… » ¦ « S'il pleut, alors le sol est mouillé. » C'est une **implication**. Elle ne dit rien quand il ne pleut pas. ¦ Retourne-la : « Si le sol est mouillé, alors il pleut. » C'est la **réciproque**. Est-elle vraie ? Non : quelqu'un a pu arroser. Une phrase vraie peut avoir une réciproque fausse. C'est l'erreur de logique la plus fréquente au bac. ¦ Il existe une version qui, elle, est toujours vraie en même temps que la première : « Si le sol n'est **pas** mouillé, alors il ne pleut **pas**. » On inverse et on nie : c'est la **contraposée**.
+# Casser une phrase avec un seul exemple ¦ Pour prouver que « tous les nombres impairs sont premiers » est faux, un seul cas suffit : $9=3\times3$. C'est un **contre-exemple**. ¦ Mais attention, dans l'autre sens, mille exemples ne prouvent pas qu'une phrase est toujours vraie. Il faut un raisonnement.
+? Vrai ou faux : « si $x^2=9$ alors $x=3$ » ? ¦ Faux. Contre-exemple : $x=-3$, car $(-3)^2=9$.
 @cours
 ## Ensembles
 :def Vocabulaire ¦ $x\in A$ : $x$ appartient à $A$. $A\subset B$ : tout élément de $A$ est dans $B$. $A\cap B$ : dans les deux. $A\cup B$ : dans au moins un des deux. $\overline A$ : tout ce qui n'est pas dans $A$. Le **cardinal** est le nombre d'éléments.

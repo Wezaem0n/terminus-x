@@ -1,6 +1,15 @@
 @intro
 On connaît plus de cent millions de molécules, la plupart construites avec quatre atomes : C, H, O et N. Impossible de les apprendre une par une.
 Il y a une grammaire : un **squelette** et un **groupe caractéristique**. Le nom dit tout de la formule, et l'inverse aussi.
+@zero
+# La chimie du vivant ¦ Parfums, médicaments, plastiques, essence, ADN : presque tout est bâti sur un squelette de **carbone**. Pourquoi lui ? Parce que chaque carbone fait **4 liaisons** : on peut former des chaînes, des branches, des anneaux, à l'infini. C'est le Lego de la chimie.
+# Trois façons d'écrire la même molécule ¦ **Brute** : $\text C_2\text H_6\text O$. On compte seulement. ¦ **Semi-développée** : $\text{CH}_3-\text{CH}_2-\text{OH}$. On voit qui est accroché à qui. ¦ **Topologique** : un zigzag. Chaque coin et chaque bout est un carbone, et on n'écrit pas ses hydrogènes. ¦ La première ne suffit pas : $\text{CH}_3-\text O-\text{CH}_3$ a la même formule brute que l'alcool, mais c'est un gaz. Même liste de pièces, autre montage : on parle d'**isomères**.
+# Le groupe qui décide de tout ¦ La chaîne de carbones est presque passive. Ce sont de petits groupes d'atomes, les **groupes caractéristiques**, qui donnent les propriétés. ¦ $-\text{OH}$ : **alcool**, nom en -ol. ¦ $\text C=\text O$ au **bout** de la chaîne (avec un H) : **aldéhyde**, en -al. ¦ $\text C=\text O$ **au milieu** : **cétone**, en -one. ¦ $-\text{COOH}$ : **acide carboxylique**, en acide …oïque.
+# Donner un nom ¦ Le début compte les carbones : 1 méth-, 2 éth-, 3 prop-, 4 but-, 5 pent-, 6 hex-. ¦ $\text{CH}_3-\text{CH}(\text{OH})-\text{CH}_3$. **1.** Trois carbones : prop-. **2.** Un $-\text{OH}$ : -ol. **3.** Il est sur le carbone 2. Résultat : **propan-2-ol**.
+? Nomme $\text{CH}_3-\text{CO}-\text{CH}_3$. ¦ Trois carbones, C=O au milieu : **propanone**. C'est l'acétone du dissolvant.
+# Le détective infrarouge ¦ Chaque liaison vibre comme un ressort, à sa propre cadence. Quand on éclaire la molécule en infrarouge, elle absorbe aux endroits qui correspondent à **ses** liaisons. Le graphique montre des creux : des empreintes. ¦ Creux fin et profond vers $1\,700$ cm⁻¹ : il y a un C=O. ¦ Creux large vers $3\,300$ : il y a un O–H d'alcool. ¦ Très large, de $2\,500$ à $3\,200$, avec un C=O : acide carboxylique. ¦ Méthode : on ne cherche pas à tout lire, seulement ces trois indices.
+fig ir
+? Un creux à $1\,715$, rien de large. Alcool, cétone ou acide ? ¦ Une cétone (ou un aldéhyde) : C=O présent, pas de O–H.
 @cours
 ## Écrire une molécule
 :def Trois formules ¦ **Brute** : $\text{C}_2\text{H}_6\text{O}$. **Semi-développée** : $\text{CH}_3-\text{CH}_2-\text{OH}$. **Développée** : toutes les liaisons. Deux molécules de même formule brute et de formules développées différentes sont **isomères**.

@@ -1,5 +1,15 @@
 @intro
 Ötzi, l'homme des glaces, est mort il y a environ 5 300 ans. Personne n'était là pour noter la date, mais ses atomes de carbone 14 ont compté. Chaque noyau radioactif se désintègre au hasard ; ensemble, ils forment une horloge.
+@zero
+# Des noyaux trop fragiles ¦ Au centre de l'atome, le **noyau** contient des protons et des neutrons. Certains assemblages sont instables. Un jour, sans prévenir, le noyau se transforme en éjectant quelque chose. C'est la **radioactivité**. Rien de chimique : l'élément lui-même change.
+# Lire $^{14}_{\;6}\text C$ ¦ En bas : 6 **protons** (c'est ce qui fait que c'est du carbone). En haut : 14 particules en tout, donc 8 neutrons. ¦ Des atomes avec le même nombre de protons mais pas de neutrons sont des **isotopes** : carbone 12, stable ; carbone 14, radioactif.
+# Trois façons d'éjecter ¦ **Alpha** ($\alpha$) : un morceau de 2 protons et 2 neutrons. ¦ **Bêta moins** ($\beta^-$) : un neutron devient un proton, et un électron sort. ¦ **Bêta plus** ($\beta^+$) : l'inverse, un positon sort. ¦ Souvent suivi d'un éclair très énergétique, le rayonnement **gamma** ($\gamma$).
+? $^{14}_{\;6}\text C$ émet un $\beta^-$. Que devient-il ? ¦ Un neutron devient proton : 7 protons, toujours 14 en tout. $^{14}_{\;7}\text N$, de l'azote. On vérifie : en haut $14=14+0$, en bas $6=7-1$.
+# Imprévisible un par un, réglé en foule ¦ Impossible de savoir **quand** un noyau donné va se transformer. Mais sur des milliards, on sait qu'une proportion fixe y passe chaque seconde. Donc moins il en reste, moins il y en a qui partent : c'est, encore, une exponentielle décroissante. $N=N_0\text e^{-\lambda t}$.
+fig decroit
+# La demi-vie ¦ C'est le temps pour que la moitié des noyaux se transforme. Après 2 demi-vies, il n'en reste pas 0 mais un **quart**. Après 10, environ un millième.
+# Dater un os ¦ Un être vivant renouvelle son carbone 14. À sa mort, plus rien n'entre, et le stock diminue de moitié tous les 5 730 ans. On mesure ce qui reste, on remonte le temps.
+? Il reste un quart du carbone 14. Âge ? ¦ Deux demi-vies : environ 11 460 ans.
 @cours
 ## Noyaux instables
 :prop Diagramme (N, Z) ¦ Les noyaux stables sont près de $N=Z$ jusqu'à $Z\approx20$, puis demandent plus de neutrons. Les autres se transforment.

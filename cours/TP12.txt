@@ -1,5 +1,14 @@
 @intro
 En janvier 1610, Galilée pointe vers Jupiter un tube avec deux lentilles. Il voit quatre petits points qui changent de place chaque nuit : des lunes. La Terre n'est donc pas le centre de tout. Voici comment marche ce tube.
+@zero
+# Pourquoi une lunette ? ¦ La Lune est grande, mais loin : tu la vois sous un petit **angle**. Ce qui compte pour ton œil, ce n'est pas la taille réelle, c'est l'angle. Une pièce au bout du bras cache la Lune entière. Une lunette n'approche rien : elle **agrandit l'angle**.
+# Rappel sur les lentilles ¦ Des rayons parallèles (qui viennent de très loin) se rejoignent au **foyer image** $F'$. Et l'inverse : une lumière placée au **foyer objet** $F$ ressort en rayons parallèles.
+# Deux lentilles, deux rôles ¦ **L'objectif** (devant, grande focale) : il récolte la lumière de l'astre et fabrique une petite image en son foyer $F'_1$. ¦ **L'oculaire** (près de l'œil, petite focale) : c'est une loupe qui sert à regarder cette petite image. ¦ On place l'image exactement au foyer de l'oculaire. Les rayons ressortent alors parallèles, et ton œil regarde sans effort, comme au loin. On dit que la lunette est **afocale**.
+fig lunette
+? Quelle est la longueur de la lunette ? ¦ $f'_1+f'_2$ : les deux foyers sont au même endroit, on ajoute les distances.
+# Le grossissement ¦ $G=\frac{\text{angle vu avec la lunette}}{\text{angle à l'œil nu}}=\frac{f'_1}{f'_2}$. ¦ D'où vient-il ? La petite image a une hauteur $h$. Vue de l'objectif, à la distance $f'_1$, elle fait l'angle $\frac h{f'_1}$. Vue de l'oculaire, à la distance $f'_2$, plus courte, elle fait $\frac h{f'_2}$, plus grand. On divise l'un par l'autre, $h$ disparaît.
+? Objectif 1 000 mm, oculaire 20 mm ? ¦ $G=50$ : la Lune paraît 50 fois plus large.
+# Grossir n'est pas tout ¦ Un gros objectif récolte plus de lumière et montre des détails plus fins. Un grossissement énorme avec un petit objectif donne une grosse image… floue et sombre. C'est l'arnaque des lunettes de supermarché.
 @cours
 ## La lunette afocale
 :def Deux lentilles ¦ **Objectif** $L_1$ : grande distance focale $f'_1$, tourné vers l'astre. **Oculaire** $L_2$ : petite distance focale $f'_2$, près de l'œil.

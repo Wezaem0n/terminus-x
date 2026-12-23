@@ -1,6 +1,14 @@
 @intro
 Tu fais tomber le premier domino, et chaque domino fait tomber le suivant. Alors ils tombent tous, même s'il y en a une infinité. Cette image toute simple est **la** nouvelle démonstration de terminale : la récurrence.
 Ce chapitre rassemble les outils qui servent partout ailleurs. Tu peux y revenir quand un mot te manque.
+@zero
+# Prouver une infinité de choses d'un coup ¦ « La formule marche pour $n=1$, 2, 3, 100. » Est-elle vraie pour tous les entiers ? Impossible de tous les essayer. Il faut une idée.
+# Les dominos ¦ Aligne des dominos à l'infini. Pour être sûr qu'ils tomberont **tous**, il suffit de deux choses : le **premier** tombe, et **chaque domino fait tomber le suivant**. ¦ La **récurrence**, c'est exactement cela. ¦ **Initialisation** : je vérifie le premier cas. ¦ **Hérédité** : je suppose que c'est vrai à un rang $n$ quelconque, et je prouve que c'est alors vrai à $n+1$.
+# « Mais tu supposes ce que tu veux prouver ! » ¦ Non. On ne suppose pas que c'est vrai pour **tous** les $n$, seulement pour **un**, et on montre que ça passe au suivant. C'est la solidité du lien entre deux dominos qu'on teste.
+# Un exemple entier ¦ Montrons que $1+2+\dots+n=\frac{n(n+1)}2$. ¦ **Départ** : pour $n=1$, à gauche 1, à droite $\frac{1\times2}2=1$. Vrai. ¦ **Passage** : supposons que c'est vrai pour un certain $n$. J'ajoute $n+1$ des deux côtés : $\frac{n(n+1)}2+(n+1)=\frac{n(n+1)+2(n+1)}2=\frac{(n+1)(n+2)}2$. ¦ C'est bien la formule où $n$ est remplacé par $n+1$. ¦ **Conclusion** : vrai pour tout $n\geq1$.
+? Pourquoi l'initialisation est-elle indispensable ? ¦ Sans premier domino qui tombe, rien ne tombe. Exemple : « $n=n+1$ » passe très bien du rang $n$ au rang $n+1$ (on ajoute 1 des deux côtés), et pourtant c'est toujours faux.
+# Bijection : chacun sa chaise ¦ Une fonction associe à chaque $x$ une valeur. Si chaque valeur d'arrivée est atteinte **une et une seule** fois, comme des élèves qui occupent toutes les chaises, un par chaise, on parle de **bijection**. On peut alors revenir en arrière sans hésiter.
+? $x\mapsto x^2$ sur tous les réels est-elle une bijection vers $[0;+\infty[$ ? ¦ Non : 9 vient de $3$ **et** de $-3$. Deux élèves pour une chaise.
 @cours
 ## Logique
 :def Quantificateurs ¦ $\forall$ se lit « pour tout » et $\exists$ « il existe ». L'ordre compte : « pour tout élève, il existe un livre qu'il aime » n'est pas « il existe un livre que tous les élèves aiment ».

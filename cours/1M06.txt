@@ -2,6 +2,17 @@
 Ton compteur affiche 90 km/h à un instant précis. Mais une vitesse, c'est une distance divisée par une durée, et à un instant précis la durée est nulle. Alors, que mesure-t-on vraiment ?
 Newton et Leibniz ont répondu au XVIIᵉ siècle : on prend une durée de plus en plus petite et on regarde **vers quoi se rapproche** le quotient. Ce nombre s'appelle le nombre dérivé.
 Géométriquement, c'est la pente de la courbe en un point. Avec quelques formules, tu sauras la calculer presque partout, et c'est l'outil qui servira le plus jusqu'à la prépa.
+@zero
+# La question de départ ¦ Tu fais 100 km en 2 heures : 50 km/h **en moyenne**. Mais que marquait le compteur à 14 h 07 précises ? À un instant donné, tu n'as pas le temps d'avancer : distance 0, durée 0, et $\frac00$ ne veut rien dire. Il a fallu des siècles pour contourner ce problème.
+# L'astuce : une durée minuscule ¦ On calcule la moyenne entre 14 h 07 et une minute plus tard. Puis une seconde. Puis un dixième. Les réponses se rapprochent d'un nombre : c'est la vitesse à cet instant. Ce nombre s'appelle le **nombre dérivé**.
+# La pente, d'abord ¦ Sur un graphique, une vitesse est une **pente** : de combien on monte quand on avance de 1. Entre deux points : $\text{pente}=\frac{\text{montée}}{\text{avancée}}$. De $(1;2)$ à $(3;8)$ : $\frac{8-2}{3-1}=3$.
+# Le calcul, lentement ¦ Prenons $f(x)=x^2$, au point $x=3$. On avance d'un tout petit nombre $h$, jusqu'à $3+h$. ¦ **Montée** : $f(3+h)-f(3)=(3+h)^2-9=9+6h+h^2-9=6h+h^2$. ¦ **Avancée** : $h$. ¦ **Pente** : $\frac{6h+h^2}h=6+h$. ¦ On a pu simplifier par $h$, car $h$ n'est pas nul : il est petit, c'est tout. Maintenant, fais fondre $h$ : $6{,}1$ ; $6{,}01$ ; $6{,}001$… On arrive à **6**. On écrit $f'(3)=6$ (« f prime de 3 »).
+fig secante
+# Que voit-on ? ¦ La droite qui passe par deux points de la courbe s'appelle une **sécante**. Quand le second point glisse vers le premier, elle devient la **tangente** : la droite qui touche la courbe et part dans la même direction qu'elle. $f'(3)$ est sa pente.
+? Refais le calcul pour $f(x)=x^2$ en $x=5$. ¦ $\frac{(5+h)^2-25}h=\frac{10h+h^2}h=10+h\to10$. Donc $f'(5)=10$.
+# Une machine à pentes ¦ En 3 on trouve 6, en 5 on trouve 10 : toujours le double. Pour $f(x)=x^2$, la pente en $x$ vaut $2x$. Cette nouvelle fonction, $f'(x)=2x$, donne la pente partout : c'est la fonction **dérivée**. Les formules du cours évitent de refaire le calcul avec $h$ à chaque fois.
+# Ne pas confondre ¦ $f(3)=9$ est la **hauteur** de la courbe. $f'(3)=6$ est sa **pente**. On peut être très haut et descendre (pente négative), ou très bas et monter.
+? $f'(2)=0$. Que fait la tangente en ce point ? ¦ Sa pente est nulle : elle est horizontale. Souvent, on est au sommet d'une bosse ou au fond d'un creux.
 @cours
 ## Taux de variation et nombre dérivé
 :def Taux de variation ¦ Entre $a$ et $a+h$ (avec $h\neq0$), le taux de variation de $f$ est $$\frac{f(a+h)-f(a)}h.$$ C'est la pente de la sécante passant par les points d'abscisses $a$ et $a+h$.

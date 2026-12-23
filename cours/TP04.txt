@@ -1,5 +1,14 @@
 @intro
 Une balle lâchée et une balle tirée à l'horizontale, au même moment, de la même hauteur : laquelle touche le sol en premier ? Les deux, en même temps. Le mouvement horizontal et le mouvement vertical s'ignorent. Galilée l'avait compris, et cela suffit à calculer tous les tirs.
+@zero
+# Deux mouvements en un ¦ Lance une balle devant toi et lâche-en une autre en même temps, de la même hauteur. Laquelle touche le sol en premier ? **En même temps** (sans l'air). La vitesse horizontale n'empêche pas de tomber. ¦ C'est la clé du chapitre : on étudie l'horizontale et la verticale **séparément**.
+# Ce que dit Newton ¦ Une seule force : le poids, vers le bas. $m\vec g=m\vec a$, donc $\vec a=\vec g$. La masse a disparu : tout tombe pareil. ¦ **Horizontalement** : accélération 0, vitesse constante. ¦ **Verticalement** : accélération $-g$, la vitesse perd $9{,}8$ m/s chaque seconde.
+# Remonter jusqu'à la position ¦ On cherche une fonction dont on connaît la dérivée : c'est une **primitive**. La constante est fixée par le départ. ¦ Vitesse verticale : $v_y=-gt+v_0\sin\alpha$ ($\alpha$ est l'angle du tir). ¦ Hauteur : $y=-\frac12gt^2+(v_0\sin\alpha)t$. ¦ Horizontal : $x=(v_0\cos\alpha)t$. ¦ $\cos$ et $\sin$ servent à couper la vitesse de départ en une part « vers l'avant » et une part « vers le haut ».
+fig tir
+# Les questions types, traduites ¦ « Le sommet » : l'instant où elle cesse de monter, $v_y=0$. ¦ « Où retombe-t-elle ? » : $y=0$. ¦ « La trajectoire » : on élimine $t$ entre $x$ et $y$. On trouve une parabole.
+? Une balle est lancée vers le haut à 20 m/s. Avec $g=10$, quand atteint-elle le sommet ? ¦ $v_y=20-10t=0$, donc $t=2$ s.
+# Un électron dans un condensateur : même exercice ! ¦ Entre deux plaques chargées, la force est constante : $\vec F=q\vec E$. Donc $\vec a=\frac{q\vec E}m$ est constante, exactement comme pour la pesanteur. On remplace $\vec g$ et on refait le même calcul. ¦ Attention au signe : un électron ($q<0$) part à l'**opposé** de $\vec E$.
+? Pourquoi peut-on négliger le poids de l'électron ? ¦ La force électrique est des milliards de fois plus grande.
 @cours
 ## Champ de pesanteur
 :prop Chute libre ¦ Seul le poids agit : $m\vec g=m\vec a$, donc $\vec a=\vec g$, quelle que soit la masse.

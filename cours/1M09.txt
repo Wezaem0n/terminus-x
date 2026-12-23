@@ -1,6 +1,15 @@
 @intro
 Tu tires une valise à roulettes. Si tu tires vers l'avant, tout ton effort est utile. Si tu tires vers le haut, elle n'avance pas. Entre les deux, seule **une partie** de ta force compte : sa projection sur la direction du mouvement.
 Le produit scalaire mesure exactement ça. C'est une multiplication de vecteurs dont le résultat est un nombre. Il détecte les angles droits, calcule des longueurs et des angles, et il est derrière le travail d'une force en physique.
+@zero
+# Un vecteur, c'est un déplacement ¦ « Avance de 3, monte de 2 » : voilà un **vecteur**, noté $\vec u(3;2)$. Il a une direction, un sens et une longueur, mais pas de point de départ fixe. La longueur se note $\|\vec u\|$ et s'appelle la **norme**.
+# La question ¦ Deux personnes tirent un chariot. Si elles tirent dans le même sens, leurs efforts s'aident. À angle droit, l'une n'aide pas l'autre. En sens contraire, elles se gênent. On veut **un nombre** qui mesure à quel point deux vecteurs « vont ensemble ». C'est le **produit scalaire**, noté $\vec u\cdot\vec v$.
+# L'idée de l'ombre ¦ Éclaire $\vec v$ perpendiculairement à $\vec u$ : il projette une **ombre** sur $\vec u$. Le produit scalaire, c'est : longueur de $\vec u$ fois longueur de l'ombre. ¦ Même sens : grande ombre, résultat **positif**. Angle droit : plus d'ombre, résultat **zéro**. Sens opposé : l'ombre part de l'autre côté, résultat **négatif**.
+fig scal
+# D'où vient le cosinus ¦ Dans un triangle rectangle, le côté collé à l'angle vaut hypoténuse × cosinus. L'ombre de $\vec v$ mesure donc $\|\vec v\|\cos\theta$. D'où la formule $\vec u\cdot\vec v=\|\vec u\|\times\|\vec v\|\times\cos\theta$. ¦ Exemple : longueurs 4 et 5, angle $60°$. $4\times5\times\frac12=10$.
+# Avec des coordonnées, c'est encore plus simple ¦ $\vec u(3;2)$ et $\vec v(4;-1)$ : on multiplie les premières entre elles, les secondes entre elles, et on ajoute. $3\times4+2\times(-1)=10$. ¦ Attention : le résultat est un **nombre**, pas un vecteur.
+? $\vec u(2;3)$ et $\vec v(-6;4)$ sont-ils perpendiculaires ? ¦ $2\times(-6)+3\times4=-12+12=0$. Oui : produit scalaire nul veut dire angle droit.
+# Pourquoi c'est si utile ¦ Avec un seul calcul, tu peux : prouver un angle droit (résultat 0), trouver un angle (en isolant le cosinus), ou calculer l'énergie donnée par une force. Avant, il te fallait une figure. Maintenant, il te suffit de quatre nombres.
 @cours
 ## Définitions
 :def Avec l'angle ¦ Pour deux vecteurs non nuls : $$\vec u\cdot\vec v=\|\vec u\|\times\|\vec v\|\times\cos(\vec u,\vec v).$$ Si l'un des vecteurs est nul, le produit scalaire vaut $0$.

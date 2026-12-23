@@ -1,5 +1,13 @@
 @intro
 Pour poser une étagère, il te faut un angle droit avec le mur **dans toutes les directions**. Vérifier deux directions suffit : c'est un théorème. Et le chemin le plus court vers un mur, c'est tout droit, perpendiculairement.
+@zero
+# Rappel express ¦ Le produit scalaire mesure à quel point deux flèches vont ensemble : positif si elles s'aident, zéro si elles sont à angle droit, négatif si elles s'opposent. Dans l'espace, on ajoute seulement une multiplication : $xx'+yy'+zz'$.
+# Un exemple ¦ $\vec u(1;2;-1)$ et $\vec v(3;0;3)$ : $1\times3+2\times0+(-1)\times3=0$. Ils sont **orthogonaux**, et tu l'as prouvé sans voir la figure.
+# Quand une droite est-elle perpendiculaire à un plan ? ¦ Plante un poteau dans le sol. Pour vérifier qu'il est bien droit, il ne suffit pas de regarder d'un seul côté : il pourrait pencher vers l'autre. Mais **deux** directions différentes suffisent. ¦ D'où la règle : une droite est orthogonale à un plan si elle est orthogonale à **deux vecteurs non colinéaires** de ce plan. La flèche du poteau s'appelle un **vecteur normal**.
+? Pourquoi pas deux vecteurs colinéaires ? ¦ Ils pointent dans la même direction : tu n'aurais vérifié qu'un seul côté.
+# Le plus court chemin ¦ Une lampe est au plafond. Quel est le point du sol le plus proche ? Celui juste en dessous : on descend perpendiculairement. Ce point est le **projeté orthogonal**. La distance de la lampe au sol est la longueur de ce trajet. Tout autre chemin est l'hypoténuse d'un triangle rectangle, donc plus long.
+# Le calculer ¦ **1.** On part du point, dans la direction du vecteur normal. ¦ **2.** On cherche où l'on touche le plan. ¦ **3.** On mesure la distance. Tu verras les équations dans le chapitre suivant ; l'idée, elle, ne change pas.
+? Un point $M$ du plan $P$ a pour projeté sur $P$… ? ¦ Lui-même. Il y est déjà, sa distance au plan est 0.
 @cours
 ## Produit scalaire
 :def Dans l'espace ¦ Même définition que dans le plan : $\vec u\cdot\vec v=\|\vec u\|\|\vec v\|\cos(\vec u,\vec v)$. En repère orthonormé : $xx'+yy'+zz'$.

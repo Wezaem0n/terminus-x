@@ -1,5 +1,14 @@
 @intro
 Une analyse physique demande des solutions de référence. Le titrage, lui, fait réagir la totalité de l'espèce cherchée. Il suffit de repérer l'instant où il n'en reste plus : **l'équivalence**.
+@zero
+# Reprendre l'idée du titrage ¦ On fait réagir l'espèce inconnue avec une solution connue, versée goutte à goutte. À l'**équivalence**, les deux ont disparu ensemble : on connaît le volume versé, on en déduit la quantité inconnue. La nouveauté : comment **repérer** cet instant quand rien ne change de couleur ?
+# Avec un pH-mètre ¦ Bécher : un acide. Burette : de la soude ($\text{HO}^-$). Au début, chaque goutte est avalée par l'acide : le pH monte doucement. Quand il n'y a presque plus d'acide, la moindre goutte fait bondir le pH : c'est le **saut**. Après, il se stabilise vers le haut. ¦ L'équivalence est **au milieu du saut**, là où la courbe est la plus raide.
+fig phmetrie
+# Pourquoi « le plus raide » ? ¦ La pente, c'est la dérivée. On trace donc $\frac{d\text{pH}}{dV}$ : elle fait un **pic** juste à l'équivalence. Le logiciel le trouve tout seul. À la main, on utilise la méthode des tangentes.
+# Avec un conductimètre ¦ On suit le courant. Pendant le titrage, un ion est remplacé par un autre, moins bon conducteur : la conductivité descend. Après l'équivalence, on ajoute des ions sans rien consommer : elle remonte. Deux droites, et l'équivalence est à leur **croisement**.
+? Pourquoi la conductivité baisse-t-elle quand on verse de la soude dans un acide fort ? ¦ Chaque $\text H_3\text O^+$, champion du courant, est remplacé par un $\text{Na}^+$, bien plus lent.
+# Le calcul n'a pas changé ¦ $c_A\times V_A=c_B\times V_E$ pour une réaction « 1 pour 1 ». ¦ 20 mL d'acide, soude à $0{,}10$ mol/L, équivalence à 15 mL : $c_A=\frac{0{,}10\times15}{20}=0{,}075$ mol/L.
+? Avec un **indicateur coloré**, comment le choisir ? ¦ Il doit changer de couleur **pendant** le saut de pH. Ainsi, une seule goutte suffit à le faire virer.
 @cours
 ## Préparer
 :def Titre massique et densité ¦ Titre massique $w=\frac{m_s}{m_{tot}}$ (masse de soluté sur masse de solution) et densité $d=\frac{\rho}{\rho_{eau}}$.

@@ -1,5 +1,13 @@
 @intro
 Recharger ton téléphone, c'est faire remonter l'eau en haut du barrage. La réaction chimique n'irait jamais dans ce sens toute seule : il faut la **forcer**, avec un générateur.
+@zero
+# Remonter la pente ¦ Une pile est une réaction qui descend toute seule et donne de l'électricité. Peut-on la forcer à **remonter** ? Oui, en fournissant de l'électricité : c'est l'**électrolyse**. C'est ce que fait un chargeur.
+# Comment ça marche ¦ On plonge deux électrodes dans une solution et on branche un générateur. Il aspire des électrons d'un côté et les pousse de l'autre. ¦ À la **cathode**, les électrons arrivent : une espèce les **prend** (réduction). ¦ À l'**anode**, ils partent : une espèce les **donne** (oxydation). ¦ Pour s'en souvenir : **A**node et **O**xydation commencent par une voyelle, **C**athode et **R**éduction par une consonne.
+? On veut recouvrir une bague d'argent à partir d'ions $\text{Ag}^+$. À quelle électrode la place-t-on ? ¦ À la cathode : $\text{Ag}^++e^-\to\text{Ag}$, il faut des électrons.
+# Compter les électrons ¦ Le courant est un débit de charges. En une durée $\Delta t$, il passe $Q=I\times\Delta t$ coulombs. Une mole d'électrons porte 96 500 C (le **faraday**, $F$). Donc $n(e^-)=\frac{I\,\Delta t}F$.
+# Exemple ¦ 2 A pendant 965 s. $Q=1\,930$ C. $n(e^-)=\frac{1930}{96500}=0{,}02$ mol. ¦ Pour déposer du cuivre, $\text{Cu}^{2+}+2e^-\to\text{Cu}$ : il faut **2** électrons par atome, donc $0{,}01$ mol de cuivre, soit environ $0{,}64$ g.
+? Et si c'était de l'argent ($\text{Ag}^++e^-$) ? ¦ 1 électron par atome : $0{,}02$ mol, le double d'atomes.
+# Stocker l'énergie ¦ L'électricité ne se garde pas facilement. On la transforme donc en énergie **chimique** : une batterie, ou du dihydrogène obtenu en cassant l'eau. Plus tard, on refait l'inverse. ¦ Les plantes font pareil depuis toujours : avec la lumière, elles remontent la pente et stockent du sucre. C'est la **photosynthèse**.
 @cours
 ## Forcer une réaction
 :def Électrolyse ¦ Un générateur impose le passage du courant et oblige le système à évoluer dans le sens **non spontané** : $Q_r$ s'éloigne de $K$. L'énergie électrique devient énergie chimique.

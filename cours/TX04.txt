@@ -1,5 +1,13 @@
 @intro
 Tu as des timbres à 5 et à 7 centimes. Quels montants peux-tu affranchir ? Et avec des timbres à 6 et 9 ? Dans un cas, presque tout est possible. Dans l'autre, jamais un nombre qui n'est pas multiple de 3. Le PGCD décide.
+@zero
+# Le plus grand carreau ¦ Tu veux paver une pièce de 84 cm sur 36 cm avec des carreaux carrés, sans découpe, les plus grands possible. Il faut un nombre qui divise 84 **et** 36, le plus grand : c'est le **PGCD**. Ici 12.
+# L'algorithme d'Euclide ¦ Lister les diviseurs est long. Euclide a une idée : tout ce qui divise 84 et 36 divise aussi le **reste** de 84 par 36. On peut donc remplacer le grand par le reste. ¦ $84=36\times2+12$. ¦ $36=12\times3+0$. ¦ Le dernier reste non nul est le PGCD : **12**. Cette méthode a 2 300 ans et tourne encore dans ton téléphone.
+? PGCD de 100 et 35 ? ¦ $100=2\times35+30$ ; $35=1\times30+5$ ; $30=6\times5+0$. C'est 5.
+# Premiers entre eux ¦ Deux nombres dont le PGCD est 1 n'ont rien en commun. $8$ et $15$ le sont, alors qu'aucun n'est premier. Ne confonds pas « premier » (tout seul) et « premiers **entre eux** » (à deux).
+# Bézout : fabriquer 1 ¦ Tu as des pièces de 5 et de 3 et on peut te rendre la monnaie. Peux-tu payer 1 ? Oui : $2\times5-3\times3=1$. ¦ **Bézout** : on peut fabriquer 1 avec $a$ et $b$ **exactement** quand ils sont premiers entre eux. Avec des pièces de 6 et de 4, impossible : tout reste pair. ¦ Pour trouver les coefficients, on remonte les lignes de l'algorithme d'Euclide.
+# Gauss : la simplification permise ¦ Si $5$ divise $7\times n$, alors 5 divise $n$, parce que 5 et 7 n'ont rien en commun. C'est évident ? Attention : $6$ divise $4\times3$, sans diviser ni 4 ni 3. La condition « premiers entre eux » est indispensable.
+? $3x=7y$ avec des entiers. Que dire de $x$ ? ¦ 7 divise $3x$ et il est premier avec 3, donc 7 divise $x$ : $x=7k$, et $y=3k$.
 @cours
 ## PGCD
 :prop Algorithme d'Euclide ¦ Si $a=bq+r$, alors $\text{PGCD}(a,b)=\text{PGCD}(b,r)$. On divise jusqu'au reste nul : le PGCD est le **dernier reste non nul**.

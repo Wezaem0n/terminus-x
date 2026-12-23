@@ -1,5 +1,13 @@
 @intro
 Un drone, un jeu vidéo, un IRM : tout se passe en trois dimensions. Bonne nouvelle, les vecteurs du plan s'y transportent sans effort. Mauvaise nouvelle : dans l'espace, deux droites peuvent ne pas se couper **sans être parallèles**.
+@zero
+# Ajouter une dimension ¦ Sur une feuille, deux nombres suffisent pour repérer un point. Dans une chambre, il en faut un troisième : la hauteur. Un point s'écrit donc $(x;y;z)$. ¦ Bonne nouvelle : presque tout ce que tu sais sur les vecteurs marche encore, avec une coordonnée de plus.
+# Se déplacer avec des flèches ¦ $\overrightarrow{AB}$ est le trajet de $A$ vers $B$. On l'obtient par **arrivée moins départ**. De $A(1;0;2)$ à $B(3;1;1)$ : $(2;1;-1)$.
+# Une flèche fait une droite, deux flèches font un plan ¦ Avec **une** flèche $\vec u$, et le droit de l'allonger, la raccourcir ou la retourner, tu parcours une **droite**. ¦ Avec **deux** flèches de directions différentes, tu peux aller partout sur une table : un **plan**. Tout déplacement s'écrit « un peu de $\vec u$ plus un peu de $\vec v$ » : $a\vec u+b\vec v$. C'est une **combinaison linéaire**. ¦ Avec une **troisième** flèche qui sort de la table, tu atteins tout l'espace.
+# Colinéaires, coplanaires ¦ Deux vecteurs **colinéaires** ont la même direction : l'un est un multiple de l'autre. $(2;1;-1)$ et $(4;2;-2)$ : oui, fois 2. ¦ Trois vecteurs **coplanaires** tiennent dans une même table : l'un se fabrique avec les deux autres.
+? $(1;2;3)$ et $(2;4;5)$ sont-ils colinéaires ? ¦ $1\to2$ et $2\to4$ : fois 2. Mais $3\to5$ : non. Pas colinéaires.
+# La nouveauté qui surprend ¦ Dans un plan, deux droites non parallèles se croisent toujours. Dans l'espace, **non** : pense à une route et à un pont qui passe au-dessus. Ni parallèles, ni sécantes : elles sont **non coplanaires**. C'est le piège du chapitre.
+? Comment prouver que trois points $A$, $B$, $C$ sont alignés ? ¦ On montre que $\overrightarrow{AB}$ et $\overrightarrow{AC}$ sont colinéaires.
 @cours
 ## Vecteurs
 :def Combinaison linéaire ¦ $\vec w=a\vec u+b\vec v$. Deux vecteurs sont **colinéaires** si l'un est multiple de l'autre. Trois vecteurs sont **coplanaires** si l'un est combinaison linéaire des deux autres.

@@ -1,6 +1,15 @@
 @intro
 Ton écran ne contient que trois couleurs de lumière : rouge, vert, bleu. Regarde-le avec une goutte d'eau, tu les verras. Alors, d'où vient le jaune ?
 La couleur n'est pas dans l'objet. Elle dépend de la **lumière** qui l'éclaire, de ce que la matière **absorbe**, et de ton **œil**.
+@zero
+# Les couleurs n'existent pas vraiment ¦ La lumière est une onde, avec des longueurs d'onde différentes. La **couleur**, elle, est fabriquée par ton cerveau. Un chien, une abeille et toi ne voyez pas la même fleur.
+# Trois capteurs suffisent ¦ Au fond de l'œil, trois sortes de **cônes** réagissent surtout au rouge, au vert et au bleu. Ton cerveau compare les trois signaux. Rouge et vert excités ensemble : il voit du **jaune**, même s'il n'y a aucune lumière jaune.
+# Ajouter de la lumière ¦ Regarde ton écran à la loupe : seulement des points rouges, verts et bleus. En mélangeant des **lumières**, on **ajoute**. Rouge + vert = jaune. Rouge + bleu = magenta. Vert + bleu = cyan. Les trois = **blanc**. C'est la **synthèse additive**.
+fig rvb
+# Enlever de la lumière ¦ Une peinture ne produit pas de lumière : elle en **mange** une partie. Une tomate reçoit du blanc, absorbe le vert et le bleu, et renvoie le rouge. ¦ Mélanger des peintures, c'est enlever de plus en plus de lumière : à la fin, on obtient du noir. C'est la **synthèse soustractive** : cyan, magenta, jaune, comme dans une imprimante.
+# Le raisonnement à faire à chaque fois ¦ Quelle lumière **arrive** ? Laquelle est **absorbée** ? Que **reste**-t-il ? ¦ Une tomate rouge éclairée en vert : il arrive du vert, elle l'absorbe, il ne reste rien. Elle paraît **noire**.
+? Un citron jaune éclairé par une lumière rouge : quelle couleur ? ¦ Le jaune renvoie le rouge et le vert. Il n'arrive que du rouge : il paraît **rouge**.
+? Un filtre magenta laisse passer rouge et bleu. Que devient une lumière cyan (vert + bleu) ? ¦ Le vert est arrêté, le bleu passe : il reste du **bleu**.
 @cours
 ## Voir en trois couleurs
 :def Trichromie ¦ La rétine contient trois types de cônes, surtout sensibles au rouge, au vert et au bleu. Le cerveau fabrique toutes les couleurs à partir de ces trois signaux.

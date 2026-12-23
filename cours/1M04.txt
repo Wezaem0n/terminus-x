@@ -2,6 +2,17 @@
 Un ballon, un jet d'eau, un bénéfice qui grimpe puis retombe : dès qu'une grandeur monte puis redescend de façon symétrique, une fonction du second degré n'est pas loin.
 En seconde, tu savais résoudre $ax+b=0$. Ici, on ajoute un terme en $x^2$, et tout change : l'équation peut avoir deux solutions, une seule, ou aucune. Les Babyloniens savaient déjà en résoudre il y a près de 4 000 ans, avec la même idée que toi : **compléter un carré**.
 À la fin du chapitre, tu sauras résoudre n'importe quelle équation du second degré, étudier le signe d'un trinôme et trouver un maximum sans rien tracer.
+@zero
+# Où rencontre-t-on ces fonctions ? ¦ Lance un ballon : il monte, ralentit, s'arrête un instant tout en haut, puis redescend. Sa hauteur en fonction du temps dessine une courbe en forme d'arche : une **parabole**. ¦ Une droite ($ax+b$) ne sait pas faire demi-tour. Pour tourner, il faut un carré : c'est le rôle du $x^2$.
+# Lire l'écriture $ax^2+bx+c$ ¦ $a$, $b$ et $c$ sont des nombres connus, qu'on appelle les **coefficients**. $x$ est la variable. ¦ Dans $3x^2-5x+2$ : $a=3$ (devant $x^2$), $b=-5$ (devant $x$, **avec son signe**), $c=2$ (tout seul). ¦ Dans $x^2-4$ : $a=1$ (on ne l'écrit pas), $b=0$ (il n'y a pas de $x$), $c=-4$.
+? Donne $a$, $b$ et $c$ pour $-x^2+7x$. ¦ $a=-1$, $b=7$, $c=0$.
+# Résoudre, c'est chercher quand ça touche le sol ¦ « Résoudre $f(x)=0$ » veut dire : pour quels $x$ la courbe coupe-t-elle l'axe horizontal ? Une arche peut le couper **deux** fois, le frôler **une** fois, ou ne **jamais** le toucher. Voilà pourquoi il y a trois cas. Ces valeurs de $x$ s'appellent les **racines**.
+fig parab
+# L'idée géniale : fabriquer un carré ¦ Résoudre $(x-3)^2=16$ est facile. Un nombre dont le carré vaut 16, c'est $4$ ou $-4$. Donc $x-3=4$ ou $x-3=-4$, soit $x=7$ ou $x=-1$. ¦ Et $x^2-6x-7=0$ ? Ça a l'air plus dur. Mais regarde : $(x-3)^2=x^2-6x+9$. Donc $x^2-6x=(x-3)^2-9$. L'équation devient $(x-3)^2-9-7=0$, c'est-à-dire $(x-3)^2=16$. C'est la **même** équation que juste avant ! ¦ Toujours prendre la **moitié** du nombre devant $x$ : pour $-6x$, c'est $-3$.
+? Transforme $x^2+10x$ en carré moins un nombre. ¦ La moitié de $10$ est $5$. $(x+5)^2=x^2+10x+25$, donc $x^2+10x=(x+5)^2-25$.
+# Et le fameux $\Delta$ ? ¦ Refaire ce calcul à chaque fois est long. Des gens l'ont fait une fois pour toutes avec des lettres. À la fin, tout dépend d'un seul nombre, appelé **discriminant** et noté $\Delta$ (delta) : $\Delta=b^2-4ac$. ¦ Pourquoi décide-t-il de tout ? Parce qu'il se retrouve sous une racine carrée. S'il est positif, la racine existe, et on a deux solutions ($+$ et $-$). S'il est nul, $+0$ et $-0$ donnent la même. S'il est négatif, la racine n'existe pas : aucune solution.
+# Un exemple complet, sans sauter d'étape ¦ $2x^2-7x+3=0$. ¦ **1.** Je lis : $a=2$, $b=-7$, $c=3$. ¦ **2.** $\Delta=(-7)^2-4\times2\times3=49-24=25$. Attention : $(-7)^2=+49$. ¦ **3.** $25>0$ : deux solutions, et $\sqrt{25}=5$. ¦ **4.** $-b=+7$. Donc $x_1=\frac{7-5}{4}=\frac12$ et $x_2=\frac{7+5}{4}=3$. ¦ **5.** Je vérifie : $2\times9-7\times3+3=18-21+3=0$. C'est bon.
+# Les pièges ¦ Oublier le signe de $b$. Écrire $-7^2=-49$ au lieu de $(-7)^2=49$. Diviser par $a$ au lieu de $2a$. Neuf erreurs sur dix viennent de là.
 @cours
 ## Forme développée, forme canonique
 :def Trinôme du second degré ¦ C'est une fonction qui s'écrit $f(x)=ax^2+bx+c$, avec $a\neq 0$. Sa courbe est une **parabole** : tournée vers le haut si $a>0$, vers le bas si $a<0$.

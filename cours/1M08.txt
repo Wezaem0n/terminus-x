@@ -1,6 +1,15 @@
 @intro
 Quelle forme donner à une canette pour utiliser le moins de métal ? À quel moment la concentration d'un médicament est-elle maximale ? Ces questions ont la même réponse : **là où la pente s'annule en changeant de signe**.
 Tu sais maintenant calculer une dérivée. Ce chapitre te montre pourquoi c'est si puissant : un simple tableau de signes de $f'$ te donne toute l'allure de $f$.
+@zero
+# Ce que tu sais déjà ¦ $f'(x)$ donne la **pente** de la courbe au point d'abscisse $x$. Ce chapitre utilise une idée de randonneur : si la pente est positive, tu montes. Si elle est négative, tu descends.
+# La règle, en images ¦ $f'(x)>0$ : la courbe **monte**, $f$ est **croissante**. ¦ $f'(x)<0$ : elle **descend**, $f$ est **décroissante**. ¦ $f'(x)=0$ : terrain plat. Souvent un sommet ou un creux, mais pas toujours : une pente peut s'aplatir un instant puis remonter.
+# Donc, au lieu de tracer, on cherche un signe ¦ Étudier les variations de $f$ revient à répondre à une seule question : **où $f'$ est-elle positive, où est-elle négative ?** C'est une étude de signe, comme tu en fais depuis la seconde.
+# Un exemple du début à la fin ¦ $f(x)=x^3-3x$. ¦ **1. Je dérive** : $f'(x)=3x^2-3$. ¦ **2. Je cherche quand elle s'annule** : $3x^2=3$, donc $x^2=1$, donc $x=1$ ou $x=-1$. ¦ **3. Je cherche son signe** : c'est un trinôme avec $a=3>0$, donc positif à l'extérieur des racines et négatif entre elles. Vérifie avec $x=0$ : $f'(0)=-3$, bien négatif. ¦ **4. Je traduis** : $f$ monte jusqu'à $-1$, descend de $-1$ à $1$, puis remonte. ¦ **5. Je calcule les hauteurs** : $f(-1)=2$ et $f(1)=-2$.
+fig varia
+# Lire un tableau de variations ¦ Ligne du haut : les valeurs de $x$. Ligne du milieu : le signe de $f'$. Ligne du bas : des flèches qui montent ou descendent, avec les **valeurs de $f$** au bout. Le tableau n'est qu'un résumé des cinq étapes.
+? $f'(x)=2x-8$. Où $f$ est-elle décroissante ? ¦ $2x-8<0$ quand $x<4$. Donc $f$ descend jusqu'à $4$, puis monte : elle a un minimum en $4$.
+# À quoi ça sert ? ¦ « Quel prix rapporte le plus ? » « Quelle boîte contient le plus ? » On écrit la quantité comme une fonction, on dérive, on cherche où la pente s'annule en passant de $+$ à $-$ : c'est le **maximum**. ¦ Piège : la dérivée te donne **où** ($x$). La valeur maximale, elle, est $f(x)$. Relis toujours la question.
 @cours
 ## Signe de la dérivée et variations
 :prop Théorème fondamental ¦ Soit $f$ dérivable sur un intervalle $I$.

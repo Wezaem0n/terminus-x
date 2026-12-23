@@ -1,5 +1,13 @@
 @intro
 À Königsberg, sept ponts relient quatre quartiers. Peut-on se promener en passant une seule fois sur chacun ? En 1736, Euler répond en oubliant la ville : il ne garde que des points et des traits. Il vient d'inventer les graphes, et ton GPS lui doit tout.
+@zero
+# Des points et des traits ¦ Un réseau de métro, tes amis sur une app, des villes reliées par des routes. Peu importe la forme exacte : ce qui compte, c'est **qui est relié à qui**. On dessine des **sommets** (points) et des **arêtes** (traits). C'est un **graphe**.
+# Le vocabulaire, sur un exemple ¦ Le **degré** d'un sommet : le nombre d'arêtes qui en partent (ton nombre d'amis). ¦ Une **chaîne** : un trajet. Sa longueur : le nombre d'arêtes. ¦ **Connexe** : on peut aller de partout à partout. ¦ **Complet** : tout le monde est relié à tout le monde. ¦ **Orienté** : les traits sont des flèches, comme « suivre » quelqu'un sans qu'il te suive.
+# Les poignées de main ¦ Additionne tous les degrés : chaque arête a deux bouts, elle est comptée deux fois. Donc la somme des degrés vaut $2\times$ le nombre d'arêtes. Elle est toujours **paire**.
+? 5 personnes peuvent-elles avoir chacune exactement 3 amis dans le groupe ? ¦ Somme : $15$, impaire. Impossible.
+# Dessiner sans lever le crayon ¦ Peut-on passer une seule fois par chaque trait ? Quand tu traverses un sommet, tu arrives et tu repars : cela utilise 2 traits. Donc tous les degrés doivent être **pairs**, sauf éventuellement au départ et à l'arrivée. ¦ Euler (1736) : c'est possible si le graphe est connexe et a **0 ou 2** sommets de degré impair.
+# Le graphe dans un tableau ¦ On met 1 en ligne $i$, colonne $j$ si $i$ est relié à $j$, et 0 sinon. C'est la **matrice d'adjacence** $M$. ¦ Le cadeau : dans $M^2$, la case $(i,j)$ compte les trajets de **2** étapes de $i$ à $j$. Dans $M^3$, ceux de 3 étapes. Pourquoi ? Multiplier, c'est ajouter, pour chaque étape intermédiaire $k$, « $i$ vers $k$ » fois « $k$ vers $j$ ».
+? $M^4$ a un 7 en ligne 1, colonne 3. Sens ? ¦ Il y a 7 trajets de longueur 4 entre le sommet 1 et le sommet 3.
 @cours
 ## Vocabulaire
 :def Graphe ¦ Des **sommets** reliés par des **arêtes**. **Ordre** : nombre de sommets. **Degré** d'un sommet : nombre d'arêtes qui en partent.

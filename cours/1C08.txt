@@ -1,6 +1,16 @@
 @intro
 Un litre d'essence pèse 750 g et rejette pourtant **2,3 kg** de CO₂. Magie ? Non : le carbone est allé chercher de l'oxygène dans l'air.
 Ce chapitre explique d'où vient l'énergie d'une flamme, et pourquoi tous les combustibles ne se valent pas pour le climat.
+@zero
+# Brûler, c'est quoi ? ¦ Une **combustion** est une réaction avec le dioxygène de l'air qui dégage beaucoup d'énergie. Il faut trois choses : un **combustible** (ce qui brûle), un **comburant** (en général $\text O_2$) et une étincelle pour démarrer. Enlève-en une, le feu s'éteint : c'est ce que font les pompiers.
+# Que reste-t-il après ? ¦ Le bois ne « disparaît » pas. Ses carbones partent en $\text{CO}_2$, ses hydrogènes en $\text H_2\text O$ (vapeur). Des gaz invisibles : voilà pourquoi on a l'impression que tout s'est envolé.
+# Équilibrer sans deviner ¦ Propane : $\text C_3\text H_8+\text O_2\to\text{CO}_2+\text H_2\text O$. ¦ **1. Le carbone** : 3 à gauche, donc $3\,\text{CO}_2$. ¦ **2. L'hydrogène** : 8 à gauche, donc $4\,\text H_2\text O$. ¦ **3. L'oxygène en dernier** : à droite, $3\times2+4=10$ atomes, donc $5\,\text O_2$. ¦ $\text C_3\text H_8+5\,\text O_2\to3\,\text{CO}_2+4\,\text H_2\text O$.
+? Équilibre la combustion du méthane $\text{CH}_4$. ¦ C : 1 $\text{CO}_2$. H : 2 $\text H_2\text O$. O : $2+2=4$, donc 2 $\text O_2$. $\text{CH}_4+2\,\text O_2\to\text{CO}_2+2\,\text H_2\text O$.
+# D'où vient la chaleur ? ¦ Beaucoup pensent que l'énergie est « dans » les liaisons et sort quand on les casse. C'est l'**inverse**. **Casser** une liaison **coûte** de l'énergie, comme séparer deux aimants. **En former** une en **libère**. ¦ Dans une combustion, on casse les anciennes liaisons (dépense), puis on en forme de nouvelles, plus solides (gain plus grand). La différence, c'est la chaleur.
+fig liaisons
+# Le calcul ¦ On additionne les énergies des liaisons **rompues**, on soustrait celles des liaisons **formées**. Pour le méthane : $+2\,648-3\,460=-812$ kJ par mole. ¦ Le signe **moins** veut dire : le système **perd** cette énergie, il la donne à l'extérieur. Ça chauffe. On dit **exothermique**.
+# Comparer des carburants ¦ Le **pouvoir calorifique** est l'énergie libérée par kilogramme : bois environ 15 MJ/kg, essence 44, dihydrogène 120. ¦ Mais il faut aussi compter le $\text{CO}_2$. Le bois en rejette, mais l'arbre l'avait capté quelques années plus tôt. Le pétrole libère un carbone enfoui depuis des millions d'années : il s'**ajoute** à l'atmosphère.
+? 2 kg de bois à 15 MJ/kg : énergie libérée ? ¦ 30 MJ. En moyenne sur une heure, cela fait environ 8 kW de chauffage.
 @cours
 ## Écrire une combustion
 :def Combustion ¦ Réaction d'oxydo-réduction entre un combustible et un comburant (souvent O₂), qui libère de l'énergie. Complète, elle ne donne que CO₂ et H₂O.

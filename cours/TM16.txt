@@ -1,5 +1,15 @@
 @intro
 Un casino ne sait pas ce que tu vas faire ce soir. Mais il sait très bien combien il aura gagné à la fin de l'année. Ce n'est pas de la magie, c'est la **loi des grands nombres** : ce qui est incertain une fois devient presque sûr un million de fois.
+@zero
+# Le hasard finit-il par obéir ? ¦ Lance une pièce 10 fois : 7 piles, ça n'étonne personne. Lance-la 10 000 fois : 7 000 piles, tu soupçonnes une triche. Tu connais donc déjà la **loi des grands nombres** : plus on répète, plus la moyenne observée se rapproche de la vraie moyenne.
+fig hist
+# Une garantie, même sans rien savoir ¦ Peut-on dire **combien** il est rare d'être loin de la moyenne ? Oui, avec un seul renseignement, la variance $V$ (qui mesure la dispersion). C'est l'inégalité de **Bienaymé-Tchebychev** : $P(|X-E(X)|\geq\delta)\leq\frac V{\delta^2}$. ¦ Traduction : « la probabilité d'être à une distance $\delta$ ou plus de la moyenne ne dépasse pas ceci ». $|X-E(X)|$ est l'écart à la moyenne, $\delta$ (« delta ») est l'écart que tu choisis.
+# Un exemple ¦ Une usine fait des paquets de 500 g en moyenne, variance 4. Probabilité de se tromper de 10 g ou plus ? Au maximum $\frac4{10^2}=0{,}04$. Moins de $4\,\%$, **quelle que soit** la loi. ¦ C'est une borne prudente : la vraie valeur est souvent bien plus petite. C'est le prix à payer pour une règle qui marche tout le temps.
+? $V=9$. Que garantit l'inégalité pour un écart d'au moins 6 ? ¦ $\frac9{36}=0{,}25$ au maximum.
+# Avec une moyenne de $n$ essais ¦ La variance de la moyenne est $\frac Vn$ : elle est divisée par le nombre d'essais. En remplaçant : $P(|M_n-\mu|\geq\delta)\leq\frac V{n\delta^2}$. Le $n$ est **en bas** : quand il grandit, la probabilité tombe à zéro. Voilà la loi des grands nombres, prouvée en une ligne.
+# Combien d'essais faut-il ? ¦ C'est la question type. On veut une erreur de moins de $\delta$ avec une sûreté de $95\,\%$ : on écrit $\frac V{n\delta^2}\leq0{,}05$ et on isole $n$.
+? Pièce équilibrée ($V=0{,}25$), $\delta=0{,}1$, risque $5\,\%$. Combien de lancers ? ¦ $n\geq\frac{0{,}25}{0{,}05\times0{,}01}=500$.
+# L'erreur du joueur ¦ Après 10 piles, face n'est **pas** « en retard ». La pièce n'a pas de mémoire. La moyenne se rapproche de $\frac12$ parce que ces 10 piles sont noyées dans la masse, pas parce qu'elles sont compensées.
 @cours
 ## Bienaymé-Tchebychev
 :prop Inégalité ¦ Pour tout $\delta>0$ : $P(|X-E(X)|\geq\delta)\leq\frac{V(X)}{\delta^2}$.

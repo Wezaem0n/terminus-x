@@ -1,6 +1,15 @@
 @intro
 Deux élèves mesurent $g$ : l'un trouve 9,7, l'autre 9,83. Qui a raison ? Sans incertitude, la question n'a **aucun sens**.
 Mesurer, ce n'est pas trouver un nombre. C'est donner un nombre et dire à quel point on peut lui faire confiance.
+@zero
+# Deux mesures ne tombent jamais pareil ¦ Mesure dix fois la longueur de ta table au millimètre : tu n'auras pas dix fois le même nombre. Ce n'est pas que tu es mauvais, c'est que **toute mesure est un peu floue**. Le but n'est pas d'éviter ce flou, mais de le chiffrer.
+# L'incertitude, c'est la largeur du flou ¦ Dire « la table fait $120{,}3$ cm » est incomplet. Dire « $120{,}3$ cm, à environ $0{,}2$ cm près » est honnête. Ce $0{,}2$ s'appelle l'**incertitude-type** et se note $u$. ¦ Erreur et incertitude ne sont pas la même chose. L'erreur est l'écart avec la vraie valeur, qu'on ne connaît pas. L'incertitude est ce qu'on peut estimer.
+# Premier cas : j'ai plusieurs mesures ¦ On fait la **moyenne** : c'est la meilleure estimation. Puis on regarde si les mesures sont serrées ou étalées. La calculatrice donne un nombre pour cela, l'**écart type** $s$. ¦ Plus on a de mesures, plus la moyenne est sûre : on divise $s$ par $\sqrt n$. Avec 4 fois plus de mesures, le flou est seulement 2 fois plus petit.
+fig hist
+# Deuxième cas : une seule mesure ¦ On regarde l'instrument. Une règle graduée en millimètres ne permet pas de faire mieux que le millimètre. La notice d'un appareil indique souvent sa tolérance.
+? Même appareil, 9 mesures, $s=0{,}6$ cm. Incertitude de la moyenne ? ¦ $\frac{0{,}6}{\sqrt9}=0{,}2$ cm.
+# Écrire sans mentir ¦ $L=120{,}3478$ cm avec $u=0{,}2$ cm est absurde : si le chiffre des dixièmes est flou, ceux d'après n'ont aucun sens. On arrondit au même niveau : $L=120{,}3$ cm.
+# Comparer à une valeur connue ¦ Tu trouves $9{,}6$ pour $g$, au lieu de $9{,}8$. Est-ce raté ? Ça dépend du flou ! Si $u=0{,}15$, l'écart ($0{,}2$) est à peine plus grand que le flou : tout va bien. Si $u=0{,}01$, l'écart vaut 20 fois le flou : quelque chose cloche. On compare toujours **l'écart** à **l'incertitude**.
 @cours
 ## Évaluer une incertitude
 :def Incertitude-type ¦ $u(x)$ estime la dispersion des valeurs qu'on pourrait raisonnablement attribuer à $x$.

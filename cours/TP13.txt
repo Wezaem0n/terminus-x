@@ -1,5 +1,14 @@
 @intro
 Éclaire un métal avec une lumière rouge très puissante : rien. Avec une lumière ultraviolette très faible : des électrons s'échappent aussitôt. Impossible à comprendre avec des ondes. En 1905, Einstein propose que la lumière arrive par **grains**.
+@zero
+# Une expérience qui rendait fou ¦ Éclaire du métal : des électrons peuvent en sortir. Normal. Mais avec de la lumière **rouge**, même très forte, rien ne sort. Avec un peu d'**ultraviolet**, ça marche tout de suite. Si la lumière était seulement une vague, une vague énorme devrait suffire. Mystère, jusqu'à Einstein en 1905.
+# La réponse : des grains ¦ La lumière arrive par paquets, les **photons**. L'énergie de chacun est $E=h\nu$ : elle dépend de la fréquence $\nu$ (« nu »), donc de la couleur, pas de l'intensité. Une lumière forte, c'est **plus de** photons, pas des photons plus forts.
+# Le distributeur ¦ Pour sortir du métal, un électron doit payer un prix fixe : le **travail d'extraction** $W$. Chaque électron n'absorbe **qu'un seul** photon. ¦ Photon trop faible : il ne sort pas. Même mille photons trop faibles ne servent à rien, comme mille pièces refusées par une machine. ¦ Photon assez fort : il sort, et garde la monnaie sous forme de vitesse. $E_c=h\nu-W$.
+fig photo
+? $W=2$ eV. Un photon de 5 eV arrive. Énergie de l'électron qui sort ? ¦ $5-2=3$ eV.
+? Avec des photons de $1{,}5$ eV, on double l'intensité. Que se passe-t-il ? ¦ Rien : deux fois plus de photons, mais chacun est encore trop faible.
+# L'électronvolt ¦ Le joule est beaucoup trop gros pour un photon. On utilise l'**électronvolt** : $1$ eV $=1{,}6\times10^{-19}$ J. Un photon visible vaut entre $1{,}5$ et 3 eV. ¦ Raccourci pratique : $E(\text{eV})\approx\frac{1240}{\lambda(\text{nm})}$.
+# Où tu t'en sers ¦ Panneau solaire, capteur de téléphone, porte automatique : un photon arrive, un électron part, un courant circule. Une LED fait l'inverse : un électron perd de l'énergie, un photon sort. ¦ Et la preuve que la lumière est aussi une onde ? Les interférences. Elle est les deux, ou plutôt ni tout à fait l'une, ni tout à fait l'autre.
 @cours
 ## Le photon
 :def Photon ¦ Grain de lumière d'énergie $E=h\nu=\frac{hc}\lambda$, avec $h=6{,}63\times10^{-34}$ J·s. Pratique : $E(\text{eV})\approx\frac{1240}{\lambda(\text{nm})}$.

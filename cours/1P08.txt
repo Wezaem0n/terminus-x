@@ -1,6 +1,15 @@
 @intro
 Ton œil, un appareil photo, une loupe et un vidéoprojecteur sont le même objet : une lentille convergente et un écran, à des distances différentes.
 Une seule relation, celle de **conjugaison**, suffit pour prévoir où se forme l'image, sa taille et son sens.
+@zero
+# Pourquoi une loupe grossit-elle ? ¦ La lumière va tout droit… sauf quand elle change de matière. En entrant dans le verre, elle **tourne** un peu. Une **lentille** est un morceau de verre taillé pour que tous les rayons tournent juste comme il faut et se rejoignent.
+# Objet, image ¦ Chaque point d'un **objet** envoie de la lumière dans toutes les directions. La lentille récupère ces rayons et les fait se croiser en un nouveau point : l'**image**. Si tu places un écran là, tu vois l'objet. C'est ainsi que marchent ton œil et l'appareil photo.
+# Le foyer ¦ Mets une loupe au soleil : la lumière se concentre en un point brûlant. Le soleil est si loin que ses rayons arrivent **parallèles**. Le point où ils se rejoignent s'appelle le **foyer image**, $F'$. La distance entre la lentille et $F'$ est la **distance focale** $f'$. Petite $f'$ : lentille puissante. ¦ De l'autre côté, à la même distance, se trouve l'autre foyer, $F$.
+# Trois rayons pour tout construire ¦ Depuis le haut de l'objet : ¦ **1.** Celui qui passe par le **centre** de la lentille continue tout droit. ¦ **2.** Celui qui arrive **parallèle** à l'axe repart vers $F'$. ¦ **3.** Celui qui passe par $F$ ressort parallèle à l'axe. ¦ Deux suffisent : là où ils se croisent, c'est le haut de l'image.
+fig lentille
+# Fais varier la distance ¦ Objet **loin** : image petite, renversée, près du foyer. C'est l'appareil photo. ¦ Objet qui **se rapproche** : l'image s'éloigne et grandit. C'est le vidéoprojecteur. ¦ Objet **plus près que le foyer** : les rayons ne se croisent plus. Ton œil les prolonge en arrière et voit une image droite et agrandie. On la dit **virtuelle** : impossible de la mettre sur un écran. C'est la loupe.
+# Les signes de la formule ¦ La barre au-dessus de $\overline{OA}$ veut dire « avec un signe ». On compte comme sur un axe : à droite de la lentille, positif ; à gauche, négatif. L'objet est presque toujours à gauche, donc $\overline{OA}$ est **négatif**. Presque toutes les erreurs viennent de cet oubli.
+? Un objet est à 30 cm devant la lentille. Que vaut $\overline{OA}$ ? ¦ $-30$ cm. Il est à gauche.
 @cours
 ## Lentille mince convergente
 :def Vocabulaire ¦ **Centre optique** $O$ : un rayon qui y passe n'est pas dévié. **Foyer image** $F'$ : les rayons parallèles à l'axe y convergent. **Foyer objet** $F$ : symétrique de $F'$. **Distance focale** : $f'=\overline{OF'}$, en mètres.

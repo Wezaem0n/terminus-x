@@ -1,5 +1,14 @@
 @intro
 Voici, pour beaucoup, la plus belle formule des mathématiques : $\text e^{i\pi}+1=0$. Elle n'a rien de mystique. Elle dit qu'un demi-tour envoie $1$ sur $-1$. Et derrière elle, toutes les formules de trigo deviennent faciles à retrouver.
+@zero
+# Rappel ¦ Un complexe de module 1 est un point du cercle de rayon 1 : $\cos\theta+i\sin\theta$. Quand on **multiplie** deux de ces points, les angles **s'ajoutent**.
+# Une fonction qui transforme + en × ? ¦ Tu en connais une : l'exponentielle, $\text e^{a+b}=\text e^a\times\text e^b$. La ressemblance est trop belle. Euler a donc décidé d'écrire $\cos\theta+i\sin\theta=\text e^{i\theta}$. ¦ Lis $\text e^{i\theta}$ comme : « le point du cercle à l'angle $\theta$ ».
+? Où est $\text e^{i\pi}$ ? ¦ Un demi-tour : au point $-1$. D'où la célèbre formule $\text e^{i\pi}+1=0$.
+fig cplx
+# Plus jamais de formules par cœur ¦ $\cos(a+b)$ ? Écris $\text e^{i(a+b)}=\text e^{ia}\text e^{ib}$ et développe : $(\cos a+i\sin a)(\cos b+i\sin b)$. La partie réelle : $\cos a\cos b-\sin a\sin b$. Voilà la formule. La partie imaginaire te donne celle de $\sin(a+b)$ en cadeau.
+# Moivre : tourner $n$ fois ¦ $(\text e^{i\theta})^n=\text e^{in\theta}$ : $n$ fois l'angle. Exemple : $(1+i)^8$. On écrit $1+i=\sqrt2\,\text e^{i\pi/4}$. À la puissance 8 : $(\sqrt2)^8\,\text e^{2i\pi}=16$. Essaie en développant, tu apprécieras.
+? $\left(\text e^{i\pi/6}\right)^3$ ? ¦ $\text e^{i\pi/2}=i$ : trois fois 30 degrés font un quart de tour.
+# Euler : retrouver le cosinus ¦ $\text e^{i\theta}$ est en haut, $\text e^{-i\theta}$ est son reflet en bas. Si on les ajoute, les hauteurs s'annulent et il reste deux fois l'horizontale : $\text e^{i\theta}+\text e^{-i\theta}=2\cos\theta$. ¦ Cela permet de transformer $\cos^3x$ (dur à intégrer) en une somme de cosinus simples. On appelle cela **linéariser**.
 @cours
 ## Exponentielle imaginaire
 :def Notation ¦ $\text e^{i\theta}=\cos\theta+i\sin\theta$. Forme exponentielle : $z=r\text e^{i\theta}$, $r>0$.

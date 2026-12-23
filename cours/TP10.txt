@@ -1,5 +1,14 @@
 @intro
 De la lumière plus de la lumière peut donner… de l'obscurité. C'est absurde pour des petites billes, évident pour des vagues. En 1801, Thomas Young l'observe, et la lumière devient une onde.
+@zero
+# La lumière ne va pas toujours tout droit ¦ Fais passer un laser par une fente fine comme un cheveu. Sur le mur, tu attends un petit point. Tu obtiens une **large** tache, entourée de taches plus petites. La lumière s'est étalée : c'est la **diffraction**. Elle arrive à toutes les ondes. C'est ainsi que tu entends quelqu'un derrière une porte.
+# Plus c'est étroit, plus ça s'étale ¦ C'est l'inverse de l'intuition. L'angle vaut environ $\theta=\frac\lambda a$, avec $\lambda$ la longueur d'onde et $a$ la largeur de la fente. Fente deux fois plus fine : tache deux fois plus large. ¦ Pour une porte ($a=1$ m) et la lumière ($\lambda=0{,}0000005$ m), l'angle est invisible. Pour un son de 1 m, il est énorme.
+? On remplace un laser rouge par un bleu (longueur d'onde plus courte). La tache ? ¦ Plus petite.
+# Lumière + lumière = noir ¦ Jette deux cailloux dans une mare. Là où deux bosses se rencontrent, la bosse est double. Là où une bosse rencontre un creux, plus rien. Voilà les **interférences**. ¦ Avec de la lumière et deux fentes, on voit donc des bandes claires (**constructives**) et des bandes noires (**destructives**).
+# Pourquoi clair ici et noir là ? ¦ Les deux ondes n'ont pas fait le même chemin. La différence s'appelle la **différence de marche** $\delta$. ¦ Si elle vaut 0, 1, 2… longueurs d'onde entières, bosse sur bosse : clair. ¦ Si elle vaut une demi-longueur de plus, bosse sur creux : noir.
+fig young
+# L'interfrange ¦ La distance entre deux bandes claires vaut $i=\frac{\lambda D}b$. $D$ : distance à l'écran. $b$ : écart entre les fentes. ¦ En mesurant $i$ avec une règle, on trouve $\lambda$, qui est de l'ordre du demi-millième de millimètre. On mesure l'invisible avec une règle d'écolier.
+? $\lambda=600$ nm et $\delta=900$ nm : clair ou noir ? ¦ $900=1{,}5\times600$ : un nombre et demi, donc noir.
 @cours
 ## Diffraction
 :def Diffraction ¦ Une onde s'étale quand elle passe par une ouverture dont la taille $a$ n'est pas trop grande devant $\lambda$.

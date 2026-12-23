@@ -1,6 +1,15 @@
 @intro
 Une pile, la rouille, l'eau de Javel et ta respiration ont un point commun : des **électrons changent de main**. Ce sont des réactions d'oxydo-réduction.
 Ce chapitre apprend deux gestes : écrire ces réactions, puis prévoir **combien** il reste de chaque espèce à la fin.
+@zero
+# Un échange d'électrons ¦ Un clou de fer plongé dans une solution bleue de cuivre se couvre d'un dépôt orange, et la solution pâlit. Que s'est-il passé ? Le fer a **donné** des électrons, les ions cuivre les ont **pris** et sont devenus du métal. C'est une réaction d'**oxydoréduction**.
+# Deux mots à ne plus confondre ¦ Le **réducteur** **donne** des électrons. L'**oxydant** les **prend**. ¦ Pour s’en souvenir : l’oxydant est un voleur d’électrons. ¦ Perdre des électrons s'appelle une **oxydation**, en gagner une **réduction**. Le réducteur est donc oxydé, et l'oxydant est réduit. Ça paraît tordu : il subit ce qu'il fait à l'autre.
+# Les couples ¦ Un ion cuivre $\text{Cu}^{2+}$ qui prend 2 électrons devient du cuivre $\text{Cu}$. Et inversement. Ce sont les deux visages d'une même chose, un **couple** : $\text{Cu}^{2+}/\text{Cu}$. On écrit toujours l'oxydant à gauche. ¦ La **demi-équation** : $\text{Cu}^{2+}+2e^-=\text{Cu}$. Vérifie les charges : $+2-2=0$, et le cuivre est neutre. C'est bon.
+# Assembler deux moitiés ¦ Fer : $\text{Fe}=\text{Fe}^{2+}+2e^-$ (il donne 2). Cuivre : $\text{Cu}^{2+}+2e^-=\text{Cu}$ (il prend 2). Autant donnés que pris : on additionne, les électrons disparaissent. $\text{Fe}+\text{Cu}^{2+}\to\text{Fe}^{2+}+\text{Cu}$. ¦ Si l'un donne 3 et l'autre prend 2, on multiplie pour arriver à 6 des deux côtés. Aucun électron ne reste seul.
+fig redox
+? L'aluminium donne 3 électrons, $\text{Ag}^+$ en prend 1. Combien de $\text{Ag}^+$ pour un aluminium ? ¦ Trois : $\text{Al}+3\,\text{Ag}^+\to\text{Al}^{3+}+3\,\text{Ag}$.
+# L'avancement : où en est la recette ? ¦ Recette : 2 tranches de pain + 1 tranche de fromage → 1 sandwich. Tu as 10 tranches de pain et 3 de fromage. Appelle $x$ le nombre de sandwichs faits. Il reste $10-2x$ de pain et $3-x$ de fromage. ¦ $x$ est l'**avancement**. On s'arrête quand quelque chose manque : le pain à $x=5$, le fromage à $x=3$. C'est donc $x=3$. Le fromage est le réactif **limitant**. Il reste 4 tranches de pain, en **excès**. ¦ En chimie, c'est exactement pareil, avec des moles.
+? Avec 5 mol de $\text H_2$ et 3 mol de $\text O_2$ pour $2\,\text H_2+\text O_2\to2\,\text H_2\text O$, quel est le limitant ? ¦ $5-2x=0$ donne $x=2{,}5$ ; $3-x=0$ donne $x=3$. Le plus petit gagne : $\text H_2$ est limitant, $x_{max}=2{,}5$ mol.
 @cours
 ## Échanger des électrons
 :def Oxydant, réducteur ¦ Un **oxydant** capte des électrons, un **réducteur** en cède. Ils forment un couple Ox/Red lié par une demi-équation : $\text{Ox}+n\,e^-=\text{Red}$.

@@ -1,5 +1,14 @@
 @intro
 En 1998, deux étudiants cherchent à classer les pages du Web. Leur idée : lâcher un internaute qui clique au hasard, éternellement, et regarder où il passe le plus de temps. Leur calcul s'appelle PageRank, leur entreprise Google, et leur outil une **chaîne de Markov**.
+@zero
+# Demain ne dépend que d'aujourd'hui ¦ S'il fait beau, il y a $80\,\%$ de chances qu'il fasse beau demain. S'il pleut, $40\,\%$. Peu importe le temps d'il y a trois jours. Un tel système est une **chaîne de Markov** : il a une mémoire d'un seul pas.
+# Le dessin ¦ Deux **états** : Beau, Pluie. Des flèches avec des probabilités. Beau→Beau $0{,}8$, Beau→Pluie $0{,}2$, Pluie→Beau $0{,}4$, Pluie→Pluie $0{,}6$. La somme des flèches qui **partent** d'un état vaut toujours 1.
+# Le tableau ¦ La **matrice de transition** : ligne = d'où je pars, colonne = où j'arrive. $P=\begin{pmatrix}0{,}8&0{,}2\\0{,}4&0{,}6\end{pmatrix}$. Chaque ligne fait 1.
+# Avancer d'un jour ¦ Aujourd'hui, $50\,\%$ beau et $50\,\%$ pluie. Demain beau ? Deux chemins : $0{,}5\times0{,}8+0{,}5\times0{,}4=0{,}6$. C'est un arbre de probabilités, et c'est aussi un produit de matrices : $\pi_1=\pi_0P$. Dans $n$ jours : $\pi_n=\pi_0P^n$.
+? Il fait beau ($100\,\%$). Probabilité de beau temps après-demain ? ¦ Beau-beau : $0{,}8\times0{,}8=0{,}64$. Pluie-beau : $0{,}2\times0{,}4=0{,}08$. Total $0{,}72$.
+# À très long terme ¦ Recommence longtemps : les probabilités cessent de bouger, et ne dépendent même plus du temps de départ. C'est l'**état stable** $\pi$, tel que $\pi=\pi P$. ¦ Pour le trouver : appelle $b$ la part de beau temps. Stable veut dire que ce qui sort est égal à ce qui entre : $0{,}2\,b=0{,}4(1-b)$, donc $b=\frac23$. Deux jours sur trois.
+fig markov
+# Google est né ainsi ¦ Imagine quelqu'un qui clique au hasard de page en page. Celles où il passe le plus souvent à long terme sont les plus importantes. C'est l'état stable d'une chaîne de Markov avec des milliards d'états.
 @cours
 ## Modèle
 :def Chaîne de Markov ¦ Système qui change d'état au hasard à chaque étape. La probabilité du prochain état ne dépend que de l'état **présent**, pas du passé.

@@ -1,5 +1,15 @@
 @intro
 « L'inflation ralentit » ne veut pas dire que les prix baissent : ils montent, mais moins vite. Dans cette phrase il y a une fonction, sa dérivée et la dérivée de sa dérivée. Savoir de quoi on parle, c'est comprendre ce chapitre.
+@zero
+# Des poupées russes ¦ $(3x+1)^5$, $\text e^{x^2}$, $\sqrt{x^2+4}$ : une fonction **dans** une autre. On les appelle des **composées**. ¦ Pour calculer $(3x+1)^5$, tu fais d'abord $3x+1$ (l'intérieur), puis la puissance 5 (l'extérieur).
+# Pourquoi on multiplie les vitesses ¦ Un engrenage A tourne 3 fois plus vite que ta main. Un engrenage B tourne 5 fois plus vite que A. Donc B tourne $3\times5=15$ fois plus vite que ta main. ¦ Pour des fonctions emboîtées, c'est pareil : **dérivée de l'extérieur** (en laissant l'intérieur tranquille) **fois dérivée de l'intérieur**.
+# Pas à pas ¦ $f(x)=(3x+1)^5$. ¦ Extérieur : $u^5$, sa dérivée est $5u^4$. On garde l'intérieur : $5(3x+1)^4$. ¦ Intérieur : $3x+1$, sa dérivée est $3$. ¦ Produit : $f'(x)=15(3x+1)^4$. ¦ L'erreur classique est d'oublier le $3$.
+? Dérive $\text e^{x^2}$. ¦ Extérieur : $\text e^{x^2}$ (l'exponentielle est sa propre dérivée). Intérieur : $2x$. Résultat : $2x\,\text e^{x^2}$.
+# Dériver deux fois ¦ $f'$ est elle aussi une fonction : on peut la dériver. On note $f''$ (« f seconde »). ¦ Si $f$ est une position, $f'$ est la vitesse et $f''$ l'**accélération** : à quelle vitesse la vitesse change.
+# Sourire ou grimace ¦ Une courbe **convexe** est en forme de bol ∪ : sa pente augmente sans arrêt. Une courbe **concave** est en forme de cloche ∩ : sa pente diminue. ¦ La pente augmente, cela veut dire que la dérivée de la pente est positive : $f''\geq0$. Voilà tout le lien. ¦ Attention : convexe n'a rien à voir avec croissante. Le bord gauche du bol descend, et il est convexe.
+fig convexe
+# Le point d'inflexion ¦ C'est l'endroit où l'on passe du bol à la cloche. En voiture, c'est l'instant où ton volant est tout droit entre un virage à gauche et un virage à droite. Là, $f''$ s'annule **en changeant de signe**.
+? $f(x)=x^3$ : où est-elle convexe ? ¦ $f'(x)=3x^2$, $f''(x)=6x$. Positive pour $x\geq0$ : bol à droite, cloche à gauche, inflexion en 0.
 @cours
 ## Dérivée d'une composée
 :prop Formule ¦ $(g\circ u)'=u'\times(g'\circ u)$. En particulier : $(\text e^u)'=u'\text e^u$, $(u^n)'=nu'u^{n-1}$, $(\sqrt u)'=\frac{u'}{2\sqrt u}$ (là où $u>0$).

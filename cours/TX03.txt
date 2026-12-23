@@ -1,5 +1,15 @@
 @intro
 Un nombre réel est un point sur une droite. Un nombre complexe est un point du **plan**. D'un coup, l'algèbre devient de la géométrie : additionner, c'est se déplacer ; multiplier par $i$, c'est tourner d'un quart de tour.
+@zero
+# Un nombre qui est un point ¦ $z=3+2i$ contient deux nombres : 3 et 2. Place le point $(3;2)$. Un nombre complexe est donc un **point du plan**. On dit que $z$ est l'**affixe** du point. ¦ Les réels sont sur l'axe horizontal, les multiples de $i$ sur l'axe vertical.
+# Ajouter, c'est se déplacer ¦ $z+(1+4i)$ : on avance de 1 et on monte de 4. Une addition est une **translation**. Et $z_B-z_A$ est le trajet de $A$ vers $B$.
+# Le module : à quelle distance ? ¦ $|z|$ est la distance du point à l'origine. Pythagore : $|3+4i|=\sqrt{9+16}=5$. ¦ Et $|z_B-z_A|$ est la distance $AB$. ¦ Donc « $|z-2|=3$ » se lit : « la distance de $M$ au point 2 vaut 3 ». C'est un **cercle**. Plus besoin de calcul.
+? Que représente $|z-1|=|z+1|$ ? ¦ Les points à égale distance de $1$ et de $-1$ : la médiatrice, ici l'axe vertical.
+# L'argument : dans quelle direction ? ¦ Pour décrire un point, on peut aussi dire « à 5 pas, dans telle direction ». La direction est un **angle**, mesuré depuis l'axe horizontal : c'est l'**argument**. ¦ $z=r(\cos\theta+i\sin\theta)$ : $r$ dit la distance, $\theta$ (« thêta ») la direction. C'est la **forme trigonométrique**.
+fig cplx
+# Trouver l'angle ¦ $z=1+i$. Distance : $\sqrt2$. On a donc $\cos\theta=\frac1{\sqrt2}$ et $\sin\theta=\frac1{\sqrt2}$ : $\theta=\frac\pi4$. ¦ Fais **toujours** un croquis : il évite de se tromper de quart de plan.
+? Module et argument de $-2$ ? ¦ Distance 2, tout à gauche : $\pi$. Un module n'est jamais négatif.
+# Multiplier, c'est tourner ¦ Multiplier par $i$ envoie $1$ sur $i$, puis sur $-1$ : un quart de tour. En général, on **multiplie** les distances et on **ajoute** les angles. Voilà le vrai sens de $i^2=-1$ : deux quarts de tour font un demi-tour.
 @cours
 ## Affixe et module
 :def Affixe ¦ $M(a;b)$ a pour affixe $z=a+ib$. Le vecteur $\overrightarrow{AB}$ a pour affixe $z_B-z_A$.

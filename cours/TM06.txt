@@ -1,5 +1,13 @@
 @intro
 Ce matin il faisait 5 °C, à midi 14 °C. Il y a donc eu un instant où il faisait exactement 10 °C. Évident ? Oui, parce que la température ne saute pas. Cette évidence est un théorème, et il permet de résoudre des équations qu'on ne sait pas résoudre.
+@zero
+# Dessiner sans lever le crayon ¦ Voilà l'idée d'une fonction **continue** : pas de saut. La température au fil de la journée est continue. Le prix d'un timbre selon le poids ne l'est pas : il saute d'un coup.
+# On ne saute pas par-dessus un étage ¦ À 6 h il fait 4 °C, à 14 h il fait 19 °C. A-t-il fait exactement 10 °C à un moment ? Oui, forcément : pour passer de 4 à 19 sans sauter, il faut passer par toutes les valeurs entre les deux. C'est le **théorème des valeurs intermédiaires** (TVI).
+# À quoi ça sert ? ¦ À prouver qu'une équation a une solution **même quand on ne sait pas la résoudre**. ¦ $x^3+x=5$ : pas de formule connue pour toi. Mais $f(x)=x^3+x$ est continue, $f(1)=2$ (trop petit) et $f(2)=10$ (trop grand). Donc quelque part entre 1 et 2, ça vaut 5.
+# Une seule solution ? ¦ Si en plus la fonction **monte toujours**, elle ne peut pas repasser par 5. La solution est donc **unique**. Les trois ingrédients à écrire : continue, strictement monotone, et 5 compris entre les deux valeurs du bout.
+# La trouver : le jeu du plus ou moins ¦ Entre 1 et 2 ? J'essaie le milieu : $f(1{,}5)=4{,}875$, trop petit. Donc entre $1{,}5$ et 2. Milieu : $f(1{,}75)\approx7{,}1$, trop grand. Entre $1{,}5$ et $1{,}75$. À chaque essai, l'intervalle est coupé en deux. C'est la **dichotomie**. En 10 étapes, il est mille fois plus petit.
+fig dicho
+? $f$ est continue sur $[0;3]$, $f(0)=-2$ et $f(3)=4$. Que peux-tu dire de $f(x)=0$ ? ¦ Il y a **au moins** une solution entre 0 et 3. Pour dire « exactement une », il faudrait savoir que $f$ est strictement croissante.
 @cours
 ## Continuité
 :def Continuité ¦ $f$ est continue en $a$ si $f(x)\to f(a)$ quand $x\to a$. Elle est continue sur $I$ si elle l'est en tout point : on trace sa courbe sans lever le crayon.

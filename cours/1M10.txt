@@ -1,6 +1,14 @@
 @intro
 Un test de dépistage est fiable à 95 %. Le tien est positif. Tu as donc 95 % de risques d'être malade ? **Non**, et parfois même beaucoup moins de la moitié. De nombreux médecins se trompent eux aussi sur cette question.
 Toute l'affaire tient à une distinction : la probabilité d'être positif *sachant* qu'on est malade n'est pas celle d'être malade *sachant* qu'on est positif. Ce chapitre t'apprend à ne plus jamais confondre les deux.
+@zero
+# Une information change tout ¦ Je lance un dé caché. Quelle chance d'avoir fait 6 ? $\frac16$. Je te souffle : « le résultat est pair ». Il ne reste que 2, 4 et 6. La chance devient $\frac13$. Le dé n'a pas changé, c'est **ce que tu sais** qui a changé. ¦ On écrit $P_{\text{pair}}(6)=\frac13$ et on lit : « probabilité de 6 **sachant que** c'est pair ».
+# On rétrécit le monde ¦ « Sachant $A$ » veut dire : oublie tout ce qui n'est pas dans $A$. Dans ce petit monde, quelle part occupe $B$ ? C'est ce qui est à la fois dans $A$ et dans $B$, divisé par $A$ : $P_A(B)=\frac{P(A\cap B)}{P(A)}$.
+# Un exemple avec un tableau ¦ 100 élèves : 60 filles, 40 garçons. 15 filles et 20 garçons jouent aux échecs. ¦ Parmi les **filles**, quelle part joue ? $\frac{15}{60}=25\,\%$. ¦ Parmi les **joueurs**, quelle part de filles ? $\frac{15}{35}\approx43\,\%$. ¦ Même nombre en haut, mais pas la même question ! $P_A(B)$ et $P_B(A)$ sont deux nombres différents. Les confondre est l'erreur classique, y compris au journal télévisé.
+# L'arbre : ta carte ¦ On dessine d'abord ce qui se passe (ou se sait) en premier, puis la suite. ¦ **Le long d'un chemin, on multiplie.** $30\,\%$ de pluie, et s'il pleut $80\,\%$ de chances d'être en retard : pluie **et** retard, $0{,}3\times0{,}8=0{,}24$. ¦ **Entre des chemins différents, on ajoute.** S'il ne pleut pas ($0{,}7$), $10\,\%$ de retard : $0{,}07$. En tout, retard : $0{,}24+0{,}07=0{,}31$.
+fig arbre
+? Avec ces nombres, tu es en retard. Quelle est la probabilité qu'il ait plu ? ¦ $\frac{0{,}24}{0{,}31}\approx0{,}77$. On compare le chemin « pluie et retard » à **tous** les chemins qui mènent au retard.
+# Indépendants ¦ Deux événements sont **indépendants** si savoir l'un ne change rien à l'autre : la couleur de tes chaussettes et le résultat du dé. Dans ce cas seulement, $P(A\cap B)=P(A)\times P(B)$. ¦ Ne confonds pas avec **incompatibles**, qui veut dire « impossibles en même temps ». Pile et face sur un même lancer sont incompatibles, et donc très dépendants : si c'est pile, tu sais que ce n'est pas face.
 @cours
 ## Probabilité conditionnelle
 :def Sachant que ¦ Si $P(A)\neq0$, la probabilité de $B$ sachant $A$ est $$P_A(B)=\frac{P(A\cap B)}{P(A)}.$$ On se restreint aux cas où $A$ est réalisé.

@@ -1,5 +1,15 @@
 @intro
 Un radar mesure 131 km/h. Le conducteur jure qu'il roulait à 130. Qui a raison ? Sans l'**incertitude** du radar, la question n'a pas de réponse. Un nombre sans incertitude n'est pas une mesure, c'est une opinion.
+@zero
+# Reprendre là où on en était ¦ En première, tu as vu que toute mesure est un peu floue, et que ce flou se chiffre par l'**incertitude-type** $u$. Deux cas : j'ai plusieurs mesures (je regarde leur dispersion), ou une seule (je regarde l'appareil).
+# Type A : j'ai répété ¦ La calculatrice donne la moyenne et l'écart type $s$. L'incertitude de la moyenne est $\frac s{\sqrt n}$.
+# Type B : je n'ai qu'une valeur ¦ La notice dit « à $\pm a$ près ». La vraie valeur est quelque part dans cette bande. On prend $u=\frac a{\sqrt3}$. Pourquoi $\sqrt3$ ? C'est l'écart type d'un nombre pris au hasard entre $-a$ et $a$. Tu peux l'admettre sans remords.
+? Une fiole porte « $100\pm0{,}1$ mL ». Incertitude-type ? ¦ $\frac{0{,}1}{\sqrt3}\approx0{,}06$ mL.
+# Quand on calcule avec des nombres flous ¦ Une vitesse $v=\frac dt$ : si $d$ et $t$ sont flous, $v$ l'est aussi. On travaille en **pourcentages** (incertitude relative) : $d$ connue à $3\,\%$, $t$ à $4\,\%$. ¦ On n'ajoute pas bêtement 7 %, car les deux erreurs se compensent parfois. On fait comme Pythagore : $\sqrt{3^2+4^2}=5\,\%$.
+fig hist
+# Lequel améliorer ? ¦ Avec $1\,\%$ et $10\,\%$, on obtient $\sqrt{1+100}\approx10{,}05\,\%$. Le petit ne compte presque pas. Inutile d'acheter une règle de luxe si ton chrono est mauvais : on améliore toujours **le plus flou**.
+# Est-ce d'accord avec la théorie ? ¦ On calcule $z=\frac{|x-x_{ref}|}{u}$ : l'écart, compté en nombre d'incertitudes. Moins de 2 : compatible. Plus : soit on a sous-estimé le flou, soit il se passe quelque chose.
+? $g=9{,}71$ avec $u=0{,}06$. Compatible avec $9{,}81$ ? ¦ $\frac{0{,}10}{0{,}06}\approx1{,}7$. Moins de 2 : oui.
 @cours
 ## Deux façons d'évaluer
 :def Type A ¦ On répète $n$ fois la mesure. Meilleure estimation : la moyenne. Incertitude-type : $u=\frac s{\sqrt n}$, où $s$ est l'écart type expérimental.

@@ -1,5 +1,14 @@
 @intro
 Combien de nombres, élevés à la puissance 6, donnent 1 ? Six. Place-les dans le plan : ils dessinent un hexagone régulier parfait. L'algèbre dessine des figures.
+@zero
+# La géométrie devient du calcul ¦ Tu sais que $z_B-z_A$ est le trajet de $A$ vers $B$ : son module est la distance, son argument la direction. Avec cela, on peut prouver des propriétés de figures sans rien tracer.
+# Le quotient magique ¦ $\frac{z_C-z_A}{z_B-z_A}$ compare les deux trajets qui partent de $A$. ¦ Son **module** est le rapport $\frac{AC}{AB}$. ¦ Son **argument** est l'angle pour tourner de $\overrightarrow{AB}$ à $\overrightarrow{AC}$. ¦ Donc : quotient égal à $i$ ? Module 1 : même longueur. Argument $\frac\pi2$ : angle droit. Le triangle est rectangle isocèle en $A$, en un seul calcul.
+? Le quotient est un nombre réel. Que dire de $A$, $B$, $C$ ? ¦ Angle 0 ou $\pi$ : ils sont alignés.
+# Les racines de l'unité ¦ Quels nombres vérifient $z^3=1$ ? Tu penses à 1. Mais élever au cube, c'est **tripler l'angle**. Quels angles, triplés, donnent un tour complet ? $0$, un tiers de tour, deux tiers de tour. Il y a donc **trois** solutions, régulièrement espacées sur le cercle : un triangle équilatéral.
+fig racines
+# En général ¦ $z^n=1$ a $n$ solutions : $\text e^{2ik\pi/n}$, les sommets d'un polygone régulier à $n$ côtés. ¦ Leur **somme** vaut 0 : elles se répartissent de façon équilibrée autour du centre, comme des équipes de même force dans un tir à la corde en étoile.
+? Les solutions de $z^4=1$ ? ¦ $1$, $i$, $-1$, $-i$ : un carré.
+? Comment trouver celles de $z^3=8$ ? ¦ La distance d'abord : $2^3=8$. Puis on multiplie les trois racines de l'unité par 2 : même triangle, deux fois plus grand.
 @cours
 ## Angles et distances
 :prop Le quotient magique ¦ Pour $A,B,C$ distincts deux à deux : $\left|\frac{c-a}{b-a}\right|=\frac{AC}{AB}$ et $\arg\frac{c-a}{b-a}=(\overrightarrow{AB},\overrightarrow{AC})$.

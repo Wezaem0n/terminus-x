@@ -1,6 +1,15 @@
 @intro
 Comment sait-on de quoi est fait le Soleil, alors que personne n'y est allé ? On lit sa lumière. Chaque élément y laisse un code-barres unique.
 Pour le comprendre, il faut accepter une idée étrange : la lumière se comporte à la fois comme une **onde** et comme une **pluie de grains**, les photons.
+@zero
+# Onde ou petites billes ? ¦ Pendant des siècles, on s'est disputé. La réponse moderne : la lumière montre les **deux** comportements. Pour décrire comment elle **voyage**, on parle d'onde. Pour décrire comment elle **donne son énergie**, on parle de grains.
+# L'onde ¦ C'est une onde **électromagnétique**. Elle n'a pas besoin de matière : elle traverse le vide à $3\times10^8$ m/s. Comme toute onde, elle a une longueur d'onde et une fréquence, liées par $c=\lambda f$. ¦ Ton œil ne voit qu'une fenêtre minuscule : de 400 nm (violet) à 800 nm (rouge). Un nanomètre est un milliardième de mètre. En dehors : ultraviolets, rayons X d'un côté ; infrarouge, micro-ondes, radio de l'autre. Même phénomène, seule la longueur d'onde change.
+# Le grain : le photon ¦ La lumière donne son énergie par **paquets**, un à un, jamais une moitié. Chaque paquet est un **photon**. Son énergie dépend de la fréquence : $E=hf$. ¦ $h$ est un nombre minuscule, la constante de Planck. ¦ Violet : grande fréquence, gros paquets. Rouge : petits paquets. Voilà pourquoi les UV abîment la peau et pas la radio : chaque grain d'UV est assez fort pour casser une molécule.
+? Un photon de 400 nm ou un de 800 nm : lequel a le plus d'énergie ? ¦ Celui de 400 nm. Longueur d'onde deux fois plus courte, fréquence deux fois plus grande, énergie double.
+# L'escalier dans l'atome ¦ Un électron d'atome ne peut pas avoir n'importe quelle énergie. Imagine un escalier : on peut être sur une marche, jamais entre deux. Ces marches sont les **niveaux d'énergie**. ¦ Pour **monter**, l'atome doit avaler un photon dont l'énergie est **exactement** la hauteur entre deux marches. En **redescendant**, il en recrache un.
+fig niveaux
+# Une signature ¦ Chaque élément a son propre escalier, donc ses propres couleurs. En regardant la lumière d'une étoile, on lit de quoi elle est faite. L'hélium a été découvert dans le Soleil **avant** d'être trouvé sur Terre.
+? L'écart entre deux niveaux vaut 2 eV. Un photon de $2{,}3$ eV est-il absorbé ? ¦ Non : il faut exactement l'écart. (Sauf s'il existe un autre niveau à cette hauteur.)
 @cours
 ## La lumière est une onde
 :prop Célérité, longueur d'onde, fréquence ¦ Les ondes électromagnétiques se propagent même dans le vide, à $c=3{,}00\times10^8$ m/s : $$\lambda=\frac c\nu$$ avec $\lambda$ en mètres et la fréquence $\nu$ en hertz.

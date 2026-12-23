@@ -1,5 +1,13 @@
 @intro
 « Cette équation n'a pas de solution. » Tu l'as entendu depuis la seconde. C'était faux : elle n'avait pas de solution **réelle**. Dans $\mathbb C$, tout polynôme a des racines, et leur nombre est exactement ce qu'on attend.
+@zero
+# Quand $\Delta$ est négatif ¦ En première, on s'arrêtait : « pas de solution ». Maintenant qu'on a $i$, une racine carrée de $-16$ existe : $4i$, car $(4i)^2=16i^2=-16$. Et aussi $-4i$. Toute équation du second degré a donc des solutions.
+# La même formule ¦ $z^2-4z+13=0$. ¦ $\Delta=16-52=-36$. ¦ On écrit $-36=(6i)^2$. ¦ $z=\frac{4\pm6i}2=2\pm3i$. ¦ Les deux solutions sont **conjuguées** : même partie réelle, parties imaginaires opposées. Ce sera toujours le cas quand les coefficients sont réels.
+? Résous $z^2+9=0$. ¦ $z^2=-9$, donc $z=3i$ ou $z=-3i$.
+# Vérifier vite ¦ Somme des solutions : $-\frac ba$. Produit : $\frac ca$. Ici : $(2+3i)+(2-3i)=4$ et $(2+3i)(2-3i)=4+9=13$. Parfait.
+# Factoriser un polynôme ¦ Si un nombre $a$ annule un polynôme $P$, alors $P$ peut s'écrire $(z-a)\times$ quelque chose. On le savait avec des réels, c'est encore vrai ici. ¦ Exemple : $z^3-1$ s'annule en 1. Donc $z^3-1=(z-1)(z^2+z+1)$. Vérifie en développant.
+# Conséquence : pas plus de solutions que le degré ¦ Chaque racine mange un facteur, donc un degré. Un polynôme de degré 5 a **au plus** 5 racines. ¦ Et dans les complexes, il en a exactement 5, si on compte les répétitions. C'est le théorème de d'Alembert-Gauss : avec $i$, il ne manque plus aucun nombre.
+? Un polynôme de degré 3 à coefficients réels a pour racine $1+2i$. Une autre racine ? ¦ $1-2i$, son conjugué. La troisième est forcément réelle.
 @cours
 ## Second degré
 :prop Coefficients réels ¦ $az^2+bz+c=0$ avec $\Delta=b^2-4ac<0$ : deux solutions conjuguées $\frac{-b\pm i\sqrt{-\Delta}}{2a}$.

@@ -1,6 +1,14 @@
 @intro
 On te propose un jeu : 3 € la partie, et tu peux gagner 10 €. Tu acceptes ? Une seule partie ne dit rien. La vraie question est : **que se passe-t-il en moyenne, si je joue mille fois ?**
 Casinos et assurances vivent de cette question. La réponse tient en un nombre, l'espérance. Un second, l'écart type, mesure à quel point ça secoue autour de cette moyenne.
+@zero
+# Parier, mais avec sa tête ¦ Un jeu coûte 2 €. Tu lances un dé : avec un 6, tu reçois 10 €. Sinon, rien. Faut-il jouer ? Pour répondre, il faut transformer le hasard en nombres.
+# Une variable aléatoire : un nombre qui dépend du hasard ¦ Appelle $X$ ton gain final. Avec un 6 : $10-2=+8$. Sinon : $-2$. $X$ est une **variable aléatoire** : on ne connaît pas sa valeur avant de jouer, mais on connaît ses valeurs possibles et leurs chances. ¦ Le tableau qui les liste s'appelle la **loi** : $+8$ avec probabilité $\frac16$, $-2$ avec probabilité $\frac56$. Vérifie toujours que le total fait 1.
+# L'espérance : la moyenne à long terme ¦ Joue 600 fois. Tu feras environ 100 fois un 6 : $100\times8=800$ €. Et 500 fois autre chose : $-1000$ €. Bilan : $-200$ € en 600 parties, soit $-0{,}33$ € **par partie**. ¦ Ce nombre est l'**espérance**. On l'obtient directement en multipliant chaque valeur par sa chance : $8\times\frac16+(-2)\times\frac56=-\frac13$. ¦ Elle est négative : à la longue, tu perds. Remarque que tu ne perdras jamais exactement 33 centimes sur une partie. C'est une moyenne, pas une prédiction.
+fig loi
+? Un billet : 1 chance sur 4 de gagner 12 €, sinon rien. Il coûte 3 €. Espérance du gain final ? ¦ $9\times\frac14+(-3)\times\frac34=2{,}25-2{,}25=0$. Le jeu est **équitable**.
+# Deux jeux de même moyenne, deux ambiances ¦ Jeu A : tu gagnes ou perds 1 €. Jeu B : tu gagnes ou perds 1 000 €. Les deux ont pour espérance 0, mais ton cœur ne bat pas pareil. Il faut donc un second nombre, qui mesure la **dispersion**.
+# L'écart type, pas à pas ¦ **1.** À quelle distance de la moyenne tombe-t-on ? On prend les écarts. ¦ **2.** On les met au carré, pour que les plus et les moins ne s'annulent pas. ¦ **3.** On fait la moyenne de ces carrés : c'est la **variance** $V$. ¦ **4.** On prend la racine, pour revenir en euros : c'est l'**écart type** $\sigma$ (« sigma »). ¦ Jeu A : écarts $\pm1$, carrés 1, variance 1, écart type **1 €**. Jeu B : écart type **1 000 €**. Le nombre dit exactement ce que tu ressens.
 @cours
 ## Variable aléatoire et loi
 :def Variable aléatoire ¦ C'est une fonction $X$ qui associe un réel à chaque issue de l'univers. $\{X=a\}$ est l'événement « $X$ prend la valeur $a$ », et $\{X\leq a\}$ : « $X$ prend une valeur inférieure ou égale à $a$ ».

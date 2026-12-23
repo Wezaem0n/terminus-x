@@ -1,5 +1,15 @@
 @intro
 Une ambulance passe : la sirène est aiguë, puis brutalement plus grave. Le même effet, avec la lumière, a révélé que l'Univers s'agrandit et que d'autres étoiles ont des planètes.
+@zero
+# Le son, un air qui tremble ¦ Un haut-parleur pousse et tire l'air. Ces petites variations de pression voyagent jusqu'à ton tympan. Leur énergie qui arrive par seconde et par mètre carré s'appelle l'**intensité** $I$.
+# Ton oreille ne compte pas comme une calculatrice ¦ Entre un murmure et un concert, l'intensité est multipliée par **dix milliards**, et pourtant tu entends les deux. Des nombres aussi différents sont impossibles à manier. On compte donc les **zéros** : c'est le rôle du logarithme décimal, $\log$. $\log(1000)=3$, car $1000=10^3$.
+# Le décibel ¦ $L=10\log\frac I{I_0}$, où $I_0$ est le plus petit son audible. ¦ Multiplier l'intensité par 10 ajoute **10 dB**. Par 100 : 20 dB. Par 2 : environ **3 dB**. ¦ Donc deux motos à 80 dB ne font pas 160 dB, mais **83 dB**.
+? 60 dB à 70 dB : l'intensité est multipliée par ? ¦ Par 10.
+# S'éloigner atténue ¦ La même énergie s'étale sur une sphère de plus en plus grande. Deux fois plus loin : surface 4 fois plus grande, intensité divisée par 4, soit $-6$ dB.
+# L'ambulance ¦ La sirène est aiguë quand elle arrive, grave quand elle s'en va. Le conducteur, lui, entend toujours la même note. C'est l'effet **Doppler**. ¦ Pourquoi ? L'ambulance émet une vague toutes les fractions de seconde. En s'approchant, elle **rattrape** ses propres vagues : elles sont tassées et arrivent plus souvent, le son est plus aigu. En s'éloignant, elles sont étirées.
+fig doppler
+# À quoi ça sert ¦ En mesurant ce décalage, on trouve la vitesse. Le radar routier, l'échographie du sang et la recherche de planètes autour d'autres étoiles utilisent tous cette idée.
+? La lumière d'une galaxie est décalée vers le rouge. Que fait-elle ? ¦ Elle s'éloigne : longueur d'onde étirée.
 @cours
 ## Niveau sonore
 :def Intensité ¦ $I=\frac PS$ en W·m⁻². Pour une source qui émet dans toutes les directions : $I=\frac P{4\pi r^2}$.

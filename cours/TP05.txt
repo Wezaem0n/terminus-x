@@ -1,5 +1,14 @@
 @intro
 La Station spatiale est à 400 km d'altitude. La gravité y est presque aussi forte qu'ici. Alors pourquoi les astronautes flottent-ils ? Parce qu'ils **tombent**. Ils tombent en permanence, mais vont si vite que le sol se dérobe sous eux.
+@zero
+# Tomber sans jamais toucher le sol ¦ Imagine un canon sur une très haute montagne. Tu tires : le boulet retombe. Plus fort : il retombe plus loin. Encore plus fort : le sol se courbe aussi vite que le boulet tombe. Il tombe sans arrêt et rate toujours la Terre. Il est en **orbite**. L'idée est de Newton.
+# Une seule force ¦ Sur un satellite n'agit que l'attraction de la Terre, dirigée vers le centre : $F=G\frac{Mm}{r^2}$. $M$ : masse de la Terre. $r$ : distance au **centre** de la Terre, pas à la surface.
+# La vitesse ¦ Le satellite tourne : son accélération est vers le centre et vaut $\frac{v^2}r$. Newton : $G\frac{Mm}{r^2}=m\frac{v^2}r$. On simplifie par $m$ et par $r$ : $v=\sqrt{\frac{GM}r}$. ¦ La masse du satellite a disparu. Et plus il est **haut**, plus il est **lent**.
+fig orbite
+? Un satellite à 400 km d'altitude. Que mettre pour $r$ ? (rayon de la Terre : 6 370 km) ¦ $6\,370+400=6\,770$ km, en mètres dans le calcul.
+# Pourquoi flotte-t-on dans l'ISS ? ¦ Pas parce qu'il n'y a plus de gravité : elle vaut encore $90\,\%$ de celle au sol ! L'astronaute et la station **tombent ensemble**. Comme dans un ascenseur en chute libre, plus rien n'appuie sur tes pieds.
+# Les trois lois de Kepler ¦ **1.** Les planètes décrivent des **ellipses** (des cercles un peu aplatis), et le Soleil n'est pas tout à fait au centre. ¦ **2.** Elles vont plus vite quand elles sont plus près. ¦ **3.** $\frac{T^2}{a^3}$ est le même pour toutes : connaître une planète permet de calculer les autres. $T$ est la durée d'un tour, $a$ la taille de l'orbite.
+? Une planète est 4 fois plus loin que la Terre. Durée de son année ? ¦ $T^2=4^3=64$, donc $T=8$ ans.
 @cours
 ## Orbite circulaire
 :prop Force de gravitation ¦ $F=\frac{GMm}{r^2}$, dirigée vers le centre, avec $G=6{,}67\times10^{-11}$ SI et $r$ mesuré depuis le **centre** de l'astre.

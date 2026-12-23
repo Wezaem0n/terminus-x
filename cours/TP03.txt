@@ -1,5 +1,14 @@
 @intro
 Pousse un caddie vide, puis un caddie plein, avec la même force. Tu viens de vérifier la loi la plus importante de la mécanique. En une ligne, elle permet de prévoir une chute, une orbite ou un accident.
+@zero
+# D'abord : par rapport à quoi ? ¦ Assis dans un train, tu es immobile pour ton voisin et tu files à 300 km/h pour une vache. Un mouvement n'a de sens que par rapport à un **référentiel** : l'objet qu'on décide immobile.
+# Certains référentiels « trichent » ¦ Dans un bus qui freine, ton sac glisse tout seul vers l'avant. Personne ne l'a poussé ! C'est le bus qui change de vitesse. Les lois de Newton ne marchent que dans les référentiels **galiléens**, ceux qui ne sont pas secoués. Le sol en est un, assez bon pour presque tous les exercices.
+# Trois lois en langage courant ¦ **1. Inertie** : si les forces se compensent, la vitesse ne change pas. Rester immobile ou aller tout droit à vitesse constante, c'est pareil. ¦ **2. $\sum\vec F=m\vec a$** : une force totale crée une accélération, dans la même direction. Grande masse, petite accélération. ¦ **3. Actions réciproques** : si tu pousses le mur, le mur te pousse aussi fort. Un nageur pousse l'eau en arrière, l'eau le pousse en avant.
+fig force
+? Les forces de la 3ᵉ loi s'annulent-elles ? ¦ Non : elles agissent sur **deux objets différents**. On n'additionne que les forces subies par un même objet.
+# La recette de tous les exercices ¦ **1.** Le système : de qui parle-t-on ? ¦ **2.** Le référentiel. ¦ **3.** Les forces subies, avec un dessin. ¦ **4.** $\sum\vec F=m\vec a$. ¦ **5.** On projette sur des axes : on regarde ce qui se passe horizontalement, puis verticalement.
+# Exemple ¦ Un ascenseur de 500 kg est tiré par un câble avec 6 000 N. Poids : $500\times9{,}8=4\,900$ N vers le bas. Force totale : $1\,100$ N vers le haut. Accélération : $\frac{1100}{500}=2{,}2$ m/s² vers le haut.
+? S'il monte à vitesse **constante**, que vaut la tension du câble ? ¦ $4\,900$ N, exactement le poids. Vitesse constante, donc force totale nulle. Peu importe qu'il monte.
 @cours
 ## Cadre
 :def Centre de masse ¦ Point $G$ où l'on peut concentrer la masse du système. Son mouvement est le plus simple : lance un marteau, $G$ décrit une parabole pendant que le reste tourne.
