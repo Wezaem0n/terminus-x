@@ -45,7 +45,7 @@ const ligne=x=>x.replace(/^\S+ /,"").split("¦").map(y=>y.trim());
 const question=l=>{const p=ligne(l);return l[0]=="?"?{q:md(p[0]),r:p.slice(1,5).map(md),i:md(p[5]),e:md(p[6])}:{q:md(p[0]),n:p[1],i:md(p[2]),e:md(p[3])}};
 // « pas à pas » : lignes « # titre ¦ texte ¦ … », « fig nom », « ? question ¦ réponse »
 // « = titre du bloc ¦ en clair ¦ signe :: sens ¦ … ¦ ex: … ¦ !: … » explique une définition du cours complet ; « titre#2 » = deuxième bloc du même nom
-function decode(l){const p=l.slice(2).split("¦").map(x=>x.trim()),o={cle:p[0],t:md(p[0].replace(/#\d$/,"")),d:{c:md(p[1]),s:[]},b:[]};for(const x of p.slice(2)){if(x.startsWith("ex:"))o.d.ex=md(x.slice(3).trim());else if(x.startsWith("!:"))o.d.w=md(x.slice(2).trim());else{const[u,v]=x.split(" :: ");o.d.s.push([md(u),md(v)])}}return o}
+function decode(l){const p=l.slice(2).split("¦").map(x=>x.trim()),o={cle:p[0],t:md(p[0].replace(/#\d$/,"")),d:{c:md(p[1]),s:[]},b:[]};for(const x of p.slice(2)){if(x.startsWith("ex:"))o.d.ex=md(x.slice(3).trim().replace(/ (?=\*\*\d\.\*\*)/g,"\n"));else if(x.startsWith("!:"))o.d.w=md(x.slice(2).trim());else{const[u,v]=x.split(" :: ");o.d.s.push([md(u),md(v)])}}return o}
 const lisD=(d,def)=>`<p>${d.c}</p>${def||""}${d.s.length?`<dl class="sy">${d.s.map(([u,v])=>`<div><dt>${u}</dt><dd>${v}</dd></div>`).join("")}</dl>`:""}${d.ex?`<div class="exn"><h4>Exemple</h4><p>${d.ex}</p></div>`:""}${d.w?`<div class="pg2"><h4>Attention</h4><p>${d.w}</p></div>`:""}`;
 const p0=l=>l.slice(2).split("¦")[0].trim();
 // cours entier, dans l'ordre : d'abord les étapes qui donnent l'idée, puis chaque bloc du cours avec son explication
@@ -53,9 +53,9 @@ function entier(D){if(D.tout)return D.tout;const L=D.zero.filter(s=>!s.d&&!s.dem
  const neuf=s=>{s.b=s.b||[];if(cap){s.cap=cap;S.push([cap,L.length]);cap=null}L.push(s);return cur=s},ici=()=>cap||!cur?neuf({t:""}):cur;
  for(const b of D.cours){if(b.k=="h"){cap=b.t;continue}if(b.k=="p"){ici().b.push({p:b.h});continue}if(b.k=="fig"){if(!V.has(b.f)){V.add(b.f);ici().b.push(b)}continue}
   if(b.k=="ex"){ici().b.push({q:b.t,r:b.p.join("<br>"),ex:1});continue}if(b.k=="rem"){ici().b.push({h:`<div class="rq"><h4>${b.t}</h4>${b.p.map(x=>`<p>${x}</p>`).join("")}</div>`});continue}
-  const g=b.k=="demo"?"m":b.k=="meth"?"":"d",n=N[g+b.r]=(N[g+b.r]||0)+1,cle=b.r+(n>1?"#"+n:""),z=g&&D.zero.find(s=>s.cle==cle&&(g=="m"?s.dem:s.d)),brut=b.p.map(x=>`<p>${x}</p>`).join("");
+  const g=b.k=="demo"?"m":"d",n=N[g+b.r]=(N[g+b.r]||0)+1,cle=b.r+(n>1?"#"+n:""),z=g&&D.zero.find(s=>s.cle==cle&&(g=="m"?s.dem:s.d)),brut=b.p.map(x=>`<p>${x}</p>`).join("");
   if(b.k=="demo")neuf({lab:TT.demo,t:b.t,b:[{h:`${z?`<p>${z.dem[0]}</p>`:""}<div class="demo dm2"><ol>${b.p.map((x,i)=>`<li>${x}${z?.dem[i+1]?`<small>${z.dem[i+1]}</small>`:""}</li>`).join("")}</ol></div>`}]});
-  else if(z)neuf({lab:TT[b.k],t:b.t,b:[{h:lisD(z.d,`<div class="exa"><h4>${b.k=="def"?"La définition exacte":"La phrase exacte"}</h4>${brut}</div>`)},...z.b]});
+  else if(z)neuf({lab:TT[b.k],t:b.t,b:[{h:lisD(z.d,`<div class="exa"><h4>${b.k=="def"?"La définition exacte":b.k=="meth"?"La méthode en bref":"La phrase exacte"}</h4>${brut}</div>`)},...z.b]});
   else neuf({lab:TT[b.k],t:b.t,b:[{h:b.k=="meth"?`<div class="exn">${brut}</div>`:`<div class="exa">${brut}</div>`}]})}
  L.plan=S;return D.tout=L}
 function etapes(t){const L=[];for(const l of t.trim().split("\n")){const p=l.replace(/^(#|\?|fig) /,"").split("¦").map(x=>x.trim());if(l.startsWith("= "))L.push(decode(l));else if(l.startsWith("* "))L.push({cle:p0(l),dem:l.slice(2).split("¦").slice(1).map(x=>md(x.trim()))});else if(l[0]=="#")L.push({t:md(p[0]),b:p.slice(1).map(x=>({p:md(x)}))});else if(l.startsWith("fig "))L.at(-1).b.push({f:p[0]});else L.at(-1).b.push({q:md(p[0]),r:md(p[1])})}return L}
