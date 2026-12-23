@@ -9,6 +9,7 @@ Ce chapitre rassemble les outils qui servent partout ailleurs. Tu peux y revenir
 ? Pourquoi l'initialisation est-elle indispensable ? ¦ Sans premier domino qui tombe, rien ne tombe. Exemple : « $n=n+1$ » passe très bien du rang $n$ au rang $n+1$ (on ajoute 1 des deux côtés), et pourtant c'est toujours faux.
 # Bijection : chacun sa chaise ¦ Une fonction associe à chaque $x$ une valeur. Si chaque valeur d'arrivée est atteinte **une et une seule** fois, comme des élèves qui occupent toutes les chaises, un par chaise, on parle de **bijection**. On peut alors revenir en arrière sans hésiter.
 ? $x\mapsto x^2$ sur tous les réels est-elle une bijection vers $[0;+\infty[$ ? ¦ Non : 9 vient de $3$ **et** de $-3$. Deux élèves pour une chaise.
+* $1+2+\dots+n=\frac{n(n+1)}2$ ¦ Les dominos : on vérifie que le premier tombe, puis que chacun fait tomber le suivant.
 @cours
 ## Logique
 :def Quantificateurs ¦ $\forall$ se lit « pour tout » et $\exists$ « il existe ». L'ordre compte : « pour tout élève, il existe un livre qu'il aime » n'est pas « il existe un livre que tous les élèves aiment ».

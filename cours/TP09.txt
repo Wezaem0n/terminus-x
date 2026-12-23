@@ -10,6 +10,7 @@ Une ambulance passe : la sirène est aiguë, puis brutalement plus grave. Le mê
 fig doppler
 # À quoi ça sert ¦ En mesurant ce décalage, on trouve la vitesse. Le radar routier, l'échographie du sang et la recherche de planètes autour d'autres étoiles utilisent tous cette idée.
 ? La lumière d'une galaxie est décalée vers le rouge. Que fait-elle ? ¦ Elle s'éloigne : longueur d'onde étirée.
+* Source qui s'approche à $v<c$ ¦ On suit deux « bips ». Entre les deux, la source s'est rapprochée : le second a moins de chemin à faire, il arrive plus tôt que prévu.
 @cours
 ## Niveau sonore
 :def Intensité ¦ $I=\frac PS$ en W·m⁻². Pour une source qui émet dans toutes les directions : $I=\frac P{4\pi r^2}$.

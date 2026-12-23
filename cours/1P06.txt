@@ -17,6 +17,7 @@ fig chute
 = Énergie potentielle de pesanteur ¦ L'énergie en réserve parce qu'on est en hauteur. ¦ $z$ :: l'altitude, mesurée depuis le niveau que **tu** choisis comme zéro ¦ ex: Un livre de 1 kg sur une étagère à 2 m du sol : $1\times9{,}8\times2=19{,}6$ J. ¦ !: Garde le même zéro pendant tout l'exercice.
 = Énergie mécanique ¦ L'énergie de vitesse plus l'énergie de hauteur. ¦ $E_c$ :: vitesse ¦ $E_{pp}$ :: hauteur (« potentielle de pesanteur ») ¦ ex: Un oiseau : 30 J de vitesse et 50 J de hauteur, soit $E_m=80$ J.
 = Conservation ou dissipation ¦ Sans frottement, ce qu'on perd en hauteur, on le gagne en vitesse : le total ne change pas. Avec frottement, une partie devient chaleur. ¦ constante :: même valeur en $A$ et en $B$ ¦ $W_{AB}(\vec f)$ :: travail des frottements, **négatif** ¦ ex: En haut : 100 J. En bas : 70 J. Les frottements ont pris 30 J, donc $W(\vec f)=-30$ J. ¦ !: N'écris $E_m(A)=E_m(B)$ que si l'énoncé dit « sans frottements ».
+* Travail du poids ¦ Le travail est un produit scalaire, donc on le calcule avec les coordonnées. ¦ Le poids n'a pas de partie horizontale : sa première coordonnée est 0. Le moins veut dire « vers le bas ». ¦ $0\times(\dots)$ disparaît : le déplacement horizontal ne compte pas. Et $-(z_B-z_A)=z_A-z_B$.
 @cours
 ## Énergie cinétique et travail
 :def Énergie cinétique ¦ $E_c=\dfrac12mv^2$, en joules, avec $m$ en kg et $v$ en m/s.

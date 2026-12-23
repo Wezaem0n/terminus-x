@@ -9,6 +9,8 @@ Ils sont les atomes des nombres : tout entier se fabrique avec eux, d'une seule 
 # Le petit théorème de Fermat ¦ Prends un premier $p$, et un nombre $a$ qui n'est pas un multiple de $p$. Alors $a^{p-1}$ a **toujours** pour reste 1 dans la division par $p$. ¦ Essaie : $p=5$, $a=2$ : $2^4=16=3\times5+1$. Reste 1. ¦ Pour les puissances géantes, c'est une baguette magique : l'exposant se réduit d'un coup.
 ? Reste de $3^{20}$ par 7 ? ¦ Fermat : $3^6\equiv1$. $20=6\times3+2$. Donc $3^{20}\equiv3^2=9\equiv2$.
 # Tes messages en dépendent ¦ Multiplier deux premiers de 300 chiffres est instantané. Retrouver les deux à partir du résultat est, aujourd'hui, hors de portée. Le système RSA repose sur ce déséquilibre, et sur Fermat.
+* Euclide ¦ On suppose que la liste est finie, et on construit un nombre qui prouve qu'il en manquait un.
+* Démonstration ¦ Multiplier par $a$ mélange les restes sans en perdre aucun. Le produit de tous les restes est donc le même avant et après.
 @cours
 ## Nombres premiers
 :def Nombre premier ¦ Entier $\geq2$ dont les seuls diviseurs positifs sont $1$ et lui-même.

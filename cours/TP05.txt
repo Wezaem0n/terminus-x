@@ -9,6 +9,7 @@ fig orbite
 # Pourquoi flotte-t-on dans l'ISS ? ¦ Pas parce qu'il n'y a plus de gravité : elle vaut encore $90\,\%$ de celle au sol ! L'astronaute et la station **tombent ensemble**. Comme dans un ascenseur en chute libre, plus rien n'appuie sur tes pieds.
 # Les trois lois de Kepler ¦ **1.** Les planètes décrivent des **ellipses** (des cercles un peu aplatis), et le Soleil n'est pas tout à fait au centre. ¦ **2.** Elles vont plus vite quand elles sont plus près. ¦ **3.** $\frac{T^2}{a^3}$ est le même pour toutes : connaître une planète permet de calculer les autres. $T$ est la durée d'un tour, $a$ la taille de l'orbite.
 ? Une planète est 4 fois plus loin que la Terre. Durée de son année ? ¦ $T^2=4^3=64$, donc $T=8$ ans.
+* Vitesse sur orbite circulaire ¦ On écrit l'accélération de deux façons : celle que donne la gravitation, et celle d'un mouvement circulaire. Elles sont égales.
 @cours
 ## Orbite circulaire
 :prop Force de gravitation ¦ $F=\frac{GMm}{r^2}$, dirigée vers le centre, avec $G=6{,}67\times10^{-11}$ SI et $r$ mesuré depuis le **centre** de l'astre.

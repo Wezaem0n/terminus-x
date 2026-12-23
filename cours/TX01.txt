@@ -9,6 +9,7 @@ Au XVIᵉ siècle, Cardan et Bombelli cherchent les racines d'une équation du t
 # Diviser : le conjugué ¦ Le **conjugué** de $z=3+2i$ est $\overline z=3-2i$ : on change le signe devant $i$. Son intérêt : $z\times\overline z=3^2+2^2=13$, un nombre réel. ¦ Pour calculer $\frac1{3+2i}$, on multiplie en haut et en bas par $3-2i$ : $\frac{3-2i}{13}$. Le $i$ a quitté le dénominateur.
 ? $\frac{1+i}{1-i}$ ? ¦ On multiplie par $1+i$ : $\frac{(1+i)^2}{2}=\frac{2i}2=i$.
 # Un tour en quatre pas ¦ $i^1=i$, $i^2=-1$, $i^3=-i$, $i^4=1$, puis ça recommence. Pour $i^{2026}$ : le reste de 2026 divisé par 4 est 2, donc $-1$.
+* Par récurrence ¦ On passe d'une puissance à la suivante en multipliant par $(a+b)$, et on regarde comment les coefficients s'additionnent : comme dans le triangle de Pascal.
 @cours
 ## L'ensemble $\mathbb C$
 :def Nombre complexe ¦ $z=a+ib$ avec $a,b$ réels et $i^2=-1$. $a=\text{Re}(z)$, $b=\text{Im}(z)$. $z=z'$ si et seulement si leurs parties réelles et imaginaires sont égales.

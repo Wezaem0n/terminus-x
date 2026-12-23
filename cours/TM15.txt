@@ -8,6 +8,8 @@ Tu lances un dé : résultat imprévisible. Tu en lances mille et tu additionnes
 # Couper un problème en petits morceaux ¦ $X$ : nombre de buts sur 10 tirs. Écris $X=X_1+\dots+X_{10}$, où chaque $X_i$ vaut 1 si le tir $i$ est marqué, 0 sinon. Chaque morceau est très simple : espérance $p$. Donc $E(X)=10p$. Aucune formule compliquée. ¦ C'est l'astuce la plus utile du chapitre : remplacer un gros hasard par une somme de tout petits.
 # La moyenne se calme ¦ Fais la moyenne de $n$ mesures indépendantes. Son espérance ne change pas, mais son écart type est divisé par $\sqrt n$. Voilà pourquoi on répète les mesures et pourquoi un sondage de 1 000 personnes est plus sûr qu'un de 10. ¦ Mais à cause de la racine, pour être **2 fois** plus précis, il faut **4 fois** plus de données.
 ? 100 mesures d'écart type 5 : écart type de la moyenne ? ¦ $\frac5{\sqrt{100}}=0{,}5$.
+* Par décomposition ¦ Compter les succès, c'est additionner des 0 et des 1. Chaque petit morceau est très simple.
+* Démonstration ¦ La moyenne, c'est la somme divisée par $n$. On sort $\frac1n$, qui devient $\frac1{n^2}$ pour une variance.
 @cours
 ## Somme de variables
 :prop Linéarité de l'espérance ¦ $E(aX+bY)=aE(X)+bE(Y)$, **toujours**, même si $X$ et $Y$ dépendent l'une de l'autre.

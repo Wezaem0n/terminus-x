@@ -9,6 +9,8 @@ Un jeu de 52 cartes bien mélangé : il y a presque certainement un ordre que pe
 # Le triangle de Pascal ¦ Pour choisir 3 personnes parmi 8, regarde Ana. Ou bien elle est prise : il en reste 2 à choisir parmi 7. Ou bien non : 3 parmi 7. Donc $\binom83=\binom72+\binom73$. Chaque nombre est la somme des deux au-dessus de lui.
 fig pascal
 ? Combien de mots (même sans sens) avec les lettres de CHAT ? ¦ $4!=24$ : toutes différentes, l'ordre compte.
+* La formule ¦ On compte la même chose de deux façons : ranger $k$ objets d'un coup, ou bien les choisir puis les ranger. Les deux comptes sont égaux.
+* Relation de Pascal ¦ On regarde une personne précise, Alice. Soit elle est dans le groupe, soit elle n'y est pas.
 @cours
 ## Deux principes
 :prop Additif et multiplicatif ¦ Cas qui s'excluent : on **additionne**. Choix successifs : on **multiplie**. $\text{Card}(A\times B)=\text{Card}(A)\times\text{Card}(B)$.

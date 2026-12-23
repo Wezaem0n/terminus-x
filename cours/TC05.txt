@@ -10,6 +10,7 @@ fig decroit
 # La demi-vie ¦ C'est le temps pour que la moitié des noyaux se transforme. Après 2 demi-vies, il n'en reste pas 0 mais un **quart**. Après 10, environ un millième.
 # Dater un os ¦ Un être vivant renouvelle son carbone 14. À sa mort, plus rien n'entre, et le stock diminue de moitié tous les 5 730 ans. On mesure ce qui reste, on remonte le temps.
 ? Il reste un quart du carbone 14. Âge ? ¦ Deux demi-vies : environ 11 460 ans.
+* Démonstration ¦ Chaque noyau a toujours la même chance de se transformer. Plus il en reste, plus il y en a qui partent : on retrouve l'équation $y'=-\lambda y$.
 @cours
 ## Noyaux instables
 :prop Diagramme (N, Z) ¦ Les noyaux stables sont près de $N=Z$ jusqu'à $Z\approx20$, puis demandent plus de neutrons. Les autres se transforment.

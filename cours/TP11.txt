@@ -9,6 +9,7 @@ fig rc
 # Le temps caractéristique ¦ $\tau=RC$ (« tau »), en secondes. Après $\tau$ : $63\,\%$ de la charge. Après $5\tau$ : plus de $99\,\%$, on considère que c'est fini. Grande résistance ou grand réservoir : plus long.
 ? $R=1\,000$ Ω, $C=0{,}001$ F. Au bout de combien de temps est-il chargé ? ¦ $\tau=1$ s, donc environ 5 s.
 ? À la décharge, que vaut la tension après $\tau$ ? ¦ $37\,\%$ de la valeur de départ : il a perdu 63 %.
+* Équation de la charge ¦ On écrit que la tension de la pile se partage entre la résistance et le condensateur, puis on reconnaît une équation différentielle connue.
 @cours
 ## Le condensateur
 :def Capacité ¦ $q=Cu_C$, avec $q$ en coulombs et $C$ en farads. Courant et charge : $i=\frac{dq}{dt}=C\frac{du_C}{dt}$.

@@ -9,6 +9,7 @@ fig racines
 # En général ¦ $z^n=1$ a $n$ solutions : $\text e^{2ik\pi/n}$, les sommets d'un polygone régulier à $n$ côtés. ¦ Leur **somme** vaut 0 : elles se répartissent de façon équilibrée autour du centre, comme des équipes de même force dans un tir à la corde en étoile.
 ? Les solutions de $z^4=1$ ? ¦ $1$, $i$, $-1$, $-i$ : un carré.
 ? Comment trouver celles de $z^3=8$ ? ¦ La distance d'abord : $2^3=8$. Puis on multiplie les trois racines de l'unité par 2 : même triangle, deux fois plus grand.
+* Démonstration ¦ Élever à la puissance $n$ multiplie l'angle par $n$. On cherche donc les angles qui, multipliés par $n$, font un nombre entier de tours.
 @cours
 ## Angles et distances
 :prop Le quotient magique ¦ Pour $A,B,C$ distincts deux à deux : $\left|\frac{c-a}{b-a}\right|=\frac{AC}{AB}$ et $\arg\frac{c-a}{b-a}=(\overrightarrow{AB},\overrightarrow{AC})$.

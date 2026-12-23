@@ -10,6 +10,7 @@
 fig convexe
 # Le point d'inflexion ¦ C'est l'endroit où l'on passe du bol à la cloche. En voiture, c'est l'instant où ton volant est tout droit entre un virage à gauche et un virage à droite. Là, $f''$ s'annule **en changeant de signe**.
 ? $f(x)=x^3$ : où est-elle convexe ? ¦ $f'(x)=3x^2$, $f''(x)=6x$. Positive pour $x\geq0$ : bol à droite, cloche à gauche, inflexion en 0.
+* $f''\geq0$ ⇒ au-dessus des tangentes ¦ On étudie l'**écart** entre la courbe et sa tangente. Si cet écart a pour minimum 0, il est toujours positif.
 @cours
 ## Dérivée d'une composée
 :prop Formule ¦ $(g\circ u)'=u'\times(g'\circ u)$. En particulier : $(\text e^u)'=u'\text e^u$, $(u^n)'=nu'u^{n-1}$, $(\sqrt u)'=\frac{u'}{2\sqrt u}$ (là où $u>0$).

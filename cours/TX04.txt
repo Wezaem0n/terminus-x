@@ -8,6 +8,8 @@ Tu as des timbres à 5 et à 7 centimes. Quels montants peux-tu affranchir ? Et 
 # Bézout : fabriquer 1 ¦ Tu as des pièces de 5 et de 3 et on peut te rendre la monnaie. Peux-tu payer 1 ? Oui : $2\times5-3\times3=1$. ¦ **Bézout** : on peut fabriquer 1 avec $a$ et $b$ **exactement** quand ils sont premiers entre eux. Avec des pièces de 6 et de 4, impossible : tout reste pair. ¦ Pour trouver les coefficients, on remonte les lignes de l'algorithme d'Euclide.
 # Gauss : la simplification permise ¦ Si $5$ divise $7\times n$, alors 5 divise $n$, parce que 5 et 7 n'ont rien en commun. C'est évident ? Attention : $6$ divise $4\times3$, sans diviser ni 4 ni 3. La condition « premiers entre eux » est indispensable.
 ? $3x=7y$ avec des entiers. Que dire de $x$ ? ¦ 7 divise $3x$ et il est premier avec 3, donc 7 divise $x$ : $x=7k$, et $y=3k$.
+* Démonstration ¦ On montre que les deux paires ont exactement les mêmes diviseurs communs. Donc le plus grand est aussi le même.
+* Gauss par Bézout ¦ Bézout fabrique un 1. On multiplie tout par $c$, et $a$ se met à diviser chaque morceau.
 @cours
 ## PGCD
 :prop Algorithme d'Euclide ¦ Si $a=bq+r$, alors $\text{PGCD}(a,b)=\text{PGCD}(b,r)$. On divise jusqu'au reste nul : le PGCD est le **dernier reste non nul**.

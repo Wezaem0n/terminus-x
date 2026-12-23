@@ -9,6 +9,7 @@ Même concentration, deux acides : l'un attaque le métal, l'autre assaisonne ta
 fig predom
 ? Le vinaigre ($\text pK_a=4{,}8$) dans ton sang (pH $7{,}4$) : quelle forme ? ¦ $7{,}4>4{,}8$ : la forme basique, l'éthanoate, à plus de 99 %.
 # La solution tampon ¦ Mélange un acide faible et sa base en quantités proches. On ajoute de l'acide ? La base l'avale. De la base ? L'acide la neutralise. Le pH ne bouge presque pas. Ton sang en dépend : quelques dixièmes de pH de trop et la vie est en danger.
+* Démonstration ¦ On isole $[\text H_3\text O^+]$ dans la constante, puis on prend le logarithme pour faire apparaître le pH.
 @cours
 ## Force
 :def Acide fort, acide faible ¦ **Fort** : réaction totale avec l'eau, $\text{pH}=-\log\frac c{c^0}$ (si $c$ n'est pas trop petite). **Faible** : réaction limitée, le pH est plus élevé. Même idée pour les bases.

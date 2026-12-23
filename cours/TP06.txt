@@ -9,6 +9,7 @@ Un avion de 500 tonnes tient en l'air. Un porte-avions en acier flotte. Un pomme
 # Bernoulli : l'énergie de l'eau ¦ Pour accélérer dans le rétrécissement, l'eau a besoin d'énergie. Où la prend-elle ? Dans sa pression. Donc là où ça va **vite**, la pression est **faible**. Ça paraît à l'envers, et pourtant : souffle entre deux feuilles de papier, elles se rapprochent. ¦ La formule $P+\frac12\rho v^2+\rho gz=$ constante est un partage : pression, vitesse, hauteur. Si l'une monte, une autre baisse.
 fig venturi
 ? Même hauteur, vitesse plus grande : que fait la pression ? ¦ Elle baisse.
+* D'où vient-elle ¦ On prend un cube, le cas le plus simple, et on compare la pression sur le dessous et sur le dessus.
 @cours
 ## Poussée d'Archimède
 :prop Énoncé ¦ Un corps immergé subit une force verticale vers le haut, égale au poids du fluide déplacé : $\Pi=\rho_{fluide}Vg$, où $V$ est le volume **immergé**.

@@ -9,6 +9,7 @@ fig cplx
 # Moivre : tourner $n$ fois ¦ $(\text e^{i\theta})^n=\text e^{in\theta}$ : $n$ fois l'angle. Exemple : $(1+i)^8$. On écrit $1+i=\sqrt2\,\text e^{i\pi/4}$. À la puissance 8 : $(\sqrt2)^8\,\text e^{2i\pi}=16$. Essaie en développant, tu apprécieras.
 ? $\left(\text e^{i\pi/6}\right)^3$ ? ¦ $\text e^{i\pi/2}=i$ : trois fois 30 degrés font un quart de tour.
 # Euler : retrouver le cosinus ¦ $\text e^{i\theta}$ est en haut, $\text e^{-i\theta}$ est son reflet en bas. Si on les ajoute, les hauteurs s'annulent et il reste deux fois l'horizontale : $\text e^{i\theta}+\text e^{-i\theta}=2\cos\theta$. ¦ Cela permet de transformer $\cos^3x$ (dur à intégrer) en une somme de cosinus simples. On appelle cela **linéariser**.
+* Les retrouver ¦ On calcule la même chose de deux façons, puis on compare les parties réelles entre elles et les parties imaginaires entre elles.
 @cours
 ## Exponentielle imaginaire
 :def Notation ¦ $\text e^{i\theta}=\cos\theta+i\sin\theta$. Forme exponentielle : $z=r\text e^{i\theta}$, $r>0$.

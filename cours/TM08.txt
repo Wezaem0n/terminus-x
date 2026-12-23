@@ -8,6 +8,8 @@ Pour poser une étagère, il te faut un angle droit avec le mur **dans toutes le
 # Le plus court chemin ¦ Une lampe est au plafond. Quel est le point du sol le plus proche ? Celui juste en dessous : on descend perpendiculairement. Ce point est le **projeté orthogonal**. La distance de la lampe au sol est la longueur de ce trajet. Tout autre chemin est l'hypoténuse d'un triangle rectangle, donc plus long.
 # Le calculer ¦ **1.** On part du point, dans la direction du vecteur normal. ¦ **2.** On cherche où l'on touche le plan. ¦ **3.** On mesure la distance. Tu verras les équations dans le chapitre suivant ; l'idée, elle, ne change pas.
 ? Un point $M$ du plan $P$ a pour projeté sur $P$… ? ¦ Lui-même. Il y est déjà, sa distance au plan est 0.
+* Deux droites suffisent ¦ Toute flèche du plan est un mélange de deux flèches. Si le poteau est à angle droit avec ces deux-là, il l'est avec tous les mélanges.
+* Le plus court chemin ¦ Tout autre chemin est l'hypoténuse d'un triangle rectangle, donc plus long.
 @cours
 ## Produit scalaire
 :def Dans l'espace ¦ Même définition que dans le plan : $\vec u\cdot\vec v=\|\vec u\|\|\vec v\|\cos(\vec u,\vec v)$. En repère orthonormé : $xx'+yy'+zz'$.

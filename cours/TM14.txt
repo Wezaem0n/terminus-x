@@ -10,6 +10,8 @@ fig integ
 # Aire et signe ¦ Si la courbe est **sous** l'axe, l'intégrale est négative. Comme une vitesse négative : tu recules. Pour une vraie aire, il faut donc découper et changer les signes là où $f<0$.
 # L'intégration par parties ¦ Pour $\int x\,\text e^x\,dx$, pas de primitive évidente. On part de la dérivée d'un produit : $(uv)'=u'v+uv'$. En intégrant : $\int u'v=[uv]-\int uv'$. ¦ On échange une intégrale contre une autre, qu'on espère plus simple. Ici on dérive $x$ (il devient 1, bon débarras) et on intègre $\text e^x$ (il ne change pas).
 ? Dans $\int x\cos x\,dx$, que faut-il dériver ? ¦ $x$ : il devient 1, et il ne reste que $\int\sin x$.
+* Cas $f$ positive et croissante ¦ On ajoute une fine tranche à l'aire. Elle est coincée entre un rectangle un peu trop petit et un rectangle un peu trop grand.
+* IPP ¦ On part de la dérivée d'un produit et on prend l'intégrale de chaque côté.
 @cours
 ## Aire et intégrale
 :def Intégrale d'une fonction positive ¦ $\int_a^bf(x)\,dx$ est l'aire, en unités d'aire, sous la courbe de $f$ continue et positive, entre $x=a$ et $x=b$.

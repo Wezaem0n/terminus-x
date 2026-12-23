@@ -10,6 +10,7 @@ fig cplx
 # Trouver l'angle ¦ $z=1+i$. Distance : $\sqrt2$. On a donc $\cos\theta=\frac1{\sqrt2}$ et $\sin\theta=\frac1{\sqrt2}$ : $\theta=\frac\pi4$. ¦ Fais **toujours** un croquis : il évite de se tromper de quart de plan.
 ? Module et argument de $-2$ ? ¦ Distance 2, tout à gauche : $\pi$. Un module n'est jamais négatif.
 # Multiplier, c'est tourner ¦ Multiplier par $i$ envoie $1$ sur $i$, puis sur $-1$ : un quart de tour. En général, on **multiplie** les distances et on **ajoute** les angles. Voilà le vrai sens de $i^2=-1$ : deux quarts de tour font un demi-tour.
+* $|zz'|=|z||z'|$ ¦ Les modules contiennent des racines. On travaille donc avec leurs carrés, grâce à $|z|^2=z\bar z$.
 @cours
 ## Affixe et module
 :def Affixe ¦ $M(a;b)$ a pour affixe $z=a+ib$. Le vecteur $\overrightarrow{AB}$ a pour affixe $z_B-z_A$.

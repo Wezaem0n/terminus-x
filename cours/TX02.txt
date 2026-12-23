@@ -9,6 +9,7 @@ Quel jour de la semaine seras-tu dans mille jours ? Pas besoin de calendrier : $
 # La puissance géante ¦ Reste de $2^{100}$ par 7 ? On cherche une puissance qui retombe sur 1 : $2^3=8\equiv1$. Or $100=3\times33+1$. Donc $2^{100}=(2^3)^{33}\times2\equiv1\times2=2$. ¦ Un nombre de 31 chiffres, traité en une ligne.
 ? Dernier chiffre de $3^{50}$ ? ¦ On travaille modulo 10. $3^2=9\equiv-1$, donc $3^{50}=(3^2)^{25}\equiv(-1)^{25}=-1\equiv9$.
 # Pourquoi la règle du 9 marche ¦ $10\equiv1\ [9]$, donc $100\equiv1$, $1000\equiv1$… Chaque chiffre compte pour lui-même. Le nombre et la **somme de ses chiffres** ont donc le même reste par 9.
+* Le produit ¦ « Même reste » veut dire « différent d'un nombre entier de $n$ ». On l'écrit avec des lettres et on développe.
 @cours
 ## Divisibilité
 :def Diviseur ¦ $a$ divise $b$ ($a\mid b$) s'il existe un entier $k$ tel que $b=ka$.

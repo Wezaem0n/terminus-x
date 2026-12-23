@@ -9,6 +9,9 @@ fig logexp
 # À quoi ça sert : attraper un exposant ¦ 1 000 € placés à $3\,\%$. Quand aura-t-on 2 000 € ? $1{,}03^n=2$. L'inconnue est **en l'air**. On prend $\ln$ des deux côtés : $n\ln1{,}03=\ln2$, donc $n=\frac{\ln2}{\ln1{,}03}\approx23{,}4$. Il faut 24 ans. ¦ Dans une inégalité, attention : diviser par $\ln$ d'un nombre plus petit que 1, c'est diviser par un négatif, et le sens change.
 # Une croissance d'une lenteur folle ¦ $\ln$ monte toujours, mais de plus en plus doucement : sa pente en $x$ est $\frac1x$. $\ln(1\,000\,000)\approx13{,}8$ seulement. C'est pour cela que les décibels, le pH ou les magnitudes de séisme utilisent un logarithme : il tasse les nombres géants.
 ? Résous $\ln x=3$. ¦ $x=\text e^3\approx20{,}1$.
+* $\ln(ab)=\ln a+\ln b$ ¦ On met les deux côtés dans l'exponentielle. S'ils donnent le même résultat, c'est qu'ils étaient égaux.
+* La dérivée ¦ On part d'une égalité vraie, $\text e^{\ln x}=x$, et on dérive ses deux côtés. La dérivée de $\ln$ apparaît, il suffit de l'isoler.
+* $x\ln x\to0$ en $0^+$ ¦ On change de variable pour se ramener à l'exponentielle, qu'on connaît déjà.
 @cours
 ## Définition
 :def Logarithme népérien ¦ Pour $x>0$, $\ln x$ est l'unique réel dont l'exponentielle vaut $x$. Donc $\text e^{\ln x}=x$ pour $x>0$, et $\ln(\text e^x)=x$ pour tout $x$. $\ln1=0$, $\ln\text e=1$.

@@ -10,6 +10,7 @@ Tu réponds au hasard à un QCM de 10 questions. Quelle chance d'avoir la moyenn
 fig binom
 # « Au moins un » : pense à l'envers ¦ Calculer « au moins un succès » demanderait d'ajouter plein de cas. Le contraire, « aucun succès », n'en a qu'un : $(1-p)^n$. Donc $P(\text{au moins un})=1-(1-p)^n$.
 ? On lance 4 dés. Probabilité d'avoir au moins un 6 ? ¦ $1-\left(\frac56\right)^4\approx0{,}52$. Un peu plus d'une chance sur deux.
+* La formule ¦ On calcule la probabilité d'**un** chemin, puis on compte combien de chemins ont le bon nombre de succès.
 @cours
 ## Schéma de Bernoulli
 :def Épreuve de Bernoulli ¦ Expérience à deux issues : succès (probabilité $p$) ou échec ($1-p$). La variable qui vaut $1$ ou $0$ suit la **loi de Bernoulli** : espérance $p$, variance $p(1-p)$.

@@ -9,6 +9,7 @@ De la lumière plus de la lumière peut donner… de l'obscurité. C'est absurde
 fig young
 # L'interfrange ¦ La distance entre deux bandes claires vaut $i=\frac{\lambda D}b$. $D$ : distance à l'écran. $b$ : écart entre les fentes. ¦ En mesurant $i$ avec une règle, on trouve $\lambda$, qui est de l'ordre du demi-millième de millimètre. On mesure l'invisible avec une règle d'écolier.
 ? $\lambda=600$ nm et $\delta=900$ nm : clair ou noir ? ¦ $900=1{,}5\times600$ : un nombre et demi, donc noir.
+* L'interfrange ¦ On calcule la position de deux franges claires voisines, puis on soustrait.
 @cours
 ## Diffraction
 :def Diffraction ¦ Une onde s'étale quand elle passe par une ouverture dont la taille $a$ n'est pas trop grande devant $\lambda$.

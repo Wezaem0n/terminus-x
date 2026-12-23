@@ -9,6 +9,7 @@ En 1998, deux étudiants cherchent à classer les pages du Web. Leur idée : lâ
 # À très long terme ¦ Recommence longtemps : les probabilités cessent de bouger, et ne dépendent même plus du temps de départ. C'est l'**état stable** $\pi$, tel que $\pi=\pi P$. ¦ Pour le trouver : appelle $b$ la part de beau temps. Stable veut dire que ce qui sort est égal à ce qui entre : $0{,}2\,b=0{,}4(1-b)$, donc $b=\frac23$. Deux jours sur trois.
 fig markov
 # Google est né ainsi ¦ Imagine quelqu'un qui clique au hasard de page en page. Celles où il passe le plus souvent à long terme sont les plus importantes. C'est l'état stable d'une chaîne de Markov avec des milliards d'états.
+* Démonstration ¦ Pour être en $j$ demain, il faut être quelque part aujourd'hui puis passer en $j$ : on additionne tous ces chemins.
 @cours
 ## Modèle
 :def Chaîne de Markov ¦ Système qui change d'état au hasard à chaque étape. La probabilité du prochain état ne dépend que de l'état **présent**, pas du passé.

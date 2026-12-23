@@ -9,6 +9,8 @@ fig limsuite
 # La technique : trouver le plus fort ¦ $\frac{3n^2+5n}{n^2+1}$. Pour $n=1000$ : $3\,000\,000$ contre $5\,000$. Le $n^2$ écrase tout. On le met donc en facteur en haut et en bas : $\frac{n^2(3+5/n)}{n^2(1+1/n^2)}=\frac{3+5/n}{1+1/n^2}\to\frac31=3$.
 ? Limite de $\frac{2n+7}{n^2}$ ? ¦ $0$. En bas, le $n^2$ grandit beaucoup plus vite que le $2n$ d'en haut.
 # Coincé ! ¦ Une suite qui monte toujours, mais reste sous un plafond, n'a pas le choix : elle doit se stabiliser quelque part. C'est la **convergence monotone**. Elle dit qu'il y a une limite, mais **pas laquelle** : le plafond n'est pas forcément la limite. ¦ Autre coincement : si $u_n$ est prise entre deux suites qui vont au même endroit, elle y va aussi. C'est le théorème des **gendarmes**.
+* $q^n\to+\infty$ si $q>1$ ¦ $q^n$ est difficile à suivre. On trouve plus petit que lui, une simple droite $1+na$, et cette droite part déjà à l'infini. Il est donc poussé vers le haut.
+* Croissante non majorée ⇒ $+\infty$ ¦ On joue au défi : « dépasse $A$ ! » Comme aucun plafond n'existe, un terme dépasse $A$. Et comme la suite monte, tous les suivants aussi.
 @cours
 ## Définitions
 :def Limite finie ¦ $u_n\to\ell$ si tout intervalle ouvert contenant $\ell$ contient tous les termes de la suite à partir d'un certain rang. On dit que la suite **converge**. La limite est alors unique.

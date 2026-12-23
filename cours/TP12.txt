@@ -9,6 +9,7 @@ fig lunette
 # Le grossissement ¦ $G=\frac{\text{angle vu avec la lunette}}{\text{angle à l'œil nu}}=\frac{f'_1}{f'_2}$. ¦ D'où vient-il ? La petite image a une hauteur $h$. Vue de l'objectif, à la distance $f'_1$, elle fait l'angle $\frac h{f'_1}$. Vue de l'oculaire, à la distance $f'_2$, plus courte, elle fait $\frac h{f'_2}$, plus grand. On divise l'un par l'autre, $h$ disparaît.
 ? Objectif 1 000 mm, oculaire 20 mm ? ¦ $G=50$ : la Lune paraît 50 fois plus large.
 # Grossir n'est pas tout ¦ Un gros objectif récolte plus de lumière et montre des détails plus fins. Un grossissement énorme avec un petit objectif donne une grosse image… floue et sombre. C'est l'arnaque des lunettes de supermarché.
+* $G=\frac{f'_1}{f'_2}$ ¦ La même petite image est vue de deux distances différentes. L'angle est environ « hauteur divisée par distance ».
 @cours
 ## La lunette afocale
 :def Deux lentilles ¦ **Objectif** $L_1$ : grande distance focale $f'_1$, tourné vers l'astre. **Oculaire** $L_2$ : petite distance focale $f'_2$, près de l'œil.

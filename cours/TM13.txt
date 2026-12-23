@@ -9,6 +9,8 @@ La vitesse de refroidissement d'un café est proportionnelle à l'écart avec la
 fig expo
 # Avec un $b$ : le café ¦ Un café à 80 °C dans une pièce à 20 °C. Il refroidit d'autant plus vite qu'il est loin de 20. Équation : $y'=-0{,}1(y-20)=-0{,}1y+2$. ¦ **1.** Où s'arrête-t-il ? Quand $y'=0$, à $y=20$. C'est la solution **constante**. ¦ **2.** L'**écart** à 20 décroît en exponentielle : $y=20+C\text e^{-0{,}1t}$. ¦ **3.** Au départ, $80=20+C$, donc $C=60$. ¦ Toute équation $y'=ay+b$ se résout ainsi : l'équilibre, plus un écart exponentiel.
 ? $y'=-2y+10$. Vers quelle valeur va $y$ ? ¦ $y'=0$ donne $y=5$. Et comme l'écart est en $\text e^{-2t}$, il disparaît : $y\to5$.
+* Deux primitives diffèrent d'une constante ¦ On regarde leur différence : sa pente est nulle, donc elle est plate, donc constante.
+* Il n'y en a pas d'autres ¦ On prend une solution quelconque et on la multiplie par ce qui devrait annuler l'exponentielle. On trouve une constante : c'était donc bien une exponentielle.
 @cours
 ## Primitives
 :def Primitive ¦ $F$ est une primitive de $f$ sur $I$ si $F'=f$. Toute fonction continue sur un intervalle en admet.

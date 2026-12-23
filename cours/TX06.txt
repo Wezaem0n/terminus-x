@@ -8,6 +8,8 @@
 # Factoriser un polynôme ¦ Si un nombre $a$ annule un polynôme $P$, alors $P$ peut s'écrire $(z-a)\times$ quelque chose. On le savait avec des réels, c'est encore vrai ici. ¦ Exemple : $z^3-1$ s'annule en 1. Donc $z^3-1=(z-1)(z^2+z+1)$. Vérifie en développant.
 # Conséquence : pas plus de solutions que le degré ¦ Chaque racine mange un facteur, donc un degré. Un polynôme de degré 5 a **au plus** 5 racines. ¦ Et dans les complexes, il en a exactement 5, si on compte les répétitions. C'est le théorème de d'Alembert-Gauss : avec $i$, il ne manque plus aucun nombre.
 ? Un polynôme de degré 3 à coefficients réels a pour racine $1+2i$. Une autre racine ? ¦ $1-2i$, son conjugué. La troisième est forcément réelle.
+* Démonstration ¦ On retire $P(a)$, qui vaut 0, pour faire apparaître des différences $z^k-a^k$, qu'on sait factoriser.
+* Démonstration#2 ¦ Chaque racine permet de sortir un facteur et fait baisser le degré de 1. On ne peut pas le faire plus de $n$ fois.
 @cours
 ## Second degré
 :prop Coefficients réels ¦ $az^2+bz+c=0$ avec $\Delta=b^2-4ac<0$ : deux solutions conjuguées $\frac{-b\pm i\sqrt{-\Delta}}{2a}$.

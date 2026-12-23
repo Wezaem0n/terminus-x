@@ -10,6 +10,7 @@ fig asympt
 # Le classement des forts ¦ Quand deux termes se battent à l'infini, il y a un ordre : le logarithme est plus faible que les puissances de $x$, elles-mêmes plus faibles que l'**exponentielle**. Donc $\frac{\text e^x}{x^{10}}\to+\infty$, même si $x^{10}$ a l'air impressionnant au début. ¦ C'est ce qu'on appelle les **croissances comparées**.
 # Les fonctions emboîtées ¦ $\text e^{-x^2}$ quand $x\to+\infty$ : d'abord l'intérieur, $-x^2\to-\infty$. Puis l'extérieur : $\text e^{\text{(très négatif)}}\to0$. On avance de l'intérieur vers l'extérieur, une étape à la fois.
 ? Limite de $\frac{x^3}{\text e^x}$ en $+\infty$ ? ¦ $0$ : l'exponentielle gagne toujours.
+* $\frac{\text e^x}x\to+\infty$ ¦ On compare $\text e^x$ à quelque chose de plus simple, mais déjà plus fort que $x$ : ici $\frac{x^2}4$. L'astuce est de couper $x$ en deux.
 @cours
 ## À l'infini
 :def Limite finie en $+\infty$ ¦ $f(x)\to\ell$ quand $x\to+\infty$ si tout intervalle ouvert contenant $\ell$ contient $f(x)$ dès que $x$ est assez grand. La droite $y=\ell$ est **asymptote horizontale**.

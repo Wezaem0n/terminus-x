@@ -8,6 +8,8 @@
 # Dessiner sans lever le crayon ¦ Peut-on passer une seule fois par chaque trait ? Quand tu traverses un sommet, tu arrives et tu repars : cela utilise 2 traits. Donc tous les degrés doivent être **pairs**, sauf éventuellement au départ et à l'arrivée. ¦ Euler (1736) : c'est possible si le graphe est connexe et a **0 ou 2** sommets de degré impair.
 # Le graphe dans un tableau ¦ On met 1 en ligne $i$, colonne $j$ si $i$ est relié à $j$, et 0 sinon. C'est la **matrice d'adjacence** $M$. ¦ Le cadeau : dans $M^2$, la case $(i,j)$ compte les trajets de **2** étapes de $i$ à $j$. Dans $M^3$, ceux de 3 étapes. Pourquoi ? Multiplier, c'est ajouter, pour chaque étape intermédiaire $k$, « $i$ vers $k$ » fois « $k$ vers $j$ ».
 ? $M^4$ a un 7 en ligne 1, colonne 3. Sens ? ¦ Il y a 7 trajets de longueur 4 entre le sommet 1 et le sommet 3.
+* Démonstration ¦ On compte les bouts d'arêtes au lieu des arêtes.
+* Par récurrence ¦ Pour faire $k+1$ pas, on en fait $k$, puis un dernier. On additionne toutes les étapes intermédiaires possibles.
 @cours
 ## Vocabulaire
 :def Graphe ¦ Des **sommets** reliés par des **arêtes**. **Ordre** : nombre de sommets. **Degré** d'un sommet : nombre d'arêtes qui en partent.

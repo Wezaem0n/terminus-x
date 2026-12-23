@@ -8,6 +8,7 @@ Un avion a une position et une vitesse : sa trajectoire est une droite avec un *
 # Décrire un plan par son poteau ¦ Un plan est l'ensemble des points $M$ tels que le trajet $\overrightarrow{AM}$ fait un angle droit avec le vecteur normal $\vec n$. Avec $A(1;0;2)$ et $\vec n(2;-1;3)$ : $2(x-1)-(y-0)+3(z-2)=0$, soit $2x-y+3z-8=0$. ¦ Les nombres devant $x,y,z$ sont les coordonnées de $\vec n$. C'est l'**équation cartésienne**.
 # Où le drone touche-t-il le mur ? ¦ On remplace $x,y,z$ du plan par les formules en $t$. Avec notre drone : $2(1+2t)-2+3(3-t)-8=0$, soit $t+1=0$, donc $t=-1$. On remet dans la droite : point $(-1;2;4)$. ¦ Toujours le même geste : injecter la droite dans le plan, trouver $t$, revenir au point.
 ? En remplaçant, tu obtiens $0t+5=0$. Que se passe-t-il ? ¦ Impossible, quel que soit $t$ : la droite ne touche jamais le plan, elle lui est parallèle.
+* L'équation ¦ Même idée que pour une droite du plan en première : le trajet depuis $A$ doit être à angle droit avec le poteau.
 @cours
 ## Droite : un paramètre
 :def Représentation paramétrique ¦ Droite passant par $A(x_A;y_A;z_A)$ et dirigée par $\vec u(a;b;c)$ : $x=x_A+ta$, $y=y_A+tb$, $z=z_A+tc$, avec $t\in\mathbb R$.

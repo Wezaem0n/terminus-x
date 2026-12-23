@@ -16,6 +16,7 @@ fig pile
 = Puissance, énergie ¦ La puissance est un débit d'énergie. L'énergie est le total, donc puissance × durée. ¦ $P=UI$ :: en watts : joules par seconde ¦ $E=P\Delta t$ :: en joules, avec $\Delta t$ en secondes ¦ kWh :: l'énergie de 1 000 W pendant 1 heure ¦ ex: 2 000 W pendant une demi-heure : $2\times0{,}5=1$ kWh. ¦ !: Ici, $E$ est une énergie. Au-dessus, $E$ était la tension d'une pile. Regarde l'unité.
 = Effet Joule ¦ Un courant qui traverse une résistance la chauffe. ¦ $P_J$ :: la puissance transformée en chaleur ¦ $I^2$ :: le courant **au carré** ¦ ex: $R=10$ Ω, $I=2$ A : $P_J=10\times4=40$ W. Avec $4$ A : $160$ W, quatre fois plus. ¦ !: Le carré ne porte que sur $I$, pas sur $R$.
 = Rendement ¦ Sur ce que je paie, quelle part me sert vraiment ? ¦ $\eta$ (« êta ») :: le rendement, sans unité ¦ utile :: ce que je veux ¦ reçue :: ce que je fournis ¦ ex: Moteur : reçoit 50 W, donne 40 W de mouvement. $\eta=\frac{40}{50}=0{,}8$, soit $80\,\%$. ¦ !: Plus de 1 ? Tu as inversé la fraction.
+* $P_J=RI^2$ ¦ On combine deux formules que tu connais déjà. ¦ Puissance = tension × intensité, pour n'importe quel appareil. ¦ On remplace $U$ par $RI$. $I$ apparaît deux fois, d'où le carré.
 @cours
 ## Courant et tension
 :def Intensité ¦ Le courant est un déplacement de porteurs de charge : électrons dans un métal, ions dans une solution. L'intensité est un débit de charges : $I=\dfrac Q{\Delta t}$, en ampères (1 A = 1 C/s).

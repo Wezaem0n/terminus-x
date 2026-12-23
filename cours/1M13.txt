@@ -15,6 +15,8 @@ C'est l'idée de Descartes : traduire la géométrie en algèbre. Une droite dev
 = Droites perpendiculaires ¦ Si les deux poteaux sont à angle droit, les deux routes aussi. ¦ vecteurs normaux :: on les lit dans les équations ¦ ex: $2x+y-1=0$ et $x-2y+3=0$ : $(2;1)\cdot(1;-2)=2-2=0$, perpendiculaires.
 = Équation d'un cercle ¦ « Le point $(x;y)$ est à la distance $R$ du centre » : on l'écrit avec Pythagore, au carré pour éviter la racine. ¦ $\Omega(a;b)$ (« oméga ») :: le centre ¦ $R$ :: le rayon ¦ $(x-a)$ :: l'écart horizontal avec le centre ¦ $(y-b)$ :: l'écart vertical ¦ ex: Centre $(3;-2)$, rayon 4 : $(x-3)^2+(y+2)^2=16$. ¦ !: À droite, c'est $R^2$, pas $R$. Et les signes sont inversés : $y+2$ pour un centre en $-2$.
 = Axe et sommet ¦ La parabole est symétrique. Son axe passe par son sommet. ¦ $x=-\frac b{2a}$ :: une droite **verticale**, celle du sommet ¦ ex: $y=x^2-6x+1$ : axe $x=3$, sommet $(3;-8)$, car $9-18+1=-8$. ¦ !: C'est le $\alpha$ du chapitre sur le second degré.
+* Droite passant par $A$ de vecteur normal $\vec n(a\,;b)$ ¦ $M$ est sur la droite exactement quand le trajet de $A$ à $M$ est à angle droit avec le poteau. ¦ Angle droit : produit scalaire nul. ¦ $\overrightarrow{AM}$ a pour coordonnées $(x-x_A;y-y_A)$. On applique $xx'+yy'$. ¦ Tout ce qui ne contient ni $x$ ni $y$ est un nombre : on l'appelle $c$.
+* Équation du cercle ¦ Un cercle, c'est « tous les points à la distance $R$ du centre ». Il suffit d'écrire cette distance. ¦ C'est la définition même d'un cercle. ¦ On met au carré pour éviter la racine. Pour des nombres positifs, on ne perd rien. Puis Pythagore donne $\Omega M^2=(x-a)^2+(y-b)^2$.
 @cours
 Dans tout le chapitre, le repère est orthonormé.
 ## Droites et vecteur normal

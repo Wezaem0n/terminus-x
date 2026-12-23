@@ -10,6 +10,7 @@ fig decroit
 # La demi-vie ¦ Le **temps de demi-réaction** $t_{1/2}$ : la durée pour consommer la moitié. ¦ Dans certaines réactions, dites d'**ordre 1**, il est toujours le même : 100, 50, 25, 12,5… à intervalles réguliers. La vitesse y est proportionnelle à ce qui reste, donc c'est une exponentielle décroissante : $[\text R]=[\text R]_0\text e^{-kt}$. ¦ Pour le vérifier, on trace $\ln[\text R]$ : si c'est une droite, c'est gagné.
 ? 80 mmol/L au départ, ordre 1, $t_{1/2}=10$ min. Après 30 min ? ¦ Trois moitiés : $80\to40\to20\to10$ mmol/L.
 # Le film au ralenti ¦ L'équation ne montre que le début et la fin. En vrai, tout se passe en plusieurs petites étapes : le **mécanisme**. Une flèche courbe y montre un doublet d'électrons qui part d'un endroit riche vers un endroit pauvre.
+* Démonstration ¦ La vitesse est proportionnelle à ce qui reste : c'est l'équation de l'exponentielle décroissante. On la résout, puis on cherche quand il reste la moitié.
 @cours
 ## Accélérer
 :prop Facteurs cinétiques ¦ La réaction va plus vite si on augmente la **température** ou la **concentration** des réactifs.

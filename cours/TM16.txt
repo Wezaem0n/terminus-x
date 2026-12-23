@@ -10,6 +10,8 @@ fig hist
 # Combien d'essais faut-il ? ¦ C'est la question type. On veut une erreur de moins de $\delta$ avec une sûreté de $95\,\%$ : on écrit $\frac V{n\delta^2}\leq0{,}05$ et on isole $n$.
 ? Pièce équilibrée ($V=0{,}25$), $\delta=0{,}1$, risque $5\,\%$. Combien de lancers ? ¦ $n\geq\frac{0{,}25}{0{,}05\times0{,}01}=500$.
 # L'erreur du joueur ¦ Après 10 piles, face n'est **pas** « en retard ». La pièce n'a pas de mémoire. La moyenne se rapproche de $\frac12$ parce que ces 10 piles sont noyées dans la masse, pas parce qu'elles sont compensées.
+* L'idée ¦ La variance additionne des carrés d'écarts. Si beaucoup de valeurs étaient loin, elle serait énorme. Donc une petite variance interdit d'être souvent loin.
+* Démonstration ¦ La probabilité est coincée entre 0 et un nombre qui tend vers 0.
 @cours
 ## Bienaymé-Tchebychev
 :prop Inégalité ¦ Pour tout $\delta>0$ : $P(|X-E(X)|\geq\delta)\leq\frac{V(X)}{\delta^2}$.
