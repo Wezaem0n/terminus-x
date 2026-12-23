@@ -10,6 +10,42 @@ fig cplx
 ? $\left(\text e^{i\pi/6}\right)^3$ ? ¦ $\text e^{i\pi/2}=i$ : trois fois 30 degrés font un quart de tour.
 # Euler : retrouver le cosinus ¦ $\text e^{i\theta}$ est en haut, $\text e^{-i\theta}$ est son reflet en bas. Si on les ajoute, les hauteurs s'annulent et il reste deux fois l'horizontale : $\text e^{i\theta}+\text e^{-i\theta}=2\cos\theta$. ¦ Cela permet de transformer $\cos^3x$ (dur à intégrer) en une somme de cosinus simples. On appelle cela **linéariser**.
 * Les retrouver ¦ On calcule la même chose de deux façons, puis on compare les parties réelles entre elles et les parties imaginaires entre elles.
+~ Notation ¦ cercleU
+| 60,0 ¦ Un point du cercle, repéré par son angle $\theta$. On a : $\cos\theta+i\sin\theta$. C'est long, alors on écrit $\text e^{i\theta}$.
+| 60,0 ¦ Fais un demi-tour. ¦ ! 0,Angle en degrés,0,180,5,>,180 ¦ $\text e^{i\pi}=-1$. C'est la formule la plus célèbre des maths.
+| 90,0 ¦ $\text e^{i\pi/2}$ vaut… ¦ ? $i$ / 1 / $-1$ ¦ Un quart de tour.
+| 60,0 ¦ Pour un point plus loin, on multiplie par la distance : $z=r\,\text e^{i\theta}$, avec $r>0$.
+~ Règles ¦ multiC
+| 1.5,30,1.4,50 ¦ Multiplier : les longueurs se multiplient, les angles s'**ajoutent**.
+| 1.5,30,1,20 ¦ Tourne le vert jusqu'à 90°. ¦ ! 3,Angle de z′,0,120,5,>,90 ¦ Multiplier par $i$ (module 1, angle 90°), c'est tourner d'un quart de tour.
+| 1,30,1,45 ¦ D'où la notation : $\text e^{i\theta}\,\text e^{i\theta'}$ vaut… ¦ ? $\text e^{i(\theta+\theta')}$ / $\text e^{i\theta\theta'}$ ¦ Les mêmes règles que l'exponentielle.
+~ Formules d'addition ¦ multiC
+| 1,30,1,40 ¦ On tourne de $a$, puis de $b$ : on arrive à l'angle $a+b$. On peut le calculer de deux façons.
+| 1,30,1,40 ¦ On développe $(\cos a+i\sin a)(\cos b+i\sin b)$. La partie réelle est…  ¦ ? $\cos a\cos b-\sin a\sin b$ / $\cos a\cos b+\sin a\sin b$ ¦ Le moins vient de $i^2$.
+| 1,30,1,40 ¦ Et cette partie réelle, c'est $\cos(a+b)$. La partie imaginaire donne $\sin(a+b)=\sin a\cos b+\cos a\sin b$.
+| 1,45,1,30 ¦ Tu n'as plus à apprendre ces formules : tu peux les retrouver en deux lignes.
+~ Duplication ¦ multiC
+| 1,35,1,35 ¦ Le même angle deux fois : on arrive à $2a$.
+| 1,35,1,35 ¦ $\cos2a=\cos^2a-\sin^2a$. On remplace $\sin^2a$ par $1-\cos^2a$. On trouve… ¦ ? $2\cos^2a-1$ / $2\cos a$ / 1 ¦ Attention, $\cos2a$ n'est pas $2\cos a$.
+| 1,45,1,45 ¦ Test avec $a=45°$ : $2\times\frac12-1=0$, et $\cos90°=0$. Ça marche.
+~ Moivre ¦ toursU
+| 25,1 ¦ Un point $z$ du cercle, d'angle 25°.
+| 25,1 ¦ Multiplie-le par lui-même, encore et encore. ¦ ! 1,Puissance n,1,9,1,>,6 ¦ Chaque fois, on avance de 25°. Donc $z^n$ a pour angle $n\theta$.
+| 30,6 ¦ $\left(\cos30°+i\sin30°\right)^6$ ? ¦ ? $-1$ / 1 / $i$ ¦ $6\times30=180$ : un demi-tour. Sans rien développer !
+~ Euler ¦ cercleU
+| 50,2 ¦ $\text e^{i\theta}$ en bleu, son conjugué en vert. On les additionne.
+| 50,2 ¦ Tourne jusqu'à annuler la somme. ¦ ! 0,Angle en degrés,0,180,5,>,90 ¦ Les hauteurs s'annulent toujours. Il reste $2\cos\theta$, qui vaut 0 à 90°.
+| 50,2 ¦ Donc $\cos\theta=$… ¦ ? $\frac{\text e^{i\theta}+\text e^{-i\theta}}2$ / $\text e^{i\theta}+\text e^{-i\theta}$ ¦ La moitié de la somme.
+| 50,2 ¦ Avec la différence, ce sont les cosinus qui s'annulent : $\sin\theta=\frac{\text e^{i\theta}-\text e^{-i\theta}}{2i}$. N'oublie pas le $i$ en bas.
+~ Linéariser ¦ vagues3
+| 0 ¦ $\cos^3x$ : difficile à intégrer.
+| 0 ¦ Regarde ce qui se cache dedans. ¦ ! 0,Séparer,0,1,0.1,>,1 ¦ Deux vagues simples : $\frac34\cos x$ et $\frac14\cos3x$. Plus aucune puissance.
+| 1 ¦ On trouve ça avec Euler, puis le binôme : $\left(\frac{\text e^{ix}+\text e^{-ix}}2\right)^3$. Le nombre devant tout est… ¦ ? $\frac18$ / $\frac12$ / $\frac16$ ¦ $2^3=8$.
+| 1 ¦ On regroupe par paires : $\text e^{3ix}+\text e^{-3ix}=2\cos3x$. Il reste $\frac{\cos3x+3\cos x}4$, facile à intégrer.
+~ Angle moitié ¦ cercleU
+| 60,3 ¦ $1+\text e^{i\theta}$. On met les flèches 1 et $\text e^{i\theta}$ côte à côte : elles forment un losange.
+| 40,3 ¦ Ouvre jusqu'à 120°. ¦ ! 0,Angle θ,20,160,5,>,120 ¦ La flèche orange coupe toujours l'angle en deux : son angle est $\frac\theta2$.
+| 80,3 ¦ Sa longueur est $2\cos\frac\theta2$. Donc $1+\text e^{i\theta}=$… ¦ ? $2\cos\frac\theta2\,\text e^{i\theta/2}$ / $2\cos\theta\,\text e^{i\theta}$ ¦ On met toujours l'angle **moitié** en facteur.
 @cours
 ## Exponentielle imaginaire
 :def Notation ¦ $\text e^{i\theta}=\cos\theta+i\sin\theta$. Forme exponentielle : $z=r\text e^{i\theta}$, $r>0$.

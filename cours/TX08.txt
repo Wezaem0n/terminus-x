@@ -11,6 +11,37 @@ Ils sont les atomes des nombres : tout entier se fabrique avec eux, d'une seule 
 # Tes messages en dépendent ¦ Multiplier deux premiers de 300 chiffres est instantané. Retrouver les deux à partir du résultat est, aujourd'hui, hors de portée. Le système RSA repose sur ce déséquilibre, et sur Fermat.
 * Euclide ¦ On suppose que la liste est finie, et on construit un nombre qui prouve qu'il en manquait un.
 * Démonstration ¦ Multiplier par $a$ mélange les restes sans en perdre aucun. Le produit de tous les restes est donc le même avant et après.
+~ Nombre premier ¦ rangement
+| 12 ¦ 12 carreaux : on peut faire un rectangle de 3 sur 4.
+| 12 ¦ Passe à 13. ¦ ! 0,Carreaux,2,30,1,>,13 ¦ Une seule ligne, rien d'autre. 13 est **premier**.
+| 1 ¦ Et 1, est-il premier ? ¦ ? Non / Oui ¦ Un nombre premier a exactement **deux** diviseurs. 1 n'en a qu'un.
+| 21 ¦ 21 est-il premier ? ¦ ? Non / Oui ¦ $3\times7$. Impair ne veut pas dire premier.
+~ Test ¦ divpaires
+| 36 ¦ Les diviseurs vont par deux : 2 avec 18, 3 avec 12, 4 avec 9. Dans chaque paire, le plus petit est avant $\sqrt{36}=6$.
+| 97 ¦ 97 est-il premier ? $\sqrt{97}\approx9{,}8$. Il suffit donc de tester… ¦ ? 2, 3, 5 et 7 / Tous jusqu'à 96 ¦ S'il avait un diviseur, il en aurait un sous 9,8. Aucun ne marche : 97 est premier.
+| 91 ¦ Et 91 ? ¦ ? $7\times13$ / Il est premier ¦ Le piège classique.
+~ Infinité ¦ euclideP
+| 2 ¦ Imagine que 2 et 3 soient les seuls nombres premiers. On fabrique $2\times3+1=7$. Divisé par 2 ou par 3, il reste 1.
+| 2 ¦ Ajoute des premiers à la liste. ¦ ! 0,Taille de la liste,1,5,1,>,4 ¦ Le nouveau nombre n'est divisible par aucun de la liste.
+| 3 ¦ Il a donc un diviseur premier qui n'est pas dans la liste. Conclusion ? ¦ ? Aucune liste n'est complète / Ce nombre est toujours premier ¦ Il y en a une **infinité**. Euclide l'a prouvé il y a 2 300 ans.
+~ Décomposition ¦ briques
+| 60,1 ¦ On casse 60 en morceaux, jusqu'à ne plus pouvoir : $2\times2\times3\times5$. Ce sont ses atomes.
+| 60,1 ¦ Si on commence par $6\times10$ au lieu de $4\times15$, on trouve… ¦ ? Les mêmes briques / D'autres briques ¦ La décomposition est **unique**, à l'ordre près.
+| 60,72 ¦ Pratique pour le PGCD : on prend les briques communes. Entre 60 et 72 : $2\times2\times3$, soit… ¦ ? 12 / 6 / 360 ¦ Deux 2 et un 3 sont dans les deux.
+~ Nombre de diviseurs ¦ tabdiv
+| 2,1 ¦ $12=2^2\times3$. Un diviseur, c'est un choix : zéro, un ou deux 2, et zéro ou un 3.
+| 2,1 ¦ Prends un 2 de plus. ¦ ! 0,Exposant de 2,0,4,1,>,3 ¦ $24=2^3\times3$ a $4\times2=8$ diviseurs.
+| 3,2 ¦ $2^3\times3^2$ : pourquoi $3+1$ et pas 3 ? ¦ ? On peut prendre zéro fois le 2 / On compte 1 et $n$ ¦ De 0 à 3, ça fait 4 choix.
+| 2,2 ¦ $100=2^2\times5^2$ a combien de diviseurs ? ¦ ? 9 / 4 / 6 ¦ $3\times3$. Même tableau, avec 5 à la place de 3.
+~ Énoncé ¦ melange
+| 1 ¦ On prend 1, 2, 3, 4, 5, 6 et on les multiplie par $a$, modulo 7.
+| 1 ¦ Essaie avec 3. ¦ ! 0,Nombre a,1,6,1,>,3 ¦ On retrouve 1 à 6, juste **mélangés**. Aucun doublon.
+| 3 ¦ Le produit de tous est donc le même avant et après. En simplifiant, il reste $a^6\equiv1\ [7]$. C'est le **petit théorème de Fermat**.
+| 5 ¦ Avec $p=11$, on a $2^{10}\equiv$… ¦ ? $1\ [11]$ / $2\ [11]$ / $0\ [11]$ ¦ $a^{p-1}\equiv1\ [p]$. Et $1\,024=11\times93+1$.
+~ Tous les premiers jusqu'à $N$ ¦ crible30
+| 0 ¦ On veut tous les premiers jusqu'à 30. On ne cherche pas les premiers : on **barre** les autres.
+| 0 ¦ Barre les multiples de 2, puis 3, puis 5. ¦ ! 0,Étape,0,3,1,>,3 ¦ Ce qui reste est premier. C'est le **crible d'Ératosthène**.
+| 3 ¦ Pourquoi s'arrêter à 5 ? ¦ ? $7^2$ dépasse 30 / 7 est impair ¦ Un nombre non premier jusqu'à 30 a forcément un diviseur sous $\sqrt{30}\approx5{,}5$.
 @cours
 ## Nombres premiers
 :def Nombre premier ¦ Entier $\geq2$ dont les seuls diviseurs positifs sont $1$ et lui-même.

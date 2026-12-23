@@ -11,6 +11,38 @@ fig cplx
 ? Module et argument de $-2$ ? ¦ Distance 2, tout à gauche : $\pi$. Un module n'est jamais négatif.
 # Multiplier, c'est tourner ¦ Multiplier par $i$ envoie $1$ sur $i$, puis sur $-1$ : un quart de tour. En général, on **multiplie** les distances et on **ajoute** les angles. Voilà le vrai sens de $i^2=-1$ : deux quarts de tour font un demi-tour.
 * $|zz'|=|z||z'|$ ¦ Les modules contiennent des racines. On travaille donc avec leurs carrés, grâce à $|z|^2=z\bar z$.
+~ Affixe ¦ affixe
+| 3,2,0 ¦ $z=3+2i$ : 3 pas à droite, 2 vers le haut. Ça donne un point. On dit que $z$ est son **affixe**.
+| 1,2,0 ¦ Place le point sur l'axe vertical. ¦ ! 0,Partie réelle,-3,3,0.5,<,0 ¦ $z=2i$ : c'est l'axe des imaginaires purs.
+| -3,1,0 ¦ L'affixe de ce point ? ¦ ? $-3+i$ / $1-3i$ / $3-i$ ¦ Horizontal d'abord, vertical ensuite.
+| 3,2,0 ¦ Pour aller de A à B : arrivée moins départ, $z_B-z_A$. Avec $z_A=1+i$ et $z_B=4+3i$ ? ¦ ? $3+2i$ / $5+4i$ ¦ $4-1$ et $3-1$.
+~ Module ¦ affixe
+| 4,3,2 ¦ À quelle distance de 0 est ce point ? Le triangle est rectangle : c'est Pythagore.
+| 4,3,2 ¦ Sa distance s'appelle le **module**, $|z|$. Ici… ¦ ? 5 / 7 / 25 ¦ $\sqrt{16+9}$.
+| 4,3,2 ¦ Couche $z$ sur l'axe. ¦ ! 1,Partie imaginaire,-3,3,0.5,<,0 ¦ $|4|=4$. Pour un réel, c'est la valeur absolue que tu connais.
+| -3,-4,2 ¦ Entre deux points, $AB=|z_B-z_A|$. C'est la formule de la distance, en plus court.
+~ Règles ¦ multiC
+| 1.5,30,1.6,40 ¦ On multiplie $z$ (bleu) par $z'$ (vert). Les longueurs : $1{,}5\times1{,}6=2{,}4$.
+| 1.5,30,1,40 ¦ Allonge $z'$ jusqu'à 2. ¦ ! 2,Module de z′,0.5,2,0.1,>,2 ¦ Le produit s'allonge d'autant : $|zz'|=|z|\,|z'|$.
+| 1.5,30,1.6,40 ¦ Si $|z|=2$, alors $|z^3|$ ? ¦ ? 8 / 6 / 2 ¦ $2\times2\times2$.
+| 1.5,20,1.6,70 ¦ Pour l'addition, attention : un détour n'est jamais plus court. $|z+z'|\leq|z|+|z'|$.
+~ Argument ¦ affixe
+| 3,3,3 ¦ On peut aussi repérer un point par sa direction. L'angle orange, depuis l'axe horizontal, s'appelle l'**argument**.
+| 0,3,3 ¦ L'argument de $3i$ ? ¦ ? $\frac\pi2$ / 0 / $\pi$ ¦ Tout droit vers le haut : 90°.
+| -3,0,3 ¦ Et celui de $-3$ ? ¦ ? $\pi$ / $-3$ / 0 ¦ Un demi-tour.
+| 3,3,3 ¦ Un tour complet ramène au même endroit : l'argument est connu « à $2\pi$ près ». Et 0 n'en a pas.
+~ Forme trigonométrique ¦ affixe
+| 3,2,3 ¦ Deux façons de donner un point. Trois pas à droite, deux en haut. Ou bien : une distance et un angle, comme un radar.
+| 0,2,3 ¦ La version radar : $z=r(\cos\theta+i\sin\theta)$. Avec $r=2$ et $\theta=\frac\pi2$ ? ¦ ? $2i$ / 2 / $2+2i$ ¦ $\cos\frac\pi2=0$ et $\sin\frac\pi2=1$.
+| 3,-2,3 ¦ $r$ est une distance, donc $r$ est toujours… ¦ ? Positif / Plus petit que 1 ¦ $-2(\cos\theta+i\sin\theta)$ n'est **pas** une forme trigonométrique.
+~ La trouver ¦ affixe
+| 2,2,2 ¦ $z=2+2i$. D'abord la distance : $r=\sqrt{4+4}=2\sqrt2$.
+| 2,2,3 ¦ Ensuite l'angle : $\cos\theta=\frac2{2\sqrt2}=\frac{\sqrt2}2$, et pareil pour $\sin\theta$. Donc $\theta=$… ¦ ? $\frac\pi4$ / $\frac\pi3$ / $\frac\pi2$ ¦ 45°, comme sur le dessin.
+| -2,2,3 ¦ Et $-2+2i$ ? Fais un dessin d'abord. ¦ ? $\frac{3\pi}4$ / $\frac\pi4$ / $-\frac\pi4$ ¦ Le point est à gauche, en haut. Le dessin évite l'erreur de signe.
+~ Ensemble $\mathbb U$ ¦ cercleU
+| 50,0 ¦ Tous les complexes de module 1 : le cercle de rayon 1. On l'appelle $\mathbb U$.
+| 50,0 ¦ Va jusqu'à $-1$. ¦ ! 0,Angle en degrés,0,180,5,>,180 ¦ $1$, $i$, $-1$, $-i$ sont tous sur ce cercle.
+| 50,1 ¦ L'inverse de $z$ tourne dans l'autre sens, sans changer de longueur. C'est donc… ¦ ? $\bar z$ / $-z$ ¦ Si $|z|=1$, alors $\frac1z=\bar z$. Très pratique.
 @cours
 ## Affixe et module
 :def Affixe ¦ $M(a;b)$ a pour affixe $z=a+ib$. Le vecteur $\overrightarrow{AB}$ a pour affixe $z_B-z_A$.
