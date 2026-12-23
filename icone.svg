@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="1024" height="1024"><defs>
-<linearGradient id="sky" x1="0" y1="0" x2=".35" y2="1"><stop offset="0" stop-color="#5cc0f5"/><stop offset="0.5" stop-color="#a9dffa"/><stop offset="1" stop-color="#eef8fd"/></linearGradient>
-<radialGradient id="gl"><stop offset="0" stop-color="#ffffff" stop-opacity=".95"/><stop offset=".5" stop-color="#ffffff" stop-opacity=".45"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+<linearGradient id="sky" x1="0" y1="0" x2=".12" y2="1"><stop offset="0" stop-color="#2f5fa8"/><stop offset="0.3333333333333333" stop-color="#6f9fd6"/><stop offset="0.6666666666666666" stop-color="#f6d3a6"/><stop offset="1" stop-color="#ffb45e"/></linearGradient>
+<radialGradient id="gl"><stop offset="0" stop-color="#ffe9c4" stop-opacity=".95"/><stop offset=".5" stop-color="#ffe9c4" stop-opacity=".45"/><stop offset="1" stop-color="#ffe9c4" stop-opacity="0"/></radialGradient>
 <radialGradient id="pl" cx=".32" cy=".26" r=".85"><stop offset="0" stop-color="#ffd98a"/><stop offset="0.5" stop-color="#f9a84a"/><stop offset="1" stop-color="#e9743a"/></radialGradient>
 <linearGradient id="rg" gradientUnits="userSpaceOnUse" x1="-240" x2="240" y1="0" y2="0"><stop offset="0" stop-color="#1f3f7a"/><stop offset="0.5" stop-color="#3c69b4"/><stop offset="1" stop-color="#1f3f7a"/></linearGradient>
 <clipPath id="pc"><circle r="132"/></clipPath><clipPath id="fr"><rect x="-300" y="0" width="600" height="200"/></clipPath></defs>
-<rect width="512" height="512" fill="url(#sky)"/><circle cx="256" cy="256" r="290" fill="url(#gl)"/>
+<rect width="512" height="512" fill="url(#sky)"/><circle cx="256" cy="430" r="330" fill="url(#gl)"/>
 <path transform="translate(104 116) scale(2.3)" fill="#fff" opacity="1" d="M0-10C1.6-3 3-1.6 10 0 3 1.6 1.6 3 0 10-1.6 3-3 1.6-10 0-3-1.6-1.6-3 0-10Z"/><path transform="translate(412 400) scale(1.8)" fill="#fff" opacity="1" d="M0-10C1.6-3 3-1.6 10 0 3 1.6 1.6 3 0 10-1.6 3-3 1.6-10 0-3-1.6-1.6-3 0-10Z"/><circle cx="398" cy="92" r="5" fill="#fff"/><circle cx="118" cy="412" r="5" fill="#fff"/>
 <g transform="translate(256 262)"><g transform="rotate(-20)"><ellipse rx="222" ry="62" fill="none" stroke="url(#rg)" stroke-width="34"/><ellipse rx="221" ry="61" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="5"/></g>
 <circle r="132" fill="url(#pl)"/><g clip-path="url(#pc)"><g transform="rotate(-20)"><path d="M-160-78Q-60-96 0-80T160-84V-60Q60-48 0-58T-160-56Z" fill="#ffe3ae" opacity=".5"/><path d="M-160 78Q-60 66 0 80T160 76V106Q60 112 0 100T-160 106Z" fill="#ffe3ae" opacity=".55"/>
