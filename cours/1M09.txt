@@ -21,6 +21,71 @@ fig scal
 * Pourquoi $xx'+yy'$ ? ¦ On décompose chaque flèche en « tant à l'horizontale, tant à la verticale », et on développe. ¦ $\vec\imath$ est le pas horizontal, $\vec\jmath$ le pas vertical. On développe comme $(a+b)(c+d)$ : quatre morceaux. ¦ Un pas avec lui-même donne 1. Les deux pas sont à angle droit, donc entre eux cela donne 0. ¦ Deux des quatre morceaux disparaissent.
 * Formule d'Al-Kashi (à connaître) ¦ On calcule la longueur $BC$ en passant par $A$, puis on utilise l'identité remarquable des vecteurs. ¦ Aller de $B$ à $C$, c'est revenir en $A$, puis aller en $C$ (relation de Chasles). ¦ C'est $\|\vec u-\vec v\|^2=\|\vec u\|^2-2\vec u\cdot\vec v+\|\vec v\|^2$. ¦ Le produit scalaire est « longueur × longueur × cosinus de l'angle ».
 * Cercle de diamètre $[AB]$ (à connaître) ¦ On passe par le milieu $I$, car les deux trajets $\overrightarrow{IA}$ et $\overrightarrow{IB}$ sont opposés, et cela simplifie tout. ¦ Pour aller de $M$ à $A$, on fait un détour par $I$. Comme $I$ est au milieu, $\overrightarrow{IB}=-\overrightarrow{IA}$. ¦ On reconnaît $(a+b)(a-b)=a^2-b^2$. ¦ $MI=IA$ veut dire « $M$ est à la même distance du centre que $A$ » : c'est un cercle.
+~ Avec l'angle ¦ ombre
+| 0,0 ¦ Deux flèches partent de A. L'une a pour longueur 4, l'autre 3. On cherche un nombre qui dit **à quel point elles vont dans le même sens**.
+| 0,0 ¦ Exactement le même sens : on multiplie les longueurs, $4\times3=12$. C'est le maximum.
+| 0,0 ¦ Écarte la flèche blanche jusqu'à 90° et regarde le nombre. ¦ ! 0,Angle en degrés,0,180,5,>,90 ¦ Il descend de 12 jusqu'à 0. À angle droit, les flèches n'ont plus rien en commun.
+| 140,0 ¦ Et si on continue au-delà de 90° ? ¦ ? Le nombre devient négatif / Il reste à 0 / Il remonte ¦ Les flèches vont plutôt en sens contraire. Le signe le dit.
+| 60,0 ¦ Ce qui fait passer de 12 à 0, puis en négatif, c'est le **cosinus** de l'angle. Il vaut 1 à 0°, 0 à 90°, $-1$ à 180°.
+| 60,0 ¦ Calcule pour 60°, avec $\cos60°=\frac12$. ¦ ? 6 / 12 / 3,5 ¦ $4\times3\times\frac12=6$.
+| 60,0 ¦ Ce nombre s'appelle le **produit scalaire** : longueur fois longueur fois cosinus de l'angle. Attention : le résultat est un **nombre**, pas une flèche.
+~ Avec le projeté ¦ ombre
+| 40,1 ¦ Imagine le soleil juste au-dessus. La flèche AC fait une **ombre** sur la ligne (AB). C'est le trait épais du bas.
+| 40,1 ¦ Le bout de l'ombre s'appelle $H$, le **projeté orthogonal** de C : on descend tout droit, à angle droit.
+| 40,1 ¦ Le produit scalaire, c'est AB fois la longueur de l'ombre. Couche la flèche blanche vers l'arrière, au moins à 120°. ¦ ! 0,Angle en degrés,0,180,5,>,120 ¦ L'ombre est passée de l'autre côté de A. Elle compte **en négatif**.
+| 90,1 ¦ À 90°, combien mesure l'ombre ? ¦ ? 0 / 3 / 4 ¦ La flèche est toute droite : pas d'ombre. Le produit scalaire vaut 0.
+| 60,1 ¦ Pourquoi est-ce la même chose qu'avec l'angle ? Parce que la longueur de l'ombre, c'est justement $3\times\cos$ de l'angle.
+| 60,1 ¦ À toi. $AB=5$, et l'ombre $AH$ mesure 2, du côté opposé à B. Le produit scalaire ? ¦ ? −10 / 10 / −3 ¦ $5\times2=10$, et l'ombre est du mauvais côté, donc $-10$.
+~ Symétrie et bilinéarité ¦ relais
+| 0 ¦ On sait multiplier deux flèches. A-t-on le droit de **développer**, comme avec des nombres ? Regardons les ombres.
+| 1 ¦ On avance d'abord selon $\vec v$, puis selon $\vec w$. Chaque morceau fait son ombre sur $\vec u$.
+| 2 ¦ La flèche blanche va directement au bout : c'est $\vec v+\vec w$. Comparée aux deux petites, son ombre est… ¦ ? Leur somme / Plus grande que leur somme / Plus petite que leur somme ¦ Les deux ombres se suivent sans trou ni chevauchement.
+| 2 ¦ Donc $\vec u\cdot(\vec v+\vec w)=\vec u\cdot\vec v+\vec u\cdot\vec w$. On a le droit de développer.
+| 2 ¦ Si on rend une flèche 3 fois plus longue, son ombre aussi. Donc si $\vec u\cdot\vec v=5$, alors $(3\vec u)\cdot\vec v$ vaut… ¦ ? 15 / 8 / 45 ¦ Un nombre devant sort du produit : $3\times5=15$.
+| 2 ¦ Et l'ordre ne compte pas : $\vec u\cdot\vec v=\vec v\cdot\vec u$, parce que l'angle entre les deux est le même. En résumé : on calcule **comme avec des nombres**.
+~ Orthogonalité ¦ gril
+| 3,1,1,3 ¦ Deux flèches sur un quadrillage. Sont-elles à angle droit ? À l'œil, on peut se tromper.
+| 3,1,1,3 ¦ Le test tient en un nombre : $\vec u\cdot\vec v$. S'il vaut 0, c'est un angle droit. Sinon, non.
+| 3,1,1,3 ¦ Déplace le bout de la flèche orange vers la gauche jusqu'à obtenir 0. ¦ ! 2,Abscisse de v,-1,1,0.5,<,-1 ¦ Avec $\vec v(-1\,;3)$ : $3\times(-1)+1\times3=0$. L'angle droit apparaît.
+| 3,1,-1,3 ¦ Pourquoi 0 ? Parce que $\cos90°=0$. Et dans l'autre sens, un produit nul oblige l'angle à être droit (si les deux flèches ne sont pas nulles).
+| 2,1,-1,2 ¦ À toi : $\vec u(2\,;1)$ et $\vec v(-1\,;2)$. Orthogonaux ? ¦ ? Oui / Non ¦ $2\times(-1)+1\times2=-2+2=0$.
+| 2,1,-1,2 ¦ « Si et seulement si » veut dire que ça marche dans les deux sens : angle droit → 0, et 0 → angle droit.
+~ Normes ¦ tri
+| 90,0 ¦ $\|\vec u\|$ se lit « norme de u ». C'est juste la **longueur** de la flèche. Ici 4 et 3.
+| 90,0 ¦ À angle droit, la longueur de $\vec u+\vec v$ se trouve avec Pythagore : $4^2+3^2=25$. Donc combien ? ¦ ? 5 / 7 / 25 ¦ $\sqrt{25}=5$. Et pas $4+3=7$ : couper par la diagonale est plus court.
+| 90,0 ¦ Et si l'angle n'est pas droit ? Ouvre moins l'angle, jusqu'à 45° ou moins. ¦ ! 0,Angle en degrés,0,180,5,<,45 ¦ Plus de 25. Les flèches vont dans le même sens, donc elles se renforcent.
+| 60,0 ¦ Le calcul est le même que $(a+b)^2=a^2+2ab+b^2$. On obtient $\|\vec u\|^2+2\,\vec u\cdot\vec v+\|\vec v\|^2$.
+| 60,0 ¦ Vérifie à 60° : $\vec u\cdot\vec v=4\times3\times\frac12=6$. Donc $16+2\times6+9$ font… ¦ ? 37 / 31 / 25 ¦ C'est bien le nombre affiché sous le dessin.
+| 60,0 ¦ Le terme $2\,\vec u\cdot\vec v$ **corrige** Pythagore. Avec un angle droit, il vaut 0. Avec $\vec u-\vec v$, son signe change.
+~ Dans un repère orthonormé ¦ gril
+| 3,1,1,2 ¦ Mesurer des angles, c'est pénible. Avec des coordonnées, il y a beaucoup plus simple.
+| 3,1,1,2 ¦ $\vec u(3\,;1)$ et $\vec v(1\,;2)$. On multiplie les premiers entre eux, les seconds entre eux, et on ajoute : $3\times1+1\times2=5$.
+| 2,3,-1,2 ¦ À toi : $\vec u(2\,;3)$ et $\vec v(-1\,;2)$. ¦ ? 4 / 8 / −6 ¦ $2\times(-1)+3\times2=-2+6=4$.
+| 2,3,-1,2 ¦ Pourquoi ça marche ? On développe. Les morceaux « horizontal fois vertical » sont à angle droit : ils valent 0. Il ne reste que $xx'$ et $yy'$.
+| 3,1,3,1 ¦ Pour la longueur : on multiplie la flèche par elle-même. $\vec u\cdot\vec u=3^2+1^2=10$. Donc la longueur de $\vec u$ est… ¦ ? $\sqrt{10}$ / $10$ / $4$ ¦ $\vec u\cdot\vec u=\|\vec u\|^2$. C'est Pythagore, tout simplement.
+| 3,1,1,2 ¦ « Orthonormé » veut dire : axes à angle droit, et même unité sur les deux. Sans ça, la formule est fausse.
+~ Calculer un angle ¦ gril
+| 3,1,1,2 ¦ Quel est l'angle entre $\vec u(3\,;1)$ et $\vec v(1\,;2)$ ? On connaît **deux façons** de calculer le même produit scalaire.
+| 3,1,1,2 ¦ Avec les coordonnées : $3\times1+1\times2=5$. Aucun angle là-dedans.
+| 3,1,1,2 ¦ Avec l'angle : longueur × longueur × cos. Les longueurs sont $\sqrt{10}$ et $\sqrt5$. Leur produit ? ¦ ? $\sqrt{50}$ / $\sqrt{15}$ / $50$ ¦ $\sqrt{10}\times\sqrt5=\sqrt{50}$, soit environ 7,07.
+| 3,1,1,2 ¦ C'est le même nombre, donc $\sqrt{50}\times\cos=5$. On isole : $\cos=\frac5{\sqrt{50}}\approx0{,}707$.
+| 3,1,1,2 ¦ La calculatrice (touche cos⁻¹, en degrés) donne l'angle. ¦ ? 45° / 71° / 0,7° ¦ $\cos45°\approx0{,}707$.
+| 3,1,1,2 ¦ La recette : produit scalaire avec les coordonnées, les deux longueurs, puis on divise. Un cosinus négatif annonce un angle de plus de 90°.
+~ Formule d'Al-Kashi ¦ tri
+| 90,1 ¦ Un triangle avec deux côtés de 4 et 3. Quand l'angle A est droit, Pythagore donne le troisième : $BC^2=16+9=25$.
+| 60,1 ¦ On referme l'angle à 60°. Que devient BC ? ¦ ? Il raccourcit / Il s'allonge / Il ne change pas ¦ B et C se rapprochent. Pythagore donnerait encore 25 : il ne marche plus.
+| 60,1 ¦ Il faut une correction : $-2bc\cos\widehat A$. Ici : $-2\times3\times4\times\frac12=-12$.
+| 60,1 ¦ Donc $BC^2=9+16-12$. ¦ ? 13 / 37 / 25 ¦ C'est bien le nombre affiché. Et $BC=\sqrt{13}\approx3{,}6$.
+| 60,1 ¦ Ouvre maintenant l'angle à 120° ou plus. ¦ ! 0,Angle A en degrés,20,160,5,>,120 ¦ BC² dépasse 25. Le cosinus est négatif, donc la correction **ajoute**.
+| 90,1 ¦ À 90°, le cosinus vaut 0, la correction disparaît et on retrouve Pythagore. Al-Kashi, c'est **Pythagore pour tous les triangles**.
+| 90,1 ¦ Dans $a^2=b^2+c^2-2bc\cos\widehat A$, le côté $a$ est toujours **en face** de l'angle A.
+~ Ensemble des points $M$ tels que $\overrightarrow{MA}\cdot\overrightarrow{MB}=0$ ¦ equerre
+| 60,1.35,0 ¦ A et B sont fixes. M se promène, et de M on regarde A et B. On cherche tous les endroits où l'on voit un **angle droit**.
+| 60,1.35,0 ¦ Rapproche M jusqu'à voir 90° ou plus. ¦ ! 1,Distance au milieu,0.6,1.35,0.05,<,1 ¦ Il y a une distance précise où ça fait 90°. Plus près, l'angle est trop grand.
+| 110,1,0 ¦ En voici un autre. Et encore d'autres. D'après toi, quelle forme dessinent-ils tous ensemble ? ¦ ? Un cercle / Une droite / Un carré ¦ Tous ces points sont à la même distance du milieu de [AB].
+| 130,1,1 ¦ C'est le cercle dont [AB] est un **diamètre**. M peut tourner dessus : l'angle reste droit.
+| 130,1,1 ¦ Fais tourner M pour vérifier. ¦ ! 0,Position de M,20,160,5,<,40 ¦ Toujours 90°.
+| 50,1,1 ¦ Traduis : « angle droit en M » s'écrit $\overrightarrow{MA}\cdot\overrightarrow{MB}=0$. Et si M est exactement sur A ? ¦ ? Le produit vaut 0 aussi / Le produit vaut 1 / C'est interdit ¦ $\overrightarrow{MA}$ est alors nul, donc le produit aussi. A et B font partie du cercle.
 @cours
 ## Définitions
 :def Avec l'angle ¦ Pour deux vecteurs non nuls : $$\vec u\cdot\vec v=\|\vec u\|\times\|\vec v\|\times\cos(\vec u,\vec v).$$ Si l'un des vecteurs est nul, le produit scalaire vaut $0$.

@@ -14,6 +14,52 @@ fig varia
 = Condition nécessaire ¦ En haut d'une bosse ou au fond d'un creux, le terrain est plat : la pente y vaut 0. ¦ extremum :: un maximum ou un minimum ¦ local :: le plus haut **dans le voisinage**, pas forcément de toute la courbe ¦ « nécessaire » :: c'est obligatoire, mais cela ne suffit pas ¦ ex: $f(x)=x^2-4x$ a son minimum en 2, et $f'(2)=0$. Mais pour $x^3$, la pente est nulle en 0 et la courbe continue de monter : pas d'extremum. ¦ !: Après avoir trouvé $f'(a)=0$, vérifie que $f'$ **change de signe** en $a$.
 = Fonction paire, fonction impaire ¦ On compare la réponse pour un nombre et pour son opposé. ¦ $f(-x)$ :: le résultat quand on met l'opposé de $x$ ¦ paire :: même résultat, comme $x^2$ : la courbe se plie en deux le long de l'axe vertical ¦ impaire :: résultat opposé, comme $x^3$ : la courbe se retrouve en faisant un demi-tour ¦ ex: $f(x)=x^2+1$ : $f(-3)=10$ et $f(3)=10$, paire. $f(x)=x^3$ : $f(-2)=-8$ et $f(2)=8$, impaire. ¦ !: La plupart des fonctions ne sont ni l'une ni l'autre. Et un seul exemple ne prouve pas la parité : il faut calculer $f(-x)$ avec la lettre.
 * Idée de la preuve ¦ Tu es au sommet d'une colline. Que tu fasses un pas à droite ou à gauche, tu descends. On traduit cela en pentes. ¦ Un pas à droite ($h>0$) : on descend, donc montée négative divisée par $h$ positif : négatif. ¦ Un pas à gauche ($h<0$) : on descend aussi, mais on divise par un nombre négatif : positif. ¦ Un nombre à la fois $\leq0$ et $\geq0$ ne peut être que 0.
+~ Théorème fondamental ¦ rando
+| -2,0,0 ¦ Tu marches sur une montagne, toujours de gauche à droite. Le trait blanc, c'est la pente sous tes pieds.
+| -1.6,0,0 ¦ Ici, ça monte. La pente est… ¦ ? Positive / Négative / Nulle ¦ Quand le chemin monte, le trait blanc monte aussi : pente positive.
+| -1.6,0,0 ¦ Continue, passe le sommet, et arrête-toi à l'endroit $x=0$. ¦ ! 0,Position x,-2,2,0.1,>,0 ¦ Tu descends : le chemin est orange et la pente est devenue négative.
+| -1,0,0 ¦ Et tout en haut, en $x=-1$ ? ¦ ? La pente vaut 0 / La pente est la plus grande / Il n'y a pas de pente ¦ Au sommet, on ne monte plus et on ne descend pas encore. Le trait est à plat.
+| 1.6,0,0 ¦ Or la pente en $x$, c'est la dérivée $f'(x)$. Donc le **signe** de la dérivée dit si la fonction monte ou descend.
+| 1.6,0,0 ¦ Si on sait que $f'(x)=-4$ à un endroit, que fait $f$ à cet endroit ? ¦ ? Elle descend / Elle est négative / Elle vaut −4 ¦ Attention : $f'$ parle de la **pente**, pas de la hauteur. On peut descendre en étant très haut.
+| 1.6,0,0 ¦ Tu as tout. Sur un intervalle : $f'\geq0$, elle est **croissante**. $f'\leq0$, elle est **décroissante**. $f'=0$ partout : terrain plat, elle est **constante**.
+~ Étudier une fonction ¦ rando
+| -2,0,0 ¦ On veut savoir où $f(x)=x^3-3x$ monte et descend, sans avoir le dessin. On va le retrouver par le calcul.
+| -2,0,0 ¦ **Étape 1 : dériver.** $x^3$ donne $3x^2$, et $-3x$ donne $-3$. Donc $f'(x)=3x^2-3$.
+| -2,0,0 ¦ **Étape 2 : factoriser**, pour lire le signe. Quelle est la bonne forme ? ¦ ? $3(x-1)(x+1)$ / $3(x-1)$ / $3x(x-1)$ ¦ $3x^2-3=3(x^2-1)$, et $x^2-1=(x-1)(x+1)$. On voit tout de suite où ça vaut 0 : en $1$ et en $-1$.
+| -1,1,0 ¦ C'est un trinôme avec $a=3$, positif. Il est donc positif à l'extérieur des racines et négatif entre elles : plus, moins, plus. C'est la bande du bas.
+| -1,1,0 ¦ **Étape 3 : traduire.** Sous $+$, ça monte. Sous $-$, ça descend. Que fait $f$ entre $-1$ et $1$ ? ¦ ? Elle descend / Elle monte / Elle est plate ¦ Le signe est $-$ : elle descend.
+| 1,1,0 ¦ **Étape 4 : les hauteurs.** On remplace dans $f$, pas dans $f'$ : $f(1)=1^3-3\times1=$ ? ¦ ? −2 / 0 / 2 ¦ $1-3=-2$. Et $f(-1)=-1+3=2$.
+| 1,1,0 ¦ Le tableau est fini : ça monte jusqu'à 2, ça descend jusqu'à $-2$, puis ça remonte. Le dessin confirme.
+~ Condition nécessaire ¦ rando
+| -1.6,0,0 ¦ Un **extremum local**, c'est un sommet ou un creux : le point le plus haut, ou le plus bas, du coin.
+| -1,0,0 ¦ Au sommet, la pente vaut 0. Pourquoi est-ce obligé ? Si elle était positive, en avançant un peu tu serais… ¦ ? Plus haut, donc ce n'était pas le sommet / Plus bas / Au même endroit ¦ Et si elle était négative, c'est en **reculant** que tu serais plus haut. Il ne reste que 0.
+| 1,0,0 ¦ Au creux, c'est pareil : pente 0. Donc pour chercher les extremums, on cherche où $f'(x)=0$.
+| -1.5,0,1 ¦ Attention, le piège. Voici $x^3$. Avance jusqu'à $x=0$ et regarde la pente. ¦ ! 0,Position x,-1.5,1.5,0.1,>,0 ¦ La pente vaut 0 en $x=0$.
+| 0,0,1 ¦ Est-ce que 0 est un sommet ou un creux ? ¦ ? Ni l'un ni l'autre / Un sommet / Un creux ¦ Ça montait avant, et ça remonte après. C'est juste un palier.
+| 0,0,1 ¦ Donc $f'(a)=0$ donne un **candidat**. Pour être sûr, il faut que $f'$ **change de signe** : $+$ puis $-$ pour un sommet, $-$ puis $+$ pour un creux.
+~ Fonction paire, fonction impaire ¦ miroir
+| 0,1.8 ¦ Un papillon, un visage… L'axe vertical sert ici de miroir. Le point blanc est en $x$, le point orange est en face, en $-x$.
+| 0,1.8 ¦ Déplace le point et compare les deux hauteurs. ¦ ! 1,Valeur de x,0.3,2.2,0.1,<,0.8 ¦ Toujours la même hauteur, où que tu sois.
+| 0,1.8 ¦ La hauteur en $-x$ est la même qu'en $x$. Comment l'écrire ? ¦ ? $f(-x)=f(x)$ / $f(-x)=-f(x)$ / $f(x)=0$ ¦ Une telle fonction est dite **paire**. Exemple : $x^2$, car $(-3)^2=3^2$.
+| 1,1.8 ¦ Autre cas. Ici, quand le blanc est en haut, l'orange est en bas, à la même distance de l'axe.
+| 1,1.8 ¦ Les hauteurs sont opposées : $f(-x)=-f(x)$. La fonction est **impaire**. Lequel est un exemple ? ¦ ? $x^3$ / $x^2$ / $x^2+1$ ¦ $(-2)^3=-8$ et $2^3=8$ : opposés. Fais tourner la courbe d'un demi-tour autour du centre, elle retombe sur elle-même.
+| 2,1.8 ¦ Et ici ? Ni la même hauteur, ni des hauteurs opposées. La plupart des fonctions ne sont **ni paires ni impaires**.
+| 0,1.8 ¦ Pour tester : remplace $x$ par $-x$, simplifie, compare. Et vérifie que si $x$ est autorisé, $-x$ l'est aussi : sinon, il n'y a rien à comparer.
+~ Comparer deux courbes, prouver une inégalité ¦ ecart
+| -1 ¦ En bleu, $x^2+2$. En orange, $2x$. Le bleu est-il **toujours** au-dessus ? Le dessin le suggère, mais il ne montre qu'un morceau.
+| -1 ¦ L'astuce : regarder une seule chose, l'**écart** entre les deux, le trait blanc. Si l'écart reste positif, le bleu est toujours… ¦ ? Au-dessus / En dessous / À la même hauteur ¦ Écart = bleu moins orange. Positif veut dire que le bleu est plus haut.
+| -1 ¦ Avance jusqu'à l'endroit où l'écart est le plus petit. ¦ ! 0,Valeur de x,-1,3,0.1,>,1 ¦ Le plus petit écart vaut 1, en $x=1$. Après, il regrandit.
+| 1 ¦ Par le calcul. L'écart : $d(x)=x^2+2-2x$. Sa dérivée : $2x-2$. Où s'annule-t-elle ? ¦ ? En 1 / En 0 / En 2 ¦ Avant 1, elle est négative : l'écart diminue. Après 1, elle est positive : il augmente. Le minimum est donc en 1.
+| 1 ¦ $d(1)=1+2-2=1$. Même au pire endroit, l'écart vaut 1. Il est donc positif **partout** : l'inégalité est prouvée.
+| 1 ¦ Retiens la recette. Pour prouver $f\geq g$ : on pose $d=f-g$, on cherche son minimum, et on vérifie qu'il n'est pas négatif.
+~ Résoudre un problème d'optimisation ¦ enclos
+| 3 ¦ Tu as 40 mètres de grillage pour faire un enclos rectangulaire. Tu veux la **plus grande surface** possible.
+| 3 ¦ Si la largeur est 3, l'autre côté vaut combien ? Le tour complet fait 40. ¦ ? 17 / 37 / 34 ¦ Deux largeurs et deux longueurs font 40, donc une largeur et une longueur font 20. $20-3=17$.
+| 3 ¦ Change la largeur jusqu'à au moins 10 et surveille l'aire. ¦ ! 0,Largeur,1,19,1,>,10 ¦ À 10, l'enclos est un carré de 100 m². Plus loin, l'aire diminue.
+| 10 ¦ Maintenant, sans tâtonner. On appelle $x$ la largeur. L'autre côté est $20-x$. L'aire est… ¦ ? $x(20-x)$ / $x+20-x$ / $20x$ ¦ $x(20-x)=20x-x^2$. Le plus important est fait : il n'y a plus qu'**une seule** lettre.
+| 10 ¦ On dérive : $20-2x$. Elle s'annule en $x=10$. Avant, elle est positive ; après, négative. C'est donc bien un maximum.
+| 10 ¦ On répond à la question avec une phrase : « L'aire est maximale pour un carré de 10 m de côté, et elle vaut 100 m². »
+| 10 ¦ La recette : une lettre, son intervalle (ici entre 0 et 20), la formule, la dérivée, puis la phrase avec l'unité.
 @cours
 ## Signe de la dérivée et variations
 :prop Théorème fondamental ¦ Soit $f$ dérivable sur un intervalle $I$.

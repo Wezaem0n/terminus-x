@@ -17,6 +17,54 @@ C'est l'idée de Descartes : traduire la géométrie en algèbre. Une droite dev
 = Axe et sommet ¦ La parabole est symétrique. Son axe passe par son sommet. ¦ $x=-\frac b{2a}$ :: une droite **verticale**, celle du sommet ¦ ex: $y=x^2-6x+1$ : axe $x=3$, sommet $(3;-8)$, car $9-18+1=-8$. ¦ !: C'est le $\alpha$ du chapitre sur le second degré.
 * Droite passant par $A$ de vecteur normal $\vec n(a\,;b)$ ¦ $M$ est sur la droite exactement quand le trajet de $A$ à $M$ est à angle droit avec le poteau. ¦ Angle droit : produit scalaire nul. ¦ $\overrightarrow{AM}$ a pour coordonnées $(x-x_A;y-y_A)$. On applique $xx'+yy'$. ¦ Tout ce qui ne contient ni $x$ ni $y$ est un nombre : on l'appelle $c$.
 * Équation du cercle ¦ Un cercle, c'est « tous les points à la distance $R$ du centre ». Il suffit d'écrire cette distance. ¦ C'est la définition même d'un cercle. ¦ On met au carré pour éviter la racine. Pour des nombres positifs, on ne perd rien. Puis Pythagore donne $\Omega M^2=(x-a)^2+(y-b)^2$.
+~ Vecteur normal ¦ plan
+| 0,0,0 ¦ Pour décrire une route, on peut dire dans quelle direction elle va. Mais on peut aussi planter un poteau **à angle droit** avec elle.
+| 0,0,0 ¦ La flèche orange est ce poteau. On l'appelle un **vecteur normal** à la droite. « Normal » veut dire « perpendiculaire ».
+| 0,0,0 ¦ Si on dessine une flèche orange deux fois plus longue, est-elle encore normale à la droite ? ¦ ? Oui / Non ¦ Seule la direction compte. Une droite a une infinité de vecteurs normaux.
+| 0,0,0 ¦ Ici, la droite avance de 2 à gauche et de 1 en haut : direction $(-2\,;1)$. La flèche orange est $(1\,;2)$. Que vaut leur produit scalaire ? ¦ ? 0 / 4 / −4 ¦ $-2\times1+1\times2=0$ : c'est bien un angle droit.
+| 0,0,0 ¦ Tu as tout. Normal à la droite = orthogonal à sa direction. Et il ne doit pas être nul, sinon il n'indique rien.
+~ Équation cartésienne ¦ plan
+| 0,0,0 ¦ Une droite, un point A dessus, et sa flèche normale $\vec n(1\,;2)$. On cherche une **formule-test** : elle dira si un point est sur la droite.
+| 1,0.6,1 ¦ Voici un point M. Il est à côté de la droite, et le nombre en bas n'est pas 0.
+| 1,0.6,1 ¦ Ramène M sur la droite. ¦ ! 1,Écart à la droite,0,0.8,0.1,<,0 ¦ Le nombre tombe à 0. Dès que M est sur la droite, la flèche AM est perpendiculaire à $\vec n$.
+| -1,0,1 ¦ M glisse le long de la droite, et le nombre reste à 0. Le test est donc : $x+2y-5=0$.
+| -1,0,1 ¦ Regarde le test et regarde la flèche $\vec n(1\,;2)$. Où la retrouves-tu ? ¦ ? Devant x et devant y / Dans le −5 / Nulle part ¦ Les nombres devant $x$ et $y$ sont **toujours** les coordonnées d'un vecteur normal.
+| -1,0,1 ¦ Lis un vecteur normal à la droite $3x-4y+7=0$. ¦ ? $(3\,;-4)$ / $(3\,;4)$ / $(-4\,;7)$ ¦ Le signe fait partie du nombre.
+| 0,0,0 ¦ Le dernier nombre, $c$, se trouve avec un point connu. Pour A$(1\,;2)$ : $1+2\times2+c=0$. ¦ ? $c=-5$ / $c=5$ / $c=0$ ¦ $5+c=0$. C'est d'où venait le $-5$.
+| 0,0,0 ¦ Tu as tout. $ax+by+c=0$ : $(a\,;b)$ est la flèche normale, et un point de la droite fixe $c$. La direction est $(-b\,;a)$.
+~ Droites perpendiculaires ¦ croix
+| 40 ¦ Deux droites, chacune avec sa flèche normale. On veut savoir si les droites sont perpendiculaires, sans rapporteur.
+| 40 ¦ Tourne la droite orange jusqu'à l'angle droit et regarde les flèches. ¦ ! 0,Angle en degrés,20,90,5,>,90 ¦ Quand les droites sont à angle droit, les flèches aussi. Elles tournent ensemble.
+| 90 ¦ Il suffit donc de tester les flèches, qu'on lit dans les équations. Pour $2x+y-3=0$ et $x-2y+1=0$ : $\vec n(2\,;1)$ et $\vec n'(1\,;-2)$.
+| 90 ¦ Leur produit scalaire ? ¦ ? 0, donc perpendiculaires / 4, donc non / −3, donc non ¦ $2\times1+1\times(-2)=0$. Une ligne de calcul, sans dessin.
+~ Trouver le projeté $H$ de $A$ sur $d$ ¦ proj
+| 1.3,0 ¦ Tu es en A et tu veux rejoindre la route bleue par le chemin **le plus court**. Où faut-il arriver ?
+| 1.3,0 ¦ Déplace le point d'arrivée et fais baisser la distance le plus possible. ¦ ! 0,Position sur la route,-1.3,1.3,0.1,<,0 ¦ Le plus court, c'est quand on arrive **à angle droit**. Ce point s'appelle $H$, le projeté de A.
+| 0,1 ¦ Pour le trouver par le calcul : on part de A$(2\,;4)$ et on avance tout droit vers la route. Dans quelle direction ? La route est $x+2y-5=0$. ¦ ? $(1\,;2)$, le vecteur normal / $(-2\,;1)$, la direction de la route / $(2\,;4)$ ¦ Le vecteur normal est perpendiculaire à la route : c'est exactement notre chemin.
+| 0,1 ¦ Après $t$ pas, on est au point $(2+t\,;4+2t)$. On cherche le $t$ où l'on touche la route.
+| 0,1 ¦ On met ce point dans l'équation : $(2+t)+2(4+2t)-5=0$, soit $5t+5=0$. ¦ ? $t=-1$ / $t=1$ / $t=0$ ¦ $5t=-5$. Négatif : on avance dans l'autre sens.
+| 0,1 ¦ On remplace $t$ par $-1$ : $H(2-1\,;4-2)=(1\,;2)$. Vérifie : $1+2\times2-5=0$. H est bien sur la route.
+~ Équation d'un cercle ¦ compas
+| 2,-1,3,50,0 ¦ Tu plantes un compas au centre et tu tournes. Tous les points du cercle ont un point commun : lequel ? ¦ ? Leur distance au centre / Leur hauteur / Leur abscisse ¦ C'est même la définition du cercle : tous les points à la distance $R$ du centre.
+| 2,-1,3,50,1 ¦ Comment calculer cette distance ? On va du centre au point : un bout à l'horizontale, un bout à la verticale. Cela fait un triangle rectangle.
+| 2,-1,3,50,1 ¦ Pythagore donne : horizontal² + vertical² = rayon². Avec le centre $(a\,;b)$, l'horizontal est $x-a$. Et le vertical ? ¦ ? $y-b$ / $x-b$ / $y-R$ ¦ La hauteur du point moins celle du centre.
+| 2,-1,3,130,1 ¦ D'où l'équation : $(x-a)^2+(y-b)^2=R^2$. C'est **Pythagore**, rien d'autre.
+| 2,-1,3,50,0 ¦ Ce cercle a pour centre $(2\,;-1)$ et pour rayon 3. Son équation ? ¦ ? $(x-2)^2+(y+1)^2=9$ / $(x+2)^2+(y-1)^2=9$ / $(x-2)^2+(y+1)^2=3$ ¦ $y-(-1)=y+1$. Et à droite, c'est le rayon **au carré**.
+| 0,1,2,50,0 ¦ Dans l'autre sens : $x^2+(y-1)^2=4$. Centre et rayon ? ¦ ? $(0\,;1)$ et 2 / $(0\,;-1)$ et 2 / $(0\,;1)$ et 4 ¦ $x^2$, c'est $(x-0)^2$. Et $\sqrt4=2$.
+~ Reconnaître un cercle ¦ compas
+| 2,-1,3,50,0 ¦ Quelqu'un développe l'équation d'un cercle et te donne $x^2+y^2-4x+2y-4=0$. Le centre est caché. Retrouvons-le.
+| 2,-1,3,50,0 ¦ On range : les $x$ ensemble, $x^2-4x$, et les $y$ ensemble, $y^2+2y$.
+| 2,-1,3,50,0 ¦ On complète chaque carré, comme au second degré. $x^2-4x$ est le début de… ¦ ? $(x-2)^2$ / $(x-4)^2$ / $(x+2)^2$ ¦ La moitié de 4 est 2. $(x-2)^2=x^2-4x+4$, donc $x^2-4x=(x-2)^2-4$.
+| 2,-1,3,50,0 ¦ Pareil pour $y$ : $y^2+2y=(y+1)^2-1$. On remet tout : $(x-2)^2-4+(y+1)^2-1-4=0$.
+| 2,-1,3,50,0 ¦ On passe les nombres à droite : $(x-2)^2+(y+1)^2=$ ? ¦ ? 9 / −9 / 4 ¦ $4+1+4=9$. Donc le centre est $(2\,;-1)$ et le rayon 3.
+| 2,-1,3,50,0 ¦ Et si le nombre de droite change ? Diminue le rayon jusqu'à 0. ¦ ! 2,Rayon,0,3,0.5,<,0 ¦ Avec 0 à droite, il ne reste qu'un **point**. Et avec un nombre négatif, il n'y a rien : une somme de carrés n'est jamais négative.
+~ Axe et sommet ¦ axe
+| 2,0 ¦ Une parabole est son propre reflet. À chaque hauteur, il y a deux points, un de chaque côté. Voici $x^2-4x+3$.
+| 2,0 ¦ Ici, les deux points sont en 0 et en 4. Le milieu est en… ¦ ? 2 / 4 / 3 ¦ $\frac{0+4}2=2$.
+| 2,1 ¦ Descends vers le bas de la courbe et surveille le milieu, en orange. ¦ ! 0,Distance à l'axe,0,2.4,0.1,<,0 ¦ Le milieu reste toujours en $x=2$. En bas, les deux points se rejoignent : c'est le **sommet**.
+| 0,1 ¦ Cette ligne verticale est l'**axe de symétrie**. La formule est $x=-\frac b{2a}$. Ici $a=1$ et $b=-4$ : $-\frac{-4}2=2$.
+| 0,1 ¦ À toi : l'axe de $2x^2+12x+1$ ? ¦ ? $x=-3$ / $x=3$ / $x=-6$ ¦ $-\frac{12}{2\times2}=-\frac{12}4=-3$.
+| 0,1 ¦ Pour la hauteur du sommet, on remplace. Ici $2^2-4\times2+3=-1$, donc le sommet est $(2\,;-1)$. C'est le minimum si $a>0$, le maximum si $a<0$.
 @cours
 Dans tout le chapitre, le repère est orthonormé.
 ## Droites et vecteur normal
