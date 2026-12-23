@@ -13,6 +13,16 @@ Quelle est l'aire sous une courbe ? Pendant deux mille ans, il a fallu une astuc
 :prop Intégration par parties ¦ $\int_a^bu'v=\big[uv\big]_a^b-\int_a^buv'$.
 :demo IPP ¦ $(uv)'=u'v+uv'$. ¦ On intègre de $a$ à $b$ : $\big[uv\big]_a^b=\int_a^bu'v+\int_a^buv'$.
 :ex $\int_0^1x\text e^xdx$ ? ¦ $v=x$, $u'=\text e^x$ : $\big[x\text e^x\big]_0^1-\int_0^1\text e^xdx=\text e-(\text e-1)=1$.
+## Approcher une intégrale
+:meth Trois méthodes ¦ On découpe $[a;b]$ en $n$ morceaux de largeur $h=\frac{b-a}n$. **Rectangles** : hauteur prise au bord, erreur en $\frac1n$. **Milieux** : hauteur prise au milieu, erreur en $\frac1{n^2}$. **Trapèzes** : on relie les points de la courbe, erreur en $\frac1{n^2}$.
+```
+def trapezes(f, a, b, n):
+    h = (b - a) / n
+    s = (f(a) + f(b)) / 2
+    for k in range(1, n):
+        s = s + f(a + k * h)
+    return h * s
+```
 @app
 = $\int_0^3x^2dx$ ? ¦ 9 ¦ $\frac{x^3}3$ ¦ $\frac{27}3$
 = $\int_1^{\text e}\frac1xdx$ ? ¦ 1 ¦ $\ln$ ¦ $\ln\text e-\ln1$

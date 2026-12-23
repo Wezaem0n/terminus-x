@@ -1,0 +1,30 @@
+@intro
+Un livreur à vélo n'a pas de patron, mais une application lui dit où aller, combien il gagne et s'il peut continuer à travailler. Est-il indépendant ou salarié ? La frontière du travail est en train de bouger.
+@cours
+## Travail, emploi, chômage
+:def Trois notions ¦ **Travail** : activité utile, y compris domestique. **Emploi** : travail déclaré et rémunéré, avec un statut. **Chômage** : sans emploi, disponible et en recherche. Des zones grises existent : le **halo** du chômage, le sous-emploi.
+:rem Emplois atypiques ¦ CDD, intérim, temps partiel. Le CDI reste majoritaire, mais la plupart des embauches se font en contrat court.
+:def Qualité de l'emploi ¦ Salaire, sécurité, conditions de travail, horizon de carrière, formation, variété des tâches.
+## Organiser le travail
+:prop Taylorisme ¦ Vers 1900 : séparer conception et exécution, découper les tâches, chronométrer. **Fordisme** : chaîne et salaires plus élevés.
+:prop Post-taylorisme ¦ Recomposition des tâches, équipes, management participatif, *lean*. Plus d'autonomie, mais souvent plus de pression.
+## Le numérique
+:prop Trois effets ¦ Il brouille les frontières (télétravail), transforme les relations d'emploi (plateformes) et accroît la **polarisation** : plus d'emplois très qualifiés et peu qualifiés, moins au milieu.
+## Travail et intégration
+:rem Un ciment social ¦ Le travail donne un revenu, des droits, une identité et des relations. Précarité et chômage fragilisent ce rôle (Castel, Paugam).
+@app
+? S'occuper de ses enfants à la maison est… ¦ un travail, mais pas un emploi ¦ un emploi ¦ du chômage ¦ ni un travail ni un emploi ¦ Rémunéré et déclaré ? ¦ Travail domestique.
+? Le taylorisme sépare… ¦ conception et exécution ¦ salaire et prime ¦ vente et achat ¦ hommes et femmes ¦ Bureaux et ateliers. ¦ Division verticale du travail.
+? La polarisation des emplois signifie qu'il y a moins d'emplois… ¦ intermédiaires ¦ très qualifiés ¦ peu qualifiés ¦ de tous types ¦ Le milieu se vide. ¦ Tâches routinières automatisées.
+? Une personne qui voudrait travailler mais ne cherche plus est… ¦ dans le halo du chômage ¦ au chômage au sens du BIT ¦ en emploi ¦ retraitée ¦ Il faut chercher activement. ¦ Elle n'est pas comptée comme chômeuse.
+? Un contrat qui enferme des règles strictes pour un « indépendant » pose la question… ¦ du salariat déguisé ¦ du bénévolat ¦ de la retraite ¦ de l'inflation ¦ Subordination. ¦ Des juges ont requalifié certains livreurs.
+@pb La fabrique d'épingles ¦ Adam Smith, 1776 : un ouvrier seul fait au plus $20$ épingles par jour. Dix ouvriers qui se partagent $18$ opérations en font $48\,000$.
+- Productivité par ouvrier dans l'atelier ? ¦ $4\,800$ par jour, soit au moins $240$ fois plus. ¦ Division.
+- Donne trois raisons. ¦ Habileté, temps gagné entre les tâches, invention de machines. ¦ Celles de Smith.
+- Quel coût humain ? ¦ Répétition, perte de sens, fatigue. Smith lui-même s'en inquiète. ¦ Imagine-toi faire un seul geste toute ta vie.
+- Pourquoi certaines entreprises recomposent-elles les tâches aujourd'hui ? ¦ Absentéisme, qualité, besoin d'adaptation et d'idées : l'autonomie devient productive. ¦ Le produit est-il toujours le même ?
+@plus Les robots prendront-ils nos emplois ? ¦ Les distributeurs de billets se sont multipliés aux États-Unis à partir des années 1970. Le nombre de guichetiers n'a pas baissé pendant des décennies. ¦ Débat brûlant avec l'IA : l'économiste **David Autor** distingue les machines qui remplacent et celles qui **complètent** le travail.
+- Comment est-ce possible ? ¦ Une agence demandait moins de guichetiers, elle coûtait donc moins cher : les banques en ont ouvert davantage. ¦ Effet sur les coûts, puis sur la demande.
+- Qu'est devenu leur métier ? ¦ Conseil et vente plutôt que compter des billets. ¦ Quelles tâches restent ?
+- Pourquoi la suite pourrait-elle être différente ? ¦ Avec la banque sur téléphone, c'est l'agence entière qui devient inutile. ¦ Tâche ou lieu ?
+- Formule une règle générale. ¦ Une machine qui automatise **une partie** des tâches peut augmenter l'emploi, une machine qui les automatise toutes le réduit. ¦ Complément ou substitut ?

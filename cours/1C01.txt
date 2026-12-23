@@ -12,6 +12,9 @@ Et pour compter des molécules dans une solution colorée, un rayon de lumière 
 :prop Loi de Beer-Lambert ¦ $A=\varepsilon\,\ell\,C$ : l'absorbance est proportionnelle à la concentration, pour une solution assez diluée et une longueur d'onde fixée.
 :fig beer
 :meth Dosage par étalonnage ¦ 1. Règle le spectrophotomètre au maximum d'absorption. 2. Mesure $A$ pour des solutions de concentrations connues. 3. Trace la droite $A=kC$. 4. Mesure l'inconnue et lis $C$. 5. Si elle a été diluée, multiplie par le facteur de dilution.
+## Volume molaire et spectre
+:def Volume molaire ¦ Volume occupé par une mole de gaz, le même pour tous les gaz à température et pression données. $n=\dfrac V{V_m}$, avec $V_m\approx24$ L/mol à $20$ °C et $1{,}0\times10^5$ Pa.
+:meth Lire un spectre UV-visible ¦ On repère la longueur d'onde du maximum d'absorption. La couleur perçue est la couleur **complémentaire** de celle qui est absorbée : une solution qui absorbe dans le jaune-orangé paraît bleue.
 @app
 = Quantité de matière dans 90 g d'eau ($M=18$ g/mol), en mol ? ¦ 5 ¦ $m/M$ ¦ $90/18=5{,}0$ mol.
 = Volume occupé par 0,50 mol de gaz ($V_m=24$ L/mol), en L ? ¦ 12 ¦ $nV_m$ ¦ $0{,}50\times24$.

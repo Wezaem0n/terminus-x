@@ -12,6 +12,8 @@ Un casino ne sait pas ce que tu vas faire ce soir. Mais il sait très bien combi
 :demo Démonstration ¦ $0\leq P(|M_n-\mu|\geq\delta)\leq\frac V{n\delta^2}$ et la borne tend vers $0$ : gendarmes.
 :rem Le hasard n'a pas de mémoire ¦ Après dix rouges, le noir n'est pas « en retard ». Les écarts ne sont pas compensés, ils sont **dilués**.
 :meth Taille d'échantillon ¦ Pour une fréquence, $V=p(1-p)\leq\frac14$. On résout $\frac1{4n\delta^2}\leq\alpha$ : $n\geq\frac1{4\alpha\delta^2}$.
+## Marche aléatoire
+:meth Le marcheur ivre ¦ À chaque pas, il avance ou recule de $1$ avec probabilité $\frac12$. Sa position $S_n$ a pour espérance $0$ et pour variance $n$ : après $n$ pas, il est typiquement à une distance de l'ordre de $\sqrt n$. Après $100$ pas, environ $10$, et non $100$.
 @app
 = $V(X)=4$. Majorant de $P(|X-\mu|\geq4)$ donné par Bienaymé-Tchebychev ? ¦ 0.25 ¦ $\frac V{\delta^2}$ ¦ $\frac4{16}$
 = $V=1$, $\delta=0{,}1$. Quelle taille $n$ pour un risque d'au plus $0{,}05$ ? ¦ 2000 ¦ $\frac1{0{,}01n}\leq0{,}05$ ¦ $\frac1{0{,}0005}$

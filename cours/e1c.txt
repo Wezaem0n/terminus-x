@@ -1,0 +1,28 @@
+@intro
+« 52 % des Français pensent que… » Qui les a interrogés ? Avec quelle question ? Et s'ils n'y avaient jamais pensé avant ? Derrière chaque sondage et chaque vote, il y a une fabrique. Voici comment la visiter.
+@cours
+## L'opinion publique
+:def Opinion publique ¦ Au XVIIIᵉ siècle, celle des gens éclairés qui débattent. Avec le suffrage universel, celle de tous. Aujourd'hui, on la confond souvent avec le résultat des **sondages**.
+:def Sondage ¦ Interrogation d'un échantillon censé représenter une population. **Aléatoire** : tirage au sort. **Quotas** : on reproduit la composition (âge, sexe, profession).
+:prop Critiques ¦ Formulation et ordre des questions, non-réponses, sincérité, marge d'erreur. Pierre Bourdieu : le sondage suppose que tout le monde a une opinion, que toutes se valent et que la question se pose à tous.
+:rem Effets sur la démocratie ¦ Ils informent les citoyens et les élus, mais peuvent influencer le vote et transformer la campagne en course de chevaux.
+## Voter
+:def Participation ¦ On distingue la **non-inscription**, l'**abstention** et le vote blanc ou nul. L'abstention est **intermittente** pour la plupart, constante pour une minorité.
+:prop Qui vote ? ¦ Le diplôme, l'âge, le revenu et l'intérêt pour la politique augmentent la participation. Les élections jugées décisives mobilisent plus.
+:prop Expliquer le choix ¦ **Variables lourdes** : classe sociale, religion, patrimoine, âge, milieu familial. **Variables du moment** : enjeux, candidats, bilan. La **volatilité électorale** augmente, souvent entre l'abstention et un camp.
+@app
+? La méthode des quotas consiste à… ¦ reproduire la composition de la population ¦ tirer au sort ¦ interroger des volontaires ¦ interroger tout le monde ¦ Âge, sexe, profession. ¦ Très utilisée en France.
+? Un sondage donne 51 % à A avec une marge de ±3 points. On peut dire… ¦ qu'on ne sait pas qui est en tête ¦ que A gagnera ¦ que A est à 54 % ¦ que le sondage est faux ¦ Entre 48 et 54. ¦ L'écart est dans la marge.
+? L'abstention intermittente signifie… ¦ voter à certaines élections et pas à d'autres ¦ ne jamais voter ¦ voter blanc ¦ ne pas être inscrit ¦ Par intermittence. ¦ Le cas le plus fréquent chez les abstentionnistes.
+? Lequel augmente le plus souvent la participation ? ¦ Le diplôme ¦ La taille du logement ¦ Le nombre de frères ¦ La couleur politique ¦ Compétence politique. ¦ Avec l'âge et le revenu.
+? Pour Bourdieu, un sondage peut… ¦ créer une opinion qui n'existait pas ¦ mesurer parfaitement l'opinion ¦ remplacer le vote ¦ être toujours exact ¦ On répond pour répondre. ¦ « L'opinion publique n'existe pas » (1973).
+@pb Critiquer un sondage ¦ « $68\,\%$ des Français sont favorables à cette mesure », enquête en ligne auprès de $400$ lecteurs volontaires. Question posée : « Êtes-vous pour cette mesure **indispensable** à notre sécurité ? »
+- Quel est le problème de l'échantillon ? ¦ Des volontaires, lecteurs d'un seul site : non représentatif. ¦ Qui répond ?
+- Quel est le problème de la question ? ¦ « Indispensable » et « sécurité » orientent la réponse. ¦ Cherche les mots chargés.
+- Avec un tirage au hasard, la marge serait d'environ $\frac1{\sqrt n}$. Combien ici ? ¦ $\frac1{20}=5$ points. Mais la formule ne s'applique pas à des volontaires. ¦ $n=400$
+- Reformule la question. ¦ « Êtes-vous favorable, défavorable ou sans opinion sur la mesure X ? » ¦ Neutre, avec une sortie.
+@plus Le sondage qui s'est trompé avec 2 millions de réponses ¦ États-Unis, 1936. Un magazine reçoit plus de $2$ millions de bulletins et annonce la défaite de Roosevelt. George Gallup, avec un échantillon bien plus petit, prédit sa victoire. ¦ C'est la naissance du sondage moderne et la leçon numéro un de la **statistique** : la qualité de l'échantillon compte plus que sa taille.
+- Le magazine avait écrit à des gens trouvés dans l'annuaire et les fichiers de propriétaires d'auto. Quel biais ? ¦ En 1936, ils étaient plus riches que la moyenne, donc plus hostiles à Roosevelt. ¦ Qui avait le téléphone ?
+- Seul un quart environ a répondu. Quel second biais ? ¦ Les mécontents répondent plus volontiers. ¦ Qui prend la peine de répondre ?
+- Interroger 10 millions de personnes aurait-il aidé ? ¦ Non, le biais serait resté le même. ¦ L'erreur est-elle due au hasard ?
+- Où vois-tu ce biais aujourd'hui ? ¦ Avis en ligne, votes sur les réseaux, sondages de sites : on n'entend que ceux qui veulent parler. ¦ Pense aux notes des restaurants.

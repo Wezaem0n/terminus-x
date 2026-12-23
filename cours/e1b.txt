@@ -1,0 +1,30 @@
+@intro
+Traverser au rouge, porter un pyjama au lycée, voler un pull. Les trois sont « anormaux », mais pas de la même façon. Et ce qui choque aujourd'hui était parfois normal hier. La déviance n'est pas seulement dans l'acte : elle est aussi dans le **regard des autres**.
+@cours
+## Normes et contrôle
+:def Déviance et délinquance ¦ **Déviance** : écart à une norme, perçu et sanctionné. **Délinquance** : déviance punie par la loi. Toute déviance n'est pas de la délinquance.
+:def Contrôle social ¦ Moyens par lesquels un groupe fait respecter ses normes. **Formel** : police, justice, règlement. **Informel** : regard, moquerie, félicitations. Sanctions négatives ou positives.
+:rem Relativité ¦ Les normes varient selon l'époque, la société et le groupe. Fumer dans un train était banal en 1980.
+## Expliquer
+:prop L'étiquetage (Howard Becker, 1963) ¦ On devient déviant quand on est **désigné** comme tel. L'étiquette peut enfermer : la personne finit par adopter le rôle.
+:def Stigmate (Erving Goffman) ¦ Caractéristique qui discrédite une personne aux yeux des autres et modifie toutes ses interactions.
+:prop Carrière déviante ¦ Une suite d'étapes : premier acte, apprentissage auprès d'un groupe, étiquetage, installation dans un rôle.
+:prop Merton ¦ Quand les buts valorisés (réussir, consommer) sont inaccessibles par les moyens légitimes, certains en inventent d'autres.
+## Mesurer la délinquance
+:rem Le chiffre noir ¦ Les statistiques de police ne comptent que les faits **connus**. Une hausse des plaintes peut venir d'une hausse des faits, ou d'une meilleure écoute des victimes. On les complète par des **enquêtes de victimation**.
+@app
+? Se présenter pieds nus au lycée est… ¦ une déviance, pas une délinquance ¦ une délinquance ¦ ni l'une ni l'autre ¦ un crime ¦ La loi l'interdit-elle ? ¦ Une norme sociale, pas une loi pénale.
+? Une moquerie pour une tenue est un contrôle social… ¦ informel ¦ formel ¦ judiciaire ¦ positif ¦ Aucune institution. ¦ Sanction diffuse.
+? Pour Becker, la déviance dépend surtout… ¦ de la réaction des autres ¦ de la biologie ¦ du revenu ¦ de l'âge ¦ Étiquetage. ¦ L'acte ne suffit pas.
+? Le « chiffre noir » est… ¦ l'écart entre faits commis et faits connus ¦ le nombre de crimes ¦ le nombre de prisonniers ¦ le coût de la justice ¦ Ce qu'on ne voit pas. ¦ D'où les enquêtes de victimation.
+? Après une campagne d'information, les plaintes pour violences augmentent de 40 %. On peut conclure… ¦ que davantage de victimes portent plainte, sans certitude sur les faits ¦ que les violences ont augmenté de 40 % ¦ que la police est inefficace ¦ que les violences ont baissé ¦ Que mesure une plainte ? ¦ Deux explications possibles.
+@pb Lire un chiffre ¦ Fictif : une ville enregistre $1\,000$ vols en 2020 et $1\,300$ en 2024. Une enquête montre que $20\,\%$ des victimes portaient plainte en 2020 et $26\,\%$ en 2024.
+- Taux de variation des vols enregistrés ? ¦ $+30\,\%$. ¦ $\frac{1300-1000}{1000}$
+- Estime le nombre réel de vols chaque année. ¦ $\frac{1000}{0{,}20}=5\,000$ et $\frac{1300}{0{,}26}=5\,000$. ¦ Divise par le taux de plainte.
+- Conclus. ¦ Le nombre de vols est stable : seule la part déclarée a changé. ¦ Compare.
+- Rédige une phrase correcte pour un journal. ¦ « Les vols **déclarés** ont augmenté de $30\,\%$, ce qui peut s'expliquer par une hausse du taux de plainte. » ¦ Un seul mot change tout.
+@plus La vitre brisée ¦ En 1982, deux chercheurs affirment qu'une vitre cassée non réparée attire d'autres dégradations. New York mène une politique de tolérance zéro et la criminalité chute. ¦ Distinguer **corrélation et causalité** est la compétence reine des sciences sociales, et une question d'entretien classique à HEC.
+- La politique a-t-elle causé la baisse ? Que faut-il vérifier ? ¦ Ce qui s'est passé dans des villes comparables sans cette politique. ¦ Il faut un point de comparaison.
+- Or la criminalité a aussi baissé ailleurs aux États-Unis. Qu'en déduire ? ¦ D'autres causes agissent : économie, démographie, fin de l'épidémie de crack. ¦ Une cause commune.
+- Comment tester proprement ? ¦ Tirer au sort des quartiers où l'on répare vite et comparer. ¦ Comme pour un médicament.
+- Quel effet négatif possible la théorie de l'étiquetage prédit-elle ? ¦ Arrêter massivement des jeunes pour de petits faits peut les enfermer dans un rôle de délinquant. ¦ Relis Becker.

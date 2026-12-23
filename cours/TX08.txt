@@ -11,6 +11,8 @@ Ils sont les atomes des nombres : tout entier se fabrique avec eux, d'une seule 
 ## Petit théorème de Fermat
 :prop Énoncé ¦ Si $p$ est premier et ne divise pas $a$ : $a^{p-1}\equiv1\ [p]$. Pour tout $a$ : $a^p\equiv a\ [p]$.
 :demo Démonstration ¦ Les restes de $a,2a,\dots,(p-1)a$ modulo $p$ sont non nuls et tous différents (Gauss). ¦ Ce sont donc $1,2,\dots,p-1$ dans un autre ordre. ¦ On multiplie : $a^{p-1}(p-1)!\equiv(p-1)!\ [p]$. ¦ $p$ est premier avec $(p-1)!$ : on simplifie.
+## Crible d'Ératosthène
+:meth Tous les premiers jusqu'à $N$ ¦ On écrit les entiers de $2$ à $N$. On garde $2$ et on barre ses multiples, on garde $3$ et on barre les siens, et ainsi de suite. On s'arrête à $\sqrt N$ : ce qui reste est premier. Jusqu'à $30$ : $2,3,5,7,11,13,17,19,23,29$.
 @app
 = Combien de diviseurs positifs a $72=2^3\times3^2$ ? ¦ 12 ¦ $(3+1)(2+1)$ ¦ $12$
 = Reste de $2^{100}$ dans la division par 101 (premier) ? ¦ 1 ¦ Fermat. ¦ $2^{p-1}$

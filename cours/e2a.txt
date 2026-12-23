@@ -1,0 +1,29 @@
+@intro
+Un Grec, un Allemand et un Français paient avec les mêmes pièces, sans avoir le même gouvernement, ni les mêmes impôts. C'est une expérience unique dans l'histoire. Qui pilote l'économie quand la monnaie est commune et les budgets séparés ?
+@cours
+## Un grand marché
+:rem Les étapes ¦ CECA (1951), traité de Rome (1957), union douanière (1968), Acte unique (1986), marché unique (1993), traité de Maastricht (1992) et euro (1999, billets en 2002).
+:prop Effets attendus ¦ Concurrence, économies d'échelle, choix plus large, donc croissance. La politique de la **concurrence** surveille ententes, abus de position dominante, concentrations et aides d'État.
+## Deux politiques
+:prop Politique monétaire ¦ La **BCE**, indépendante, vise une inflation de $2\,\%$ à moyen terme pour toute la zone euro. Elle agit par ses taux directeurs, et par des achats de titres quand les taux sont déjà très bas.
+:prop Politique budgétaire ¦ Elle reste **nationale**, mais encadrée : déficit public de $3\,\%$ du PIB au plus, dette de $60\,\%$ du PIB, règles réformées en 2024.
+:def Relance et rigueur ¦ Relance : dépenses en hausse ou impôts en baisse pour soutenir la demande. Rigueur : l'inverse.
+## Difficultés
+:def Choc asymétrique ¦ Choc qui ne touche qu'un pays ou touche les pays différemment. Avec une seule monnaie, le pays ne peut plus dévaluer ni baisser son propre taux.
+:rem Coordination ¦ Si chacun attend la relance du voisin, personne ne relance (**passager clandestin**). Le plan *Next Generation EU* (2020), financé par une dette commune, a changé la donne.
+@app
+? Dans la zone euro, le taux directeur est fixé par… ¦ la BCE ¦ chaque État ¦ le Parlement européen ¦ la Commission ¦ Francfort. ¦ Monnaie unique, politique unique.
+? Un pays seul en récession dans la zone euro ne peut pas… ¦ dévaluer sa monnaie ¦ augmenter ses dépenses ¦ baisser ses impôts ¦ réformer son marché du travail ¦ Quelle monnaie a-t-il ? ¦ Choc asymétrique.
+? Quand la BCE augmente ses taux, en général… ¦ le crédit et l'inflation ralentissent ¦ l'investissement accélère ¦ les prix montent plus vite ¦ les impôts montent ¦ Emprunter coûte plus cher. ¦ Demande plus faible.
+= PIB de 2 500 Md€, déficit de 125 Md€. En % du PIB ? ¦ 5 ¦ Division. ¦ Au-dessus de 3 %.
+? L'étape où les pays appliquent un même tarif aux produits extérieurs est… ¦ l'union douanière ¦ la zone de libre-échange ¦ l'union monétaire ¦ l'union politique ¦ Tarif extérieur commun. ¦ 1968.
+@pb Un taux pour deux ¦ Le pays A a une inflation de $5\,\%$ et peu de chômage. Le pays B a une inflation de $0\,\%$ et beaucoup de chômage. Ils partagent la même monnaie.
+- Quel taux conviendrait à chacun ? ¦ A : élevé. B : bas. ¦ Surchauffe ou récession ?
+- La banque centrale choisit un taux moyen. Conséquences ? ¦ Trop bas pour A (inflation, bulle), trop haut pour B (chômage). ¦ Personne n'est content.
+- Que peut faire B avec son budget ? ¦ Relancer, si sa dette et les règles le permettent. ¦ Il lui reste un outil.
+- Que ferait un budget commun ? ¦ Il transférerait automatiquement des ressources de A vers B, comme entre régions d'un même pays. ¦ Pense à l'Île-de-France et à la Creuse.
+@plus Le dilemme des deux relances ¦ Deux pays voisins peuvent relancer ou attendre. Gains (en points de croissance) : deux relances $(2;2)$, une seule : $-1$ pour celui qui paie et $3$ pour l'autre, aucune $(0;0)$. ¦ Le **dilemme du prisonnier** explique pourquoi des pays raisonnables aboutissent à une situation mauvaise pour tous.
+- Que faire si l'autre relance ? S'il attend ? ¦ Attendre dans les deux cas : $3>2$ et $0>-1$. ¦ Stratégie dominante.
+- Quel est l'équilibre ? ¦ $(0;0)$, alors que $(2;2)$ serait meilleur pour les deux. ¦ Les deux attendent.
+- Comment en sortir ? ¦ Un accord contraignant, un budget commun, ou la répétition du jeu. ¦ Change les règles.
+- Pourquoi est-ce plus vrai pour de petits pays très ouverts ? ¦ Une grande partie de leur relance s'échappe en importations chez le voisin. ¦ Où va l'argent dépensé ?

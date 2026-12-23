@@ -1,0 +1,30 @@
+@intro
+Partager un gâteau entre quatre enfants : parts égales ? Plus pour celui qui a faim ? Pour celui qui l'a fait ? Chaque réponse est une théorie de la justice. Un pays fait la même chose avec plusieurs milliers de milliards d'euros.
+@cours
+## Mesurer
+:def Écart et rapport ¦ Le rapport **D9/D1** : revenu plancher des $10\,\%$ les plus riches divisé par le plafond des $10\,\%$ les plus pauvres. Les **parts** : ce que reçoit le top $1\,\%$.
+:def Lorenz et Gini ¦ La courbe de Lorenz donne la part du revenu détenue par les $x\,\%$ les plus pauvres. L'indice de **Gini** va de $0$ (égalité) à $1$ (un seul a tout).
+:fig lorenz
+:prop Tendances ¦ En France, le patrimoine est beaucoup plus inégalement réparti que le revenu : les $10\,\%$ les mieux dotés détiennent près de la moitié du patrimoine. Les inégalités sont **cumulatives**.
+## Quelle justice ?
+:def Trois égalités ¦ Des **droits** (même loi), des **chances** (même accès aux positions), des **situations** (conditions de vie proches).
+:prop Philosophes ¦ **Utilitarisme** : le plus grand bonheur total. **Libertarisme** (Nozick) : respecter la propriété. **Égalitarisme libéral** (Rawls) : des inégalités acceptables si elles profitent aux plus défavorisés et si l'accès est ouvert à tous.
+## Agir
+:prop Outils ¦ Fiscalité (impôt **progressif**), protection sociale, services collectifs, lutte contre les discriminations.
+:rem Débats ¦ Efficacité, coût, effets sur l'incitation à travailler, consentement à l'impôt.
+@app
+? Un indice de Gini qui baisse signifie… ¦ moins d'inégalités ¦ plus d'inégalités ¦ un pays plus riche ¦ un pays plus pauvre ¦ $0$ = égalité. ¦ Il ne dit rien du niveau de richesse.
+= D9 = 4 000 €, D1 = 1 000 €. Rapport interdécile ? ¦ 4 ¦ D9/D1 ¦ $4$
+? Un impôt progressif… ¦ a un taux qui augmente avec le revenu ¦ augmente chaque année ¦ est le même pour tous ¦ ne concerne que les entreprises ¦ Le taux, pas seulement le montant. ¦ Comme l'impôt sur le revenu.
+? Pour Rawls, une inégalité est juste si… ¦ elle améliore le sort des plus défavorisés ¦ elle récompense la chance ¦ elle est petite ¦ elle est ancienne ¦ Principe de différence. ¦ Et si les positions sont ouvertes à tous.
+? Réserver des places aux élèves de zones défavorisées vise l'égalité… ¦ des chances ¦ des droits ¦ des situations ¦ des revenus ¦ Même accès. ¦ Discrimination positive.
+@pb Impôt par tranches ¦ Barème fictif : $0\,\%$ jusqu'à $10\,000$ €, $20\,\%$ de $10\,000$ à $30\,000$ €, $40\,\%$ au-delà.
+- Impôt pour $25\,000$ € ? ¦ $0{,}2\times15\,000=3\,000$ €, soit un taux moyen de $12\,\%$. ¦ Seule la tranche est taxée.
+- Pour $50\,000$ € ? ¦ $4\,000+0{,}4\times20\,000=12\,000$ €, soit $24\,\%$. ¦ Tranche par tranche.
+- « Si je passe à $30\,001$ €, je perds de l'argent. » Vrai ? ¦ Faux : seul l'euro en plus est taxé à $40\,\%$. ¦ Taux marginal.
+- L'écart de revenu après impôt a-t-il diminué ? ¦ Avant : rapport $2$. Après : $\frac{38\,000}{22\,000}\approx1{,}73$. Oui. ¦ Compare les rapports.
+@plus Derrière le voile d'ignorance ¦ Tu choisis les règles d'une société **avant** de savoir qui tu y seras. Trois sociétés, trois classes de même taille, revenus : A $(10;10;10)$, B $(8;20;50)$, C $(12;18;30)$. ¦ L'expérience de pensée de **John Rawls** (1971) est un incontournable de la culture générale HEC.
+- Laquelle choisit un utilitariste (moyenne) ? ¦ B : $26$, contre $10$ et $20$. ¦ Calcule les moyennes.
+- Et Rawls ? ¦ C : le plus pauvre y a $12$, plus que $10$ et $8$. ¦ Regarde le minimum.
+- Et un égalitariste strict ? ¦ A, même si tout le monde y est plus pauvre que dans C. ¦ Écarts nuls.
+- Quelle critique faire au choix de Rawls ? ¦ Il suppose une énorme peur du risque. Beaucoup de gens, dans des expériences, choisissent un compromis : bonne moyenne avec un minimum garanti. ¦ Que ferais-tu, toi ?

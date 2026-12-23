@@ -12,6 +12,10 @@ Le taxol, un anticancéreux, venait de l'écorce d'un if centenaire : il fallait
 :def Types de réaction ¦ **Addition**, **élimination**, **substitution**, acide-base, oxydoréduction. On les reconnaît en comparant réactifs et produits.
 :def Protection ¦ Quand une molécule a deux groupes réactifs, on bloque celui qui doit rester intact, on fait la réaction, puis on le libère. Cela coûte deux étapes.
 :def Chimie verte ¦ Économie d'atomes, solvants moins toxiques, énergie, catalyse, matières renouvelables. $\text{EA}=\frac{M_p}{\sum M_r}$, masse molaire du produit sur somme de celles des réactifs (avec les coefficients).
+## Écrire une molécule
+:def Formule topologique ¦ On ne dessine que les liaisons entre carbones, en zigzag. Chaque sommet et chaque bout est un carbone. Les H portés par les carbones sont sous-entendus, les autres atomes sont écrits.
+:def Squelette carboné ¦ **Saturé** : uniquement des liaisons simples entre carbones. **Insaturé** : au moins une double ou triple liaison. Il peut être linéaire, ramifié ou **cyclique**.
+:def Halogénoalcane, amine, amide ¦ Suffixes ou préfixes : *chloro-*, *bromo-* ; *-amine* ; *-amide*. Exemples : chlorométhane, éthanamine, éthanamide.
 @app
 = Trois étapes de rendement 80 %. Rendement global, en % (arrondi) ? ¦ 51 ¦ $0{,}8^3$ ¦ $0{,}512$
 ? $\text{CH}_3\text{COOC}_2\text H_5$ est… ¦ un ester ¦ un acide carboxylique ¦ une cétone ¦ un amide ¦ $-\text{COO}-$ ¦ Éthanoate d'éthyle.

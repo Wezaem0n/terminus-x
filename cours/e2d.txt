@@ -1,0 +1,28 @@
+@intro
+L'école donne la même leçon à tous les élèves d'une classe. Pourtant, un enfant de cadre a bien plus de chances d'entrer dans une grande école qu'un enfant d'ouvrier. Où se crée l'écart ? Dans la classe, à la maison, ou dans les choix ?
+@cours
+## L'École transforme la société
+:prop Rôles ¦ Transmettre une culture commune, former et certifier (diplômes), favoriser l'égalité des chances.
+:def Massification et démocratisation ¦ **Massification** : plus d'élèves plus longtemps. Environ $80\,\%$ d'une génération obtient le bac, contre $5\,\%$ vers 1950. **Démocratisation** : réduction des écarts entre milieux. L'une n'entraîne pas toujours l'autre.
+:def Démocratisation ségrégative (Pierre Merle) ¦ Plus d'élèves au bac, mais répartis dans des filières de prestige inégal.
+## D'où viennent les inégalités ?
+:prop Bourdieu et Passeron ¦ L'école valorise une culture proche de celle des milieux favorisés. Le **capital culturel** (langage, livres, codes) se transmet en famille.
+:prop Boudon ¦ À résultats égaux, les familles font des **choix** différents selon les coûts, les risques et les bénéfices qu'elles perçoivent.
+:prop École et enseignants ¦ Effet établissement, effet classe, ségrégation scolaire. L'**effet Pygmalion** : les attentes du professeur influencent les progrès.
+:rem Genre ¦ Les filles réussissent mieux en moyenne, mais restent moins nombreuses dans les filières scientifiques sélectives.
+@app
+? 80 % d'une génération au bac, avec des filières très inégales : c'est une démocratisation… ¦ ségrégative ¦ parfaite ¦ absente car la massification est nulle ¦ égalisatrice ¦ Merle. ¦ Les écarts se déplacent.
+? À notes égales, l'enfant d'ouvrier choisit plus souvent des études courtes. Explication de… ¦ Boudon ¦ Durkheim ¦ Marx ¦ Keynes ¦ Coûts et avantages perçus. ¦ Choix rationnels.
+? Le capital culturel comprend… ¦ le langage, les livres, les diplômes ¦ l'épargne ¦ les amis ¦ l'immobilier ¦ Culturel. ¦ Trois formes chez Bourdieu.
+? L'effet Pygmalion désigne… ¦ l'influence des attentes du professeur ¦ la taille des classes ¦ le rôle des parents ¦ le choix des filières ¦ Croire en l'élève. ¦ Rosenthal et Jacobson, 1968.
+? La massification scolaire, c'est… ¦ l'augmentation du nombre d'élèves scolarisés ¦ la baisse des inégalités ¦ la taille des écoles ¦ la hausse des notes ¦ Une question de quantité. ¦ À ne pas confondre avec la démocratisation.
+@pb Deux mesures, deux conclusions ¦ Fictif. Accès au supérieur : en 1980, $60\,\%$ des enfants de cadres et $10\,\%$ des enfants d'ouvriers. En 2020, $90\,\%$ et $40\,\%$.
+- Écart en points à chaque date ? ¦ $50$ et $50$ : stable. ¦ Soustraction.
+- Rapport ? ¦ $6$ puis $2{,}25$ : forte baisse. ¦ Division.
+- Rapport des cotes ? ¦ $\frac{60/40}{10/90}=13{,}5$ puis $\frac{90/10}{40/60}=13{,}5$ : stable. ¦ Cote : accès sur non-accès.
+- Que conclure ? ¦ Tout dépend de la mesure : il faut toujours dire laquelle on utilise. ¦ Trois réponses différentes.
+@plus Et si on tirait au sort ? ¦ Certaines villes attribuent par tirage au sort les places d'écoles très demandées. ¦ Les économistes adorent ces **expériences naturelles** : elles permettent enfin de comparer ce qui est comparable (Nobel 2021 : Card, Angrist, Imbens).
+- Comparer simplement les élèves d'une école privée et d'une école publique : quel problème ? ¦ Les familles ne sont pas les mêmes au départ : biais de sélection. ¦ Qui choisit ?
+- Pourquoi le tirage au sort règle-t-il ce problème ? ¦ Gagnants et perdants sont en moyenne identiques : la différence vient de l'école. ¦ Comme un essai clinique.
+- Quelle limite ? ¦ Le résultat ne vaut que pour les familles qui ont postulé. ¦ Qui participe au tirage ?
+- Est-ce juste de tirer au sort ? ¦ À débattre : égalité parfaite des chances, mais le mérite et les besoins sont ignorés. ¦ Reprends les trois égalités.

@@ -1,0 +1,28 @@
+@intro
+Ton grand-père était paysan, ton père technicien, tu vises l'X. Est-ce toi, ton travail, ton école, ou l'évolution de tout un pays ? La sociologie a un tableau pour démêler tout ça.
+@cours
+## Une société structurée
+:def PCS ¦ Professions et catégories socioprofessionnelles : agriculteurs, artisans-commerçants-chefs d'entreprise, cadres, professions intermédiaires, employés, ouvriers.
+:prop Évolutions depuis 1950 ¦ Salarisation, tertiarisation, élévation du niveau de diplôme, féminisation des emplois. Moins d'agriculteurs et d'ouvriers, plus de cadres.
+:prop Trois théories ¦ **Marx** : des classes en lutte, définies par la propriété des moyens de production. **Weber** : trois hiérarchies (richesse, prestige, pouvoir) qui ne coïncident pas toujours. **Bourdieu** : position selon le volume et la structure des capitaux économique et culturel.
+:rem Les classes existent-elles encore ? ¦ Pour : inégalités, entre-soi, reproduction. Contre : moyennisation (Mendras), individualisation, autres clivages (genre, âge, territoire).
+## La mobilité sociale
+:def Mobilité intergénérationnelle ¦ Comparer la position d'une personne à celle de ses parents. **Ascendante**, **descendante** (déclassement), ou immobilité.
+:def Tables ¦ **Destinée** : que deviennent les enfants d'ouvriers ? **Recrutement** : d'où viennent les cadres ?
+:prop Structurelle ou fluidité ¦ Une partie vient du changement des emplois : s'il y a plus de cadres, des enfants d'ouvriers le deviennent forcément. La **fluidité sociale** mesure l'égalité des chances indépendamment de ce changement (odds ratio).
+@app
+? « Que deviennent les enfants d'employés ? » se lit dans une table de… ¦ destinée ¦ recrutement ¦ multiplication ¦ consommation ¦ On part de l'origine. ¦ Le recrutement part de la position actuelle.
+? Pour Weber, un noble ruiné a… ¦ du prestige sans richesse ¦ de la richesse sans prestige ¦ du pouvoir seulement ¦ rien ¦ Trois hiérarchies. ¦ Elles ne coïncident pas.
+? Si tous les emplois de cadres doublent, la mobilité ascendante… ¦ augmente même sans plus d'égalité des chances ¦ diminue ¦ prouve l'égalité ¦ ne change pas ¦ Mobilité structurelle. ¦ D'où l'intérêt de la fluidité.
+? Pour Bourdieu, un professeur et un petit commerçant se distinguent surtout par… ¦ la structure de leur capital ¦ leur âge ¦ leur nationalité ¦ leur chance ¦ Culturel ou économique. ¦ Volumes proches, structures opposées.
+? Un titulaire de master devenu vendeur, fils de cadre, connaît… ¦ un déclassement ¦ une ascension ¦ une immobilité ¦ une mobilité géographique ¦ Position plus basse. ¦ Intergénérationnel et scolaire.
+@pb Calculer la fluidité ¦ Table fictive : sur $100$ enfants de cadres, $50$ deviennent cadres. Sur $100$ enfants d'ouvriers, $10$ deviennent cadres.
+- Rapport des probabilités ? ¦ $\frac{50}{10}=5$. ¦ Division.
+- Rapport des cotes (odds ratio) ? ¦ $\frac{50/50}{10/90}=9$ : les chances relatives sont $9$ fois plus fortes. ¦ Cote : cadres sur non-cadres.
+- Trente ans plus tôt : $30$ et $4$. Compare. ¦ $\frac{30/70}{4/96}\approx10{,}3$. La fluidité a peu progressé. ¦ Même calcul.
+- Pourtant, la part d'enfants d'ouvriers devenus cadres a plus que doublé. Explique. ¦ Il y a plus de postes de cadres pour tout le monde : c'est surtout de la mobilité structurelle. ¦ Compare les deux mesures.
+@plus Plus de mobilité, plus de frustration ? ¦ Raymond Boudon part d'un paradoxe : on peut démocratiser l'école sans augmenter la mobilité sociale. ¦ Le **paradoxe d'Anderson** et l'inflation des diplômes sont des classiques de sociologie en prépa HEC.
+- $100$ postes de cadres et $100$ diplômés : que vaut le diplôme ? ¦ Un poste chacun. ¦ Division.
+- On passe à $200$ diplômés et $110$ postes. ¦ Un peu plus d'une chance sur deux : le même diplôme vaut moins. ¦ $\frac{110}{200}$
+- Pourquoi continuer à faire des études ? ¦ Sans diplôme, on est encore moins bien placé : individuellement, c'est rationnel. ¦ Quel est le choix de chacun ?
+- Quelle conclusion ? ¦ Des choix individuels raisonnables produisent un effet que personne ne voulait : un **effet émergent**. ¦ Comme se lever au concert pour mieux voir.

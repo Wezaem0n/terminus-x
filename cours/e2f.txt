@@ -1,0 +1,30 @@
+@intro
+Le climat est un gâteau que tout le monde mange et que personne ne veut payer. Si la France réduit ses émissions, la planète entière en profite, et la France seule paie. Voilà pourquoi un problème que tous les scientifiques comprennent est si difficile à résoudre.
+@cours
+## Construire un problème public
+:def Acteurs ¦ Pouvoirs publics, entreprises, associations et ONG, experts, partis, mouvements citoyens. Ils coopèrent et s'affrontent pour mettre un sujet à l'**agenda**.
+:rem Échelles ¦ Locale (ZFE), nationale (loi), européenne (marché du carbone), mondiale (accord de Paris, 2015 : rester nettement sous $+2$ °C, si possible $+1{,}5$ °C).
+## Trois outils
+:def Réglementation ¦ Normes, interdictions. Simple et sûre, mais elle impose le même effort à tous et n'incite pas à faire mieux.
+:def Taxe ¦ On fixe un **prix** à la tonne. Chacun dépollue tant que cela lui coûte moins que la taxe. La quantité finale est incertaine. Le consentement est fragile (« gilets jaunes », 2018).
+:def Marché de quotas ¦ On fixe la **quantité** totale, puis on laisse échanger les droits. Le prix est incertain. L'Union européenne l'utilise depuis 2005.
+:def Subvention à l'innovation verte ¦ Elle corrige aussi l'externalité positive de la recherche, mais coûte cher et peut mal choisir.
+## Le climat, bien commun mondial
+:prop Passager clandestin ¦ Chaque pays gagne à laisser les autres faire l'effort.
+:rem Inégalités ¦ Les pays qui ont le plus émis historiquement ne sont pas les plus touchés : question de justice climatique.
+@app
+? Avec un marché de quotas, l'État fixe… ¦ la quantité d'émissions ¦ le prix de la tonne ¦ les deux ¦ rien ¦ Et le marché fait le reste. ¦ L'inverse de la taxe.
+? Une entreprise dépollue à 30 € la tonne et la taxe est de 50 €. Elle… ¦ dépollue ¦ paie la taxe ¦ ferme ¦ achète des quotas ¦ Compare. ¦ $30<50$
+? Un pays qui profite des efforts climatiques des autres sans en faire est… ¦ un passager clandestin ¦ un preneur de prix ¦ un monopole ¦ un arbitre ¦ Il ne paie pas son billet. ¦ Biens collectifs mondiaux.
+? Interdire une substance toxique relève de… ¦ la réglementation ¦ la taxation ¦ la subvention ¦ le marché de quotas ¦ Une norme. ¦ Adaptée quand le danger est grave.
+? Le principal défaut politique d'une taxe carbone est… ¦ son acceptation, car elle pèse plus sur les ménages modestes ¦ son illégalité ¦ son effet nul ¦ son absence de recettes ¦ Part du budget. ¦ On peut redistribuer les recettes.
+@pb Deux usines ¦ A dépollue pour $20$ € la tonne, B pour $60$ €. Chacune émet $100$ t. L'État veut réduire le total de $100$ t.
+- Coût si chacune réduit de $50$ t ? ¦ $50\times20+50\times60=4\,000$ €. ¦ Réglementation uniforme.
+- Coût minimal ? ¦ A réduit tout : $2\,000$ €. ¦ Qui est la moins chère ?
+- On donne $50$ quotas à chacune, échangeables. Que se passe-t-il ? ¦ B achète les $50$ quotas de A, à un prix entre $20$ et $60$ €. A réduit de $100$ t. ¦ Les deux y gagnent.
+- À $40$ €, combien gagne chacune par rapport à la réglementation ? ¦ B paie $2\,000$ au lieu de $3\,000$. A dépense $2\,000$, reçoit $2\,000$ : $0$ au lieu de $1\,000$. Chacune gagne $1\,000$ €. ¦ Refais les comptes.
+@plus Une taxe et des chèques ¦ Une taxe carbone coûte $300$ € par an à un ménage modeste et $900$ € à un ménage aisé. L'État rend la même somme à chacun. ¦ Le **double dividende** et la redistribution des recettes sont au cœur du débat actuel, avec l'ajustement carbone aux frontières de l'UE.
+- Avec autant de ménages de chaque type, combien rend-il ? ¦ $600$ €. ¦ Moyenne.
+- Qui gagne, qui perd ? ¦ Le modeste gagne $300$ €, l'aisé perd $300$ €. ¦ Reçu moins payé.
+- L'incitation à polluer moins disparaît-elle ? ¦ Non : le chèque ne dépend pas de la consommation. Chaque litre économisé rapporte toujours autant. ¦ Raisonne sur un litre de plus.
+- Pourquoi cela reste-t-il impopulaire ? ¦ La taxe se voit à chaque plein, le chèque une fois par an. Et un modeste rural peut perdre même si la moyenne gagne. ¦ Moyenne et cas particuliers.

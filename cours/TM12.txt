@@ -13,6 +13,14 @@ Tu réponds au hasard à un QCM de 10 questions. Quelle chance d'avoir la moyenn
 :meth Rédiger ¦ « On répète $n$ fois, de façon identique et indépendante, une épreuve à deux issues. $X$ compte les succès, donc $X$ suit $\mathcal B(n,p)$. » Ces trois arguments sont attendus.
 :prop Au moins un ¦ $P(X\geq1)=1-(1-p)^n$.
 :ex Combien de lancers de dé pour avoir au moins un six avec plus de $90\,\%$ de chances ? ¦ $1-\left(\frac56\right)^n>0{,}9$, donc $n>\frac{\ln0{,}1}{\ln(5/6)}\approx12{,}6$ : $13$ lancers.
+## Seuils et planche de Galton
+:meth Problème de seuil ¦ On cherche le plus petit $k$ tel que $P(X\leq k)\geq0{,}95$ : on calcule les probabilités cumulées et on s'arrête dès que le seuil est atteint.
+:rem La planche de Galton ¦ Une bille rencontre $n$ rangées de clous et va à gauche ou à droite avec probabilité $\frac12$. Le numéro de sa case d'arrivée est le nombre de passages à droite : il suit $\mathcal B(n;\frac12)$. Avec beaucoup de billes, on voit apparaître une cloche.
+```
+from random import randint
+def bille(n):
+    return sum(randint(0, 1) for k in range(n))
+```
 @app
 = $X$ suit $\mathcal B(20;0{,}3)$. $E(X)$ ? ¦ 6 ¦ $np$ ¦ $20\times0{,}3$
 = $X$ suit $\mathcal B(4;0{,}5)$. $P(X=2)$ ? ¦ 0.375 ¦ $\binom42=6$ ¦ $\frac6{16}$

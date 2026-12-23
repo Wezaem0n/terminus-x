@@ -14,6 +14,16 @@ Ce chapitre rassemble les outils qui servent partout ailleurs. Tu peux y revenir
 ## Fonctions et bijections
 :def Composée, bijection ¦ $(g\circ f)(x)=g(f(x))$. $f:E\to F$ est une **bijection** si chaque élément de $F$ a exactement un antécédent. Sa réciproque $f^{-1}$ défait ce que $f$ a fait.
 :ex $f(x)=2x+3$ sur $\mathbb R$. Trouve $f^{-1}$. ¦ On résout $y=2x+3$ : $x=\frac{y-3}2$. Donc $f^{-1}(y)=\frac{y-3}2$.
+## Listes et fonctions en Python
+:meth Construire et parcourir ¦ `L = [k**2 for k in range(5)]` donne `[0, 1, 4, 9, 16]`. `L[0]` est le premier élément, `L.append(25)` ajoute à la fin. Découpe un programme en petites fonctions, chacune faisant une seule chose :
+```
+def moyenne(L):
+    return sum(L) / len(L)
+
+def ecart_type(L):
+    m = moyenne(L)
+    return (sum((x - m)**2 for x in L) / len(L)) ** 0.5
+```
 @app
 ? La négation de « tous les élèves ont compris » est… ¦ au moins un élève n'a pas compris ¦ aucun élève n'a compris ¦ un seul élève a compris ¦ tous les élèves n'ont rien compris ¦ Un seul contre-exemple suffit. ¦ On nie « pour tout » par « il existe ».
 ? La contraposée de « s'il pleut, je prends un parapluie » est… ¦ si je n'ai pas de parapluie, il ne pleut pas ¦ si je prends un parapluie, il pleut ¦ s'il ne pleut pas, je n'ai pas de parapluie ¦ il pleut et je n'ai pas de parapluie ¦ On inverse et on nie. ¦ non $Q$ implique non $P$.

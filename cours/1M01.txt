@@ -1,0 +1,53 @@
+@intro
+« Tous les élèves de la classe ont un téléphone. » Combien d'élèves faut-il trouver pour prouver que c'est faux ? Un seul. Cette règle toute simple, le **contre-exemple**, t'évitera beaucoup d'erreurs.
+Ce chapitre est ta boîte à outils : les mots de la logique, les ensembles et les listes en Python. Reviens-y quand tu en as besoin.
+@cours
+## Ensembles
+:def Vocabulaire ¦ $x\in A$ : $x$ appartient à $A$. $A\subset B$ : tout élément de $A$ est dans $B$. $A\cap B$ : dans les deux. $A\cup B$ : dans au moins un des deux. $\overline A$ : tout ce qui n'est pas dans $A$. Le **cardinal** est le nombre d'éléments.
+:def Couple ¦ $(a;b)$ est ordonné : $(1;2)\neq(2;1)$, alors que $\{1;2\}=\{2;1\}$. $A\times B$ est l'ensemble des couples avec $a\in A$ et $b\in B$.
+:prop Ensembles de nombres ¦ $\mathbb N\subset\mathbb Z\subset\mathbb D\subset\mathbb Q\subset\mathbb R$. $\sqrt2$ est réel mais pas rationnel. $\frac13$ est rationnel mais pas décimal.
+:fig venn
+## Logique
+:def Implication ¦ « Si $P$ alors $Q$ » : dès que $P$ est vraie, $Q$ l'est. $P$ est une condition **suffisante** pour $Q$, et $Q$ une condition **nécessaire** pour $P$.
+:def Réciproque, équivalence ¦ La réciproque est « si $Q$ alors $P$ ». Si les deux sont vraies, on écrit $P\iff Q$. « $x=2\Rightarrow x^2=4$ » est vraie, sa réciproque est fausse ($x=-2$).
+:def Quantificateurs ¦ « Pour tout » se réfute par un contre-exemple. La négation de « pour tout $x$, $P$ » est « il existe un $x$ pour lequel $P$ est fausse ».
+## Trois raisonnements
+:meth Disjonction des cas ¦ On sépare en cas qui couvrent tout. $n(n+1)$ est pair : si $n$ est pair, c'est clair. S'il est impair, $n+1$ est pair.
+:meth Contraposée ¦ Pour montrer « si $P$ alors $Q$ », on montre « si $Q$ est fausse, $P$ est fausse ».
+:demo Si $n^2$ est pair, alors $n$ est pair ¦ On montre la contraposée : on suppose $n$ impair, $n=2k+1$. ¦ $n^2=4k^2+4k+1=2(2k^2+2k)+1$ est impair.
+:demo $\sqrt2$ est irrationnel (par l'absurde) ¦ Supposons $\sqrt2=\frac pq$, fraction irréductible. ¦ $p^2=2q^2$ est pair, donc $p$ est pair : $p=2k$. ¦ $4k^2=2q^2$, donc $q^2=2k^2$ est pair et $q$ aussi. ¦ $p$ et $q$ sont pairs tous les deux : la fraction n'était pas irréductible. Contradiction.
+## Listes en Python
+:meth Créer et modifier ¦ Par extension, par ajouts ou par compréhension. Les indices commencent à $0$, et `L[-1]` est le dernier élément.
+```
+L = [3, 1, 4]
+L.append(1)        # [3, 1, 4, 1]
+C = [k * k for k in range(4)]   # [0, 1, 4, 9]
+P = [x for x in L if x > 1]     # [3, 4]
+```
+:meth Parcourir ¦ Sur les éléments : `for x in L`. Sur les indices : `for i in range(len(L))`.
+```
+def maximum(L):
+    m = L[0]
+    for x in L:
+        if x > m:
+            m = x
+    return m
+```
+@app
+? Pour prouver que « tout nombre premier est impair » est faux, il suffit de citer… ¦ 2 ¦ 9 ¦ 3 ¦ plusieurs nombres ¦ Un contre-exemple. ¦ $2$ est premier et pair.
+? La réciproque de « si je suis à Paris, je suis en France » est… ¦ si je suis en France, je suis à Paris ¦ si je ne suis pas en France, je ne suis pas à Paris ¦ si je ne suis pas à Paris, je ne suis pas en France ¦ je suis à Paris et en France ¦ On échange. ¦ Elle est fausse. La deuxième réponse est la contraposée, elle est vraie.
+? « Être divisible par 10 » est, pour « être divisible par 5 », une condition… ¦ suffisante mais pas nécessaire ¦ nécessaire mais pas suffisante ¦ nécessaire et suffisante ¦ ni l'une ni l'autre ¦ Pense à 15. ¦ 10 suffit, mais 15 marche aussi.
+= $A$ a 12 éléments, $B$ en a 9, $A\cap B$ en a 4. Cardinal de $A\cup B$ ? ¦ 17 ¦ Ne compte pas deux fois. ¦ $12+9-4$
+= `L = [5, 8, 2, 7]`. Que vaut `L[2]` ? ¦ 2 ¦ Les indices partent de 0. ¦ Indices 0, 1, 2 : 5, 8, 2.
+= Combien d'éléments dans `[k for k in range(20) if k % 3 == 0]` ? ¦ 7 ¦ Multiples de 3 de 0 à 19. ¦ 0, 3, 6, 9, 12, 15, 18
+@pb Vrai ou faux, à justifier ¦ Pour chaque phrase, dis si elle est vraie et démontre-le, comme au bac.
+- « Pour tout réel $x$, $x^2\geq x$. » ¦ Faux : $x=\frac12$ donne $\frac14<\frac12$. ¦ Essaie entre 0 et 1.
+- « La somme de deux irrationnels est irrationnelle. » ¦ Faux : $\sqrt2+(-\sqrt2)=0$. ¦ Fais-les s'annuler.
+- « La somme d'un rationnel et d'un irrationnel est irrationnelle. » ¦ Vrai. Par l'absurde : si $r+x=s$ avec $r,s$ rationnels, $x=s-r$ serait rationnel. ¦ Suppose le contraire.
+- « Si $a+b>10$, alors $a>5$ ou $b>5$. » ¦ Vrai, par contraposée : si $a\leq5$ et $b\leq5$, alors $a+b\leq10$. ¦ Nie « $a>5$ ou $b>5$ ».
+- Écris une fonction Python qui compte les nombres pairs d'une liste. ¦ `def pairs(L): return len([x for x in L if x % 2 == 0])` ¦ Compréhension avec une condition.
+@plus Menteurs et chevaliers ¦ Sur une île, les chevaliers disent toujours vrai, les menteurs toujours faux. ¦ Le logicien Raymond Smullyan en a tiré des livres entiers. Poussés plus loin, ces paradoxes mènent au **théorème d'incomplétude de Gödel** : certaines vérités ne peuvent pas être démontrées.
+- Anne dit : « Nous sommes tous les deux des menteurs », en parlant d'elle et de Bob. Qui sont-ils ? ¦ Un chevalier ne peut pas dire cela : Anne ment. Sa phrase est fausse, donc Bob est chevalier. ¦ Suppose Anne chevalier.
+- Carl dit : « Je suis un menteur. » Que conclure ? ¦ Impossible pour un chevalier (ce serait faux) et pour un menteur (ce serait vrai) : personne sur l'île ne peut le dire. ¦ Teste les deux cas.
+- Deux chemins, un seul mène au village. Un habitant est là. Quelle question unique poser ? ¦ « Si je te demandais si le chemin de gauche mène au village, dirais-tu oui ? » Le menteur ment sur son mensonge : la réponse est toujours juste. ¦ Fais-le mentir deux fois.
+- Quel lien avec les maths ? ¦ C'est la double négation : non(non $P$) équivaut à $P$. ¦ Moins par moins…

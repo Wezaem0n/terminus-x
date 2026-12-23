@@ -14,6 +14,16 @@ Avant les calculatrices, les astronomes passaient des mois à multiplier. En 161
 :demo La dérivée ¦ On admet que $\ln$ est dérivable. On dérive $\text e^{\ln x}=x$. ¦ $\ln'(x)\times\text e^{\ln x}=1$, donc $\ln'(x)\times x=1$.
 :prop Limites ¦ $\ln x\to+\infty$ en $+\infty$ et $-\infty$ en $0^+$. **Croissances comparées** : $\frac{\ln x}{x^n}\to0$ en $+\infty$ et $x^n\ln x\to0$ en $0^+$ ($n\geq1$).
 :demo $x\ln x\to0$ en $0^+$ ¦ On pose $X=\ln x$, qui tend vers $-\infty$. ¦ $x\ln x=X\text e^X\to0$ par croissance comparée de l'exponentielle.
+## L'algorithme de Briggs
+:meth Calculer $\ln a$ sans touche ln ¦ Pour $h$ petit, $\ln(1+h)\approx h$. On prend des racines carrées successives jusqu'à être près de $1$ : $\ln a=2^n\ln\left(a^{1/2^n}\right)\approx2^n\left(a^{1/2^n}-1\right)$.
+```
+from math import sqrt
+def ln(a, n):
+    for k in range(n):
+        a = sqrt(a)
+    return 2**n * (a - 1)
+```
+`ln(2, 10)` donne $0{,}6934$ au lieu de $0{,}6931$. Henry Briggs l'a fait à la main, avec $54$ racines carrées de suite.
 @app
 = $\ln(\text e^5)$ ? ¦ 5 ¦ Réciproques. ¦ $5$.
 ? $\ln8-\ln2$ est égal à… ¦ $2\ln2$ ¦ $\ln6$ ¦ $4$ ¦ $\ln16$ ¦ $\ln\frac82$ ¦ $\ln4=2\ln2$.

@@ -12,6 +12,8 @@ L'arôme de banane d'un bonbon n'a jamais vu de banane : il sort d'un ballon cha
 :prop Rendement d'une synthèse ¦ $$\eta=\frac{n_{\text{obtenue}}}{n_{\text{max}}}=\frac{m_{\text{obtenue}}}{m_{\text{max}}}$$ $n_{\text{max}}$ se calcule avec le réactif limitant.
 :meth Calculer un rendement ¦ 1. Quantités initiales. 2. Réactif limitant et $x_{max}$. 3. Masse maximale de produit. 4. Rapport avec la masse pesée.
 :rem Où est passé le reste ? ¦ Réaction non totale, réactions parasites, pertes lors des transferts et des lavages.
+## Chromatographie sur couche mince
+:meth Le principe ¦ On dépose des gouttes du produit et de références sur une plaque. L'éluant monte et entraîne chaque espèce plus ou moins vite. Même hauteur que la référence : espèce identifiée. Une seule tache : produit probablement pur. $R_f=\dfrac{\text{distance de la tache}}{\text{distance du front de l'éluant}}$.
 @app
 ? Le rôle principal du reflux est de… ¦ chauffer sans perdre de matière ¦ refroidir le ballon ¦ distiller le produit ¦ filtrer ¦ Que deviennent les vapeurs ? ¦ Elles se condensent et retombent.
 ? Pour purifier un solide, on utilise… ¦ la recristallisation ¦ la distillation ¦ le reflux ¦ la CCM ¦ Dissoudre à chaud, refroidir. ¦ Les impuretés restent en solution.

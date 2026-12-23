@@ -12,6 +12,8 @@ Ce chapitre apprend deux gestes : écrire ces réactions, puis prévoir **combie
 :prop Réactif limitant ¦ $x_{max}$ est la plus petite des valeurs $\frac{n_A^0}a$ et $\frac{n_B^0}b$. Si les deux sont égales, le mélange est **stœchiométrique**.
 :rem Totale ou pas ¦ Transformation totale : $x_f=x_{max}$. Non totale : $x_f<x_{max}$, il reste de tous les réactifs.
 :fig avanc
+## Tableau d'avancement
+:meth Le remplir ¦ Trois lignes : état initial ($x=0$), en cours ($x$), état final ($x_f$). Exemple avec $2\,\text H_2+\text O_2\to2\,\text H_2\text O$, $4$ mol et $3$ mol au départ. En cours : $4-2x$, $3-x$ et $2x$. $x_{max}$ est la plus petite valeur qui annule un réactif : $x=2$ pour $\text H_2$, $x=3$ pour $\text O_2$. Donc $x_{max}=2$ : il reste $1$ mol de $\text O_2$ et on a formé $4$ mol d'eau.
 @app
 ? Dans $\text{Cu}^{2+}+\text{Fe}\to\text{Cu}+\text{Fe}^{2+}$, l'oxydant est… ¦ $\text{Cu}^{2+}$ ¦ $\text{Fe}$ ¦ $\text{Cu}$ ¦ $\text{Fe}^{2+}$ ¦ Qui gagne des électrons ? ¦ $\text{Cu}^{2+}+2e^-=\text{Cu}$.
 = Nombre d'électrons dans la demi-équation du couple $\text{Al}^{3+}/\text{Al}$ ? ¦ 3 ¦ Équilibre les charges. ¦ $\text{Al}^{3+}+3e^-=\text{Al}$.

@@ -1,0 +1,30 @@
+@intro
+À quatre ans, tu ne manges plus avec les doigts. À quinze, tu ne parles pas à ton prof comme à tes potes. Personne ne t'a donné de manuel. On appelle ça la **socialisation**, et elle explique une grande partie de tes goûts, y compris ceux que tu crois personnels.
+@cours
+## Devenir membre d'une société
+:def Socialisation ¦ Processus par lequel on apprend et intériorise des **normes** (règles de conduite) et des **valeurs** (idéaux). **Primaire** : pendant l'enfance, surtout par la famille, l'école, les pairs, les médias. **Secondaire** : à l'âge adulte (travail, couple, engagement).
+:prop Trois mécanismes ¦ **Inculcation** (on t'explique), **imitation** (tu copies), **interactions** (tu ajustes ton comportement aux réactions).
+:prop Socialisation différenciée ¦ Elle varie selon le **milieu social** (langage, loisirs, rapport à l'école) et selon le **genre** (jouets, encouragements, tâches).
+:rem Le piège ¦ Socialisé ne veut pas dire programmé. Des frères et sœurs diffèrent, et des expériences variées produisent des parcours improbables.
+## Les liens sociaux
+:def Groupe social ¦ Personnes en interaction, conscientes d'appartenir au même ensemble. À distinguer d'une **catégorie statistique** (les gauchers).
+:prop Durkheim : deux solidarités ¦ **Mécanique** : on est liés parce qu'on se ressemble. **Organique** : on est liés parce qu'on est différents et complémentaires, avec la division du travail.
+:def Capital social ¦ Ensemble des relations qu'une personne peut mobiliser. Selon Granovetter, les **liens faibles** (connaissances) aident souvent plus à trouver un emploi que les liens forts.
+:rem Fragilisation ¦ Chômage, pauvreté, ruptures familiales, isolement. Robert Castel parle de **désaffiliation** : ni travail stable, ni relations.
+:rem Et les réseaux numériques ? ¦ Ils entretiennent surtout des liens existants et créent des liens faibles. Ils peuvent aussi enfermer avec des gens qui nous ressemblent.
+@app
+? La socialisation secondaire a lieu… ¦ à l'âge adulte ¦ pendant l'enfance ¦ à l'école primaire seulement ¦ à la naissance ¦ Après la primaire. ¦ Travail, couple, engagement.
+? Une société où l'on est liés par la complémentarité des métiers relève de la solidarité… ¦ organique ¦ mécanique ¦ numérique ¦ familiale ¦ Comme les organes d'un corps. ¦ Durkheim.
+? Les abonnés d'une même chaîne vidéo qui ne se connaissent pas forment… ¦ une catégorie, pas un groupe social ¦ un groupe primaire ¦ une famille ¦ une classe sociale ¦ Y a-t-il des interactions ? ¦ Pas d'interaction ni de sentiment d'appartenance au départ.
+? Selon Granovetter, pour trouver un emploi, les plus utiles sont souvent… ¦ les liens faibles ¦ les liens forts ¦ les parents ¦ les inconnus ¦ Qui a des informations que tu n'as pas ? ¦ Ils ouvrent sur d'autres milieux.
+? Offrir une dînette aux filles et un camion aux garçons illustre… ¦ la socialisation différenciée selon le genre ¦ la socialisation secondaire ¦ la solidarité mécanique ¦ la désaffiliation ¦ Garçons et filles. ¦ Elle prépare des rôles.
+@pb Raisonner avec des données ¦ Dans une enquête fictive, $60\,\%$ des enfants de cadres lisent chaque semaine, contre $30\,\%$ des enfants d'ouvriers.
+- Compare les deux nombres de deux façons. ¦ Écart de $30$ points de pourcentage ; proportion deux fois plus élevée. ¦ Soustraction, puis division.
+- Propose une explication par l'imitation. ¦ Les enfants voient plus souvent des adultes lire et ont plus de livres chez eux. ¦ Que voient-ils à la maison ?
+- Et par l'inculcation ? ¦ Lecture du soir, encouragements, sorties en bibliothèque organisées. ¦ Ce que les parents font exprès.
+- Peut-on dire « les enfants d'ouvriers ne lisent pas » ? ¦ Non : $30\,\%$ lisent. Une statistique parle d'un groupe, pas de chaque personne. ¦ Fais attention au « les ».
+@plus Six poignées de main ¦ Tu serais relié à n'importe qui sur Terre par une chaîne d'environ six connaissances. ¦ L'expérience de **Stanley Milgram** (1967) a lancé la science des réseaux : la même idée sert pour les épidémies et les rumeurs.
+- Si chacun connaît $100$ personnes toutes différentes, combien en atteint-on en $5$ étapes ? ¦ $100^5=10$ milliards : plus que l'humanité. ¦ Puissance.
+- Pourquoi ce calcul est-il trop optimiste ? ¦ Tes amis se connaissent entre eux : on recompte les mêmes personnes. ¦ « Toutes différentes », vraiment ?
+- Quel rôle jouent alors les liens faibles ? ¦ Ils relient des groupes séparés et raccourcissent énormément les chemins. ¦ Qui fait le pont ?
+- Comment ralentir une épidémie dans un tel réseau ? ¦ Protéger en priorité les personnes très connectées et couper les liens entre groupes éloignés. ¦ Quelles arêtes enlever ?

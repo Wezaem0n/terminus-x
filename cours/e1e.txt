@@ -1,0 +1,30 @@
+@intro
+Une boulangerie de quartier et TotalEnergies sont toutes les deux des « entreprises ». Mais qui y décide ? Au nom de qui ? Et pour qui travaille-t-on : le patron, les actionnaires, les clients, la planète ?
+@cours
+## Diversité
+:def Entreprise ¦ Organisation qui combine travail et capital pour produire et vendre. On distingue micro-entreprise, PME (moins de $250$ salariés), ETI, grande entreprise.
+:rem Statuts juridiques ¦ Entreprise individuelle, sociétés (SARL, SAS, SA avec des actions), économie sociale et solidaire (coopératives : une personne, une voix).
+:prop Cycle de vie ¦ Création, croissance (**interne** par investissement ou **externe** par rachat), parfois transmission ou disparition.
+## Entrepreneurs
+:def Figures de l'entrepreneur ¦ Celui qui innove (**Schumpeter**), celui qui prend des risques, le **manager** salarié qui dirige sans posséder.
+:prop Berle et Means (1932) ¦ Dans les grandes sociétés, la **propriété** (actionnaires) et le **contrôle** (dirigeants) sont séparés.
+## Gouvernance
+:def Gouvernance ¦ Façon dont le pouvoir est réparti et contrôlé. **Actionnariale** : priorité aux propriétaires. **Partenariale** : tenir compte des **parties prenantes** (salariés, clients, fournisseurs, riverains, État).
+:def Relation d'agence ¦ L'actionnaire (principal) délègue au dirigeant (agent), qui peut poursuivre ses propres buts. Remèdes : contrôle, rémunération liée aux résultats.
+:rem Conflits et coopération ¦ Hiérarchie, autonomie, représentation des salariés (comité social et économique), négociation.
+@app
+? Une société qui rachète un concurrent réalise une croissance… ¦ externe ¦ interne ¦ extensive ¦ nulle ¦ Elle ne construit rien. ¦ Fusion ou acquisition.
+? Dans une coopérative, au vote, on compte… ¦ une personne, une voix ¦ une action, une voix ¦ l'ancienneté ¦ le salaire ¦ Principe démocratique. ¦ Économie sociale et solidaire.
+? Un dirigeant agrandit l'entreprise pour son prestige, contre l'intérêt des actionnaires. C'est… ¦ un problème d'agence ¦ une innovation ¦ une externalité ¦ une croissance interne ¦ Principal et agent. ¦ Intérêts divergents.
+? Les parties prenantes comprennent… ¦ les salariés, clients, fournisseurs, riverains ¦ les actionnaires seulement ¦ les concurrents seulement ¦ les dirigeants seulement ¦ Tous ceux qui sont concernés. ¦ Gouvernance partenariale.
+? Pour Schumpeter, l'entrepreneur est d'abord… ¦ un innovateur ¦ un propriétaire ¦ un comptable ¦ un salarié ¦ Destruction créatrice. ¦ Nouveaux produits, procédés, marchés.
+@pb Fermer ou non ? ¦ Une usine rapporte $2$ M€ par an. En la fermant pour produire ailleurs, l'entreprise gagnerait $3$ M€, mais $200$ emplois disparaîtraient et la ville perdrait un quart de ses recettes.
+- Que décide une gouvernance purement actionnariale ? ¦ Fermer : $+1$ M€ par an. ¦ Un seul critère.
+- Que pèse une gouvernance partenariale ? ¦ Emplois, ville, fournisseurs, image, savoir-faire perdu. ¦ Liste les parties prenantes.
+- Un argument purement financier **contre** la fermeture ? ¦ Coût du plan social, risque de qualité et de délais, réputation : le gain de $1$ M€ peut fondre. ¦ Regarde à long terme.
+- Quelle solution intermédiaire ? ¦ Négocier : investissement ou réorganisation contre maintien de l'emploi, reconversion du site. ¦ Que pourrait proposer le comité social ?
+@plus Le dilemme du bonus ¦ Un dirigeant touche $1\,\%$ des profits de l'année. ¦ La **théorie des contrats** (Oliver Hart et Bengt Holmström, Nobel 2016) étudie comment payer quelqu'un dont on ne voit pas tout l'effort.
+- Il peut licencier les chercheurs : profit $+10$ M€ cette année, $-5$ M€ par an les cinq suivantes. Quel est son intérêt s'il part dans un an ? ¦ Le faire : $+100\,000$ euros pour lui. ¦ Son horizon.
+- Et celui de l'entreprise ? ¦ $10-25=-15$ M€ : ne pas le faire. ¦ Additionne.
+- Propose un meilleur contrat. ¦ Des actions bloquées cinq ans, ou un bonus sur le résultat à long terme. ¦ Allonge son horizon.
+- Quel nouveau problème cela crée-t-il ? ¦ Le cours dépend aussi de la conjoncture : il est récompensé ou puni pour des choses qu'il ne contrôle pas. ¦ Hasard ou mérite ?

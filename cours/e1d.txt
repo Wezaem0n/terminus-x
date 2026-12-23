@@ -1,0 +1,30 @@
+@intro
+Ta maison a une chance sur mille de brûler cette année. Tu ne peux pas mettre $200\,000$ euros de côté au cas où. Mais avec mille voisins, $200$ euros chacun suffisent. Cette idée simple, **partager le risque**, est à la base des assurances et de la Sécurité sociale.
+@cours
+## Face au risque
+:def Risque ¦ Danger éventuel, plus ou moins prévisible. **Économique** (perdre son emploi), **social** (vieillesse), **sanitaire** (maladie). L'exposition et la perception varient selon les groupes.
+:prop Attitudes ¦ La plupart des gens ont de l'**aversion pour le risque** : ils préfèrent perdre $200$ euros sûrs que risquer d'en perdre $200\,000$.
+:def Trois réponses ¦ **Prévention** : réduire la probabilité (ceinture, vaccin). **Mutualisation** : partager les pertes. **Diversification** : ne pas tout miser au même endroit.
+## Assurer
+:prop Qui assure ? ¦ Famille, sociétés d'assurance, mutuelles, pouvoirs publics.
+:def Aléa moral ¦ Une fois assuré, on peut prendre plus de risques. Remède : la **franchise**, une part laissée à l'assuré.
+:def Antisélection ¦ Les plus exposés s'assurent le plus, la prime monte, les autres partent. Remède : rendre l'assurance **obligatoire**.
+## La protection sociale
+:def Deux logiques ¦ **Assurance** (Bismarck) : on cotise, on a droit (retraites, chômage). **Assistance** (Beveridge) : aide aux plus pauvres, financée par l'impôt (RSA). La protection universelle s'adresse à tous.
+:rem En France ¦ La Sécurité sociale date de 1945. La protection sociale représente environ un tiers du PIB.
+@app
+? Mettre un détecteur de fumée relève… ¦ de la prévention ¦ de la mutualisation ¦ de la diversification ¦ de l'assistance ¦ Avant l'accident. ¦ On réduit le risque ou ses dégâts.
+? Un assuré qui laisse sa voiture ouverte illustre… ¦ l'aléa moral ¦ l'antisélection ¦ la diversification ¦ l'assistance ¦ Il change de comportement. ¦ Remède : la franchise.
+? L'assurance obligatoire lutte surtout contre… ¦ l'antisélection ¦ l'aléa moral ¦ l'inflation ¦ la concurrence ¦ Les bons risques ne peuvent pas partir. ¦ Tout le monde cotise.
+= Risque de 1 % de perdre 10 000 €. Prime juste (sans frais), en euros ? ¦ 100 ¦ Espérance de la perte. ¦ $0{,}01\times10\,000$
+? Le RSA relève de… ¦ l'assistance ¦ l'assurance ¦ la prévention ¦ la diversification ¦ Faut-il avoir cotisé ? ¦ Il est financé par l'impôt.
+@pb La spirale ¦ Une mutuelle a $100$ clients prudents (dépense moyenne $200$ €) et $100$ fragiles ($800$ €). Elle ne sait pas les distinguer.
+- Quelle prime unique équilibre ses comptes ? ¦ $\frac{100\times200+100\times800}{200}=500$ €. ¦ Moyenne.
+- Les prudents acceptent de payer au plus $300$ €. Que se passe-t-il ? ¦ Ils partent. ¦ Compare 500 et 300.
+- Nouvelle prime ? ¦ $800$ € : il ne reste que les fragiles. ¦ Moyenne des restants.
+- Quel est ce mécanisme et comment l'éviter ? ¦ L'antisélection. Rendre l'assurance obligatoire maintient la prime à $500$ € et organise une solidarité entre les deux groupes. ¦ Empêche les départs.
+@plus Pourquoi détester perdre ? ¦ Jeu : pile, tu gagnes $110$ euros ; face, tu en perds $100$. ¦ **Daniel Kahneman et Amos Tversky** ont montré que perdre fait à peu près deux fois plus mal que gagner ne fait plaisir. Kahneman, psychologue, a reçu le prix Nobel d'économie en 2002.
+- Espérance du gain ? ¦ $0{,}5\times110-0{,}5\times100=5$ euros. ¦ Probabilités.
+- Pourquoi la plupart des gens refusent-ils ? ¦ Aversion à la perte : la perte de $100$ pèse environ comme un gain de $200$. ¦ Que ressens-tu ?
+- Et si on proposait $100$ fois ce jeu ? ¦ Gain moyen $500$ euros, écart type $105\times10=1\,050$ : le risque de perdre tombe vers un tiers. Le jeu devient plus attirant. ¦ Écart type en $\sqrt n$.
+- Comment un vendeur exploite-t-il ce biais ? ¦ « Ne ratez pas $50$ euros de réduction » marche mieux que « gagnez $50$ euros ». ¦ Perte ou gain ?

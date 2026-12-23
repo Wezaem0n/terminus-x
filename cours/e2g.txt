@@ -1,0 +1,29 @@
+@intro
+Signer une pétition, porter un badge, bloquer un lycée, ne plus manger de viande, voter. Tout cela est politique. Mais pourquoi manifester sous la pluie si, de toute façon, tu profiteras du résultat même en restant au lit ?
+@cours
+## Formes d'engagement
+:def Engagement politique ¦ Vote, militantisme dans un parti ou un syndicat, engagement associatif, **consommation engagée** (boycott, buycott), manifestation, pétition, désobéissance civile.
+:def Répertoire d'action collective (Charles Tilly) ¦ Ensemble des moyens disponibles à une époque. Il change : de la révolte contre l'impôt à la grève, puis aux mobilisations en ligne.
+## Pourquoi s'engager ?
+:prop Le paradoxe d'Olson (1965) ¦ Un individu rationnel préfère laisser les autres agir et profiter du résultat. Plus le groupe est grand, plus le risque est fort.
+:prop Comment le dépasser ¦ **Incitations sélectives** : avantages réservés aux participants, ou sanctions. **Rétributions symboliques** : estime, amitié, sentiment d'agir bien. **Structure des opportunités politiques** : le contexte est-il favorable ?
+:prop Variables ¦ L'engagement dépend de la catégorie sociale, du diplôme, de l'âge, de la génération et du sexe.
+## Transformations
+:prop Objets ¦ Des conflits du travail vers les droits, l'environnement, les identités : les **nouveaux mouvements sociaux** (Touraine, Inglehart). Mais les conflits du travail n'ont pas disparu.
+:prop Acteurs ¦ Partis, syndicats, associations, groupements souvent moins hiérarchisés.
+@app
+? Boycotter une marque est… ¦ une consommation engagée ¦ un vote ¦ du militantisme syndical ¦ un désengagement ¦ Acheter ou ne pas acheter. ¦ L'inverse est le buycott.
+? Selon Olson, un grand groupe d'intérêt commun… ¦ se mobilise difficilement ¦ se mobilise toujours ¦ gagne toujours ¦ n'existe pas ¦ Passager clandestin. ¦ Chacun compte sur les autres.
+? Une assurance réservée aux membres d'un syndicat est une… ¦ incitation sélective ¦ rétribution symbolique ¦ opportunité politique ¦ taxe ¦ Seuls les membres y ont droit. ¦ Elle rend l'adhésion rentable.
+? Le « répertoire d'action » d'une époque désigne… ¦ ses moyens de protester ¦ ses lois ¦ ses partis ¦ ses chansons ¦ Tilly. ¦ Grève, marche, occupation…
+? Les nouveaux mouvements sociaux portent surtout sur… ¦ des modes de vie et des droits ¦ les salaires ¦ les impôts royaux ¦ le prix du pain ¦ Écologie, féminisme, minorités. ¦ Valeurs post-matérialistes.
+@pb Le calcul d'un gréviste ¦ Une grève coûte $150$ € à chaque participant. Si au moins la moitié des $200$ salariés participe, chacun obtient $400$ € de prime, gréviste ou non.
+- Que gagne un gréviste si la grève réussit ? Un non-gréviste ? ¦ $250$ € et $400$ €. ¦ Soustrais le coût.
+- $120$ personnes sont déjà en grève. Quel est ton intérêt purement financier ? ¦ Ne pas la faire : le résultat est acquis. ¦ Ton choix change-t-il le résultat ?
+- Si tout le monde raisonne ainsi ? ¦ Personne ne fait grève : chacun obtient $0$ au lieu de $250$ €. ¦ Paradoxe d'Olson.
+- Cite trois choses qui changent ce calcul dans la vraie vie. ¦ Caisse de grève, regard des collègues, conviction et sentiment de justice. ¦ Matériel, social, moral.
+@plus L'effet de seuil ¦ Cent personnes sur une place. La première est prête à protester seule, la deuxième si une autre l'a fait, la troisième si deux… jusqu'à la centième. ¦ Le modèle de **Mark Granovetter** (1978) explique pourquoi les révolutions surprennent tout le monde.
+- Que se passe-t-il ? ¦ La première déclenche la deuxième, puis tout s'enchaîne : cent manifestants. ¦ Dominos.
+- On remplace la personne de seuil $1$ par une autre de seuil $2$. ¦ La première proteste seule, personne ne suit : un manifestant. ¦ Qui réagit au premier ?
+- Compare les deux foules. ¦ Presque identiques, avec des résultats opposés. ¦ Une seule personne a changé.
+- Quelle leçon pour les prévisions politiques ? ¦ Connaître l'opinion moyenne ne suffit pas : tout dépend de la répartition des seuils, qu'on ne voit pas. ¦ Un sondage aurait-il vu la différence ?

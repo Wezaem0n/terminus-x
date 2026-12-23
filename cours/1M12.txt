@@ -25,6 +25,17 @@ $\cos\left(\frac\pi2-x\right)=\sin x$ et $\sin\left(\frac\pi2-x\right)=\cos x$
 :ex Calcule $\cos\frac{5\pi}6$. ¦ $\frac{5\pi}6=\pi-\frac\pi6$, donc $\cos\frac{5\pi}6=-\cos\frac\pi6=-\frac{\sqrt3}2$.
 ## Les fonctions cosinus et sinus
 :prop Parité et périodicité ¦ Les deux fonctions ont pour période $2\pi$. Cosinus est paire, sinus est impaire. Leurs courbes sont des vagues identiques, décalées de $\frac\pi2$.
+## Approcher $\pi$ comme Archimède
+:meth Des polygones de plus en plus fins ¦ On inscrit un polygone régulier à $n$ côtés dans un cercle de rayon $1$. Son demi-périmètre approche $\pi$. En doublant le nombre de côtés, le côté $c$ devient $\sqrt{2-\sqrt{4-c^2}}$. On part de l'hexagone, où $c=1$ :
+```
+from math import sqrt
+n, c = 6, 1
+for k in range(4):
+    c = sqrt(2 - sqrt(4 - c * c))
+    n = 2 * n
+print(n * c / 2)
+```
+On obtient $96$ côtés et environ $3{,}141$, le polygone d'Archimède.
 @app
 ? $150°$ en radians, c'est… ¦ $\frac{5\pi}6$ ¦ $\frac{2\pi}3$ ¦ $\frac{3\pi}4$ ¦ $\frac{6\pi}5$ ¦ $\frac{150}{180}\pi$ ¦ On simplifie $\frac{150}{180}=\frac56$.
 = Calcule $\cos\frac{2\pi}3$. ¦ -1/2 ¦ $\frac{2\pi}3=\pi-\frac\pi3$ ¦ $-\cos\frac\pi3=-\frac12$.

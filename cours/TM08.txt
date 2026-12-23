@@ -13,6 +13,8 @@ Pour poser une étagère, il te faut un angle droit avec le mur **dans toutes le
 ## Projeté orthogonal
 :prop Distance minimale ¦ Le projeté orthogonal $H$ de $M$ sur un plan est le point du plan le plus proche de $M$.
 :demo Le plus court chemin ¦ Soit $N$ un point du plan. $\overrightarrow{MH}\perp\overrightarrow{HN}$. ¦ Pythagore : $MN^2=MH^2+HN^2\geq MH^2$, avec égalité seulement si $N=H$.
+## Projeté sur une droite
+:meth Projeter $M$ sur la droite $(A,\vec u)$ ¦ On cherche $H=A+t\vec u$ tel que $\overrightarrow{MH}\cdot\vec u=0$. On trouve $t=\dfrac{\overrightarrow{AM}\cdot\vec u}{\|\vec u\|^2}$. $MH$ est la distance de $M$ à la droite.
 @app
 = $\vec u(1;2;-1)\cdot\vec v(3;0;2)$ ? ¦ 1 ¦ $xx'+yy'+zz'$ ¦ $3+0-2$
 = Norme de $\vec u(2;3;6)$ ? ¦ 7 ¦ $4+9+36$ ¦ $\sqrt{49}$

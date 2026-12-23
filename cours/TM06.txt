@@ -22,6 +22,8 @@ def dicho(f, a, b, e):
             a = m
     return a, b
 ```
+## Aller plus vite que la dichotomie
+:meth Newton et sécante ¦ **Newton** : on suit la tangente, $x_{n+1}=x_n-\dfrac{f(x_n)}{f'(x_n)}$. Le nombre de décimales justes double à peu près à chaque étape, si on part assez près. **Sécante** : même idée sans dérivée, avec la droite qui passe par les deux derniers points. La dichotomie est plus lente (environ une décimale toutes les $3{,}3$ étapes) mais ne se perd jamais.
 @app
 ? $f$ est continue, $f(1)=-2$ et $f(4)=3$. Sur $[1\,;4]$, $f(x)=0$ a… ¦ au moins une solution ¦ exactement une solution ¦ aucune solution ¦ exactement deux solutions ¦ TVI seul. ¦ L'unicité demande la monotonie.
 = $u_{n+1}=0{,}5u_n+3$ converge. Vers quelle valeur ? ¦ 6 ¦ $\ell=f(\ell)$ ¦ $0{,}5\ell=3$.
