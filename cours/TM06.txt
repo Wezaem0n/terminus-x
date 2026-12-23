@@ -1,0 +1,40 @@
+@intro
+Ce matin il faisait 5 °C, à midi 14 °C. Il y a donc eu un instant où il faisait exactement 10 °C. Évident ? Oui, parce que la température ne saute pas. Cette évidence est un théorème, et il permet de résoudre des équations qu'on ne sait pas résoudre.
+@cours
+## Continuité
+:def Continuité ¦ $f$ est continue en $a$ si $f(x)\to f(a)$ quand $x\to a$. Elle est continue sur $I$ si elle l'est en tout point : on trace sa courbe sans lever le crayon.
+:prop Fonctions continues ¦ Polynômes, racine, exponentielle, sinus, cosinus, valeur absolue, et leurs sommes, produits, quotients et composées là où ils sont définis. La partie entière, elle, saute à chaque entier.
+:prop Dérivable ⇒ continue ¦ La réciproque est fausse : $|x|$ est continue en $0$ mais pas dérivable.
+:prop Suites et continuité ¦ Si $u_n\to\ell$ et $f$ continue en $\ell$, alors $f(u_n)\to f(\ell)$. Donc si $u_{n+1}=f(u_n)$ converge vers $\ell$, alors $f(\ell)=\ell$ : c'est un **point fixe**.
+## Valeurs intermédiaires
+:prop TVI ¦ Si $f$ est continue sur $[a\,;b]$ et si $k$ est compris entre $f(a)$ et $f(b)$, l'équation $f(x)=k$ a **au moins une** solution dans $[a\,;b]$.
+:prop Corollaire ¦ Si de plus $f$ est **strictement monotone**, la solution est **unique**.
+:fig dicho
+:ex $x^3+x=1$ a-t-elle une solution dans $[0\,;1]$ ? ¦ $f(x)=x^3+x$ est continue et strictement croissante ($f'=3x^2+1>0$), $f(0)=0$, $f(1)=2$ et $1$ est entre les deux : une unique solution, environ $0{,}68$.
+:meth Dichotomie ¦ On coupe l'intervalle en deux et on garde la moitié où $f$ change de signe :
+```
+def dicho(f, a, b, e):
+    while b - a > e:
+        m = (a + b) / 2
+        if f(a) * f(m) <= 0:
+            b = m
+        else:
+            a = m
+    return a, b
+```
+@app
+? $f$ est continue, $f(1)=-2$ et $f(4)=3$. Sur $[1\,;4]$, $f(x)=0$ a… ¦ au moins une solution ¦ exactement une solution ¦ aucune solution ¦ exactement deux solutions ¦ TVI seul. ¦ L'unicité demande la monotonie.
+= $u_{n+1}=0{,}5u_n+3$ converge. Vers quelle valeur ? ¦ 6 ¦ $\ell=f(\ell)$ ¦ $0{,}5\ell=3$.
+? Quelle fonction n'est pas continue sur $\mathbb R$ ? ¦ La partie entière ¦ $|x|$ ¦ $\text e^x$ ¦ $x^3$ ¦ Laquelle saute ? ¦ Elle saute à chaque entier.
+= On part d'un intervalle de longueur $1$. Combien d'étapes de dichotomie pour une longueur inférieure à $0{,}001$ ? ¦ 10 ¦ $2^{-n}<10^{-3}$ ¦ $2^{10}=1024$.
+? $f$ dérivable en $a$ implique… ¦ $f$ continue en $a$ ¦ $f$ croissante ¦ $f(a)=0$ ¦ $f'$ continue ¦ Un sens seulement. ¦ La réciproque est fausse.
+@pb Combien de solutions ? ¦ $f(x)=x^3-3x+1$ sur $\mathbb R$.
+- Dresse le tableau de variations. ¦ $f'(x)=3(x-1)(x+1)$ : croissante jusqu'à $-1$, $f(-1)=3$, décroissante jusqu'à $1$, $f(1)=-1$, puis croissante. Limites $-\infty$ et $+\infty$. ¦ Dérive.
+- Combien de solutions a $f(x)=0$ ? ¦ Trois : une sur chaque intervalle de monotonie, car $f$ y est continue, strictement monotone et change de signe. ¦ Applique le corollaire trois fois.
+- Encadre à $0{,}1$ près celle de $[0\,;1]$. ¦ $f(0{,}3)=0{,}127>0$ et $f(0{,}4)=-0{,}136<0$ : entre $0{,}3$ et $0{,}4$. ¦ Balayage.
+- Pour quelles valeurs de $k$ l'équation $f(x)=k$ a-t-elle trois solutions ? ¦ $-1<k<3$. ¦ Coupe la courbe par une horizontale.
+@plus Le randonneur ¦ Il monte lundi de $8$ h à $18$ h, dort au refuge, et redescend mardi par le même chemin, aux mêmes horaires. Y a-t-il un lieu où il passe à la même heure les deux jours ? ¦ Ce type d'argument s'étend en théorème du **point fixe de Brouwer** : pose une carte de France par terre en France, un point de la carte est exactement au-dessus du lieu qu'il représente.
+- Traduis avec deux fonctions $m(t)$ et $d(t)$ (altitude ou distance parcourue sur le chemin). ¦ $m(8)=0$, $m(18)=L$, $d(8)=L$, $d(18)=0$, toutes deux continues. ¦ Repère sa position par la distance au départ.
+- Étudie $g=m-d$. ¦ $g(8)=-L<0$ et $g(18)=L>0$, $g$ continue : elle s'annule. ¦ TVI.
+- Donne un argument sans calcul. ¦ Imagine deux randonneurs, un qui monte et un qui descend le même jour : ils se croisent. ¦ Superpose les deux jours.
+- Montre que toute fonction continue $f:[0\,;1]\to[0\,;1]$ a un point fixe. ¦ $g(x)=f(x)-x$ : $g(0)=f(0)\geq0$ et $g(1)=f(1)-1\leq0$. ¦ Même idée.

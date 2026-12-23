@@ -1,0 +1,30 @@
+@intro
+En 1998, deux étudiants cherchent à classer les pages du Web. Leur idée : lâcher un internaute qui clique au hasard, éternellement, et regarder où il passe le plus de temps. Leur calcul s'appelle PageRank, leur entreprise Google, et leur outil une **chaîne de Markov**.
+@cours
+## Modèle
+:def Chaîne de Markov ¦ Système qui change d'état au hasard à chaque étape. La probabilité du prochain état ne dépend que de l'état **présent**, pas du passé.
+:def Matrice de transition ¦ $p_{ij}$ est la probabilité de passer de $i$ à $j$. Chaque **ligne** a pour somme $1$. On la lit sur un graphe orienté pondéré.
+:prop Évolution ¦ Si $\pi_n$ est la distribution (matrice ligne) après $n$ étapes : $\pi_{n+1}=\pi_nP$, donc $\pi_n=\pi_0P^n$.
+:demo Démonstration ¦ Probabilités totales : $P(X_{n+1}=j)=\sum_iP(X_n=i)p_{ij}$. ¦ C'est exactement le produit de la ligne $\pi_n$ par la colonne $j$ de $P$.
+:prop Puissances ¦ Le coefficient $(i,j)$ de $P^n$ est la probabilité d'aller de $i$ à $j$ en $n$ étapes.
+## Long terme
+:def Distribution invariante ¦ $\pi=\pi P$, avec des coefficients positifs de somme $1$.
+:fig markov
+:rem Convergence ¦ Pour deux états avec $p_{12}=a$ et $p_{21}=b$, où $0<a,b<1$ : $\pi=\left(\frac b{a+b}\,;\frac a{a+b}\right)$, et la chaîne s'en approche quel que soit le départ.
+@app
+= Une ligne d'une matrice de transition : $0{,}2$ ; $0{,}5$ ; ? ¦ 0.3 ¦ Somme 1. ¦ $1-0{,}7$
+? « Sans mémoire » signifie que l'avenir dépend… ¦ seulement de l'état présent ¦ de tout le passé ¦ de rien ¦ de l'état initial seulement ¦ Propriété de Markov. ¦ Le présent suffit.
+= Deux états, $a=0{,}2$ et $b=0{,}3$. Probabilité limite de l'état 1 ? ¦ 0.6 ¦ $\frac b{a+b}$ ¦ $\frac{0{,}3}{0{,}5}$
+? $\pi_n$ est égal à… ¦ $\pi_0P^n$ ¦ $P^n\pi_0$ ¦ $n\pi_0P$ ¦ $\pi_0+nP$ ¦ Matrice ligne à gauche. ¦ Récurrence.
+? $\pi$ est invariante si… ¦ $\pi P=\pi$ ¦ $P^n=P$ ¦ $\pi=0$ ¦ $P=I$ ¦ Une étape ne change rien. ¦ Équilibre.
+@pb La météo ¦ Beau aujourd'hui : beau demain avec probabilité $0{,}8$. Mauvais aujourd'hui : beau demain avec probabilité $0{,}4$. Lundi, il fait beau.
+- Matrice de transition ? ¦ $P=\begin{pmatrix}0{,}8&0{,}2\\0{,}4&0{,}6\end{pmatrix}$. ¦ Lignes de somme 1.
+- Probabilité de beau temps mercredi ? ¦ $0{,}8^2+0{,}2\times0{,}4=0{,}72$. ¦ Deux étapes.
+- $b_n$ : probabilité de beau temps au jour $n$. Relation de récurrence ? ¦ $b_{n+1}=0{,}8b_n+0{,}4(1-b_n)=0{,}4b_n+0{,}4$. ¦ Probabilités totales.
+- Exprime $b_n$ et sa limite. ¦ Point fixe $\frac23$ : $b_n=\frac23+\frac13\times0{,}4^n\to\frac23$. ¦ Arithmético-géométrique.
+- Interprète. ¦ À long terme, il fait beau deux jours sur trois, quel que soit le temps de lundi. ¦ L'état initial a disparu.
+@plus Un mini-Google ¦ Trois pages : $A$ pointe vers $B$ et $C$, $B$ vers $C$, $C$ vers $A$. L'internaute choisit un lien au hasard. ¦ Le vrai **PageRank** ajoute une probabilité de $15\,\%$ de sauter vers une page quelconque, pour ne jamais rester piégé.
+- Matrice de transition ? ¦ $\begin{pmatrix}0&\frac12&\frac12\\0&0&1\\1&0&0\end{pmatrix}$. ¦ Une ligne par page.
+- Trouve la distribution invariante. ¦ $a=c$, $b=\frac a2$, $c=\frac a2+b$ : $\left(\frac25;\frac15;\frac25\right)$. ¦ $\pi=\pi P$ et somme $1$.
+- Pourquoi $A$ est-elle aussi bien classée que $C$, avec un seul lien entrant ? ¦ Ce lien vient de $C$, page très visitée, qui ne pointe que vers $A$. La qualité des liens compte. ¦ Qui pointe vers $A$ ?
+- Une page sans lien sortant : quel problème ? ¦ L'internaute y reste bloqué, tout le classement s'y accumule. D'où le saut au hasard. ¦ Que devient la ligne de la matrice ?

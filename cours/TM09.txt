@@ -1,0 +1,30 @@
+@intro
+Un avion a une position et une vitesse : sa trajectoire est une droite avec un **paramètre**, le temps. Un mur est un plan : il a une **équation**. Vont-ils se rencontrer ? Il suffit de remplacer l'un dans l'autre.
+@cours
+## Droite : un paramètre
+:def Représentation paramétrique ¦ Droite passant par $A(x_A;y_A;z_A)$ et dirigée par $\vec u(a;b;c)$ : $x=x_A+ta$, $y=y_A+tb$, $z=z_A+tc$, avec $t\in\mathbb R$.
+:rem Elle n'est pas unique ¦ Change de point ou multiplie $\vec u$ : c'est la même droite. Comme un trajet parcouru plus vite.
+## Plan : une équation
+:prop Équation cartésienne ¦ Un plan de vecteur normal $\vec n(a;b;c)$ a une équation $ax+by+cz+d=0$. Réciproquement, si $(a;b;c)\neq(0;0;0)$, cette équation est celle d'un plan de vecteur normal $\vec n(a;b;c)$.
+:demo L'équation ¦ $M(x;y;z)$ est dans le plan passant par $A$ si et seulement si $\overrightarrow{AM}\cdot\vec n=0$. ¦ C'est $a(x-x_A)+b(y-y_A)+c(z-z_A)=0$. ¦ On développe : $d=-(ax_A+by_A+cz_A)$.
+:ex Plan passant par $A(1;2;0)$, normal à $\vec n(3;-1;2)$ ? ¦ $3x-y+2z+d=0$ avec $3-2+d=0$ : $3x-y+2z-1=0$.
+## Intersections
+:meth Droite et plan ¦ On remplace $x,y,z$ par leurs expressions en $t$. Une solution : un point. Aucune : droite strictement parallèle. Toujours vrai : droite contenue dans le plan.
+:meth Projeté orthogonal sur un plan ¦ On écrit la droite passant par $M$ et dirigée par $\vec n$, puis on cherche son intersection avec le plan.
+:meth Deux plans ¦ Normaux colinéaires : parallèles. Sinon, l'intersection est une droite : on choisit une coordonnée comme paramètre.
+@app
+? Un vecteur normal au plan $2x-z+5=0$ est… ¦ $(2;0;-1)$ ¦ $(2;-1;5)$ ¦ $(2;-1;0)$ ¦ $(1;0;2)$ ¦ Attention au $y$ absent. ¦ Coefficients de $x$, $y$, $z$.
+= $A(1;1;m)$ appartient au plan $x+2y+z-7=0$. $m$ ? ¦ 4 ¦ Remplace. ¦ $1+2+m=7$.
+= Droite $x=1+t$, $y=2t$, $z=3-t$ et plan $x+y+z-8=0$. Valeur de $t$ à l'intersection ? ¦ 2 ¦ Remplace. ¦ $4+2t=8$.
+? Les plans $x+y-z=1$ et $2x+2y-2z=5$ sont… ¦ strictement parallèles ¦ confondus ¦ perpendiculaires ¦ sécants ¦ Compare les normaux. ¦ Colinéaires, mais $2\neq5$.
+? La droite $x=2-t$, $y=3$, $z=1+4t$ est dirigée par… ¦ $(-1;0;4)$ ¦ $(2;3;1)$ ¦ $(-1;3;4)$ ¦ $(1;0;4)$ ¦ Coefficients de $t$. ¦ $y$ ne dépend pas de $t$.
+@pb Distance à un plan ¦ $A(2;0;1)$, $B(1;1;1)$, $C(0;0;3)$ et $M(5;4;5)$ dans un repère orthonormé.
+- Montre que $\vec n(1;1;1)$ est normal à $(ABC)$. ¦ $\overrightarrow{AB}(-1;1;0)$, $\overrightarrow{AC}(-2;0;2)$ : non colinéaires, produits scalaires nuls. ¦ Deux vecteurs du plan.
+- Donne l'équation du plan. ¦ $x+y+z-3=0$. ¦ $A$ est dans le plan.
+- Trouve le projeté orthogonal $H$ de $M$. ¦ $x=5+t$, $y=4+t$, $z=5+t$ : $14+3t=3$, $t=-\frac{11}3$. $H(\frac43;\frac13;\frac43)$. ¦ Droite dirigée par $\vec n$.
+- Distance de $M$ au plan ? ¦ $|t|\,\|\vec n\|=\frac{11}3\sqrt3=\frac{11}{\sqrt3}\approx6{,}35$. ¦ $\overrightarrow{MH}=t\vec n$.
+@plus Une formule pour la distance ¦ Plan $P:ax+by+cz+d=0$ et point $M(x_0;y_0;z_0)$. ¦ Cette formule sert aux moteurs de jeu pour détecter les collisions, et en **apprentissage automatique** pour séparer deux familles de points par un plan.
+- Cherche $t$ tel que $M+t\vec n$ soit dans $P$. ¦ $t=-\frac{ax_0+by_0+cz_0+d}{a^2+b^2+c^2}$. ¦ Remplace dans l'équation.
+- Déduis-en la distance. ¦ $\frac{|ax_0+by_0+cz_0+d|}{\sqrt{a^2+b^2+c^2}}$. ¦ $|t|\,\|\vec n\|$
+- Que donne le signe de $ax_0+by_0+cz_0+d$ ? ¦ Le côté du plan où se trouve $M$. ¦ Que se passe-t-il quand on traverse ?
+- Une sphère de centre $M(1;2;2)$ et de rayon $2$ touche-t-elle le plan $2x+2y+z+1=0$ ? ¦ Distance $\frac{|2+4+2+1|}3=3>2$ : non. ¦ Compare au rayon.

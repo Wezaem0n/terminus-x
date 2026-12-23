@@ -1,0 +1,33 @@
+@intro
+Un jeu de 52 cartes bien mélangé : il y a presque certainement un ordre que personne n'a jamais vu depuis que les cartes existent. Il y a $52!\approx8\times10^{67}$ ordres possibles. Compter sans énumérer, c'est l'art de ce chapitre.
+@cours
+## Deux principes
+:prop Additif et multiplicatif ¦ Cas qui s'excluent : on **additionne**. Choix successifs : on **multiplie**. $\text{Card}(A\times B)=\text{Card}(A)\times\text{Card}(B)$.
+:def $k$-uplet ¦ Liste ordonnée de $k$ éléments, répétitions permises. Dans un ensemble à $n$ éléments, il y en a $n^k$.
+:def Arrangements, permutations ¦ Listes ordonnées de $k$ éléments **distincts** : $n(n-1)\dots(n-k+1)=\frac{n!}{(n-k)!}$. Pour $k=n$, ce sont les permutations : $n!$.
+## Combinaisons
+:def Combinaison ¦ Partie à $k$ éléments : l'ordre ne compte pas. $\binom nk=\frac{n!}{k!(n-k)!}$.
+:demo La formule ¦ On compte les listes ordonnées de $k$ éléments distincts : $\frac{n!}{(n-k)!}$. ¦ On peut aussi choisir la partie, puis l'ordonner : $\binom nk\times k!$. ¦ On égalise et on divise par $k!$.
+:prop À connaître ¦ $\binom nk=\binom n{n-k}$. **Pascal** : $\binom nk+\binom n{k+1}=\binom{n+1}{k+1}$.
+:demo Relation de Pascal ¦ On choisit $k+1$ personnes parmi $n+1$, dont Alice. ¦ Avec Alice : il reste $k$ personnes à choisir parmi $n$, soit $\binom nk$. Sans Alice : $\binom n{k+1}$. ¦ Les deux cas s'excluent : on additionne.
+:fig pascal
+:prop Nombre de parties ¦ Un ensemble à $n$ éléments a $2^n$ parties, donc $\sum_{k=0}^n\binom nk=2^n$. Pour chaque élément, on répond oui ou non.
+:meth Quel outil ? ¦ L'ordre compte et on peut répéter : $n^k$. L'ordre compte sans répétition : arrangements. L'ordre ne compte pas : $\binom nk$.
+@app
+= Combien de codes à 4 chiffres ? ¦ 10000 ¦ Ordre et répétition. ¦ $10^4$.
+= Combien d'équipes de 2 parmi 10 élèves ? ¦ 45 ¦ L'ordre ne compte pas. ¦ $\frac{10\times9}2$.
+= Combien de podiums (or, argent, bronze) avec 8 coureurs ? ¦ 336 ¦ L'ordre compte. ¦ $8\times7\times6$.
+= Combien de mots avec les lettres de MATHS ? ¦ 120 ¦ Permutations. ¦ $5!$
+= Combien de pizzas différentes avec 6 ingrédients au choix, chacun présent ou non ? ¦ 64 ¦ Oui ou non pour chacun. ¦ $2^6$
+? $\binom{20}{17}$ est égal à… ¦ $\binom{20}3$ ¦ $\binom{17}3$ ¦ $\frac{20}{17}$ ¦ $20\times17$ ¦ Symétrie. ¦ Choisir 17, c'est en laisser 3.
+@pb Mains de poker ¦ On distribue 5 cartes parmi 52. L'ordre ne compte pas.
+- Combien de mains possibles ? ¦ $\binom{52}5=2\,598\,960$. ¦ Partie à 5 éléments.
+- Combien contiennent un carré (4 cartes de même hauteur) ? ¦ $13$ hauteurs, puis $48$ cartes pour la cinquième : $624$. ¦ Choisis la hauteur d'abord.
+- Combien contiennent un full (3 d'une hauteur, 2 d'une autre) ? ¦ $13\binom43\times12\binom42=13\times4\times12\times6=3\,744$. ¦ Le brelan, puis la paire.
+- Combien contiennent au moins un as ? ¦ $2\,598\,960-\binom{48}5=2\,598\,960-1\,712\,304=886\,656$. ¦ Passe au contraire.
+- Trouve l'erreur : « au moins un as : $4\times\binom{51}4$ ». ¦ Une main avec deux as est comptée deux fois, une fois pour chaque as « choisi en premier ». ¦ Prends une main avec deux as.
+@plus Ranger sans regarder ¦ On met $10$ bonbons identiques dans $3$ poches différentes. Combien de façons ? ¦ La méthode des **étoiles et des barres** ramène un problème difficile à un simple coefficient binomial. Changer de point de vue vaut mieux que calculer.
+- Représente « 2, 5, 3 » avec des étoiles et deux barres. ¦ $\star\star|\star\star\star\star\star|\star\star\star$ ¦ Les barres séparent les poches.
+- Combien de dessins de ce type ? ¦ $12$ symboles, on place $2$ barres : $\binom{12}2=66$. ¦ Choisis la place des barres.
+- Et pour $n$ bonbons dans $p$ poches ? ¦ $\binom{n+p-1}{p-1}$. ¦ Combien de barres ?
+- Et si aucune poche ne doit être vide ? ¦ On met d'abord $1$ bonbon dans chaque poche : il en reste $7$, donc $\binom92=36$. ¦ Commence par garnir chaque poche.

@@ -1,0 +1,28 @@
+@intro
+La Station spatiale est à 400 km d'altitude. La gravité y est presque aussi forte qu'ici. Alors pourquoi les astronautes flottent-ils ? Parce qu'ils **tombent**. Ils tombent en permanence, mais vont si vite que le sol se dérobe sous eux.
+@cours
+## Orbite circulaire
+:prop Force de gravitation ¦ $F=\frac{GMm}{r^2}$, dirigée vers le centre, avec $G=6{,}67\times10^{-11}$ SI et $r$ mesuré depuis le **centre** de l'astre.
+:demo Vitesse sur orbite circulaire ¦ Référentiel géocentrique, seule force : la gravitation. $\frac{GM}{r^2}\vec n=\vec a$. ¦ Dans le repère de Frenet, $\vec a=\frac{dv}{dt}\vec t+\frac{v^2}r\vec n$. ¦ Sur $\vec t$ : $\frac{dv}{dt}=0$, mouvement uniforme. ¦ Sur $\vec n$ : $\frac{v^2}r=\frac{GM}{r^2}$, donc $v=\sqrt{\frac{GM}r}$.
+:prop Période ¦ $T=\frac{2\pi r}v=2\pi\sqrt{\frac{r^3}{GM}}$. Ni $v$ ni $T$ ne dépendent de la masse du satellite.
+:fig orbite
+## Lois de Kepler
+:prop Trois lois ¦ **1.** Les planètes décrivent des ellipses dont le Soleil est un foyer. **2.** Le segment Soleil-planète balaie des aires égales pendant des durées égales : plus près, plus vite. **3.** $\frac{T^2}{a^3}$ est le même pour toutes, égal à $\frac{4\pi^2}{GM}$ ($a$ : demi-grand axe).
+:rem Peser une étoile ¦ Mesurer $T$ et $a$ d'une planète donne la masse de son étoile.
+:def Géostationnaire ¦ Satellite immobile vu du sol : orbite dans le plan de l'équateur, période de $23$ h $56$ min, altitude d'environ $36\,000$ km.
+@app
+? Si on double la masse d'un satellite, sa vitesse sur la même orbite… ¦ ne change pas ¦ double ¦ est divisée par 2 ¦ est multipliée par $\sqrt2$ ¦ Regarde la formule. ¦ $m$ se simplifie.
+= Le rayon de l'orbite est multiplié par 4. Par combien la période ? ¦ 8 ¦ $T^2\propto r^3$ ¦ $4^{3/2}$
+? La vitesse d'une planète est maximale… ¦ au plus près du Soleil ¦ au plus loin ¦ toujours la même ¦ à mi-chemin ¦ Loi des aires. ¦ Périhélie.
+? Un satellite plus haut va… ¦ moins vite ¦ plus vite ¦ à la même vitesse ¦ cela dépend de sa masse ¦ $v=\sqrt{\frac{GM}r}$ ¦ Et il met plus longtemps.
+= Une planète est à 4 ua d'une étoile comme le Soleil. Période, en années ? ¦ 8 ¦ $T^2=a^3$ dans ces unités. ¦ $\sqrt{64}$
+@pb La Station spatiale ¦ Altitude $400$ km. $R_T=6{,}37\times10^6$ m, $M_T=5{,}97\times10^{24}$ kg.
+- Calcule sa vitesse. ¦ $r=6{,}77\times10^6$ m : $v=\sqrt{\frac{3{,}98\times10^{14}}{6{,}77\times10^6}}\approx7{,}67\times10^3$ m/s, soit $27\,600$ km/h. ¦ Ajoute le rayon de la Terre.
+- Sa période ? ¦ $\frac{2\pi r}v\approx5{,}55\times10^3$ s, environ $92$ min. ¦ Circonférence sur vitesse.
+- Combien de levers de soleil par jour ? ¦ $\frac{1440}{92}\approx15$ à $16$. ¦ Minutes dans une journée.
+- Calcule $g$ à cette altitude. ¦ $\frac{GM}{r^2}\approx8{,}7$ m·s⁻² : près de $90\,\%$ de la valeur au sol. L'impesanteur ne vient pas d'une absence de gravité. ¦ $\frac{GM}{r^2}$
+@plus Peser le trou noir ¦ Au centre de la Voie lactée, l'étoile S2 tourne en $16$ ans autour d'un objet invisible, sur une orbite de demi-grand axe environ $1\,000$ ua. ¦ Le suivi de ces étoiles a valu à **Reinhard Genzel et Andrea Ghez** une part du prix Nobel de physique 2020.
+- Dans les unités ua, année, masse solaire, que devient la troisième loi ? ¦ $\frac{a^3}{T^2}=M$, puisque la Terre donne $1$. ¦ Applique-la à la Terre.
+- Calcule la masse centrale. ¦ $\frac{10^9}{256}\approx3{,}9\times10^6$ masses solaires. ¦ Remplace.
+- Rayon d'un trou noir : $R=\frac{2GM}{c^2}$, soit $3$ km par masse solaire. Combien ici ? ¦ Environ $1{,}2\times10^7$ km, soit $0{,}08$ ua. ¦ 1 ua = $1{,}5\times10^8$ km.
+- Pourquoi cela convainc-t-il ? ¦ S2 passe à environ $120$ ua sans rien heurter : quatre millions de soleils sont enfermés dans un volume minuscule et sombre. ¦ Que pourrait-il y avoir d'autre ?

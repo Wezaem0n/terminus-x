@@ -1,0 +1,31 @@
+@intro
+Un casino ne sait pas ce que tu vas faire ce soir. Mais il sait très bien combien il aura gagné à la fin de l'année. Ce n'est pas de la magie, c'est la **loi des grands nombres** : ce qui est incertain une fois devient presque sûr un million de fois.
+@cours
+## Bienaymé-Tchebychev
+:prop Inégalité ¦ Pour tout $\delta>0$ : $P(|X-E(X)|\geq\delta)\leq\frac{V(X)}{\delta^2}$.
+:demo L'idée ¦ $V(X)=\sum(x_i-\mu)^2p_i$, avec $\mu=E(X)$. ¦ On ne garde que les valeurs telles que $|x_i-\mu|\geq\delta$ : la somme diminue. ¦ Dans celle-ci, chaque $(x_i-\mu)^2\geq\delta^2$ : $V(X)\geq\delta^2P(|X-\mu|\geq\delta)$.
+:ex Avec $\delta=2\sigma$ ? ¦ La probabilité de s'écarter d'au moins deux écarts types est au plus $\frac14$, quelle que soit la loi.
+## Concentration
+:prop Pour une moyenne ¦ $P(|M_n-\mu|\geq\delta)\leq\frac{V}{n\delta^2}$, où $V$ est la variance d'une variable de l'échantillon.
+:fig hist
+:prop Loi des grands nombres ¦ Pour tout $\delta>0$ : $P(|M_n-\mu|\geq\delta)\to0$ quand $n\to+\infty$.
+:demo Démonstration ¦ $0\leq P(|M_n-\mu|\geq\delta)\leq\frac V{n\delta^2}$ et la borne tend vers $0$ : gendarmes.
+:rem Le hasard n'a pas de mémoire ¦ Après dix rouges, le noir n'est pas « en retard ». Les écarts ne sont pas compensés, ils sont **dilués**.
+:meth Taille d'échantillon ¦ Pour une fréquence, $V=p(1-p)\leq\frac14$. On résout $\frac1{4n\delta^2}\leq\alpha$ : $n\geq\frac1{4\alpha\delta^2}$.
+@app
+= $V(X)=4$. Majorant de $P(|X-\mu|\geq4)$ donné par Bienaymé-Tchebychev ? ¦ 0.25 ¦ $\frac V{\delta^2}$ ¦ $\frac4{16}$
+= $V=1$, $\delta=0{,}1$. Quelle taille $n$ pour un risque d'au plus $0{,}05$ ? ¦ 2000 ¦ $\frac1{0{,}01n}\leq0{,}05$ ¦ $\frac1{0{,}0005}$
+? Pour une précision 10 fois meilleure, au même risque, il faut un échantillon… ¦ 100 fois plus grand ¦ 10 fois plus grand ¦ 20 fois plus grand ¦ de même taille ¦ $\delta^2$ ¦ $n$ varie comme $\frac1{\delta^2}$.
+? Après 10 piles de suite avec une pièce équilibrée, la probabilité de face est… ¦ $\frac12$ ¦ plus de $\frac12$ ¦ moins de $\frac12$ ¦ $\frac1{11}$ ¦ Indépendance. ¦ La pièce n'a pas de mémoire.
+? Le majorant de Bienaymé-Tchebychev vaut $1{,}7$. On en conclut… ¦ rien ¦ que l'événement est certain ¦ une erreur de calcul ¦ que la variance est fausse ¦ Une probabilité est toujours $\leq1$. ¦ L'inégalité est vraie mais inutile ici.
+@pb Un sondage ¦ On interroge $n$ électeurs, tirés au hasard et indépendamment. $p$ est la proportion favorable à une candidate, $F_n$ la fréquence observée.
+- Espérance et variance de $F_n$ ? ¦ $p$ et $\frac{p(1-p)}n$. ¦ Moyenne d'un échantillon de Bernoulli.
+- Montre que $p(1-p)\leq\frac14$. ¦ $\frac14-p+p^2=\left(p-\frac12\right)^2\geq0$. ¦ Carré.
+- Avec $n=1000$, majore $P(|F_n-p|\geq0{,}05)$. ¦ $\frac1{4\times1000\times0{,}0025}=0{,}1$. ¦ $\frac1{4n\delta^2}$
+- La vraie probabilité est plutôt de l'ordre de $0{,}002$. Commente. ¦ L'inégalité marche pour toute loi, donc elle est très prudente. ¦ Prix de la généralité.
+- Interroger seulement les visiteurs d'un site, est-ce grave ? ¦ Oui : l'échantillon est biaisé. Augmenter $n$ rend l'erreur plus précise, pas plus juste. ¦ La loi des grands nombres converge vers… quoi ?
+@plus Calculer $\pi$ au hasard ¦ On tire $n$ points au hasard dans un carré de côté $1$ et on compte ceux qui tombent dans le quart de disque de rayon $1$. ¦ La **méthode de Monte-Carlo**, née à Los Alamos dans les années 1940, sert aujourd'hui en finance, en physique et dans les effets spéciaux.
+- Probabilité de tomber dans le quart de disque ? ¦ $\frac\pi4$. ¦ Rapport d'aires.
+- Comment estimer $\pi$ ? ¦ $4F_n$, où $F_n$ est la fréquence. Elle tend vers $\frac\pi4$ par la loi des grands nombres. ¦ Fréquence et probabilité.
+- Combien de points pour une erreur sur $\pi$ inférieure à $0{,}01$ avec un risque de $5\,\%$, d'après l'inégalité ? ¦ Erreur $\delta=0{,}0025$ sur $F_n$ : $n\geq\frac{V}{0{,}05\delta^2}$ avec $V=\frac\pi4\left(1-\frac\pi4\right)\approx0{,}169$, soit environ $540\,000$. ¦ $4F_n$ : divise l'erreur par 4.
+- La méthode des rectangles est bien meilleure ici. Pourquoi utiliser quand même le hasard ? ¦ En dimension $d$, une grille de $100$ points par axe en demande $100^d$. L'erreur du hasard, en $\frac1{\sqrt n}$, ne dépend pas de la dimension. ¦ Et pour une fonction de 20 variables ?

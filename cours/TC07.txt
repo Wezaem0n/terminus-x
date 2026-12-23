@@ -1,0 +1,29 @@
+@intro
+Même concentration, deux acides : l'un attaque le métal, l'autre assaisonne ta salade. La différence tient à une question : quelle part des molécules cède **vraiment** son proton ? Un seul nombre répond : le p$K_a$.
+@cours
+## Force
+:def Acide fort, acide faible ¦ **Fort** : réaction totale avec l'eau, $\text{pH}=-\log\frac c{c^0}$ (si $c$ n'est pas trop petite). **Faible** : réaction limitée, le pH est plus élevé. Même idée pour les bases.
+:def Constante d'acidité ¦ $\text{AH}+\text H_2\text O\rightleftharpoons\text A^-+\text H_3\text O^+$ : $K_a=\frac{[\text A^-][\text H_3\text O^+]}{[\text{AH}]c^0}$ et $\text pK_a=-\log K_a$. Petit p$K_a$ : acide plus fort.
+:prop Produit ionique ¦ $K_e=[\text H_3\text O^+][\text{HO}^-]=10^{-14}$ à $25$ °C (en unités $c^0$). Neutre : pH $=7$. Base forte : $\text{pH}=14+\log\frac c{c^0}$.
+## Prédominance
+:prop Relation de Henderson ¦ $\text{pH}=\text pK_a+\log\frac{[\text A^-]}{[\text{AH}]}$.
+:demo Démonstration ¦ $K_a=[\text H_3\text O^+]\times\frac{[\text A^-]}{[\text{AH}]}$. ¦ On prend $-\log$ : $\text pK_a=\text{pH}-\log\frac{[\text A^-]}{[\text{AH}]}$.
+:prop Diagramme ¦ $\text{pH}<\text pK_a$ : l'acide domine. $\text{pH}>\text pK_a$ : la base domine. Égalité quand $\text{pH}=\text pK_a$.
+:fig predom
+:def Solution tampon ¦ Mélange d'un acide faible et de sa base en quantités voisines : son pH varie peu si on ajoute un peu d'acide, de base ou d'eau.
+@app
+= Acide fort à $10^{-2}$ mol/L. pH ? ¦ 2 ¦ $-\log c$ ¦ $2$
+= Soude à $10^{-3}$ mol/L. pH ? ¦ 11 ¦ $14+\log c$ ¦ $14-3$
+? p$K_a=9{,}2$ pour $\text{NH}_4^+/\text{NH}_3$. À pH 7, l'espèce dominante est… ¦ $\text{NH}_4^+$ ¦ $\text{NH}_3$ ¦ les deux à égalité ¦ aucune ¦ pH < p$K_a$ ¦ L'acide.
+? Lequel est l'acide le plus fort ? ¦ p$K_a=3{,}2$ ¦ p$K_a=4{,}8$ ¦ p$K_a=9{,}2$ ¦ p$K_a=10{,}3$ ¦ Petit p$K_a$. ¦ $K_a$ plus grand.
+= p$K_a=4{,}8$ et $[\text A^-]=100\,[\text{AH}]$. pH ? ¦ 6.8 ¦ $+\log100$ ¦ $4{,}8+2$
+@pb L'acide éthanoïque ¦ Solution à $c=1{,}0\times10^{-2}$ mol/L, $\text{pH}=3{,}4$.
+- Est-ce un acide fort ? ¦ Non : on aurait pH $=2{,}0$. ¦ Compare.
+- $[\text H_3\text O^+]$ et taux d'avancement ? ¦ $10^{-3{,}4}=4{,}0\times10^{-4}$ mol/L : $\tau=4\,\%$. ¦ $\tau=\frac{[\text H_3\text O^+]}c$
+- Calcule $K_a$ et p$K_a$. ¦ $\frac{(4{,}0\times10^{-4})^2}{9{,}6\times10^{-3}}=1{,}7\times10^{-5}$ : p$K_a=4{,}8$. ¦ $[\text A^-]=[\text H_3\text O^+]$.
+- On dilue $100$ fois. $\tau$ augmente ou diminue ? Vérifie. ¦ $c=10^{-4}$ : $\frac{h^2}{10^{-4}-h}=1{,}7\times10^{-5}$ donne $h\approx3{,}4\times10^{-5}$, $\tau\approx34\,\%$ : il augmente. ¦ Trinôme en $h$.
+@plus Un médicament qui passe les murs ¦ Une molécule traverse mieux une membrane quand elle n'est pas chargée. L'aspirine est un acide $\text{AH}$ de p$K_a=3{,}5$. ¦ C'est un principe de base de **pharmacologie** : il explique où un médicament est absorbé et comment on accélère son élimination.
+- Dans l'estomac (pH $1{,}5$), quel est le rapport $\frac{[\text A^-]}{[\text{AH}]}$ ? ¦ $10^{-2}$ : presque tout est sous forme neutre. ¦ $10^{\text{pH}-\text pK_a}$
+- Dans le sang (pH $7{,}4$) ? ¦ $10^{3{,}9}\approx8\,000$ : presque tout est chargé. ¦ Même formule.
+- La forme neutre traverse et s'équilibre. Que se passe-t-il côté sang ? ¦ Elle y est aussitôt transformée en $\text A^-$, qui ne peut plus repasser : l'aspirine est piégée dans le sang. ¦ Que devient AH à pH 7,4 ?
+- En cas d'intoxication, on rend l'urine plus basique. Pourquoi ? ¦ L'aspirine y est piégée sous forme $\text A^-$ et ne revient plus dans le sang : elle est éliminée. ¦ Même piège, ailleurs.

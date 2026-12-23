@@ -1,0 +1,29 @@
+@intro
+Un avion de 500 tonnes tient en l'air. Un porte-avions en acier flotte. Un pommeau de douche aspire le rideau. Trois énigmes, une seule idée : la **pression** n'est pas la même partout.
+@cours
+## Poussée d'Archimède
+:prop Énoncé ¦ Un corps immergé subit une force verticale vers le haut, égale au poids du fluide déplacé : $\Pi=\rho_{fluide}Vg$, où $V$ est le volume **immergé**.
+:demo D'où vient-elle ¦ Cube d'arête $a$ : la pression est plus forte sur la face du bas. ¦ $F=(P_{bas}-P_{haut})a^2$, et $P_{bas}-P_{haut}=\rho ga$. ¦ $F=\rho ga^3=\rho Vg$.
+:ex Quelle part d'un iceberg est immergée ? $\rho_{glace}=917$, $\rho_{mer}=1025$ kg·m⁻³. ¦ Équilibre : $\rho_{glace}Vg=\rho_{mer}V_{im}g$, donc $\frac{V_{im}}V\approx0{,}89$.
+## Écoulement permanent
+:def Débit volumique ¦ $D_V=\frac Vt=S\times v$, en m³·s⁻¹. En régime permanent, pour un fluide incompressible, il se conserve : $S_1v_1=S_2v_2$.
+:prop Relation de Bernoulli ¦ Pour un fluide incompressible, sans frottement, en régime permanent, le long d'une ligne de courant : $P+\frac12\rho v^2+\rho gz=$ constante.
+:prop Effet Venturi ¦ À la même altitude, là où le tuyau se resserre, la vitesse augmente et la pression **diminue**.
+:fig venturi
+@app
+= Un objet de 2 L totalement immergé dans l'eau, $g=10$. Poussée, en N ? ¦ 20 ¦ $\rho Vg$ ¦ $1000\times0{,}002\times10$
+= Un tuyau passe de 6 cm² à 2 cm². Par combien la vitesse est-elle multipliée ? ¦ 3 ¦ $Sv$ constant. ¦ $\frac62$
+? Dans un étranglement horizontal, la pression… ¦ diminue ¦ augmente ¦ ne change pas ¦ devient nulle ¦ Bernoulli. ¦ La vitesse augmente.
+? Un sous-marin plonge plus profond (volume constant, eau homogène). La poussée… ¦ ne change pas ¦ augmente ¦ diminue ¦ s'annule ¦ Dépend-elle de la profondeur ? ¦ Seulement du volume déplacé.
+= Débit de 12 L/min. Temps pour remplir 180 L, en min ? ¦ 15 ¦ $\frac V{D_V}$ ¦ $\frac{180}{12}$
+@pb Le château d'eau ¦ Un réservoir ouvert alimente un robinet situé $20$ m sous la surface de l'eau. $\rho=1000$ kg·m⁻³, $g=9{,}8$ m·s⁻². Le réservoir est très large.
+- Pourquoi la vitesse en surface est-elle négligeable ? ¦ $S_1v_1=S_2v_2$ avec $S_1$ très grand. ¦ Conservation du débit.
+- Montre que $v=\sqrt{2gh}$ à la sortie. ¦ $P_0+\rho gh=P_0+\frac12\rho v^2$. ¦ Même pression atmosphérique aux deux bouts.
+- Calcule-la. ¦ $\sqrt{2\times9{,}8\times20}\approx20$ m/s. ¦ Remplace.
+- En réalité, elle est bien plus faible. Pourquoi ? ¦ Frottements dans les tuyaux : une partie de l'énergie est dissipée, Bernoulli ne s'applique plus tel quel. ¦ Quelle hypothèse est fausse ?
+- Quelle est la pression au robinet fermé ? ¦ $P_0+\rho gh=1{,}0\times10^5+1{,}96\times10^5\approx3{,}0\times10^5$ Pa. ¦ Statique des fluides.
+@plus Combien de temps pour vider un seau ? ¦ Un récipient cylindrique de section $S$ est percé au fond d'un trou de section $s\ll S$. $h(t)$ est la hauteur d'eau. ¦ C'est la **clepsydre**, l'horloge à eau de l'Antiquité. Une équation différentielle non linéaire, comme en prépa.
+- Écris la conservation du volume. ¦ $-Sh'=s\sqrt{2gh}$. ¦ Ce qui sort est ce que le niveau perd.
+- On pose $y=\sqrt h$. Montre que $y'$ est constante. ¦ $y'=\frac{h'}{2\sqrt h}=-\frac{s}{2S}\sqrt{2g}$. ¦ Dérive la composée.
+- Durée totale de vidange ? ¦ $\sqrt{h_0}=\frac s{2S}\sqrt{2g}\,t$ : $t=\frac Ss\sqrt{\frac{2h_0}g}$. ¦ $y$ est affine.
+- Quelle fraction du temps faut-il pour vider la première moitié ? ¦ $1-\frac1{\sqrt2}\approx29\,\%$ : la fin est très lente. ¦ $y$ passe de $\sqrt{h_0}$ à $\sqrt{\frac{h_0}2}$.

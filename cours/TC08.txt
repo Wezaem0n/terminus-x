@@ -1,0 +1,29 @@
+@intro
+Recharger ton téléphone, c'est faire remonter l'eau en haut du barrage. La réaction chimique n'irait jamais dans ce sens toute seule : il faut la **forcer**, avec un générateur.
+@cours
+## Forcer une réaction
+:def Électrolyse ¦ Un générateur impose le passage du courant et oblige le système à évoluer dans le sens **non spontané** : $Q_r$ s'éloigne de $K$. L'énergie électrique devient énergie chimique.
+:prop Aux électrodes ¦ **Anode** : oxydation, reliée au pôle $+$ du générateur. **Cathode** : réduction, reliée au pôle $-$. (L'anode est toujours le lieu de l'oxydation, mais son signe est inversé par rapport à la pile.)
+:prop Bilan ¦ $n(e^-)=\frac{I\Delta t}F$, puis on utilise la demi-équation.
+:ex Électrolyse de l'eau ? ¦ Anode : $2\,\text H_2\text O\to\text O_2+4\,\text H^++4e^-$. Cathode : $2\,\text H^++2e^-\to\text H_2$. Bilan : $2\,\text H_2\text O\to2\,\text H_2+\text O_2$, deux fois plus de $\text H_2$ que de $\text O_2$.
+## Stocker
+:def Accumulateur ¦ Il fonctionne en pile (décharge) et en électrolyseur (charge).
+:rem Dans la nature ¦ La photosynthèse stocke l'énergie solaire dans des molécules : $6\,\text{CO}_2+6\,\text H_2\text O\to\text C_6\text H_{12}\text O_6+6\,\text O_2$.
+:rem Applications ¦ Dihydrogène, aluminium, chlore, dépôt d'un métal sur une clé ou un bijou.
+@app
+? Dans un électrolyseur, l'anode est reliée… ¦ au pôle + du générateur ¦ au pôle − ¦ à la terre ¦ à rien ¦ On lui arrache des électrons. ¦ Oxydation.
+= $\text{Cu}^{2+}+2e^-\to\text{Cu}$, avec $0{,}04$ mol d'électrons. Cuivre déposé, en mol ? ¦ 0.02 ¦ Divise par 2. ¦ $0{,}02$
+? Pendant l'électrolyse, $Q_r$… ¦ s'éloigne de $K$ ¦ tend vers $K$ ¦ reste constant ¦ est égal à $K$ ¦ Sens non spontané. ¦ C'est l'inverse d'une pile.
+? Volumes de gaz dans l'électrolyse de l'eau : ¦ deux fois plus de $\text H_2$ ¦ deux fois plus de $\text O_2$ ¦ autant des deux ¦ quatre fois plus de $\text O_2$ ¦ Formule de l'eau. ¦ $\text H_2\text O$
+= Durée pour faire passer 1930 C sous 2 A, en s ? ¦ 965 ¦ $\frac QI$ ¦ $\frac{1930}2$
+@pb Produire du dihydrogène ¦ Un électrolyseur fonctionne sous $1{,}8$ V avec $I=50$ A. $V_m=24$ L/mol, $M(\text H_2)=2{,}0$ g/mol.
+- Quantité d'électrons en $1$ h ? ¦ $\frac{50\times3600}{96\,500}=1{,}87$ mol. ¦ $\frac{I\Delta t}F$
+- Volume de $\text H_2$ ? ¦ $0{,}933$ mol, soit $22{,}4$ L. ¦ Deux électrons par molécule.
+- Énergie électrique consommée ? ¦ $UI\Delta t=1{,}8\times50\times3600=3{,}24\times10^5$ J. ¦ Puissance fois durée.
+- Énergie pour $1$ kg de $\text H_2$, en kWh ? ¦ $0{,}933$ mol pèse $1{,}87$ g : $\frac{3{,}24\times10^5}{1{,}87\times10^{-3}}=1{,}74\times10^8$ J, soit $48$ kWh. ¦ 1 kWh = $3{,}6\times10^6$ J.
+- La combustion de $1$ kg rend $33$ kWh. Rendement ? ¦ $\frac{33}{48}\approx69\,\%$. ¦ Utile sur dépensé.
+@plus Peut-on stocker le soleil d'été pour l'hiver ? ¦ Une maison a besoin de $3\,000$ kWh d'électricité en hiver. ¦ Le **stockage intersaisonnier** est l'un des grands problèmes de la transition énergétique : un vrai sujet d'ADS à l'X.
+- Une batterie de voiture stocke $60$ kWh. Combien en faudrait-il ? ¦ $50$. ¦ Division.
+- Avec le dihydrogène : $48$ kWh pour en faire $1$ kg, et une pile à combustible en tire $17$ kWh. Rendement aller-retour ? ¦ $\frac{17}{48}\approx35\,\%$. ¦ Sortie sur entrée.
+- Quelle masse faut-il ? Quel volume à $700$ bar (environ $40$ kg/m³) ? ¦ $176$ kg, soit $4{,}4$ m³. ¦ Énergie utile par kg.
+- Compare les deux solutions. ¦ La batterie a un bien meilleur rendement (environ $90\,\%$) mais coûte trop cher pour un cycle par an. L'hydrogène perd les deux tiers mais se stocke en masse. Chacun a son usage : jour-nuit, ou été-hiver. ¦ Combien de fois sert la batterie ?

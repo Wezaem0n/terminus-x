@@ -1,0 +1,31 @@
+@intro
+Éclaire un métal avec une lumière rouge très puissante : rien. Avec une lumière ultraviolette très faible : des électrons s'échappent aussitôt. Impossible à comprendre avec des ondes. En 1905, Einstein propose que la lumière arrive par **grains**.
+@cours
+## Le photon
+:def Photon ¦ Grain de lumière d'énergie $E=h\nu=\frac{hc}\lambda$, avec $h=6{,}63\times10^{-34}$ J·s. Pratique : $E(\text{eV})\approx\frac{1240}{\lambda(\text{nm})}$.
+## Effet photoélectrique
+:def Effet photoélectrique ¦ Une lumière arrache des électrons à un métal, seulement si sa fréquence dépasse un seuil $\nu_0$.
+:prop Équation d'Einstein ¦ $h\nu=W_{ext}+E_{c,max}$. $W_{ext}=h\nu_0$ est le **travail d'extraction**, propre au métal.
+:fig photo
+:rem Rôle de l'intensité ¦ Plus de lumière, c'est plus de photons, donc plus d'électrons, mais pas plus rapides. Un photon, un électron.
+:demo La courbe de Millikan ¦ $E_{c,max}=h\nu-W_{ext}$ est affine en $\nu$. ¦ La pente est $h$, la même pour tous les métaux. L'abscisse d'annulation est $\nu_0$.
+## Applications
+:prop Émission et absorption ¦ Un atome absorbe ou émet un photon dont l'énergie est exactement l'écart entre deux niveaux.
+:def Cellule photovoltaïque ¦ Elle convertit la lumière en électricité. Rendement $\eta=\frac{P_{max}}{\mathcal E\times S}$, où $P_{max}$ est la puissance électrique maximale et $\mathcal E$ l'éclairement (W·m⁻²).
+@app
+= Énergie d'un photon de 620 nm, en eV ? ¦ 2 ¦ $\frac{1240}\lambda$ ¦ $2{,}0$
+= $W_{ext}=2{,}3$ eV, photon de 3,1 eV. $E_c$ maximale, en eV ? ¦ 0.8 ¦ Différence. ¦ $3{,}1-2{,}3$
+? On double l'intensité d'une lumière sous le seuil. On obtient… ¦ toujours aucun électron ¦ deux fois plus d'électrons ¦ des électrons plus rapides ¦ quelques électrons après un moment ¦ Un photon, un électron. ¦ L'énergie de chaque photon ne change pas.
+= Panneau de 2 m², 1000 W/m², 400 W électriques. Rendement, en % ? ¦ 20 ¦ $\frac{400}{2000}$ ¦ $0{,}20$
+? La pente de $E_{c,max}$ en fonction de $\nu$ vaut… ¦ $h$ ¦ $W_{ext}$ ¦ $\nu_0$ ¦ $c$ ¦ $E_c=h\nu-W$ ¦ La même pour tous les métaux.
+@pb Le césium ¦ $W_{ext}=2{,}1$ eV. On l'éclaire avec $\lambda=450$ nm, $P=1{,}0$ mW.
+- Longueur d'onde seuil ? ¦ $\frac{1240}{2{,}1}\approx590$ nm (jaune). ¦ $E=W_{ext}$
+- Énergie cinétique maximale ? ¦ $\frac{1240}{450}-2{,}1=2{,}76-2{,}10\approx0{,}66$ eV. ¦ Équation d'Einstein.
+- Vitesse maximale ? ($m=9{,}11\times10^{-31}$ kg) ¦ $\sqrt{\frac{2\times0{,}66\times1{,}6\times10^{-19}}{9{,}11\times10^{-31}}}\approx4{,}8\times10^5$ m/s. ¦ Convertis en joules.
+- Combien de photons par seconde ? ¦ $\frac{1{,}0\times10^{-3}}{2{,}76\times1{,}6\times10^{-19}}\approx2{,}3\times10^{15}$. ¦ Énergie totale sur énergie d'un photon.
+- On ne mesure que $3{,}6$ µA. Quelle proportion de photons a arraché un électron ? ¦ $\frac{3{,}6\times10^{-6}}{1{,}6\times10^{-19}}=2{,}3\times10^{13}$ électrons/s : environ $1\,\%$. ¦ $i=\frac qt$
+@plus La limite des panneaux solaires ¦ Le silicium n'absorbe que les photons d'énergie supérieure à $E_g=1{,}1$ eV. L'énergie en trop est perdue en chaleur. ¦ La **limite de Shockley-Queisser** (1961) : environ $33\,\%$ au mieux pour une cellule simple. D'où les cellules à plusieurs couches.
+- Quelle longueur d'onde maximale est utile ? ¦ $\frac{1240}{1{,}1}\approx1\,130$ nm, dans l'infrarouge. ¦ $E=\frac{hc}\lambda$
+- Quelle part de l'énergie d'un photon de $400$ nm est utile ? ¦ $\frac{1{,}1}{3{,}1}\approx35\,\%$. ¦ Seul $E_g$ est récupéré.
+- Que se passe-t-il si on choisit $E_g$ plus grand ? plus petit ? ¦ Plus grand : moins de photons absorbés, chacun mieux utilisé. Plus petit : l'inverse. Il existe un optimum. ¦ Deux pertes opposées.
+- Pourquoi superposer deux matériaux ? ¦ Le premier, à grand $E_g$, prend les photons bleus. Le second récupère les rouges qui l'ont traversé : moins de chaleur perdue. ¦ Partage le spectre.

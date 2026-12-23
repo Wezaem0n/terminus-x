@@ -1,0 +1,32 @@
+@intro
+Pourquoi le carrelage paraît-il plus froid que le tapis, alors qu'ils sont à la même température ? Parce que tes pieds ne sentent pas la température : ils sentent la **vitesse** à laquelle l'énergie s'en va.
+@cours
+## Premier principe
+:def Énergie interne ¦ $U$ : énergie microscopique (agitation et interactions). Pour un solide ou un liquide : $\Delta U=mc\Delta T$.
+:prop Premier principe ¦ Système fermé et immobile : $\Delta U=W+Q$, où $W$ est le travail et $Q$ le transfert thermique **reçus**. L'énergie ne se crée ni ne se perd.
+## Transferts thermiques
+:def Trois modes ¦ **Conduction** : de proche en proche, sans déplacement de matière. **Convection** : avec un fluide qui bouge. **Rayonnement** : par ondes, même dans le vide.
+:def Flux et résistance ¦ $\Phi=\frac Q{\Delta t}$ en watts. À travers une paroi : $\Phi=\frac{T_1-T_2}{R_{th}}$ avec $R_{th}=\frac e{\lambda S}$. Des couches superposées s'additionnent.
+:fig mur
+## Bilan de la Terre
+:prop Équilibre ¦ La Terre reçoit du Soleil en moyenne $340$ W·m⁻². Elle en renvoie $30\,\%$ (l'**albédo**), absorbe le reste et rayonne $\sigma T^4$ avec $\sigma=5{,}67\times10^{-8}$ SI.
+:prop Effet de serre ¦ Sans atmosphère, la température moyenne serait de $-18$ °C. Vapeur d'eau, CO₂ et méthane absorbent le rayonnement infrarouge du sol et en renvoient une partie : on a en réalité environ $15$ °C.
+## Loi de Newton
+:prop Refroidissement ¦ $\Phi=hS(T_{ext}-T)$, d'où $mc\frac{dT}{dt}=hS(T_{ext}-T)$ et $T=T_{ext}+(T_0-T_{ext})\text e^{-t/\tau}$ avec $\tau=\frac{mc}{hS}$.
+@app
+= Un gaz reçoit 500 J de travail et cède 200 J de chaleur. $\Delta U$, en J ? ¦ 300 ¦ $W+Q$ ¦ $500-200$
+= Mur de résistance 0,05 K/W, écart de 20 °C. Flux, en W ? ¦ 400 ¦ $\frac{\Delta T}{R}$ ¦ $\frac{20}{0{,}05}$
+? L'énergie du Soleil nous arrive par… ¦ rayonnement ¦ conduction ¦ convection ¦ les trois ¦ Il y a du vide entre les deux. ¦ Seul mode possible.
+? On double l'épaisseur d'un isolant. Le flux à travers lui est… ¦ divisé par 2 ¦ doublé ¦ divisé par 4 ¦ inchangé ¦ $R=\frac e{\lambda S}$ ¦ $R$ double.
+= Énergie pour chauffer 2 kg d'eau de 10 °C, en kJ ($c=4180$ J/kg/K) ? ¦ 83.6 ¦ $mc\Delta T$ ¦ $2\times4{,}18\times10$
+@pb Isoler une chambre ¦ Mur de $20$ m², $20$ cm de béton ($\lambda=1{,}4$ W·m⁻¹·K⁻¹). $19$ °C dedans, $4$ °C dehors.
+- Résistance du mur ? ¦ $\frac{0{,}20}{1{,}4\times20}\approx7{,}1\times10^{-3}$ K/W. ¦ $\frac e{\lambda S}$
+- Flux perdu ? ¦ $\frac{15}{7{,}1\times10^{-3}}\approx2{,}1$ kW. ¦ $\frac{\Delta T}R$
+- On ajoute $10$ cm de laine de verre ($\lambda=0{,}035$). Nouveau flux ? ¦ $R_2=\frac{0{,}10}{0{,}035\times20}=0{,}143$ : $\Phi=\frac{15}{0{,}150}\approx100$ W. Vingt fois moins. ¦ Les résistances s'ajoutent.
+- Énergie économisée en 30 jours, en kWh ? ¦ $2{,}0$ kW $\times720$ h $\approx1\,440$ kWh. ¦ Puissance fois durée.
+- Le modèle surestime la perte sans isolant. Pourquoi ? ¦ On a négligé les échanges entre l'air et les faces du mur, qui ajoutent une résistance. ¦ La surface du mur est-elle vraiment à 19 °C ?
+@plus Un climat en une équation ¦ On modélise l'atmosphère par une vitre : transparente au Soleil, opaque à l'infrarouge. Elle est à $T_a$, le sol à $T_s$, et $\phi=238$ W·m⁻² est absorbé par le sol. ¦ **Svante Arrhenius** a calculé dès 1896 l'effet d'un doublement du CO₂. Le modèle à une vitre exagère, mais il montre le mécanisme.
+- Température sans atmosphère ? ¦ $T=\left(\frac{238}{5{,}67\times10^{-8}}\right)^{1/4}\approx255$ K, soit $-18$ °C. ¦ $\sigma T^4=\phi$
+- Bilan de l'ensemble vu de l'espace : que vaut $T_a$ ? ¦ Seule la vitre émet vers l'espace : $\sigma T_a^4=\phi$, $T_a=255$ K. ¦ Ce qui entre est égal à ce qui sort.
+- Bilan de la vitre : que vaut $T_s$ ? ¦ Elle reçoit $\sigma T_s^4$ et émet $2\sigma T_a^4$ (vers le haut et le bas) : $T_s=2^{1/4}T_a\approx303$ K, soit $30$ °C. ¦ Une vitre a deux faces.
+- C'est trop chaud. Quelle correction ? ¦ L'atmosphère laisse passer une partie de l'infrarouge, et la convection évacue aussi de l'énergie du sol. ¦ La vitre est-elle parfaite ?

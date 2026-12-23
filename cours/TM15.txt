@@ -1,0 +1,31 @@
+@intro
+Tu lances un dé : résultat imprévisible. Tu en lances mille et tu additionnes : tu peux parier sur $3\,500$ à 150 près et gagner presque à coup sûr. Additionner des hasards **réduit** le hasard. Voici pourquoi.
+@cours
+## Somme de variables
+:prop Linéarité de l'espérance ¦ $E(aX+bY)=aE(X)+bE(Y)$, **toujours**, même si $X$ et $Y$ dépendent l'une de l'autre.
+:prop Variance ¦ $V(aX)=a^2V(X)$. Si $X$ et $Y$ sont **indépendantes** : $V(X+Y)=V(X)+V(Y)$.
+:rem Attention ¦ $V(X+X)=V(2X)=4V(X)$, pas $2V(X)$. Lancer un dé et doubler n'est pas lancer deux dés.
+:def Indépendance ¦ $X$ et $Y$ sont indépendantes si $P(X=x\text{ et }Y=y)=P(X=x)P(Y=y)$ pour toutes les valeurs.
+## Application à la loi binomiale
+:prop Espérance et variance ¦ Si $X$ suit $\mathcal B(n,p)$ : $E(X)=np$, $V(X)=np(1-p)$.
+:demo Par décomposition ¦ $X=X_1+\dots+X_n$ où $X_i$ vaut $1$ si l'épreuve $i$ réussit, $0$ sinon. ¦ $E(X_i)=p$ et $V(X_i)=E(X_i^2)-p^2=p-p^2=p(1-p)$. ¦ On additionne : l'espérance par linéarité, la variance par indépendance.
+## Échantillon
+:def Échantillon ¦ $n$ variables indépendantes de même loi que $X$. Somme $S_n$, moyenne $M_n=\frac{S_n}n$.
+:prop Moyenne ¦ $E(M_n)=E(X)$, $V(M_n)=\frac{V(X)}n$, $\sigma(M_n)=\frac{\sigma(X)}{\sqrt n}$.
+:demo Démonstration ¦ $E(M_n)=\frac1n\times nE(X)$. ¦ $V(M_n)=\frac1{n^2}\times nV(X)=\frac{V(X)}n$.
+@app
+= $V(X)=4$, $V(Y)=9$, indépendantes. $V(X+Y)$ ? ¦ 13 ¦ On additionne. ¦ $4+9$
+= Même données. $V(X-Y)$ ? ¦ 13 ¦ $V(-Y)=V(Y)$ ¦ Le signe disparaît au carré.
+= Espérance de la somme de 10 dés ? ¦ 35 ¦ $3{,}5$ chacun. ¦ $10\times3{,}5$
+= $\sigma(X)=12$, échantillon de taille $36$. $\sigma(M_{36})$ ? ¦ 2 ¦ $\frac\sigma{\sqrt n}$ ¦ $\frac{12}6$
+? La linéarité de l'espérance demande l'indépendance. ¦ Faux, jamais ¦ Vrai, toujours ¦ Vrai si $n>2$ ¦ Vrai pour la loi binomiale ¦ Relis la propriété. ¦ C'est la variance qui la demande.
+@pb Des pommes ¦ Le poids d'une pomme a pour espérance $150$ g et pour écart type $20$ g. Un filet contient $16$ pommes indépendantes. Le filet pèse $10$ g.
+- Espérance du poids total ? ¦ $16\times150+10=2410$ g. ¦ Linéarité.
+- Écart type ? ¦ $V=16\times400=6400$ : $80$ g. ¦ Additionne les variances.
+- Compare la dispersion relative d'une pomme et du filet. ¦ $\frac{20}{150}\approx13\,\%$ contre $\frac{80}{2410}\approx3{,}3\,\%$. ¦ Écart type sur moyenne.
+- Un élève dit : « écart type : $16\times20=320$ g ». Quelle erreur ? ¦ Il a compté $16$ fois **la même** pomme : $V(16X)=256V(X)$. ¦ $16X$ ou $X_1+\dots+X_{16}$ ?
+@plus Ne pas mettre tous ses œufs dans le même panier ¦ Deux actions ont le même rendement moyen $m$ et le même écart type $\sigma$. On place une part $a$ dans la première et $1-a$ dans la seconde. ¦ C'est la **diversification** de Harry Markowitz (Nobel d'économie 1990). Sa limite : dans une crise, tout baisse en même temps, l'indépendance disparaît.
+- Rendement moyen du mélange ? ¦ $am+(1-a)m=m$. ¦ Linéarité.
+- Variance si elles sont indépendantes ? ¦ $(a^2+(1-a)^2)\sigma^2$. ¦ $V(aX)=a^2V(X)$
+- Quel $a$ la minimise ? ¦ $2a^2-2a+1$ est minimal en $a=\frac12$ : variance $\frac{\sigma^2}2$. ¦ Sommet d'une parabole.
+- Avec $n$ actions à parts égales ? Et si toutes sont parfaitement liées ? ¦ $\frac{\sigma^2}n$ : le risque fond. Si elles sont liées, la variance reste $\sigma^2$ : aucun gain. ¦ $X_1=X_2=\dots$

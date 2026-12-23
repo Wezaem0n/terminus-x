@@ -1,0 +1,34 @@
+@intro
+Avant les calculatrices, les astronomes passaient des mois à multiplier. En 1614, John Napier trouve une machine à transformer les multiplications en additions : le logarithme. On dit qu'il a **doublé la vie des astronomes**.
+@cours
+## Définition
+:def Logarithme népérien ¦ Pour $x>0$, $\ln x$ est l'unique réel dont l'exponentielle vaut $x$. Donc $\text e^{\ln x}=x$ pour $x>0$, et $\ln(\text e^x)=x$ pour tout $x$. $\ln1=0$, $\ln\text e=1$.
+:rem Symétrie ¦ Les courbes de $\ln$ et $\exp$ sont symétriques par rapport à la droite $y=x$.
+:fig logexp
+## Propriétés
+:prop Équation fonctionnelle ¦ Pour $a,b>0$ : $\ln(ab)=\ln a+\ln b$, $\ln\frac ab=\ln a-\ln b$, $\ln(a^n)=n\ln a$, $\ln\sqrt a=\frac12\ln a$.
+:demo $\ln(ab)=\ln a+\ln b$ ¦ $\text e^{\ln a+\ln b}=\text e^{\ln a}\times\text e^{\ln b}=ab$. ¦ Or $\text e^{\ln(ab)}=ab$ aussi. ¦ L'exponentielle prend chaque valeur une seule fois : les exposants sont égaux.
+:meth Résoudre $a^n<b$ ¦ On prend le logarithme : $n\ln a<\ln b$. Si $0<a<1$, $\ln a<0$ : **l'inégalité change de sens** en divisant.
+## Étude
+:prop Dérivée ¦ $\ln'(x)=\frac1x$ sur $]0;+\infty[$, et $(\ln u)'=\frac{u'}u$ pour $u>0$. $\ln$ est strictement croissante et concave.
+:demo La dérivée ¦ On admet que $\ln$ est dérivable. On dérive $\text e^{\ln x}=x$. ¦ $\ln'(x)\times\text e^{\ln x}=1$, donc $\ln'(x)\times x=1$.
+:prop Limites ¦ $\ln x\to+\infty$ en $+\infty$ et $-\infty$ en $0^+$. **Croissances comparées** : $\frac{\ln x}{x^n}\to0$ en $+\infty$ et $x^n\ln x\to0$ en $0^+$ ($n\geq1$).
+:demo $x\ln x\to0$ en $0^+$ ¦ On pose $X=\ln x$, qui tend vers $-\infty$. ¦ $x\ln x=X\text e^X\to0$ par croissance comparée de l'exponentielle.
+@app
+= $\ln(\text e^5)$ ? ¦ 5 ¦ Réciproques. ¦ $5$.
+? $\ln8-\ln2$ est égal à… ¦ $2\ln2$ ¦ $\ln6$ ¦ $4$ ¦ $\ln16$ ¦ $\ln\frac82$ ¦ $\ln4=2\ln2$.
+= Solution de $\ln(x-1)=0$ ? ¦ 2 ¦ $\ln1=0$ ¦ $x-1=1$
+= Plus petit entier $n$ tel que $2^n>1000$ ? ¦ 10 ¦ $\frac{\ln1000}{\ln2}\approx9{,}97$ ¦ $2^{10}=1024$
+? La dérivée de $\ln(x^2+1)$ est… ¦ $\frac{2x}{x^2+1}$ ¦ $\frac1{x^2+1}$ ¦ $2x\ln(x^2+1)$ ¦ $\frac2x$ ¦ $\frac{u'}u$ ¦ $u'=2x$.
+? $\ln(a+b)$ est égal à… ¦ rien de plus simple en général ¦ $\ln a+\ln b$ ¦ $\ln a\times\ln b$ ¦ $\ln(ab)$ ¦ Teste avec $a=b=1$. ¦ $\ln2\neq0$.
+@pb Étude d'une fonction ¦ $f(x)=\frac{1+\ln x}x$ sur $]0;+\infty[$.
+- Limites en $0^+$ et $+\infty$ ? ¦ En $0^+$ : $-\infty$ (numérateur $-\infty$, dénominateur $0^+$). En $+\infty$ : $\frac1x+\frac{\ln x}x\to0$. ¦ Sépare en deux fractions.
+- Montre que $f'(x)=\frac{-\ln x}{x^2}$. ¦ $\frac{\frac1x\times x-(1+\ln x)}{x^2}$. ¦ Quotient.
+- Variations et maximum ? ¦ Croissante sur $]0;1]$, décroissante ensuite, maximum $f(1)=1$. ¦ Signe de $-\ln x$.
+- Résous $f(x)=0$. ¦ $\ln x=-1$ : $x=\frac1{\text e}$. ¦ Numérateur nul.
+- Combien de solutions a $f(x)=\frac12$ ? ¦ Deux : une dans $]0;1[$ et une dans $]1;+\infty[$, par le corollaire du TVI. ¦ Compare $\frac12$ au maximum.
+@plus $\text e^\pi$ ou $\pi^{\text e}$ ? ¦ Lequel est le plus grand, sans calculatrice ? ¦ Une seule étude de fonction, $\frac{\ln x}x$, tranche une infinité de comparaisons, et donne au passage les solutions entières de $a^b=b^a$ (problème étudié par **Euler**).
+- Étudie $g(x)=\frac{\ln x}x$. ¦ $g'(x)=\frac{1-\ln x}{x^2}$ : maximum en $\text e$. ¦ Dérive.
+- Compare $g(\pi)$ et $g(\text e)$. Conclus. ¦ $\frac{\ln\pi}\pi<\frac1{\text e}$, donc $\text e\ln\pi<\pi$ et $\pi^{\text e}<\text e^\pi$. ¦ Multiplie par $\pi\text e$.
+- Montre que $a^b=b^a$ équivaut à $g(a)=g(b)$. ¦ $b\ln a=a\ln b$, puis on divise par $ab$. ¦ Prends le logarithme.
+- Trouve les entiers $a<b$ tels que $a^b=b^a$. ¦ $a<\text e$ donc $a=1$ ou $2$. $a=1$ : impossible. $a=2$ : $g(2)=g(4)$, et $g$ est strictement décroissante après $\text e$, donc $b=4$ seulement. ¦ De quel côté de $\text e$ est $a$ ?

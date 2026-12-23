@@ -1,0 +1,32 @@
+@intro
+La vitesse de refroidissement d'un café est proportionnelle à l'écart avec la pièce. Cette phrase ne donne pas la température, elle donne une **relation entre une fonction et sa dérivée**. Retrouver la fonction, c'est résoudre une équation différentielle : le langage dans lequel la physique est écrite.
+@cours
+## Primitives
+:def Primitive ¦ $F$ est une primitive de $f$ sur $I$ si $F'=f$. Toute fonction continue sur un intervalle en admet.
+:prop À une constante près ¦ Si $F$ est une primitive de $f$ sur un intervalle, les autres sont les $F+c$.
+:demo Deux primitives diffèrent d'une constante ¦ Soit $G'=F'=f$. ¦ $(G-F)'=0$ sur un intervalle, donc $G-F$ est constante.
+:prop Tableau ¦ $x^n\to\frac{x^{n+1}}{n+1}$ ($n\neq-1$) ; $\frac1x\to\ln x$ sur $]0;+\infty[$ ; $\text e^x\to\text e^x$ ; $\cos x\to\sin x$ ; $\sin x\to-\cos x$ ; $\frac1{\sqrt x}\to2\sqrt x$.
+:prop Formes composées ¦ $u'\text e^u\to\text e^u$ ; $\frac{u'}u\to\ln u$ (si $u>0$) ; $u'u^n\to\frac{u^{n+1}}{n+1}$.
+## $y'=ay+b$
+:prop $y'=ay$ ¦ Les solutions sur $\mathbb R$ sont les $x\mapsto C\text e^{ax}$, $C\in\mathbb R$.
+:demo Il n'y en a pas d'autres ¦ Soit $y$ une solution et $z(x)=y(x)\text e^{-ax}$. ¦ $z'=y'\text e^{-ax}-ay\text e^{-ax}=0$. ¦ $z$ est constante : $y=C\text e^{ax}$.
+:prop $y'=ay+b$, $a\neq0$ ¦ $x\mapsto C\text e^{ax}-\frac ba$. Le terme $-\frac ba$ est la solution constante. Une condition initiale $y(x_0)=y_0$ fixe $C$.
+:fig expo
+:meth Euler ¦ On avance pas à pas en suivant la tangente : $y_{n+1}=y_n+h\,y'_n$. Plus $h$ est petit, plus c'est précis.
+@app
+? Une primitive de $2x\text e^{x^2}$ est… ¦ $\text e^{x^2}$ ¦ $x^2\text e^{x^2}$ ¦ $2\text e^{x^2}$ ¦ $\text e^{2x}$ ¦ $u'\text e^u$ ¦ Dérive pour vérifier.
+= $F$ est la primitive de $6x^2$ telle que $F(0)=1$. $F(2)$ ? ¦ 17 ¦ $2x^3+c$ ¦ $16+1$
+? Les solutions de $y'=-3y$ sont… ¦ $C\text e^{-3x}$ ¦ $\text e^{-3x}+C$ ¦ $C\text e^{3x}$ ¦ $-3x+C$ ¦ $C\text e^{ax}$ ¦ La constante multiplie.
+= $y'=-2y+10$. Limite de $y$ en $+\infty$ ? ¦ 5 ¦ Solution constante. ¦ $-\frac ba=5$
+? Une primitive de $\frac{2x}{x^2+3}$ est… ¦ $\ln(x^2+3)$ ¦ $\frac{x^2}{x^2+3}$ ¦ $2\ln x$ ¦ $\frac1{x^2+3}$ ¦ $\frac{u'}u$ ¦ $u=x^2+3>0$.
+@pb Le café ¦ Un café à $80$ °C est dans une pièce à $20$ °C. Sa température $T$ vérifie $T'=-0{,}1(T-20)$, $t$ en minutes.
+- Mets l'équation sous la forme $T'=aT+b$ et résous-la. ¦ $T'=-0{,}1T+2$ : $T=C\text e^{-0{,}1t}+20$. ¦ $-\frac ba=20$.
+- Détermine $C$. ¦ $T(0)=80$ : $C=60$. ¦ Condition initiale.
+- Quand atteint-il $50$ °C ? ¦ $60\text e^{-0{,}1t}=30$ : $t=10\ln2\approx6{,}9$ min. ¦ Prends le logarithme.
+- Limite en $+\infty$ ? Interprète. ¦ $20$ °C : il prend la température de la pièce. ¦ $\text e^{-0{,}1t}\to0$
+- Fais un pas d'Euler avec $h=1$. Compare à la valeur exacte. ¦ $80+1\times(-6)=74$ °C contre $20+60\text e^{-0{,}1}\approx74{,}3$ °C. ¦ $T'(0)=-6$.
+@plus L'heure du crime ¦ Un corps est trouvé à minuit à $32$ °C. À 1 h, il est à $31$ °C. La pièce est à $20$ °C, et un corps vivant à $37$ °C. On suppose la loi de Newton. ¦ C'est une **modélisation** : on ajuste un paramètre sur des mesures, puis on remonte le temps. La vraie médecine légale corrige ce modèle trop simple.
+- Écris $T(t)$ avec $t=0$ à minuit. ¦ $T=20+12\text e^{-kt}$. ¦ Même équation que le café.
+- Trouve $k$. ¦ $11=12\text e^{-k}$ : $k=\ln\frac{12}{11}\approx0{,}087$ par heure. ¦ Utilise la mesure de 1 h.
+- Quand $T$ valait-elle $37$ ? ¦ $12\text e^{-kt}=17$ : $t=-\frac{\ln(17/12)}k\approx-4{,}0$ h : vers $20$ h. ¦ $t$ est négatif.
+- Le thermomètre a une erreur de $0{,}1$ °C à 1 h. Refais avec $30{,}9$ °C. Que penses-tu du résultat ? ¦ $k=\ln\frac{12}{10{,}9}\approx0{,}096$ et $t\approx-3{,}6$ h : plus de $20$ minutes d'écart. Le résultat est très sensible à la mesure. ¦ Recommence le calcul.

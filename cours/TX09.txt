@@ -1,0 +1,28 @@
+@intro
+Combien de nombres, élevés à la puissance 6, donnent 1 ? Six. Place-les dans le plan : ils dessinent un hexagone régulier parfait. L'algèbre dessine des figures.
+@cours
+## Angles et distances
+:prop Le quotient magique ¦ Pour $A,B,C$ distincts deux à deux : $\left|\frac{c-a}{b-a}\right|=\frac{AC}{AB}$ et $\arg\frac{c-a}{b-a}=(\overrightarrow{AB},\overrightarrow{AC})$.
+:prop Lire une figure ¦ Quotient réel : points **alignés**. Imaginaire pur : angle **droit** en $A$. Égal à $\pm i$ : triangle rectangle isocèle. Égal à $\text e^{\pm i\pi/3}$ : **équilatéral**.
+## Racines de l'unité
+:def Racines $n$-ièmes de l'unité ¦ Solutions de $z^n=1$ : les $n$ nombres $\text e^{2ik\pi/n}$, $k=0,\dots,n-1$.
+:demo Démonstration ¦ $|z|^n=1$ donc $|z|=1$ et $z=\text e^{i\theta}$. ¦ $\text e^{in\theta}=1$ équivaut à $n\theta=2k\pi$. ¦ $k$ et $k+n$ donnent le même point : il reste $n$ valeurs.
+:fig racines
+:prop Polygone et somme ¦ Pour $n\geq3$, elles forment un polygone régulier. Pour $n\geq2$, leur somme est nulle.
+:rem Petits cas ¦ $n=2$ : $\pm1$. $n=3$ : $1,j,\bar j$ avec $j=\text e^{2i\pi/3}=-\frac12+i\frac{\sqrt3}2$. $n=4$ : $\pm1,\pm i$.
+@app
+= Combien de solutions à $z^7=1$ dans $\mathbb C$ ? ¦ 7 ¦ Racines de l'unité. ¦ $7$
+? $\frac{c-a}{b-a}=2i$. Le triangle $ABC$ est… ¦ rectangle en $A$ ¦ équilatéral ¦ isocèle en $A$ ¦ plat ¦ Argument $\frac\pi2$. ¦ Et $AC=2AB$.
+= $1+j+j^2$ ? ¦ 0 ¦ Somme des racines. ¦ $0$
+? $j^{100}$ est égal à… ¦ $j$ ¦ $1$ ¦ $j^2$ ¦ $-1$ ¦ $j^3=1$ ¦ $100=99+1$
+= Côté du carré formé par $1,i,-1,-i$, au carré ? ¦ 2 ¦ $|1-i|^2$ ¦ $2$
+@pb Un triangle ¦ $a=1+i$, $b=4+2i$, $c=0+4i$.
+- Calcule $\frac{c-a}{b-a}$. ¦ $\frac{-1+3i}{3+i}=\frac{(-1+3i)(3-i)}{10}=\frac{10i}{10}=i$. ¦ Conjugué.
+- Nature de $ABC$ ? ¦ Rectangle isocèle en $A$. ¦ Module $1$, argument $\frac\pi2$.
+- Affixe de $D$ tel que $ABDC$ soit un carré ? ¦ $d=b+c-a=3+5i$. ¦ Parallélogramme.
+- Résous $z^3=8$ et donne l'aire du triangle formé. ¦ $2,2j,2\bar j$ : équilatéral inscrit dans un cercle de rayon $2$, côté $2\sqrt3$, aire $\frac{\sqrt3}4\times12=3\sqrt3$. ¦ Pose $z=2w$.
+@plus Le théorème de Napoléon ¦ Sur chaque côté d'un triangle quelconque $ABC$ (sens direct), on construit un triangle équilatéral à l'extérieur. Leurs centres forment… ¦ Un triangle **équilatéral**, toujours. Le théorème porte le nom de Napoléon, sans preuve qu'il l'ait trouvé. Avec $j$, il tient en trois lignes.
+- Montre que $PQR$ direct est équilatéral si et seulement si $p+jq+j^2r=0$. ¦ $r-p=-j^2(q-p)$ car $\text e^{i\pi/3}=-j^2$. On remplace : $r-p+j^2q-j^2p=0$, puis $-1-j^2=j$ : $r+j^2q+jp=0$. On multiplie par $j^2$ : $p+jq+j^2r=0$. ¦ Rotation de $\frac\pi3$.
+- Le troisième sommet $D$ sur $[BC]$, à l'extérieur, vérifie $b+jd+j^2c=0$. Donne $d$, puis le centre $p=\frac{b+c+d}3$. ¦ $d=-j^2b-jc$. $3p=(1-j^2)b+(1-j)c$. ¦ Multiplie par $j^2$.
+- Écris de même $q$ (côté $CA$) et $r$ (côté $AB$). ¦ $3q=(1-j^2)c+(1-j)a$ et $3r=(1-j^2)a+(1-j)b$. ¦ Permute les lettres.
+- Calcule $p+jq+j^2r$. ¦ Coefficient de $b$ : $1-j^2+j^2(1-j)=1-j^3=0$. De même pour $c$ : $1-j+j-j^3=0$, et $a$ : $j-j^2+j^2-j^4=0$. C'est démontré. ¦ Regroupe par lettre.

@@ -1,0 +1,32 @@
+@intro
+Le diamant se transforme spontanément en graphite. Rassure-toi : il lui faudra des milliards d'années. Une réaction **possible** n'est pas forcément une réaction **rapide**. La cinétique répond à la question : en combien de temps ?
+@cours
+## Accélérer
+:prop Facteurs cinétiques ¦ La réaction va plus vite si on augmente la **température** ou la **concentration** des réactifs.
+:def Catalyseur ¦ Espèce qui accélère une réaction sans figurer dans l'équation : elle est consommée puis régénérée. Homogène, hétérogène ou enzymatique. Elle ne change pas l'état final.
+## Mesurer
+:def Vitesses volumiques ¦ Disparition d'un réactif : $v=-\frac{d[\text R]}{dt}$. Apparition d'un produit : $v=\frac{d[\text P]}{dt}$. Graphiquement : pente de la tangente.
+:def Temps de demi-réaction ¦ $t_{1/2}$ : durée au bout de laquelle l'avancement atteint la moitié de sa valeur finale.
+:prop Loi d'ordre 1 ¦ $v=k[\text R]$ conduit à $[\text R]=[\text R]_0\text e^{-kt}$ et $t_{1/2}=\frac{\ln2}k$, **indépendant** de la concentration initiale.
+:demo Démonstration ¦ $-\frac{d[\text R]}{dt}=k[\text R]$ : équation $y'=-ky$. ¦ $[\text R]=[\text R]_0\text e^{-kt}$. ¦ $\text e^{-kt_{1/2}}=\frac12$ donne $t_{1/2}=\frac{\ln2}k$.
+:fig decroit
+:meth Reconnaître un ordre 1 ¦ $\ln[\text R]$ en fonction de $t$ est une droite de pente $-k$, ou $v$ est proportionnelle à $[\text R]$, ou $t_{1/2}$ est constant.
+## Au niveau des molécules
+:def Mécanisme ¦ Suite d'**actes élémentaires**. Une flèche courbe va d'un site riche en électrons vers un site pauvre. Un **intermédiaire** est produit puis consommé.
+@app
+= Ordre 1, $k=0{,}0693$ min⁻¹. $t_{1/2}$, en min ? ¦ 10 ¦ $\frac{\ln2}k$ ¦ $\frac{0{,}693}{0{,}0693}$
+= Ordre 1. Fraction restante après 3 temps de demi-réaction ? ¦ 0.125 ¦ $\frac1{2^3}$ ¦ $\frac18$
+? Un catalyseur… ¦ change la vitesse, pas l'état final ¦ augmente le rendement final ¦ apparaît dans l'équation ¦ est définitivement consommé ¦ Il est régénéré. ¦ On arrive au même point, plus vite.
+? La vitesse d'une réaction, en général… ¦ diminue au cours du temps ¦ augmente ¦ reste constante ¦ oscille ¦ Les réactifs s'épuisent. ¦ La concentration baisse.
+? Une flèche courbe part… ¦ d'un doublet d'électrons ¦ d'un noyau ¦ d'un site pauvre en électrons ¦ d'un ion $\text H^+$ ¦ Ce sont les électrons qui bougent. ¦ Du riche vers le pauvre.
+@pb L'eau oxygénée ¦ $2\,\text H_2\text O_2\to2\,\text H_2\text O+\text O_2$. En présence d'un catalyseur, on mesure $[\text H_2\text O_2]$ en mmol/L à $t=0,10,20,30$ min : $80$ ; $57$ ; $40$ ; $28$.
+- Estime $t_{1/2}$. ¦ $80\to40$ : $20$ min. ¦ Moitié de la valeur initiale.
+- Est-ce cohérent avec un ordre 1 ? ¦ Oui : $57\to28$ prend aussi $20$ min. ¦ Le temps de demi-réaction est-il constant ?
+- Calcule $k$. ¦ $\frac{\ln2}{20}=3{,}5\times10^{-2}$ min⁻¹. ¦ Ordre 1.
+- Concentration à $t=60$ min ? ¦ $\frac{80}{2^3}=10$ mmol/L. ¦ Trois demi-réactions.
+- Vitesse de disparition à $t=0$ ? ¦ $k[\text R]_0=2{,}8$ mmol·L⁻¹·min⁻¹. ¦ $v=k[\text R]$
+@plus Pourquoi mettre le lait au frigo ? ¦ Loi empirique : autour de la température ambiante, beaucoup de réactions vont $2$ à $3$ fois plus vite quand on gagne $10$ °C. Le lait frais tourne en $8$ h à $30$ °C. ¦ La **loi d'Arrhenius** (MPSI) explique cette règle : $k=A\text e^{-E_a/RT}$. Toujours une exponentielle.
+- Avec un facteur $2$ tous les $10$ °C, combien de temps à $20$ °C ? à $0$ °C ? ¦ $16$ h et $64$ h. ¦ Double à chaque fois.
+- Propose une formule pour la durée $D(\theta)$. ¦ $D=8\times2^{(30-\theta)/10}$ heures. ¦ Suite géométrique, version continue.
+- Pourquoi la température a-t-elle un tel effet ? ¦ Seules les molécules assez rapides réagissent quand elles se heurtent. Leur proportion augmente très vite avec la température. ¦ Tous les chocs sont-ils efficaces ?
+- Une cocotte cuit à $120$ °C au lieu de $100$ °C. Gain de temps attendu ? ¦ Environ $4$ fois plus rapide, d'après la même règle. ¦ Deux fois dix degrés.

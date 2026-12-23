@@ -1,0 +1,29 @@
+@intro
+Ils sont les atomes des nombres : tout entier se fabrique avec eux, d'une seule façon. On en connaît une infinité, on ne sait pas prévoir le suivant, et toute la sécurité d'Internet repose sur la difficulté de les retrouver.
+@cours
+## Nombres premiers
+:def Nombre premier ¦ Entier $\geq2$ dont les seuls diviseurs positifs sont $1$ et lui-même.
+:prop Test ¦ Si $n\geq2$ n'est pas premier, il a un diviseur premier $\leq\sqrt n$.
+:prop Infinité ¦ Il y a une infinité de nombres premiers.
+:demo Euclide ¦ Supposons qu'il n'y en ait qu'un nombre fini : $p_1,\dots,p_k$. ¦ $N=p_1p_2\dots p_k+1\geq2$ a un diviseur premier $p_i$. ¦ $p_i$ divise $N$ et $p_1\dots p_k$, donc leur différence $1$ : absurde.
+:prop Décomposition ¦ Tout entier $n\geq2$ s'écrit comme produit de nombres premiers, de façon unique à l'ordre près.
+:prop Nombre de diviseurs ¦ Si $n=p_1^{a_1}\dots p_k^{a_k}$, il en a $(a_1+1)\dots(a_k+1)$.
+## Petit théorème de Fermat
+:prop Énoncé ¦ Si $p$ est premier et ne divise pas $a$ : $a^{p-1}\equiv1\ [p]$. Pour tout $a$ : $a^p\equiv a\ [p]$.
+:demo Démonstration ¦ Les restes de $a,2a,\dots,(p-1)a$ modulo $p$ sont non nuls et tous différents (Gauss). ¦ Ce sont donc $1,2,\dots,p-1$ dans un autre ordre. ¦ On multiplie : $a^{p-1}(p-1)!\equiv(p-1)!\ [p]$. ¦ $p$ est premier avec $(p-1)!$ : on simplifie.
+@app
+= Combien de diviseurs positifs a $72=2^3\times3^2$ ? ¦ 12 ¦ $(3+1)(2+1)$ ¦ $12$
+= Reste de $2^{100}$ dans la division par 101 (premier) ? ¦ 1 ¦ Fermat. ¦ $2^{p-1}$
+? Pour vérifier que 211 est premier, il suffit de tester les premiers jusqu'à… ¦ 13 ¦ 211 ¦ 105 ¦ 17 ¦ $\sqrt{211}\approx14{,}5$ ¦ 2, 3, 5, 7, 11, 13.
+? $p$ premier divise $ab$. Alors… ¦ $p\mid a$ ou $p\mid b$ ¦ $p\mid a$ et $p\mid b$ ¦ $p=ab$ ¦ rien ¦ Gauss. ¦ Lemme d'Euclide.
+= Plus petit entier $n>0$ tel que $12n$ soit un carré ? ¦ 3 ¦ $12=2^2\times3$ ¦ $36$
+@pb Autour de Fermat ¦ Deux applications.
+- Montre que $n^5-n$ est divisible par $30$. ¦ Fermat : divisible par $5$. $n^5-n=(n-1)n(n+1)(n^2+1)$ : par $2$ et $3$. Ces trois nombres sont premiers entre eux deux à deux. ¦ $30=2\times3\times5$
+- Reste de $3^{2026}$ modulo $11$ ? ¦ $3^{10}\equiv1$ et $2026=10\times202+6$ : $3^6=729\equiv3$. ¦ Réduis l'exposant modulo $10$.
+- $341=11\times31$. Montre que $2^{340}\equiv1\ [341]$. ¦ $2^{10}=1024=3\times341+1$, donc $2^{340}\equiv1$. ¦ Calcule $2^{10}$.
+- Qu'en conclus-tu sur la réciproque de Fermat ? ¦ Elle est fausse : $341$ passe le test sans être premier. On l'appelle pseudo-premier. ¦ $341$ est-il premier ?
+@plus RSA, le secret public ¦ Alice choisit $p=5$, $q=11$ : $n=55$ et $m=(p-1)(q-1)=40$. Elle publie $n$ et $e=3$. ¦ Inventé en 1977 par **Rivest, Shamir et Adleman**. La sécurité tient à ceci : multiplier est facile, factoriser un nombre de $600$ chiffres est hors de portée.
+- Trouve $d$ tel que $3d\equiv1\ [40]$. ¦ $d=27$ : $81=2\times40+1$. ¦ Bézout.
+- Bob chiffre $M=2$ : $C=M^3$ modulo $55$. Combien ? ¦ $8$. ¦ $2^3$
+- Alice calcule $C^{27}$. Pourquoi retrouve-t-elle $M$ ? ¦ $C^{27}\equiv M^{81}=M\times(M^{40})^2$. Par Fermat, $M^{40}\equiv1$ modulo $5$ et modulo $11$, donc modulo $55$. ¦ $40$ est multiple de $4$ et de $10$.
+- Que doit faire un espion ? ¦ Trouver $d$, donc $m$, donc factoriser $n$. Facile pour $55$, irréaliste pour les vrais $n$. ¦ De quoi a-t-on besoin pour calculer $m$ ?

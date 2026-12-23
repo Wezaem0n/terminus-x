@@ -1,0 +1,29 @@
+@intro
+Le flash de ton téléphone, un défibrillateur, l'écran tactile sous ton doigt : trois objets, un seul composant. Le condensateur stocke des charges et les rend quand on veut, avec un temps qu'on choisit.
+@cours
+## Le condensateur
+:def Capacité ¦ $q=Cu_C$, avec $q$ en coulombs et $C$ en farads. Courant et charge : $i=\frac{dq}{dt}=C\frac{du_C}{dt}$.
+:rem Géométrie ¦ $C$ augmente avec la surface en regard et diminue avec l'écartement. Un **capteur capacitif** exploite cela : accéléromètre, écran tactile, niveau de liquide.
+## Charge et décharge
+:demo Équation de la charge ¦ Loi des mailles : $E=u_R+u_C=Ri+u_C$. ¦ $i=C\frac{du_C}{dt}$, donc $RC\frac{du_C}{dt}+u_C=E$. ¦ Équation $y'=ay+b$ : $u_C=E+K\text e^{-t/RC}$. ¦ $u_C(0)=0$ donne $K=-E$ : $u_C=E\left(1-\text e^{-t/\tau}\right)$, avec $\tau=RC$.
+:prop Décharge ¦ $u_C=E\text e^{-t/\tau}$.
+:fig rc
+:prop Temps caractéristique ¦ $\tau=RC$ est en secondes. À $t=\tau$, la charge atteint $63\,\%$. À $5\tau$, plus de $99\,\%$ : on considère que c'est fini.
+:meth Lire $\tau$ ¦ Soit l'abscisse où $u_C=0{,}63E$ (ou $0{,}37E$ en décharge), soit l'intersection de la tangente à l'origine avec l'asymptote.
+@app
+= $R=1$ kΩ, $C=100$ µF. $\tau$, en s ? ¦ 0.1 ¦ $RC$ ¦ $10^3\times10^{-4}$
+= $C=50$ µF sous 10 V. Charge, en µC ? ¦ 500 ¦ $q=Cu$ ¦ $50\times10$
+? On double $R$. La charge finale du condensateur… ¦ ne change pas, mais il met plus de temps ¦ double ¦ est divisée par 2 ¦ s'annule ¦ $q=CE$ à la fin. ¦ Seul $\tau$ change.
+? Quand la charge est terminée, le courant est… ¦ nul ¦ maximal ¦ égal à $\frac ER$ ¦ négatif ¦ $u_C$ ne varie plus. ¦ $i=C\frac{du_C}{dt}=0$
+? Après une durée $\tau$ de décharge, il reste environ… ¦ 37 % ¦ 63 % ¦ 50 % ¦ 0 % ¦ $\text e^{-1}$ ¦ $0{,}37$
+@pb Le défibrillateur ¦ Un condensateur de $C=100$ µF est chargé sous $2\,000$ V, puis se décharge dans le thorax, modélisé par $R=50$ Ω. L'énergie stockée est $\frac12Cu^2$. (Document : circuit de décharge simple.)
+- Énergie stockée ? ¦ $\frac12\times10^{-4}\times4\times10^6=200$ J. ¦ Unités SI.
+- Établis l'équation différentielle de la décharge. ¦ $u_C+RC\frac{du_C}{dt}=0$. ¦ Maille sans générateur.
+- Solution et valeur de $\tau$ ? ¦ $u_C=2000\,\text e^{-t/\tau}$, $\tau=5{,}0$ ms. ¦ $RC$
+- Intensité maximale ? ¦ $\frac{2000}{50}=40$ A, à $t=0$. ¦ $\frac uR$
+- Quand $90\,\%$ de l'énergie est-elle délivrée ? ¦ Il reste $\text e^{-2t/\tau}=0{,}1$ : $t=\frac\tau2\ln10\approx5{,}8$ ms. ¦ L'énergie est en $u^2$.
+@plus Où est passée la moitié ? ¦ On charge un condensateur avec un générateur $E$ à travers une résistance $R$. ¦ Un paradoxe classique : le **rendement** d'une charge à tension constante est $50\,\%$, quelle que soit la résistance.
+- Quelle énergie le générateur fournit-il au total ? ¦ Il fait passer la charge $q=CE$ sous la tension $E$ : $CE^2$. ¦ $\int Ei\,dt$
+- Combien en stocke le condensateur ? ¦ $\frac12CE^2$. ¦ Formule du problème.
+- Calcule l'énergie dissipée dans $R$ et vérifie le bilan. ¦ $i=\frac ER\text e^{-t/\tau}$, $\int_0^{\infty}Ri^2dt=\frac{E^2}R\times\frac\tau2=\frac12CE^2$. ¦ Primitive de $\text e^{-2t/\tau}$.
+- Comment faire mieux ? ¦ Charger par paliers : sous $\frac E2$ puis $E$, on perd $\frac14CE^2$ seulement. Avec une tension qui monte très lentement, presque rien. ¦ Refais le calcul en deux étapes.

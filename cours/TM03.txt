@@ -1,0 +1,32 @@
+@intro
+Que devient la température d'un café qu'on oublie sur la table ? Et l'éclairage d'une lampe dont on s'approche de plus en plus ? Les limites de fonctions parlent des **bords** : l'infini, et les points interdits.
+@cours
+## À l'infini
+:def Limite finie en $+\infty$ ¦ $f(x)\to\ell$ quand $x\to+\infty$ si tout intervalle ouvert contenant $\ell$ contient $f(x)$ dès que $x$ est assez grand. La droite $y=\ell$ est **asymptote horizontale**.
+:prop Références ¦ En $+\infty$ : $x^n\to+\infty$, $\sqrt x\to+\infty$, $\text e^x\to+\infty$, $\frac1x\to0$. En $-\infty$ : $\text e^x\to0$, $x^n\to+\infty$ si $n$ est pair, $-\infty$ si $n$ est impair ($n\geq1$).
+## En un point
+:def Limite infinie en $a$ ¦ $f(x)\to+\infty$ quand $x\to a$ si $f(x)$ dépasse n'importe quel réel dès que $x$ est assez proche de $a$. La droite $x=a$ est **asymptote verticale**.
+:rem Gauche et droite ¦ $\frac1x\to+\infty$ quand $x\to0^+$ et $-\infty$ quand $x\to0^-$. Avant de conclure sur un quotient, étudie le signe du dénominateur.
+:fig asympt
+## Calculer
+:prop Composée ¦ Si $f(x)\to b$ quand $x\to a$ et $g(y)\to c$ quand $y\to b$, alors $g(f(x))\to c$.
+:prop Croissances comparées ¦ Pour tout entier $n$ : $\frac{\text e^x}{x^n}\to+\infty$ en $+\infty$ et $x^n\text e^x\to0$ en $-\infty$. L'exponentielle l'emporte.
+:demo $\frac{\text e^x}x\to+\infty$ ¦ Pour tout $t$, $\text e^t\geq1+t>t$. ¦ Avec $t=\frac x2$ et $x>0$ : $\text e^{x/2}>\frac x2$, donc $\text e^x>\frac{x^2}4$. ¦ Ainsi $\frac{\text e^x}x>\frac x4\to+\infty$.
+:ex $\lim_{x\to+\infty}(x^2-\text e^x)$ ? ¦ $\text e^x\left(\frac{x^2}{\text e^x}-1\right)$ : la parenthèse tend vers $-1$, donc $-\infty$.
+@app
+= $\lim_{x\to+\infty}\frac{3x+1}{x-2}$ ? ¦ 3 ¦ Factorise par $x$. ¦ Asymptote $y=3$.
+? $\lim_{x\to2^+}\frac{1}{2-x}$ vaut… ¦ $-\infty$ ¦ $+\infty$ ¦ $0$ ¦ $2$ ¦ Signe de $2-x$ quand $x>2$. ¦ $2-x\to0$ par valeurs négatives.
+= $\lim_{x\to-\infty}(4+x\text e^x)$ ? ¦ 4 ¦ Croissances comparées. ¦ $x\text e^x\to0$.
+? $\lim_{x\to+\infty}\frac{\text e^x}{x^{10}}$ vaut… ¦ $+\infty$ ¦ $0$ ¦ $1$ ¦ $10$ ¦ Qui gagne ? ¦ L'exponentielle bat toute puissance.
+? $f(x)\to5$ en $+\infty$. La courbe a pour asymptote… ¦ $y=5$ ¦ $x=5$ ¦ $y=5x$ ¦ $y=0$ ¦ Horizontale. ¦ $f(x)$ se rapproche de $5$.
+= $\lim_{x\to+\infty}\text e^{1/x}$ ? ¦ 1 ¦ Composée. ¦ $\frac1x\to0$ et $\text e^0=1$.
+@pb Concentration d'un médicament ¦ La concentration dans le sang, en mg/L, $t$ heures après la prise, est $f(t)=4t\,\text e^{-0{,}5t}$ pour $t\geq0$.
+- Limite en $+\infty$ ? Interprète. ¦ $f(t)=8\times\frac{0{,}5t}{\text e^{0{,}5t}}\to0$ : le médicament finit par être éliminé. ¦ Pose $X=0{,}5t$.
+- Calcule $f'(t)$. ¦ $4\text e^{-0{,}5t}-2t\text e^{-0{,}5t}=(4-2t)\text e^{-0{,}5t}$. ¦ Produit.
+- Quand la concentration est-elle maximale ? Combien vaut-elle ? ¦ $f'$ s'annule en $t=2$, positive avant, négative après. $f(2)=\frac8{\text e}\approx2{,}9$ mg/L. ¦ Signe de $4-2t$.
+- Le médicament agit au-dessus de $1$ mg/L. Est-il encore actif à $t=7$ ? à $t=6$ ? ¦ $f(6)=24\text e^{-3}\approx1{,}19$ : oui. $f(7)=28\text e^{-3{,}5}\approx0{,}85$ : non. ¦ Calcule les deux valeurs.
+@plus L'asymptote penchée ¦ $f(x)=\frac{x^2+1}{x-1}$ sur $]1\,;+\infty[$. ¦ Décrire une courbe par la droite dont elle se rapproche, c'est le début de l'**analyse asymptotique**, un gros chapitre de MPSI.
+- Trouve $a,b,c$ tels que $f(x)=ax+b+\frac c{x-1}$. ¦ $x^2+1=(x-1)(x+1)+2$ : $f(x)=x+1+\frac2{x-1}$. ¦ Écris $x^2+1=x^2-1+2$.
+- Que vaut la limite de $f(x)-(x+1)$ en $+\infty$ ? Interprète. ¦ $0$ : la courbe se rapproche de la droite $y=x+1$, asymptote oblique. ¦ Il reste une fraction.
+- La courbe est-elle au-dessus ou au-dessous ? ¦ Au-dessus, car $\frac2{x-1}>0$. ¦ Signe de l'écart.
+- Trouve le minimum de $f$. ¦ $f'(x)=1-\frac2{(x-1)^2}$ s'annule pour $x=1+\sqrt2$, et $f(1+\sqrt2)=2+2\sqrt2$. ¦ Dérive la forme décomposée.

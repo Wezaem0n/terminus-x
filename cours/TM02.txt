@@ -1,0 +1,41 @@
+@intro
+Tu avances de la moitié de la distance qui te sépare du mur. Puis encore de la moitié. Puis encore… Tu n'arrives jamais, et pourtant tu es aussi près du mur que tu veux. C'est exactement ce que veut dire **tendre vers** : le chapitre fondateur de toute l'analyse.
+@cours
+## Définitions
+:def Limite finie ¦ $u_n\to\ell$ si tout intervalle ouvert contenant $\ell$ contient tous les termes de la suite à partir d'un certain rang. On dit que la suite **converge**. La limite est alors unique.
+:def Limite infinie ¦ $u_n\to+\infty$ si, pour tout réel $A$, on a $u_n>A$ à partir d'un certain rang.
+:rem Diverger ¦ Une suite qui ne converge pas **diverge**. Elle peut tendre vers l'infini, ou n'avoir aucune limite, comme $(-1)^n$.
+:fig limsuite
+## Calculer une limite
+:prop Opérations ¦ On additionne, multiplie et divise les limites, sauf dans quatre **formes indéterminées** : « $\infty-\infty$ », « $0\times\infty$ », « $\frac\infty\infty$ », « $\frac00$ ».
+:meth Lever l'indétermination ¦ Factorise par le terme dominant. $\frac{3n^2-n}{n^2+5}=\frac{3-\frac1n}{1+\frac5{n^2}}\to3$.
+:prop Comparaison ¦ Si $u_n\geq v_n$ à partir d'un certain rang et $v_n\to+\infty$, alors $u_n\to+\infty$.
+:prop Gendarmes ¦ Si $v_n\leq u_n\leq w_n$ à partir d'un certain rang et si $(v_n)$ et $(w_n)$ tendent vers le même réel $\ell$, alors $u_n\to\ell$.
+:ex Limite de $\frac{\cos n}n$ ? ¦ $-\frac1n\leq\frac{\cos n}n\leq\frac1n$ : par les gendarmes, $0$.
+## Suites géométriques
+:prop Inégalité de Bernoulli ¦ Pour $a>0$ et $n\in\mathbb N$ : $(1+a)^n\geq1+na$.
+:demo $q^n\to+\infty$ si $q>1$ ¦ Bernoulli par récurrence : vrai au rang $0$. Si $(1+a)^n\geq1+na$, alors $(1+a)^{n+1}\geq(1+na)(1+a)=1+(n+1)a+na^2\geq1+(n+1)a$. ¦ On pose $q=1+a$ avec $a>0$ : $q^n\geq1+na$. ¦ $1+na\to+\infty$, donc $q^n\to+\infty$ par comparaison.
+:prop Limite de $q^n$ ¦ $+\infty$ si $q>1$, $1$ si $q=1$, $0$ si $-1<q<1$, pas de limite si $q\leq-1$.
+## Convergence monotone
+:prop Théorème ¦ Toute suite croissante et majorée converge. Toute suite décroissante et minorée converge.
+:rem Le piège ¦ Croissante et majorée par $10$ : la limite n'est pas forcément $10$. On sait seulement qu'elle existe et vaut au plus $10$.
+:demo Croissante non majorée ⇒ $+\infty$ ¦ Soit $A$ un réel. $A$ ne majore pas la suite : il existe $p$ tel que $u_p>A$. ¦ La suite est croissante : pour tout $n\geq p$, $u_n\geq u_p>A$. ¦ C'est la définition de $u_n\to+\infty$.
+@app
+= $\lim\frac{4n^2+1}{2n^2-n}$ ? ¦ 2 ¦ Factorise par $n^2$. ¦ $\frac42=2$.
+= $\lim\left(5+0{,}9^n\right)$ ? ¦ 5 ¦ $0<0{,}9<1$ ¦ $0{,}9^n\to0$.
+? $\lim(n^2-3n)$ vaut… ¦ $+\infty$ ¦ $-\infty$ ¦ $0$ ¦ $-3$ ¦ Factorise. ¦ $n^2\left(1-\frac3n\right)\to+\infty$.
+? $(u_n)$ est croissante et majorée par $7$. Alors… ¦ elle converge vers un réel $\leq7$ ¦ elle converge vers $7$ ¦ elle tend vers $+\infty$ ¦ on ne peut rien dire ¦ Convergence monotone. ¦ $7$ est un majorant, pas forcément la limite.
+? $(-2)^n$… ¦ n'a pas de limite ¦ tend vers $-\infty$ ¦ tend vers $+\infty$ ¦ tend vers $0$ ¦ Calcule les premiers termes. ¦ $q\leq-1$ : pas de limite.
+= $\lim\frac{2^n+3^n}{3^n}$ ? ¦ 1 ¦ Sépare la fraction. ¦ $\left(\frac23\right)^n+1\to1$.
+@pb Une population de tortues ¦ Une réserve compte $u_0=1{,}5$ millier de tortues. Chaque année, $u_{n+1}=0{,}8u_n+0{,}5$ (en milliers).
+- Montre par récurrence que $u_n\leq u_{n+1}\leq2{,}5$ pour tout $n$. ¦ $u_1=1{,}7$ : vrai au rang $0$. Si $u_n\leq u_{n+1}\leq2{,}5$, on multiplie par $0{,}8>0$ et on ajoute $0{,}5$ : $u_{n+1}\leq u_{n+2}\leq2{,}5$. ¦ $x\mapsto0{,}8x+0{,}5$ est croissante.
+- Pourquoi la suite converge-t-elle ? ¦ Croissante et majorée : théorème de convergence monotone. ¦ Relis la question précédente.
+- On pose $v_n=u_n-2{,}5$. Montre qu'elle est géométrique et donne $u_n$. ¦ $v_{n+1}=0{,}8u_n-2=0{,}8(u_n-2{,}5)=0{,}8v_n$ et $v_0=-1$. Donc $u_n=2{,}5-0{,}8^n$. ¦ Calcule $v_{n+1}$.
+- Limite ? Interprète. ¦ $0{,}8^n\to0$ : $u_n\to2{,}5$. La population se stabilise vers $2\,500$ tortues. ¦ $0<0{,}8<1$
+- Quand dépasse-t-elle $2\,400$ ? ¦ $0{,}8^n<0{,}1$. $0{,}8^{10}\approx0{,}107$ et $0{,}8^{11}\approx0{,}086$ : au bout de $11$ ans. ¦ Tâtonne, ou écris une boucle `while`.
+@plus Le nombre caché dans les intérêts ¦ Une banque te propose $100\,\%$ d'intérêts par an. Versés en une fois, 1 € devient 2 €. En $n$ versements de $\frac{100}n\,\%$, il devient $u_n=\left(1+\frac1n\right)^n$. Devient-on riche avec $n$ très grand ? ¦ Non : la limite est $\text{e}\approx2{,}718$. C'est ainsi que **Jacques Bernoulli** a rencontré ce nombre, en 1683.
+- Calcule $u_1,u_2,u_4$, puis $u_{100}$ à la calculatrice. ¦ $2$ ; $2{,}25$ ; $2{,}44$ ; $2{,}705$. ¦ Vérifie les parenthèses.
+- Montre avec Bernoulli que $u_n\geq2$. ¦ $\left(1+\frac1n\right)^n\geq1+n\times\frac1n=2$. ¦ $a=\frac1n$.
+- On admet que $\text e^x\geq1+x$. Déduis-en $u_n\leq\text e$. ¦ $1+\frac1n\leq\text e^{1/n}$, puis on élève à la puissance $n$. ¦ Choisis $x=\frac1n$.
+- Avec $x=-\frac1{n+1}$, montre que $\left(1+\frac1n\right)^{n+1}\geq\text e$. ¦ $\text e^{-1/(n+1)}\geq\frac n{n+1}$, donc $\text e^{1/(n+1)}\leq1+\frac1n$. On élève à la puissance $n+1$. ¦ Passe à l'inverse.
+- Conclus. ¦ $\frac{\text e}{1+\frac1n}\leq u_n\leq\text e$ : par les gendarmes, $u_n\to\text e$. ¦ Encadre $u_n$.

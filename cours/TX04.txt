@@ -1,0 +1,30 @@
+@intro
+Tu as des timbres à 5 et à 7 centimes. Quels montants peux-tu affranchir ? Et avec des timbres à 6 et 9 ? Dans un cas, presque tout est possible. Dans l'autre, jamais un nombre qui n'est pas multiple de 3. Le PGCD décide.
+@cours
+## PGCD
+:prop Algorithme d'Euclide ¦ Si $a=bq+r$, alors $\text{PGCD}(a,b)=\text{PGCD}(b,r)$. On divise jusqu'au reste nul : le PGCD est le **dernier reste non nul**.
+:demo Démonstration ¦ Un diviseur de $a$ et $b$ divise $r=a-bq$. ¦ Un diviseur de $b$ et $r$ divise $a=bq+r$. ¦ Les deux couples ont les mêmes diviseurs communs.
+:ex $\text{PGCD}(252,105)$ ? ¦ $252=2\times105+42$ ; $105=2\times42+21$ ; $42=2\times21+0$ : $21$.
+:def Premiers entre eux ¦ $\text{PGCD}(a,b)=1$.
+## Bézout et Gauss
+:prop Bézout ¦ $a$ et $b$ sont premiers entre eux si et seulement s'il existe des entiers $u,v$ tels que $au+bv=1$. Plus généralement, on peut écrire $au+bv=\text{PGCD}(a,b)$.
+:prop Gauss ¦ Si $a\mid bc$ et si $a$ et $b$ sont premiers entre eux, alors $a\mid c$.
+:demo Gauss par Bézout ¦ $au+bv=1$, donc $acu+bcv=c$. ¦ $a$ divise $acu$ et $bcv$. ¦ Donc $a$ divise $c$.
+:meth Équation $ax+by=c$ ¦ **1.** Possible seulement si $\text{PGCD}(a,b)\mid c$. **2.** Une solution particulière (Euclide remonté). **3.** On soustrait et on applique Gauss.
+@app
+= $\text{PGCD}(84,36)$ ? ¦ 12 ¦ $84=2\times36+12$ ¦ $36=3\times12$
+? $6x+9y=20$ a des solutions entières ? ¦ Non ¦ Oui, une ¦ Oui, une infinité ¦ On ne peut pas savoir ¦ PGCD 3. ¦ $3\nmid20$.
+? $3\mid5n$ entraîne… ¦ $3\mid n$ ¦ $5\mid n$ ¦ $n=3$ ¦ rien ¦ Gauss. ¦ 3 et 5 sont premiers entre eux.
+= $7u\equiv1\ [10]$ avec $0<u<10$. $u$ ? ¦ 3 ¦ $7\times3=21$ ¦ Inverse modulo 10.
+? $n$ et $n+1$ sont… ¦ toujours premiers entre eux ¦ jamais premiers entre eux ¦ premiers entre eux si $n$ est pair ¦ premiers ¦ $(n+1)-n=1$ ¦ Bézout.
+@pb Une équation diophantienne ¦ On cherche les entiers $(x,y)$ tels que $17x-12y=1$.
+- Trouve une solution avec Euclide. ¦ $17=12+5$, $12=2\times5+2$, $5=2\times2+1$. En remontant : $1=5\times5-2\times12=5\times17-7\times12$. $(5;7)$. ¦ Remonte les restes.
+- Montre que $17(x-5)=12(y-7)$. ¦ On soustrait les deux égalités. ¦ Différence.
+- Trouve toutes les solutions. ¦ $12\mid17(x-5)$ donc, par Gauss, $x=5+12k$, puis $y=7+17k$. ¦ Gauss.
+- Vérifie que tu n'as rien oublié. ¦ $17(5+12k)-12(7+17k)=1$ pour tout $k$ : réciproque vraie. ¦ Remplace.
+- Trouve le plus petit $N>0$ qui a pour reste $1$ modulo $17$ et $0$… modulo $12$. ¦ $N=12m=17n+1$ : $17n-12m=-1$, donc $(n;m)=(-5+12k\,;-7+17k)$. Avec $k=1$ : $N=12\times10=120$. ¦ Change les signes.
+@plus Les montants impossibles ¦ Avec des pièces de $a$ et $b$ euros ($a,b$ premiers entre eux), sans rendre la monnaie, quel est le plus grand montant impossible ? ¦ C'est le **problème de Frobenius**. Pour deux pièces, une formule. Pour trois, on n'a pas de formule simple.
+- Cherche pour $3$ et $5$. ¦ $7$ : ensuite $8,9,10$ sont possibles, donc tout le reste en ajoutant $3$. ¦ Liste les possibles.
+- Conjecture une formule. Teste-la avec $4$ et $7$. ¦ $ab-a-b$ : $17$ pour $4$ et $7$, ce qui est exact ($18,19,20,21$ sont possibles). ¦ $15-8=7$.
+- Montre que $ab-a-b$ est impossible. ¦ Si $ax+by=ab-a-b$, alors $a(x+1)+b(y+1)=ab$. Par Gauss, $b\mid x+1$ et $a\mid y+1$, donc $x+1\geq b$ et $y+1\geq a$ : la somme vaut au moins $2ab$. Absurde. ¦ Ajoute $a+b$.
+- Pourquoi tout montant $n>ab-a-b$ est-il possible ? ¦ On écrit $n=ax+by$ avec $0\leq x\leq b-1$. Alors $by\geq n-a(b-1)>-b$ : $y\geq0$. ¦ Bézout, puis ramène $x$ entre $0$ et $b-1$.

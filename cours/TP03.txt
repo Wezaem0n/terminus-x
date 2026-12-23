@@ -1,0 +1,30 @@
+@intro
+Pousse un caddie vide, puis un caddie plein, avec la même force. Tu viens de vérifier la loi la plus importante de la mécanique. En une ligne, elle permet de prévoir une chute, une orbite ou un accident.
+@cours
+## Cadre
+:def Centre de masse ¦ Point $G$ où l'on peut concentrer la masse du système. Son mouvement est le plus simple : lance un marteau, $G$ décrit une parabole pendant que le reste tourne.
+:def Référentiel galiléen ¦ Référentiel où le principe d'inertie est vrai. Le référentiel terrestre convient pour des expériences courtes. Un bus qui freine n'en est pas un.
+## Lois de Newton
+:prop Première loi ¦ Dans un référentiel galiléen, si $\sum\vec F=\vec0$, alors $\vec v_G$ est constant, et réciproquement.
+:prop Deuxième loi ¦ Pour un système de masse constante, dans un référentiel galiléen : $\sum\vec F_{ext}=m\vec a_G$.
+:prop Troisième loi ¦ $\vec F_{A/B}=-\vec F_{B/A}$. Toujours, même si $A$ est un camion et $B$ un moustique.
+:fig force
+:meth Le plan à suivre ¦ **Système**, **référentiel**, **bilan des forces** avec un schéma, **deuxième loi**, **projection** sur des axes bien choisis.
+:ex Une skieuse sans frottement sur une pente $\alpha$. Accélération ? ¦ Projection sur la pente : $mg\sin\alpha=ma$, donc $a=g\sin\alpha$. La masse ne compte pas.
+@app
+= Force totale de 600 N sur 200 kg. Accélération, en m/s² ? ¦ 3 ¦ $\frac Fm$ ¦ $\frac{600}{200}$
+? Un camion heurte une voiture. La force exercée par le camion est… ¦ égale à celle exercée par la voiture ¦ plus grande ¦ plus petite ¦ nulle ¦ Troisième loi. ¦ Ce sont les accélérations qui diffèrent.
+? Un parachutiste descend à vitesse constante. La somme des forces est… ¦ nulle ¦ vers le bas ¦ vers le haut ¦ égale au poids ¦ Première loi. ¦ Le frottement compense le poids.
+= Ascenseur qui accélère vers le haut à 2 m/s², passager de 60 kg, $g=10$. Force du sol, en N ? ¦ 720 ¦ $N-mg=ma$ ¦ $60\times12$
+? Un référentiel lié à un manège qui tourne est… ¦ non galiléen ¦ galiléen ¦ galiléen si c'est lent ¦ héliocentrique ¦ Une bille posée y reste-t-elle immobile ? ¦ Non.
+@pb Remonte-pente ¦ Un skieur ($m=80$ kg) monte à vitesse constante une pente de $15°$, tiré par une perche faisant un angle de $30°$ avec la pente. Frottements : $f=50$ N. $g=9{,}8$ m·s⁻².
+- Bilan des forces ? ¦ Poids, réaction normale $\vec N$, frottement $\vec f$ vers le bas de la pente, traction $\vec T$. ¦ Contact et distance.
+- Que vaut leur somme ? ¦ $\vec0$ : mouvement rectiligne uniforme. ¦ Première loi.
+- Calcule $T$. ¦ Sur la pente : $T\cos30°=mg\sin15°+f=203+50$, soit $T\approx292$ N. ¦ Projette sur la pente.
+- Et $N$ ? ¦ $N=mg\cos15°-T\sin30°=757-146\approx611$ N. ¦ Projette perpendiculairement.
+- La perche lâche. Quelle est l'accélération juste après (il monte encore) ? ¦ $a=g\sin15°+\frac fm=2{,}54+0{,}63\approx3{,}2$ m·s⁻² vers le bas de la pente. ¦ Le frottement s'oppose toujours au mouvement.
+@plus La machine d'Atwood ¦ Deux masses $m_1>m_2$ sont reliées par un fil passant sur une poulie idéale. Même tension $T$ des deux côtés. ¦ En 1784, George Atwood **ralentit la chute** pour la mesurer avec un chronomètre de l'époque.
+- Applique la deuxième loi à chaque masse. ¦ $m_1g-T=m_1a$ et $T-m_2g=m_2a$. ¦ Même accélération en valeur.
+- Trouve $a$. ¦ $a=\frac{m_1-m_2}{m_1+m_2}g$. ¦ Additionne.
+- Trouve $T$ et vérifie $m_2g<T<m_1g$. ¦ $T=\frac{2m_1m_2}{m_1+m_2}g$, et $\frac{2m_1}{m_1+m_2}>1>\frac{2m_2}{m_1+m_2}$. ¦ Remplace $a$.
+- Teste les cas limites. ¦ $m_1=m_2$ : $a=0$. $m_2=0$ : $a=g$, chute libre. ¦ Un bon physicien vérifie toujours les extrêmes.

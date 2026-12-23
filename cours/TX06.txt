@@ -1,0 +1,31 @@
+@intro
+« Cette équation n'a pas de solution. » Tu l'as entendu depuis la seconde. C'était faux : elle n'avait pas de solution **réelle**. Dans $\mathbb C$, tout polynôme a des racines, et leur nombre est exactement ce qu'on attend.
+@cours
+## Second degré
+:prop Coefficients réels ¦ $az^2+bz+c=0$ avec $\Delta=b^2-4ac<0$ : deux solutions conjuguées $\frac{-b\pm i\sqrt{-\Delta}}{2a}$.
+:ex $z^2-2z+5=0$ ? ¦ $\Delta=-16$ : $z=\frac{2\pm4i}2=1\pm2i$.
+:prop Somme et produit ¦ $z_1+z_2=-\frac ba$ et $z_1z_2=\frac ca$, comme avant.
+## Factoriser
+:prop $z^n-a^n$ ¦ $z^n-a^n=(z-a)(z^{n-1}+az^{n-2}+\dots+a^{n-1})$.
+:prop Racine et facteur ¦ Si $P(a)=0$, alors $P(z)=(z-a)Q(z)$ avec $\deg Q=\deg P-1$.
+:demo Démonstration ¦ $P(z)=P(z)-P(a)=\sum c_k(z^k-a^k)$. ¦ Chaque $z^k-a^k$ se factorise par $z-a$. ¦ On met $z-a$ en facteur.
+:prop Nombre de racines ¦ Un polynôme non nul de degré $n$ a **au plus** $n$ racines.
+:demo Démonstration ¦ Par récurrence sur $n$. Degré $0$ : aucune racine. ¦ Si $P$ de degré $n+1$ a une racine $a$, $P=(z-a)Q$. ¦ Les autres racines annulent $Q$, de degré $n$ : au plus $n$. Total au plus $n+1$.
+:rem Coefficients réels ¦ Si $z$ est racine d'un polynôme à coefficients réels, $\bar z$ aussi.
+@app
+? $z^2+9=0$ a pour solutions… ¦ $\pm3i$ ¦ $\pm3$ ¦ $3i$ seulement ¦ aucune ¦ $z^2=(3i)^2$ ¦ Deux solutions.
+= $z^2-6z+13=0$. Partie réelle des solutions ? ¦ 3 ¦ $-\frac b{2a}$ ¦ $3\pm2i$
+= Combien de racines au plus pour un polynôme de degré 5 ? ¦ 5 ¦ Degré. ¦ $5$
+? $P$ réel de degré 3 a pour racine $2+i$. Une autre racine est… ¦ $2-i$ ¦ $-2+i$ ¦ $i$ ¦ $-2-i$ ¦ Conjugué. ¦ La troisième est réelle.
+= $z_1$ et $z_2$ racines de $z^2+4z+7$. $z_1z_2$ ? ¦ 7 ¦ $\frac ca$ ¦ $7$
+@pb Degré trois ¦ $P(z)=z^3-5z^2+17z-13$.
+- Trouve une racine évidente. ¦ $P(1)=1-5+17-13=0$. ¦ Essaie $1$, $-1$.
+- Factorise. ¦ $(z-1)(z^2-4z+13)$. ¦ Identifie les coefficients.
+- Résous $P(z)=0$. ¦ $\Delta=-36$ : $1$, $2+3i$, $2-3i$. ¦ Second degré.
+- Nature du triangle formé par les trois points ? ¦ $|1-(2+3i)|=\sqrt{10}=|1-(2-3i)|$ : isocèle. Le côté restant vaut $6$, et $36\neq20$ : pas rectangle. ¦ Modules.
+- Résous $z^4-1=0$ sans formule. ¦ $(z^2-1)(z^2+1)$ : $\pm1,\pm i$. ¦ Différence de carrés.
+@plus Diviser un cercle en cinq ¦ On veut $\cos\frac{2\pi}5$ exactement. $\omega=\text e^{2i\pi/5}$. ¦ Résultat : le pentagone se construit à la règle et au compas. À $18$ ans, **Gauss** l'a démontré pour le polygone à $17$ côtés.
+- Montre que $1+\omega+\omega^2+\omega^3+\omega^4=0$. ¦ $\omega^5-1=0=(\omega-1)(1+\dots+\omega^4)$ et $\omega\neq1$. ¦ Factorise $z^5-1$.
+- On pose $x=\omega+\omega^4$. Montre que $x=2\cos\frac{2\pi}5$. ¦ $\omega^4=\bar\omega$. ¦ $\omega^5=1$
+- Trouve une équation vérifiée par $x$. ¦ $x^2=\omega^2+\omega^3+2$, donc $x^2+x-1=0$. ¦ Carré, puis première question.
+- Conclus. ¦ $x>0$ : $x=\frac{-1+\sqrt5}2$ et $\cos\frac{2\pi}5=\frac{\sqrt5-1}4$. ¦ Signe.

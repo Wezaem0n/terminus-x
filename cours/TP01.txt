@@ -1,0 +1,30 @@
+@intro
+Un radar mesure 131 km/h. Le conducteur jure qu'il roulait à 130. Qui a raison ? Sans l'**incertitude** du radar, la question n'a pas de réponse. Un nombre sans incertitude n'est pas une mesure, c'est une opinion.
+@cours
+## Deux façons d'évaluer
+:def Type A ¦ On répète $n$ fois la mesure. Meilleure estimation : la moyenne. Incertitude-type : $u=\frac s{\sqrt n}$, où $s$ est l'écart type expérimental.
+:def Type B ¦ Une seule mesure : on utilise l'instrument. Pour une valeur comprise dans un intervalle de demi-largeur $a$, sans autre information : $u=\frac a{\sqrt3}$. Si la notice donne une tolérance, on procède de même.
+:fig hist
+## Composer
+:prop Somme et produit ¦ $y=a+b$ ou $a-b$ : $u(y)=\sqrt{u(a)^2+u(b)^2}$. $y=ab$ ou $\frac ab$ : $\frac{u(y)}y=\sqrt{\left(\frac{u(a)}a\right)^2+\left(\frac{u(b)}b\right)^2}$.
+:rem Le plus gros gagne ¦ À cause des carrés, la plus grande incertitude relative domine. Améliorer les autres mesures ne sert presque à rien.
+:prop Puissance ¦ Si $y=kx^n$ avec $k$ exact, $\frac{u(y)}y=|n|\frac{u(x)}x$.
+## Comparer et écrire
+:prop Écart normalisé ¦ $z=\frac{|x-x_{ref}|}{u(x)}$. Si $z\leq2$, le résultat est compatible avec la référence.
+:meth Écriture ¦ $u$ avec un ou deux chiffres significatifs, puis le résultat au même rang décimal : $g=9{,}78$ m·s⁻², $u(g)=0{,}05$ m·s⁻².
+@app
+= 25 mesures, $s=0{,}50$. Incertitude-type de la moyenne ? ¦ 0.1 ¦ $\frac s{\sqrt n}$ ¦ $\frac{0{,}50}5$
+= $u(a)=3$ mm, $u(b)=4$ mm. $u(a+b)$ en mm ? ¦ 5 ¦ Pythagore. ¦ $\sqrt{9+16}$
+= $x$ connu à $2\,\%$. Incertitude relative de $x^3$, en % ? ¦ 6 ¦ $|n|\frac{u}{x}$ ¦ $3\times2$
+? $z=3{,}5$. Le résultat est… ¦ incompatible avec la référence ¦ compatible ¦ exact ¦ sans unité donc faux ¦ Seuil 2. ¦ Cherche une erreur systématique.
+? Répéter 100 fois une mesure avec une règle mal graduée… ¦ ne corrige pas l'erreur systématique ¦ élimine toute erreur ¦ divise l'erreur par 100 ¦ ne sert jamais ¦ Le décalage est toujours le même. ¦ Seule la dispersion diminue.
+@pb Mesurer $g$ avec un pendule ¦ $T=2\pi\sqrt{\frac\ell g}$. On mesure $\ell=1{,}000$ m avec $u(\ell)=2$ mm, et $10$ périodes : $20{,}05$ s avec $u=0{,}10$ s.
+- Pourquoi mesurer $10$ périodes ? ¦ L'incertitude de déclenchement est divisée par $10$ : $u(T)=0{,}010$ s. ¦ Que devient $u$ quand on divise ?
+- Calcule $g$. ¦ $g=\frac{4\pi^2\ell}{T^2}=\frac{39{,}48}{2{,}005^2}\approx9{,}82$ m·s⁻². ¦ Isole $g$.
+- Calcule $u(g)$. ¦ $\frac{u(g)}g=\sqrt{(0{,}002)^2+(2\times0{,}005)^2}\approx0{,}0102$ : $u(g)\approx0{,}10$ m·s⁻². ¦ $T$ est au carré.
+- Compatible avec $9{,}81$ ? Que faut-il améliorer ? ¦ $z=0{,}1$ : oui. C'est la mesure du temps qui domine : compter plus de périodes. ¦ Quelle incertitude relative est la plus grande ?
+@plus Le pendule et ses petits mensonges ¦ La formule $T=2\pi\sqrt{\frac\ell g}$ n'est qu'approchée. Pour une amplitude $\theta$ (en radians), $T\approx T_0\left(1+\frac{\theta^2}{16}\right)$. ¦ Distinguer l'erreur du **modèle** et l'erreur de la **mesure** : le cœur de l'épreuve de TIPE et des oraux de physique.
+- Erreur relative pour $\theta=10°$ ? ¦ $\theta=0{,}175$ rad : $0{,}19\,\%$. ¦ Convertis en radians.
+- Est-ce important dans le problème précédent ? ¦ Non : $0{,}19\,\%$ contre $0{,}5\,\%$ sur $T$. ¦ Compare.
+- À partir de combien de périodes le devient-elle ? ¦ $\frac{0{,}10}{N\times2{,}005}<0{,}0019$ : $N>26$. ¦ $u(T)=\frac{0{,}10}N$.
+- Faut-il toujours raffiner la mesure ? ¦ Non : au-delà, c'est le modèle qu'il faut améliorer. ¦ Quelle erreur domine ?

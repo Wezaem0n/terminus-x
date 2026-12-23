@@ -1,0 +1,30 @@
+@intro
+Une photo est un tableau de nombres. La faire tourner, la flouter, la compresser, c'est multiplier des tableaux. Une IA, aussi : des milliards de multiplications de **matrices**. Voici la règle du jeu.
+@cours
+## Calculer
+:def Produit ¦ Le coefficient ligne $i$, colonne $j$ de $AB$ est le produit de la ligne $i$ de $A$ par la colonne $j$ de $B$. Il faut autant de colonnes dans $A$ que de lignes dans $B$.
+:rem Attention ¦ En général $AB\neq BA$, et $AB=0$ n'implique pas $A=0$ ou $B=0$.
+:def Identité, inverse ¦ $I_n$ a des $1$ sur la diagonale, des $0$ ailleurs. $A$ est inversible s'il existe $A^{-1}$ telle que $AA^{-1}=A^{-1}A=I_n$.
+:prop Ordre 2 ¦ $A=\begin{pmatrix}a&b\\c&d\end{pmatrix}$ est inversible si et seulement si $\Delta=ad-bc\neq0$, et $A^{-1}=\frac1{ad-bc}\begin{pmatrix}d&-b\\-c&a\end{pmatrix}$.
+## Appliquer
+:prop Système ¦ $AX=B$ a pour unique solution $X=A^{-1}B$ si $A$ est inversible.
+:prop Transformations du plan ¦ Rotation d'angle $\theta$ : $\begin{pmatrix}\cos\theta&-\sin\theta\\\sin\theta&\cos\theta\end{pmatrix}$. Enchaîner deux transformations, c'est multiplier les matrices.
+:meth Puissances ¦ Si $A=PDP^{-1}$ avec $D$ diagonale, $A^n=PD^nP^{-1}$, par récurrence. Il suffit d'élever les coefficients de $D$.
+:meth $U_{n+1}=AU_n+C$ ¦ On cherche $X$ tel que $X=AX+C$. Alors $U_n-X=A^n(U_0-X)$, comme pour les suites arithmético-géométriques.
+@app
+= $\begin{pmatrix}1&2\\3&4\end{pmatrix}\begin{pmatrix}5\\1\end{pmatrix}$ : somme des deux coefficients ? ¦ 26 ¦ Ligne par colonne. ¦ $7+19$
+? $A$ de taille $2\times3$, $B$ de taille $3\times4$. $AB$ est de taille… ¦ $2\times4$ ¦ $3\times3$ ¦ $4\times2$ ¦ impossible ¦ Extrémités. ¦ Lignes de $A$, colonnes de $B$.
+= $\begin{pmatrix}2&m\\3&6\end{pmatrix}$ n'est pas inversible. $m$ ? ¦ 4 ¦ $12-3m=0$ ¦ $4$
+? $(A+B)^2$ est égal à… ¦ $A^2+AB+BA+B^2$ ¦ $A^2+2AB+B^2$ ¦ $A^2+B^2$ ¦ $2A+2B$ ¦ $AB\neq BA$ ¦ On développe dans l'ordre.
+= $D$ diagonale de coefficients 2 et 3. Coefficient en bas à droite de $D^4$ ? ¦ 81 ¦ $3^4$ ¦ $81$
+@pb Renards et lapins ¦ $r_{n+1}=0{,}5r_n+0{,}4\ell_n$ et $\ell_{n+1}=-0{,}1r_n+1{,}0\ell_n$ (en centaines). $U_n=\begin{pmatrix}r_n\\\ell_n\end{pmatrix}$.
+- Écris $U_{n+1}=AU_n$. ¦ $A=\begin{pmatrix}0{,}5&0{,}4\\-0{,}1&1\end{pmatrix}$. ¦ Lis les coefficients.
+- $P=\begin{pmatrix}4&1\\1&1\end{pmatrix}$. Calcule $P^{-1}$. ¦ $\frac13\begin{pmatrix}1&-1\\-1&4\end{pmatrix}$. ¦ $\Delta=3$
+- Montre que $AP=PD$ avec $D$ diagonale de coefficients $0{,}6$ et $0{,}9$. ¦ $A\begin{pmatrix}4\\1\end{pmatrix}=\begin{pmatrix}2{,}4\\0{,}6\end{pmatrix}$ et $A\begin{pmatrix}1\\1\end{pmatrix}=\begin{pmatrix}0{,}9\\0{,}9\end{pmatrix}$. ¦ Colonne par colonne.
+- Limite de $U_n$ ? ¦ $A^n=PD^nP^{-1}$, et $0{,}6^n,0{,}9^n\to0$ : les deux espèces disparaissent. ¦ Puissances de $D$.
+- Vers quel rapport $\frac{r_n}{\ell_n}$ tend-il en général ? ¦ Le terme en $0{,}9^n$ domine, dans la direction $\begin{pmatrix}1\\1\end{pmatrix}$ : vers $1$. ¦ Qui disparaît le plus lentement ?
+@plus Fibonacci à toute vitesse ¦ $F_0=0$, $F_1=1$, $F_{n+2}=F_{n+1}+F_n$, et $M=\begin{pmatrix}1&1\\1&0\end{pmatrix}$. ¦ L'**exponentiation rapide** calcule $F_{1000000}$ en une vingtaine d'étapes. Elle protège aussi tes paiements en ligne.
+- Montre que $M^n=\begin{pmatrix}F_{n+1}&F_n\\F_n&F_{n-1}\end{pmatrix}$ pour $n\geq1$. ¦ Vrai pour $n=1$. $M^{n+1}=M^nM$ ajoute les colonnes. ¦ Récurrence.
+- Calcule $M^8$ en trois multiplications. ¦ $M^2$, $M^4=(M^2)^2$, $M^8=(M^4)^2=\begin{pmatrix}34&21\\21&13\end{pmatrix}$. ¦ Carrés successifs.
+- Trouve une formule pour $F_{2n}$. ¦ $M^{2n}=(M^n)^2$ : $F_{2n}=F_n(F_{n+1}+F_{n-1})$. ¦ Coefficient en haut à droite.
+- Montre que $F_{n+1}F_{n-1}-F_n^2=(-1)^n$. ¦ $\det M=-1$ et le déterminant d'un produit est le produit des déterminants. ¦ $ad-bc$ de $M^n$.

@@ -1,0 +1,32 @@
+@intro
+Quelle est l'aire sous une courbe ? Pendant deux mille ans, il a fallu une astuce par figure. Puis Newton et Leibniz découvrent que ce problème est l'inverse d'un autre, celui des tangentes. Deux questions sans rapport, une seule réponse : c'est le **théorème fondamental**.
+@cours
+## Aire et intégrale
+:def Intégrale d'une fonction positive ¦ $\int_a^bf(x)\,dx$ est l'aire, en unités d'aire, sous la courbe de $f$ continue et positive, entre $x=a$ et $x=b$.
+:fig integ
+:prop Théorème fondamental ¦ Si $f$ est continue sur $[a;b]$, $F(x)=\int_a^xf(t)\,dt$ est la primitive de $f$ qui s'annule en $a$.
+:demo Cas $f$ positive et croissante ¦ Pour $h>0$, $F(x+h)-F(x)$ est l'aire d'une bande de largeur $h$. ¦ Elle est comprise entre deux rectangles : $hf(x)\leq F(x+h)-F(x)\leq hf(x+h)$. ¦ On divise par $h$ : $f(x)\leq\frac{F(x+h)-F(x)}h\leq f(x+h)$. ¦ $f$ est continue : par les gendarmes, le quotient tend vers $f(x)$. Même raisonnement pour $h<0$.
+:prop Calcul ¦ $\int_a^bf(x)\,dx=F(b)-F(a)=\big[F(x)\big]_a^b$, pour n'importe quelle primitive $F$. Cela définit l'intégrale même si $f$ change de signe.
+## Propriétés
+:prop Règles ¦ **Linéarité**. **Chasles** : $\int_a^b+\int_b^c=\int_a^c$. **Positivité** : si $f\leq g$ et $a\leq b$, alors $\int_a^bf\leq\int_a^bg$.
+:def Valeur moyenne ¦ $\frac1{b-a}\int_a^bf(x)\,dx$ : la hauteur du rectangle de même aire.
+:prop Intégration par parties ¦ $\int_a^bu'v=\big[uv\big]_a^b-\int_a^buv'$.
+:demo IPP ¦ $(uv)'=u'v+uv'$. ¦ On intègre de $a$ à $b$ : $\big[uv\big]_a^b=\int_a^bu'v+\int_a^buv'$.
+:ex $\int_0^1x\text e^xdx$ ? ¦ $v=x$, $u'=\text e^x$ : $\big[x\text e^x\big]_0^1-\int_0^1\text e^xdx=\text e-(\text e-1)=1$.
+@app
+= $\int_0^3x^2dx$ ? ¦ 9 ¦ $\frac{x^3}3$ ¦ $\frac{27}3$
+= $\int_1^{\text e}\frac1xdx$ ? ¦ 1 ¦ $\ln$ ¦ $\ln\text e-\ln1$
+= Valeur moyenne de $f(x)=2x$ sur $[1;5]$ ? ¦ 6 ¦ $\frac14\int$ ¦ $\frac{25-1}4$
+? $\int_0^{2\pi}\sin x\,dx$ vaut $0$ parce que… ¦ les aires au-dessus et en dessous se compensent ¦ sinus est nul ¦ sinus est positif ¦ l'intervalle est vide ¦ Aires algébriques. ¦ Le dessous compte négativement.
+? Pour $\int x\cos x\,dx$ par parties, on dérive de préférence… ¦ $x$ ¦ $\cos x$ ¦ les deux ¦ aucun des deux ¦ Lequel se simplifie ? ¦ $x$ devient $1$.
+@pb Aire entre deux courbes ¦ $f(x)=x$ et $g(x)=x^2$ sur $[0;1]$, puis $I_n=\int_0^1x^n\text e^xdx$.
+- Aire entre les deux courbes ? ¦ $\int_0^1(x-x^2)dx=\frac12-\frac13=\frac16$. ¦ Laquelle est au-dessus ?
+- Calcule $I_0$. ¦ $\text e-1$. ¦ $\text e^x$ est sa propre primitive.
+- Montre que $I_{n+1}=\text e-(n+1)I_n$. ¦ IPP avec $v=x^{n+1}$, $u'=\text e^x$. ¦ Dérive la puissance.
+- Déduis-en $I_2$. ¦ $I_1=1$, $I_2=\text e-2$. ¦ Deux applications.
+- Montre que $I_n\to0$. ¦ $0\leq x^n\text e^x\leq\text e\,x^n$, donc $0\leq I_n\leq\frac{\text e}{n+1}$. ¦ Encadre $\text e^x$ sur $[0;1]$.
+@plus $\text e$ est irrationnel ¦ Les intégrales $J_n=\frac1{n!}\int_0^1(1-t)^n\text e^tdt$ cachent une somme célèbre. ¦ On obtient $\text e=1+1+\frac1{2!}+\frac1{3!}+\dots$, la première **série** importante de MPSI, et l'irrationalité de $\text e$ (Euler, 1737).
+- Calcule $J_0$ et montre que $J_n=J_{n-1}-\frac1{n!}$. ¦ $J_0=\text e-1$. IPP : $J_n=\frac1{n!}\big[(1-t)^n\text e^t\big]_0^1+\frac n{n!}\int(1-t)^{n-1}\text e^t=-\frac1{n!}+J_{n-1}$. ¦ Dérive $(1-t)^n$.
+- Déduis-en $\text e=\sum_{k=0}^n\frac1{k!}+J_n$. ¦ On ajoute les relations, elles se télescopent. ¦ Pars de $J_0$.
+- Montre que $0<J_n\leq\frac{\text e}{(n+1)!}$. ¦ $\text e^t\leq\text e$ et $\int_0^1(1-t)^ndt=\frac1{n+1}$. ¦ Encadre.
+- Suppose $\text e=\frac pq$ et prends $n\geq q$, $n\geq3$. Contradiction ? ¦ $n!\,\text e-\sum\frac{n!}{k!}=n!J_n$ est entier, mais $0<n!J_n\leq\frac{\text e}{n+1}<1$. Impossible. ¦ Multiplie par $n!$.

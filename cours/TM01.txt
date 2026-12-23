@@ -1,0 +1,32 @@
+@intro
+Tu fais tomber le premier domino, et chaque domino fait tomber le suivant. Alors ils tombent tous, même s'il y en a une infinité. Cette image toute simple est **la** nouvelle démonstration de terminale : la récurrence.
+Ce chapitre rassemble les outils qui servent partout ailleurs. Tu peux y revenir quand un mot te manque.
+@cours
+## Logique
+:def Quantificateurs ¦ $\forall$ se lit « pour tout » et $\exists$ « il existe ». L'ordre compte : « pour tout élève, il existe un livre qu'il aime » n'est pas « il existe un livre que tous les élèves aiment ».
+:prop Négation ¦ La négation de « pour tout $x$, $P(x)$ » est « il existe $x$ tel que $P(x)$ est faux ». La négation de « $P$ ou $Q$ » est « non $P$ et non $Q$ ».
+:ex Nie : « pour tout réel $x$, $x^2>x$ ». Qui a raison ? ¦ Négation : « il existe un réel $x$ tel que $x^2\leq x$ ». Elle est vraie : prends $x=\frac12$.
+:prop Contraposée ¦ « Si $P$ alors $Q$ » équivaut à « si non $Q$ alors non $P$ ». La **réciproque** « si $Q$ alors $P$ », elle, est une autre affirmation.
+## Récurrence
+:def Principe de récurrence ¦ Pour montrer que $P(n)$ est vraie pour tout $n\geq n_0$ : **initialisation**, on vérifie $P(n_0)$. **Hérédité** : on suppose $P(n)$ vraie pour un $n\geq n_0$ fixé et on montre $P(n+1)$.
+:demo $1+2+\dots+n=\frac{n(n+1)}2$ ¦ **Initialisation.** Pour $n=1$, les deux membres valent $1$. ¦ **Hérédité.** Supposons l'égalité vraie au rang $n$. Alors $1+\dots+n+(n+1)=\frac{n(n+1)}2+(n+1)$. ¦ On factorise par $n+1$ : c'est $\frac{(n+1)(n+2)}2$, la formule au rang $n+1$. ¦ **Conclusion.** Elle est vraie pour tout $n\geq1$.
+:rem L'initialisation n'est pas décorative ¦ « $10^n+1$ est divisible par $9$ » est héréditaire : $10^{n+1}+1=10(10^n+1)-9$. Pourtant c'est faux pour tout $n$. Sans premier domino, rien ne tombe.
+## Fonctions et bijections
+:def Composée, bijection ¦ $(g\circ f)(x)=g(f(x))$. $f:E\to F$ est une **bijection** si chaque élément de $F$ a exactement un antécédent. Sa réciproque $f^{-1}$ défait ce que $f$ a fait.
+:ex $f(x)=2x+3$ sur $\mathbb R$. Trouve $f^{-1}$. ¦ On résout $y=2x+3$ : $x=\frac{y-3}2$. Donc $f^{-1}(y)=\frac{y-3}2$.
+@app
+? La négation de « tous les élèves ont compris » est… ¦ au moins un élève n'a pas compris ¦ aucun élève n'a compris ¦ un seul élève a compris ¦ tous les élèves n'ont rien compris ¦ Un seul contre-exemple suffit. ¦ On nie « pour tout » par « il existe ».
+? La contraposée de « s'il pleut, je prends un parapluie » est… ¦ si je n'ai pas de parapluie, il ne pleut pas ¦ si je prends un parapluie, il pleut ¦ s'il ne pleut pas, je n'ai pas de parapluie ¦ il pleut et je n'ai pas de parapluie ¦ On inverse et on nie. ¦ non $Q$ implique non $P$.
+? Dans l'hérédité, on suppose que $P(n)$ est vraie… ¦ pour un entier $n$ fixé ¦ pour tout entier $n$ ¦ pour $n=0$ seulement ¦ pour $n+1$ ¦ Supposer pour tout $n$ serait supposer le résultat. ¦ Un entier quelconque, mais fixé.
+= $f(x)=x^2$ et $g(x)=3x-1$. Calcule $(g\circ f)(2)$. ¦ 11 ¦ D'abord $f$. ¦ $f(2)=4$, $g(4)=11$.
+= $f(x)=5x-10$. Calcule $f^{-1}(0)$. ¦ 2 ¦ Quel $x$ donne $0$ ? ¦ $5x-10=0$ donne $x=2$.
+@pb Une suite et sa formule ¦ $u_0=1$ et, pour tout $n$, $u_{n+1}=2u_n+3$.
+- Calcule $u_1$, $u_2$ et $u_3$. ¦ $5$, $13$ et $29$. ¦ Applique la relation.
+- Ajoute $3$ à chaque terme. Que conjectures-tu ? ¦ On lit $4,8,16,32$ : $u_n+3=2^{n+2}$, soit $u_n=2^{n+2}-3$. ¦ Puissances de 2.
+- Démontre-le par récurrence. ¦ Rang $0$ : $2^2-3=1$. Si $u_n=2^{n+2}-3$, alors $u_{n+1}=2^{n+3}-6+3=2^{n+3}-3$. ¦ Remplace $u_n$ dans $2u_n+3$.
+- À partir de quel rang $u_n>1000$ ? ¦ $2^{n+2}>1003$, or $2^{10}=1024$ : à partir de $n=8$. ¦ Isole la puissance.
+@plus Les tours de Hanoï ¦ Trois piquets, $n$ disques empilés du plus grand au plus petit. On déplace un disque à la fois, jamais un grand sur un petit. $h_n$ est le nombre minimal de coups pour changer la tour de piquet. ¦ Penser « je sais faire pour $n$, donc pour $n+1$ », c'est la **récursivité**, un pilier de l'informatique.
+- Trouve $h_1$, $h_2$, $h_3$. ¦ $1$, $3$, $7$. ¦ Fais-le avec des pièces.
+- Montre que $h_{n+1}\leq2h_n+1$. ¦ On déplace les $n$ petits ($h_n$), le grand ($1$), puis les $n$ petits dessus ($h_n$). ¦ Que faire du grand disque ?
+- Pourquoi est-ce une égalité ? ¦ Pour bouger le grand disque, les $n$ autres doivent être sur un seul piquet : au moins $h_n$ coups avant, et $h_n$ après. ¦ Où sont les autres à ce moment-là ?
+- Montre que $h_n=2^n-1$. Combien de temps pour $64$ disques, à un coup par seconde ? ¦ Récurrence : $2(2^n-1)+1=2^{n+1}-1$. $2^{64}\approx1{,}8\times10^{19}$ s, soit environ $580$ milliards d'années. ¦ Une année fait $3{,}2\times10^7$ s.

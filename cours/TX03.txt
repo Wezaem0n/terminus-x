@@ -1,0 +1,30 @@
+@intro
+Un nombre réel est un point sur une droite. Un nombre complexe est un point du **plan**. D'un coup, l'algèbre devient de la géométrie : additionner, c'est se déplacer ; multiplier par $i$, c'est tourner d'un quart de tour.
+@cours
+## Affixe et module
+:def Affixe ¦ $M(a;b)$ a pour affixe $z=a+ib$. Le vecteur $\overrightarrow{AB}$ a pour affixe $z_B-z_A$.
+:def Module ¦ $|z|=\sqrt{a^2+b^2}=\sqrt{z\bar z}=OM$. Donc $AB=|z_B-z_A|$.
+:prop Règles ¦ $|zz'|=|z||z'|$, $\left|\frac z{z'}\right|=\frac{|z|}{|z'|}$, $|z^n|=|z|^n$. Et $|z+z'|\leq|z|+|z'|$ (inégalité triangulaire).
+:demo $|zz'|=|z||z'|$ ¦ $|zz'|^2=zz'\overline{zz'}=z\bar z\,z'\bar z'$. ¦ C'est $|z|^2|z'|^2$. Les modules sont positifs : on prend la racine.
+## Argument
+:def Argument ¦ Pour $z\neq0$, $\arg z=(\vec u,\overrightarrow{OM})$, défini à $2\pi$ près.
+:def Forme trigonométrique ¦ $z=r(\cos\theta+i\sin\theta)$ avec $r=|z|>0$ et $\theta=\arg z$.
+:meth La trouver ¦ Calcule $r$, puis $\cos\theta=\frac ar$ et $\sin\theta=\frac br$.
+:def Ensemble $\mathbb U$ ¦ Complexes de module $1$ : le cercle trigonométrique. Stable par produit et par inverse, et $\frac1z=\bar z$ si $|z|=1$.
+:fig cplx
+@app
+= $|3-4i|$ ? ¦ 5 ¦ $\sqrt{9+16}$ ¦ $5$
+? Un argument de $-2$ est… ¦ $\pi$ ¦ $0$ ¦ $-2$ ¦ $\frac\pi2$ ¦ Où est ce point ? ¦ Sur l'axe réel, à gauche.
+? $|z-2i|=3$ décrit… ¦ un cercle de centre d'affixe $2i$ et de rayon 3 ¦ une droite ¦ un cercle de centre $O$ ¦ un point ¦ C'est une distance. ¦ $AM=3$.
+? $1+i\sqrt3$ s'écrit… ¦ $2\left(\cos\frac\pi3+i\sin\frac\pi3\right)$ ¦ $2\left(\cos\frac\pi6+i\sin\frac\pi6\right)$ ¦ $4\left(\cos\frac\pi3+i\sin\frac\pi3\right)$ ¦ $\cos\frac\pi3+i\sin\frac\pi3$ ¦ $r=2$, $\cos\theta=\frac12$ ¦ $\theta=\frac\pi3$.
+= $|(1+i)^8|$ ? ¦ 16 ¦ $\sqrt2^8$ ¦ $2^4$
+@pb Ensembles de points ¦ $A$ d'affixe $1$, $B$ d'affixe $-1$, $M$ d'affixe $z$.
+- Décris $|z-1|=|z+1|$. ¦ $AM=BM$ : médiatrice de $[AB]$, l'axe des imaginaires. ¦ Distances.
+- Décris $|z-1|=2$. ¦ Cercle de centre $A$ et de rayon $2$. ¦ Distance à $A$.
+- Montre que $\left|\frac{z-1}{z+1}\right|=2$ est un cercle. ¦ $(x-1)^2+y^2=4(x+1)^2+4y^2$ : $x^2+y^2+\frac{10}3x+1=0$, soit $\left(x+\frac53\right)^2+y^2=\frac{16}9$. Centre $-\frac53$, rayon $\frac43$. ¦ Pose $z=x+iy$.
+- Pour $|z|=1$, $z\neq-1$, montre que $\frac{z-1}{z+1}$ est imaginaire pur. ¦ Son conjugué est $\frac{\frac1z-1}{\frac1z+1}=\frac{1-z}{1+z}$ : l'opposé. ¦ $\bar z=\frac1z$
+@plus Thalès par le calcul ¦ On vient de montrer que $\frac{z-1}{z+1}$ est imaginaire pur sur le cercle. ¦ Tu viens de démontrer un théorème de géométrie vieux de $2\,500$ ans avec un conjugué : c'est la force de la **géométrie complexe**.
+- Que mesure l'argument de $\frac{z-1}{z+1}$ ? ¦ L'angle $(\overrightarrow{BM},\overrightarrow{AM})$. ¦ Affixes de vecteurs.
+- Quel théorème retrouve-t-on ? ¦ L'angle est droit : un triangle inscrit dans un cercle, avec un diamètre pour côté, est rectangle. ¦ $[AB]$ est un diamètre.
+- La réciproque est-elle vraie ? ¦ Si $\frac{z-1}{z+1}$ est imaginaire pur, $(z-1)(\bar z+1)+(\bar z-1)(z+1)=0$, soit $2z\bar z-2=0$ : $|z|=1$. ¦ Écris $w+\bar w=0$.
+- Démontre l'identité du parallélogramme $|a+b|^2+|a-b|^2=2|a|^2+2|b|^2$. ¦ On développe avec $|w|^2=w\bar w$ : les termes croisés s'annulent. ¦ $w\bar w$

@@ -1,0 +1,28 @@
+@intro
+Une piqûre d'ortie, un détartrant, un médicament contre les brûlures d'estomac : la même particule en est responsable, le proton $\text H^+$. Un acide le donne, une base le prend. Toute la chimie acide-base est une histoire de ballon qu'on se passe.
+@cours
+## Donner et recevoir
+:def Acide et base (Brønsted) ¦ Un **acide** peut céder un ion $\text H^+$. Une **base** peut en capter un.
+:def Couple ¦ $\text{AH}/\text A^-$ : $\text{AH}=\text A^-+\text H^+$. Exemples : $\text{CH}_3\text{COOH}/\text{CH}_3\text{COO}^-$, $\text{NH}_4^+/\text{NH}_3$, $\text H_3\text O^+/\text H_2\text O$, $\text H_2\text O/\text{HO}^-$.
+:def Réaction acide-base ¦ Transfert de $\text H^+$ entre l'acide d'un couple et la base d'un autre : $\text{A}_1\text H+\text A_2^-\to\text A_1^-+\text A_2\text H$.
+:def Amphotère ¦ Espèce qui est l'acide d'un couple et la base d'un autre : l'eau, l'ion $\text{HCO}_3^-$.
+## Reconnaître
+:prop Familles ¦ Acides : acides carboxyliques $\text R-\text{COOH}$, ions ammonium. Bases : ions carboxylate, amines $\text R-\text{NH}_2$, ion hydroxyde.
+:rem Pourquoi ce H et pas un autre ? ¦ L'hydrogène cédé est lié à un atome très électronégatif (souvent O) : la liaison est polarisée, elle casse facilement.
+:ex Acide éthanoïque (vinaigre) et ammoniac ? ¦ $\text{CH}_3\text{COOH}+\text{NH}_3\to\text{CH}_3\text{COO}^-+\text{NH}_4^+$.
+@app
+? La base conjuguée de $\text{HCO}_3^-$ est… ¦ $\text{CO}_3^{2-}$ ¦ $\text H_2\text{CO}_3$ ¦ $\text{CO}_2$ ¦ $\text{HO}^-$ ¦ Enlève un $\text H^+$. ¦ La charge baisse de 1.
+? Lequel est amphotère ? ¦ $\text H_2\text O$ ¦ $\text{NH}_4^+$ ¦ $\text{Cl}^-$ ¦ $\text{CH}_3\text{COO}^-$ ¦ Deux couples. ¦ $\text H_3\text O^+/\text H_2\text O$ et $\text H_2\text O/\text{HO}^-$.
+? Dans $\text{HF}+\text{HO}^-\to\text F^-+\text H_2\text O$, la base est… ¦ $\text{HO}^-$ ¦ $\text{HF}$ ¦ $\text F^-$ parmi les réactifs ¦ aucune ¦ Qui capte $\text H^+$ ? ¦ $\text{HO}^-$ devient $\text H_2\text O$.
+? Une amine $\text R-\text{NH}_2$ est… ¦ une base ¦ un acide carboxylique ¦ neutre ¦ un oxydant ¦ Doublet non liant de l'azote. ¦ Elle capte $\text H^+$.
+= Combien de $\text H^+$ peut céder l'acide phosphorique $\text H_3\text{PO}_4$ ? ¦ 3 ¦ Trois couples successifs. ¦ Jusqu'à $\text{PO}_4^{3-}$.
+@pb Brûlures d'estomac ¦ Le suc gastrique contient $\text H_3\text O^+$. Un sachet contient $1{,}00$ g d'hydrogénocarbonate de sodium $\text{NaHCO}_3$ ($M=84{,}0$ g/mol).
+- Réaction avec $\text H_3\text O^+$ ? ¦ $\text{HCO}_3^-+\text H_3\text O^+\to\text{CO}_2+2\,\text H_2\text O$. ¦ Couple $(\text{CO}_2,\text H_2\text O)/\text{HCO}_3^-$.
+- Quantité d'acide neutralisée ? ¦ $\frac{1{,}00}{84{,}0}=1{,}19\times10^{-2}$ mol. ¦ Un pour un.
+- Volume de gaz produit ($V_m=24$ L/mol) ? ¦ $0{,}29$ L : d'où les rots. ¦ $nV_m$
+- Pourquoi ne pas prendre de la soude pour neutraliser plus fort ? ¦ $\text{HO}^-$ est une base très forte et corrosive : elle détruirait les tissus. ¦ Efficace, mais dangereux.
+@plus Le sang se défend ¦ Le pH du sang reste entre $7{,}35$ et $7{,}45$. Le couple $(\text{CO}_2,\text H_2\text O)/\text{HCO}_3^-$ et la respiration y veillent. ¦ C'est un **système tampon ouvert** : une notion clé en médecine, à la frontière de la chimie et de la physiologie.
+- Un effort produit de l'acide lactique. Que fait $\text{HCO}_3^-$ ? ¦ Il capte $\text H^+$ et forme $\text{CO}_2$. ¦ C'est une base.
+- Que fait le corps du $\text{CO}_2$ en trop ? ¦ Il l'expire : on respire plus vite. ¦ Que se passe-t-il quand on court ?
+- Que se passe-t-il pendant une crise de panique, quand on respire trop vite ? ¦ On perd trop de $\text{CO}_2$, l'équilibre consomme $\text H^+$ : le pH monte (alcalose). ¦ Dans quel sens va la réaction ?
+- Pourquoi le rein est-il aussi nécessaire ? ¦ Il élimine les acides qui ne deviennent pas du gaz et fabrique de l'hydrogénocarbonate, plus lentement. ¦ Le poumon ne sort que du gaz.

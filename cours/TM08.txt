@@ -1,0 +1,31 @@
+@intro
+Pour poser une étagère, il te faut un angle droit avec le mur **dans toutes les directions**. Vérifier deux directions suffit : c'est un théorème. Et le chemin le plus court vers un mur, c'est tout droit, perpendiculairement.
+@cours
+## Produit scalaire
+:def Dans l'espace ¦ Même définition que dans le plan : $\vec u\cdot\vec v=\|\vec u\|\|\vec v\|\cos(\vec u,\vec v)$. En repère orthonormé : $xx'+yy'+zz'$.
+:prop Norme et distance ¦ $\|\vec u\|=\sqrt{x^2+y^2+z^2}$ et $AB=\|\overrightarrow{AB}\|$.
+:prop Polarisation ¦ $\|\vec u+\vec v\|^2=\|\vec u\|^2+2\vec u\cdot\vec v+\|\vec v\|^2$.
+## Orthogonalité
+:def Droites orthogonales ¦ Leurs vecteurs directeurs ont un produit scalaire nul. Elles ne se coupent pas forcément.
+:prop Droite et plan ¦ Une droite est orthogonale à un plan (donc à **toutes** ses droites) si et seulement si elle est orthogonale à **deux droites sécantes** de ce plan.
+:demo Deux droites suffisent ¦ Soit $\vec n$ orthogonal à $\vec u$ et $\vec v$, qui dirigent le plan. ¦ Tout vecteur du plan est $\vec w=a\vec u+b\vec v$. ¦ $\vec n\cdot\vec w=a\,\vec n\cdot\vec u+b\,\vec n\cdot\vec v=0$.
+:def Vecteur normal ¦ Vecteur non nul orthogonal au plan. Deux plans sont perpendiculaires si leurs vecteurs normaux sont orthogonaux.
+## Projeté orthogonal
+:prop Distance minimale ¦ Le projeté orthogonal $H$ de $M$ sur un plan est le point du plan le plus proche de $M$.
+:demo Le plus court chemin ¦ Soit $N$ un point du plan. $\overrightarrow{MH}\perp\overrightarrow{HN}$. ¦ Pythagore : $MN^2=MH^2+HN^2\geq MH^2$, avec égalité seulement si $N=H$.
+@app
+= $\vec u(1;2;-1)\cdot\vec v(3;0;2)$ ? ¦ 1 ¦ $xx'+yy'+zz'$ ¦ $3+0-2$
+= Norme de $\vec u(2;3;6)$ ? ¦ 7 ¦ $4+9+36$ ¦ $\sqrt{49}$
+= $\vec u(m;2;1)$ et $\vec v(3;-1;-4)$ orthogonaux. $m$ ? ¦ 2 ¦ Produit nul. ¦ $3m-2-4=0$.
+? Pour montrer que $(d)$ est orthogonale à un plan, il suffit qu'elle le soit à… ¦ deux droites sécantes du plan ¦ une droite du plan ¦ deux droites parallèles du plan ¦ un point du plan ¦ Deux directions. ¦ Des parallèles ne donnent qu'une direction.
+= Grande diagonale d'une boîte $3\times4\times12$ ? ¦ 13 ¦ Pythagore en 3D. ¦ $9+16+144=169$
+@pb Le cube et sa diagonale ¦ Cube $ABCDEFGH$ d'arête $1$, repère $(A;\overrightarrow{AB},\overrightarrow{AD},\overrightarrow{AE})$, $G(1;1;1)$.
+- Montre que $(AG)$ est orthogonale au plan $(BDE)$. ¦ $\overrightarrow{BD}(-1;1;0)$ et $\overrightarrow{BE}(-1;0;1)$ : leurs produits scalaires avec $(1;1;1)$ sont nuls, et ils ne sont pas colinéaires. ¦ Deux vecteurs du plan.
+- $K(\frac13;\frac13;\frac13)$. Montre que $K$ est le projeté orthogonal de $A$ sur ce plan. ¦ $K\in(AG)$ et $\overrightarrow{BK}(-\frac23;\frac13;\frac13)=\frac13(\overrightarrow{BD}+\overrightarrow{BE})$, donc $K\in(BDE)$. ¦ Il est sur la droite et dans le plan.
+- Distance de $A$ au plan ? ¦ $AK=\frac{\sqrt3}3$. ¦ Norme.
+- Calcule de deux façons le volume du tétraèdre $ABDE$. ¦ $\frac13\times\frac12\times1=\frac16$. Avec la base $BDE$, triangle équilatéral de côté $\sqrt2$, d'aire $\frac{\sqrt3}2$ : $\frac13\times\frac{\sqrt3}2\times\frac{\sqrt3}3=\frac16$. ¦ Change de base.
+@plus Pythagore en 3D ¦ Un tétraèdre $OABC$ a trois angles droits en $O$, avec $OA=a$, $OB=b$, $OC=c$. ¦ Le **théorème de de Gua** (1783) : le carré de l'aire de la grande face est la somme des carrés des trois autres.
+- Calcule les aires des trois faces en $O$. ¦ $\frac{ab}2$, $\frac{bc}2$, $\frac{ca}2$. ¦ Triangles rectangles.
+- $H$ est le pied de la hauteur issue de $O$ dans $OAB$. Calcule $OH^2$. ¦ $OH=\frac{ab}{\sqrt{a^2+b^2}}$. ¦ Aire de deux façons.
+- Montre que $(CH)\perp(AB)$. ¦ $(OC)$ est orthogonale au plan $(OAB)$ donc à $(AB)$, et $(OH)\perp(AB)$ : $(AB)$ est orthogonale au plan $(OCH)$. ¦ Deux droites sécantes.
+- Conclus. ¦ $\text{Aire}(ABC)^2=\frac14AB^2(OH^2+c^2)=\frac14(a^2b^2+(a^2+b^2)c^2)$ : somme des trois carrés. ¦ $CH^2=OH^2+c^2$.

@@ -1,0 +1,31 @@
+@intro
+Le taxol, un anticancéreux, venait de l'écorce d'un if centenaire : il fallait abattre des arbres pour une seule patiente. Les chimistes ont appris à le fabriquer à partir des aiguilles. Une synthèse, c'est un itinéraire : court, sûr et économe.
+@cours
+## Les molécules
+:prop Familles ¦ Alcool $-\text{OH}$, aldéhyde $-\text{CHO}$, cétone $\text C=\text O$, acide carboxylique $-\text{COOH}$, ester $-\text{COO}-$, amine $-\text{NH}_2$, amide $-\text{CO}-\text N-$, halogénoalcane $-\text X$.
+:def Isomérie de constitution ¦ Même formule brute, enchaînement différent. Exemple : butan-1-ol et butan-2-ol.
+:def Polymère ¦ Macromolécule où un **motif** se répète : polyéthylène, nylon, amidon, ADN.
+## Optimiser une étape
+:meth Vitesse ou rendement ? ¦ **Vitesse** : chauffer, catalyser, concentrer. **Rendement** : mettre un réactif en excès, ou éliminer un produit au fur et à mesure (Dean-Stark, distillation).
+:prop Rendement ¦ $\eta=\frac{n_{obtenu}}{n_{max}}$. Pour plusieurs étapes à la suite, on **multiplie** les rendements.
+## Stratégie
+:def Types de réaction ¦ **Addition**, **élimination**, **substitution**, acide-base, oxydoréduction. On les reconnaît en comparant réactifs et produits.
+:def Protection ¦ Quand une molécule a deux groupes réactifs, on bloque celui qui doit rester intact, on fait la réaction, puis on le libère. Cela coûte deux étapes.
+:def Chimie verte ¦ Économie d'atomes, solvants moins toxiques, énergie, catalyse, matières renouvelables. $\text{EA}=\frac{M_p}{\sum M_r}$, masse molaire du produit sur somme de celles des réactifs (avec les coefficients).
+@app
+= Trois étapes de rendement 80 %. Rendement global, en % (arrondi) ? ¦ 51 ¦ $0{,}8^3$ ¦ $0{,}512$
+? $\text{CH}_3\text{COOC}_2\text H_5$ est… ¦ un ester ¦ un acide carboxylique ¦ une cétone ¦ un amide ¦ $-\text{COO}-$ ¦ Éthanoate d'éthyle.
+? Ajouter un catalyseur… ¦ augmente la vitesse, pas le rendement à l'équilibre ¦ augmente les deux ¦ augmente seulement le rendement ¦ ne sert à rien ¦ Il ne change pas $K$. ¦ On y arrive plus vite.
+? Une double liaison C=C devient C–C en fixant $\text H_2$ : c'est… ¦ une addition ¦ une élimination ¦ une substitution ¦ une réaction acide-base ¦ On ajoute sans rien perdre. ¦ Deux réactifs, un produit.
+? On protège un groupe pour… ¦ qu'il ne réagisse pas pendant une étape ¦ le détruire ¦ accélérer la réaction ¦ économiser des atomes ¦ Pense au ruban adhésif d'un peintre. ¦ On le retire ensuite.
+@pb L'arôme de banane ¦ Éthanoate d'isoamyle ($M=130$) : acide éthanoïque ($M=60$) + alcool isoamylique ($M=88$) $\rightleftharpoons$ ester + eau. On chauffe à reflux $0{,}50$ mol d'acide et $0{,}20$ mol d'alcool, avec un peu d'acide sulfurique.
+- Rôle du reflux, de l'acide sulfurique, de l'excès ? ¦ Chauffer sans perte de matière, catalyser, améliorer le rendement. ¦ Trois rôles différents.
+- Quel est le réactif limitant ? Masse maximale d'ester ? ¦ L'alcool : $0{,}20\times130=26$ g. ¦ Un pour un.
+- On obtient $20{,}8$ g. Rendement ? ¦ $80\,\%$. ¦ Obtenu sur maximal.
+- Comment vérifier le produit en infrarouge ? ¦ La bande large $\text{O-H}$ a disparu, la bande $\text{C=O}$ est présente vers $1\,740$ cm⁻¹. ¦ Quelle liaison disparaît ?
+- Économie d'atomes ? ¦ $\frac{130}{148}\approx88\,\%$ : seule l'eau est perdue. ¦ Masses molaires.
+@plus Dix étapes ou deux branches ? ¦ Une molécule demande $8$ étapes de rendement $80\,\%$. Synthèse **linéaire** : l'une après l'autre. Synthèse **convergente** : deux morceaux en $3$ étapes chacun, puis on les assemble et on termine (2 étapes). ¦ Robert Woodward puis **Elias Corey** (Nobel 1990) ont fait de la synthèse un art : la rétrosynthèse part de la cible et remonte.
+- Rendement linéaire ? ¦ $0{,}8^8\approx17\,\%$. ¦ Multiplie.
+- Rendement convergent, sur le chemin le plus long ? ¦ $0{,}8^5\approx33\,\%$. ¦ Compte les étapes subies par une branche.
+- Pourquoi est-ce mieux ? ¦ Chaque atome subit moins de pertes successives, et un échec dans une branche ne détruit pas l'autre. ¦ Compare 8 et 5.
+- Une protection ajoute $2$ étapes à $95\,\%$ mais fait passer une étape de $40\,\%$ à $90\,\%$. Rentable ? ¦ $0{,}95^2\times0{,}90\approx81\,\%$ contre $40\,\%$ : oui, largement. ¦ Compare les produits.

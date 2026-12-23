@@ -1,0 +1,28 @@
+@intro
+Vérifie la pression de tes pneus après un long trajet : elle a augmenté. L'air n'est pas entré, il s'est réchauffé. Pression, volume, température et quantité de matière sont liés par une formule unique, valable pour tous les gaz.
+@cours
+## L'équation d'état
+:prop Gaz parfait ¦ $PV=nRT$ avec $P$ en Pa, $V$ en m³, $n$ en mol, $T$ en **kelvins** et $R=8{,}314$ J·K⁻¹·mol⁻¹.
+:rem Kelvin ¦ $T(\text K)=\theta(°\text C)+273{,}15$. Le zéro absolu correspond à l'arrêt de l'agitation (dans ce modèle).
+:prop Lecture microscopique ¦ La **température** mesure l'agitation des molécules. La **pression** vient de leurs chocs contre les parois. La **masse volumique** mesure leur entassement.
+:fig gaz
+## Le modèle
+:def Gaz parfait ¦ Molécules ponctuelles, sans interaction à distance.
+:rem Limites ¦ Le modèle est bon à faible pression. À forte pression ou près de la liquéfaction, la taille des molécules et leurs attractions comptent.
+:meth Comparer deux états ¦ Pour une même quantité de gaz : $\frac{P_1V_1}{T_1}=\frac{P_2V_2}{T_2}$. Pas besoin de $n$.
+@app
+= 27 °C en kelvins (arrondi à l'unité) ? ¦ 300 ¦ $+273$ ¦ $300$
+? À volume constant, la température passe de 20 °C à 40 °C. La pression… ¦ augmente d'environ 7 % ¦ double ¦ ne change pas ¦ augmente de 20 % ¦ En kelvins ! ¦ $\frac{313}{293}=1{,}07$
+= À température constante, $V$ est divisé par 5. Par combien $P$ est-elle multipliée ? ¦ 5 ¦ $PV$ constant ¦ Boyle-Mariotte.
+? Le modèle du gaz parfait est meilleur… ¦ à faible pression ¦ à forte pression ¦ près de la liquéfaction ¦ à très basse température ¦ Quand les molécules sont-elles loin les unes des autres ? ¦ Peu d'interactions.
+= Un gaz à 300 K est chauffé à 450 K, pression constante. Volume initial 2 L. Volume final, en L ? ¦ 3 ¦ $\frac VT$ constant ¦ $2\times1{,}5$
+@pb La bouteille de plongée ¦ Bouteille de $12$ L remplie d'air à $200$ bar et $20$ °C. $M_{air}=29$ g/mol.
+- Quantité de matière ? ¦ $n=\frac{PV}{RT}=\frac{2{,}00\times10^7\times0{,}012}{8{,}314\times293}\approx98{,}5$ mol. ¦ Unités SI.
+- Masse d'air ? ¦ $98{,}5\times29\approx2{,}9$ kg. ¦ $nM$
+- Quel volume occuperait cet air à $1{,}0$ bar ? ¦ $2\,400$ L. ¦ $PV$ constant.
+- À $20$ m (pression $3{,}0$ bar), un plongeur respire $20$ L par minute à cette pression. Autonomie ? ¦ Il consomme l'équivalent de $60$ L/min à 1 bar. Avec $2\,400$ L (dont 36 L inutilisables à 3 bar) : environ $39$ min, sans réserve de sécurité. ¦ Ramène tout à 1 bar.
+@plus Le gaz de van der Waals ¦ On corrige le modèle : $\left(P+\frac{an^2}{V^2}\right)(V-nb)=nRT$. ¦ **Johannes van der Waals** (Nobel 1910) explique ainsi que les gaz peuvent se liquéfier. Tu le retrouveras en MPSI.
+- Que représente $nb$ ? ¦ Le volume inaccessible, à cause de la taille des molécules. ¦ Elles ne sont plus ponctuelles.
+- Que représente $\frac{an^2}{V^2}$ ? ¦ Les attractions retiennent les molécules : elles frappent moins fort la paroi, $P$ est plus petite. ¦ Compare $P$ à celle du gaz parfait.
+- Que se passe-t-il quand $V$ devient très grand ? ¦ Les corrections disparaissent : on retrouve $PV=nRT$. ¦ Cas limite.
+- $1{,}0$ mol de CO₂ dans $1{,}0$ L à $300$ K, $a=0{,}366$ SI, $b=4{,}29\times10^{-5}$ m³/mol. Compare. ¦ Gaz parfait : $24{,}9$ bar. Van der Waals : $\frac{2494}{9{,}571\times10^{-4}}-0{,}366\times10^6\approx2{,}24\times10^6$ Pa, soit $22{,}4$ bar : $10\,\%$ de moins. ¦ $V=10^{-3}$ m³.

@@ -1,0 +1,29 @@
+@intro
+Un drone, un jeu vidéo, un IRM : tout se passe en trois dimensions. Bonne nouvelle, les vecteurs du plan s'y transportent sans effort. Mauvaise nouvelle : dans l'espace, deux droites peuvent ne pas se couper **sans être parallèles**.
+@cours
+## Vecteurs
+:def Combinaison linéaire ¦ $\vec w=a\vec u+b\vec v$. Deux vecteurs sont **colinéaires** si l'un est multiple de l'autre. Trois vecteurs sont **coplanaires** si l'un est combinaison linéaire des deux autres.
+:def Base ¦ Trois vecteurs non coplanaires $(\vec i,\vec j,\vec k)$ : tout vecteur s'écrit d'une seule façon $x\vec i+y\vec j+z\vec k$. Avec un point $O$, on a un **repère**.
+:prop Coordonnées ¦ $\overrightarrow{AB}(x_B-x_A\,;y_B-y_A\,;z_B-z_A)$. Le milieu a pour coordonnées les moyennes.
+## Droites et plans
+:def Droite, plan ¦ La droite $(A,\vec u)$ est l'ensemble des $M$ tels que $\overrightarrow{AM}=t\vec u$. Le plan $(A,\vec u,\vec v)$, avec $\vec u,\vec v$ non colinéaires : $\overrightarrow{AM}=s\vec u+t\vec v$.
+:prop Positions relatives ¦ Deux droites : **coplanaires** (sécantes ou parallèles) ou **non coplanaires**. Droite et plan : sécants, ou parallèles. Deux plans : parallèles, ou sécants selon une droite.
+:prop Parallélisme ¦ Une droite est parallèle à un plan si son vecteur directeur est combinaison linéaire de deux vecteurs directeurs du plan.
+:ex $A(1;0;2)$, $B(3;1;1)$, $C(5;2;0)$ : alignés ? ¦ $\overrightarrow{AB}(2;1;-1)$ et $\overrightarrow{AC}(4;2;-2)=2\overrightarrow{AB}$ : oui.
+:meth Montrer que quatre points sont coplanaires ¦ Cherche $s$ et $t$ tels que $\overrightarrow{AD}=s\overrightarrow{AB}+t\overrightarrow{AC}$ : trois équations, deux inconnues. Deux donnent $s$ et $t$, la troisième vérifie.
+@app
+? Deux droites de l'espace sans point commun sont… ¦ parallèles ou non coplanaires ¦ toujours parallèles ¦ perpendiculaires ¦ confondues ¦ Pense aux arêtes d'un cube. ¦ Deux possibilités.
+= $A(2;1;0)$, $B(5;1;4)$. Troisième coordonnée de $\overrightarrow{AB}$ ? ¦ 4 ¦ $z_B-z_A$ ¦ $4-0$
+= $\vec u(2;-1;3)$ et $\vec v(4;-2;m)$ colinéaires. $m$ ? ¦ 6 ¦ Multiplie par 2. ¦ $m=6$.
+? Trois points non alignés définissent… ¦ un unique plan ¦ une droite ¦ deux plans ¦ une infinité de plans ¦ Pourquoi un tabouret à trois pieds ne boite-t-il jamais ? ¦ Un seul plan.
+= Milieu de $A(1;2;3)$ et $B(5;0;9)$ : somme de ses coordonnées ? ¦ 10 ¦ Moyennes. ¦ $3+1+6$.
+@pb Dans un cube ¦ $ABCDEFGH$ est un cube, repère $(A;\overrightarrow{AB},\overrightarrow{AD},\overrightarrow{AE})$. $I$ est le milieu de $[EF]$, $J$ celui de $[BC]$. $G$ est le sommet opposé à $A$.
+- Donne les coordonnées de $I$, $J$ et $G$. ¦ $I(\frac12;0;1)$, $J(1;\frac12;0)$, $G(1;1;1)$. ¦ $E(0;0;1)$, $F(1;0;1)$, $C(1;1;0)$.
+- $(IJ)$ et $(AG)$ sont-elles parallèles ? ¦ $\overrightarrow{IJ}(\frac12;\frac12;-1)$ et $\overrightarrow{AG}(1;1;1)$ : non colinéaires, donc non. ¦ Compare les coordonnées.
+- Se coupent-elles ? ¦ On cherche $t(1;1;1)=(\frac12;0;1)+s(\frac12;\frac12;-1)$. $t=\frac12+\frac s2$ et $t=\frac s2$ : impossible. Elles sont non coplanaires. ¦ Écris un point de chaque droite.
+- Montre que $\overrightarrow{IJ}$ est combinaison de $\overrightarrow{AC}$ et $\overrightarrow{AE}$. Conclus. ¦ $\overrightarrow{IJ}=\frac12\overrightarrow{AC}-\overrightarrow{AE}$ : $(IJ)$ est parallèle au plan $(ACE)$. ¦ $\overrightarrow{AC}(1;1;0)$.
+@plus Le centre du tétraèdre ¦ Dans un tétraèdre $ABCD$, une médiane joint un sommet au centre de gravité de la face opposée. ¦ On trouve un point d'équilibre commun, le **centre de masse**. En physique, c'est le point qui obéit à la deuxième loi de Newton.
+- $G$ est défini par $\overrightarrow{GA}+\overrightarrow{GB}+\overrightarrow{GC}+\overrightarrow{GD}=\vec0$. Exprime $\overrightarrow{AG}$. ¦ $4\overrightarrow{AG}=\overrightarrow{AB}+\overrightarrow{AC}+\overrightarrow{AD}$. ¦ Chasles.
+- $K$ est le centre de gravité de $BCD$. Montre que $\overrightarrow{AG}=\frac34\overrightarrow{AK}$. ¦ $3\overrightarrow{AK}=\overrightarrow{AB}+\overrightarrow{AC}+\overrightarrow{AD}$, d'où le résultat. ¦ $\overrightarrow{KB}+\overrightarrow{KC}+\overrightarrow{KD}=\vec0$.
+- Conclus sur les quatre médianes. ¦ $G$ joue le même rôle pour chaque sommet : les quatre médianes passent par $G$, aux trois quarts en partant du sommet. ¦ Symétrie de la définition.
+- Dans un triangle, la proportion est $\frac23$. Sur un segment, $\frac12$. Et en dimension $n$ ? ¦ $\frac n{n+1}$. ¦ Compte les sommets.

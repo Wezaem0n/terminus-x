@@ -1,0 +1,29 @@
+@intro
+Au XVIᵉ siècle, Cardan et Bombelli cherchent les racines d'une équation du troisième degré. La réponse est $4$, un nombre tout simple, mais la formule passe par $\sqrt{-121}$. Bombelli ose calculer quand même… et ça marche. Les nombres complexes sont nés d'une audace.
+@cours
+## L'ensemble $\mathbb C$
+:def Nombre complexe ¦ $z=a+ib$ avec $a,b$ réels et $i^2=-1$. $a=\text{Re}(z)$, $b=\text{Im}(z)$. $z=z'$ si et seulement si leurs parties réelles et imaginaires sont égales.
+:rem Vocabulaire ¦ $b=0$ : réel. $a=0$ : imaginaire pur. La partie imaginaire est un **réel** : c'est $b$, pas $ib$.
+:meth Calculer ¦ On développe comme d'habitude et on remplace $i^2$ par $-1$. $(2+i)(3-2i)=6-4i+3i+2=8-i$.
+## Conjugué
+:def Conjugué ¦ $\bar z=a-ib$. $z\bar z=a^2+b^2$, réel positif.
+:prop Règles ¦ $\overline{z+z'}=\bar z+\bar z'$, $\overline{zz'}=\bar z\bar z'$, $\overline{z^n}=\bar z^n$. $z$ est réel si $\bar z=z$, imaginaire pur si $\bar z=-z$.
+:meth Diviser ¦ On multiplie en haut et en bas par le conjugué du dénominateur : $\frac1{3+4i}=\frac{3-4i}{25}$.
+:prop Binôme ¦ $(a+b)^n=\sum_{k=0}^n\binom nka^{n-k}b^k$, aussi dans $\mathbb C$.
+:demo Par récurrence ¦ Vrai pour $n=0$. On multiplie $(a+b)^n$ par $a+b$. ¦ Le coefficient de $a^{n+1-k}b^k$ est $\binom nk+\binom n{k-1}$. ¦ C'est $\binom{n+1}k$ par la relation de Pascal.
+@app
+= Partie réelle de $(1+2i)(3-i)$ ? ¦ 5 ¦ Développe. ¦ $3-i+6i+2=5+5i$
+= $i^{2026}$ ? ¦ -1 ¦ Période 4. ¦ $2026=4\times506+2$
+? $\frac1i$ est égal à… ¦ $-i$ ¦ $i$ ¦ $-1$ ¦ $1$ ¦ Multiplie par $-i$. ¦ $i\times(-i)=1$
+= $z=5-12i$. $z\bar z$ ? ¦ 169 ¦ $a^2+b^2$ ¦ $25+144$
+? $z+\bar z$ est toujours… ¦ réel ¦ imaginaire pur ¦ nul ¦ positif ¦ $a+ib+a-ib$ ¦ $2a$
+@pb Équations ¦ Dans $\mathbb C$.
+- Résous $(1+i)z=3-i$. ¦ $z=\frac{(3-i)(1-i)}2=\frac{2-4i}2=1-2i$. ¦ Divise.
+- Résous $2z+\bar z=6+i$. ¦ $3a+ib=6+i$ : $z=2+i$. ¦ Pose $z=a+ib$.
+- Calcule $(1+i)^2$, puis $(1+i)^{10}$. ¦ $2i$, puis $(2i)^5=32i$. ¦ Élève au carré d'abord.
+- Trouve les $z$ tels que $z^2=-3+4i$. ¦ $a^2-b^2=-3$, $2ab=4$ et $a^2+b^2=5$ : $a^2=1$, $b^2=4$, même signe. $z=\pm(1+2i)$. ¦ $|z|^2=|z^2|$ aide.
+@plus Le pari de Bombelli ¦ Pour $x^3=15x+4$, la formule de Cardan donne $x=\sqrt[3]{2+11i}+\sqrt[3]{2-11i}$. ¦ Ce sont les équations du **troisième** degré, pas du second, qui ont imposé les complexes : la solution réelle existe, mais le chemin passe par l'imaginaire.
+- Vérifie que $4$ est solution. ¦ $64=60+4$. ¦ Remplace.
+- Calcule $(2+i)^3$. ¦ $8+12i-6-i=2+11i$. ¦ Binôme.
+- Conclus. ¦ $\sqrt[3]{2+11i}=2+i$, $\sqrt[3]{2-11i}=2-i$ : la somme vaut $4$. ¦ Conjugué.
+- Trouve les autres solutions. ¦ $x^3-15x-4=(x-4)(x^2+4x+1)$ : $-2\pm\sqrt3$. ¦ Factorise par $x-4$.

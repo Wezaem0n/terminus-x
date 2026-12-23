@@ -1,0 +1,28 @@
+@intro
+Une balle lâchée et une balle tirée à l'horizontale, au même moment, de la même hauteur : laquelle touche le sol en premier ? Les deux, en même temps. Le mouvement horizontal et le mouvement vertical s'ignorent. Galilée l'avait compris, et cela suffit à calculer tous les tirs.
+@cours
+## Champ de pesanteur
+:prop Chute libre ¦ Seul le poids agit : $m\vec g=m\vec a$, donc $\vec a=\vec g$, quelle que soit la masse.
+:demo Équations horaires ¦ Axe $y$ vers le haut, départ en $O$, vitesse $v_0$, angle $\alpha$. $a_x=0$, $a_y=-g$. ¦ On intègre : $v_x=v_0\cos\alpha$, $v_y=-gt+v_0\sin\alpha$. ¦ On intègre encore : $x=v_0\cos\alpha\,t$, $y=-\frac12gt^2+v_0\sin\alpha\,t$. ¦ On élimine $t$ : $y=-\frac{g}{2v_0^2\cos^2\alpha}x^2+x\tan\alpha$, une parabole.
+:fig tir
+:prop Énergie ¦ Sans frottement, $\frac12mv^2+mgy$ est constante.
+## Champ électrique uniforme
+:prop Condensateur plan ¦ Entre deux plaques distantes de $d$, sous une tension $U$ : $E=\frac Ud$, champ perpendiculaire aux plaques, de la plaque $+$ vers la plaque $-$.
+:prop Particule chargée ¦ $\vec a=\frac{q\vec E}m$ : même mathématique que la chute libre. Le poids est négligeable devant la force électrique.
+:prop Accélérer ¦ Entre deux plaques, partant du repos : $\frac12mv^2=|q|U$. C'est le principe de l'**accélérateur linéaire**. $1$ eV $=1{,}6\times10^{-19}$ J.
+@app
+= Une pierre lâchée tombe de 20 m, $g=10$. Durée, en s ? ¦ 2 ¦ $h=\frac12gt^2$ ¦ $\sqrt4$
+= Tir à 20 m/s, angle 30°, $g=10$. Temps jusqu'au sommet, en s ? ¦ 1 ¦ $v_y=0$ ¦ $\frac{20\times0{,}5}{10}$
+= $U=100$ V, $d=0{,}02$ m. $E$ en V/m ? ¦ 5000 ¦ $\frac Ud$ ¦ $\frac{100}{0{,}02}$
+? Au sommet d'une trajectoire oblique, la vitesse est… ¦ horizontale et non nulle ¦ nulle ¦ verticale ¦ maximale ¦ $v_y=0$, mais $v_x$ ? ¦ $v_x$ ne change jamais.
+? Un électron entre deux plaques est dévié… ¦ vers la plaque positive ¦ vers la plaque négative ¦ dans le sens de $\vec E$ ¦ pas du tout ¦ $\vec F=-e\vec E$ ¦ Charge négative.
+@pb Coup franc ¦ Un ballon part du sol à $v_0=25$ m/s, angle $20°$, à $25$ m du but. Le mur, haut de $2{,}2$ m, est à $9{,}15$ m. La barre est à $2{,}44$ m. $g=9{,}8$ m·s⁻².
+- Établis la trajectoire. ¦ $y=-\frac{9{,}8}{2\times625\times0{,}883}x^2+0{,}364x=-0{,}00888x^2+0{,}364x$. ¦ Deux intégrations, puis élimine $t$.
+- Passe-t-il au-dessus du mur ? ¦ $y(9{,}15)=-0{,}743+3{,}330\approx2{,}59$ m : oui. ¦ Remplace $x$.
+- Est-il cadré ? ¦ $y(25)=-5{,}55+9{,}10\approx3{,}55$ m : non, il passe au-dessus. ¦ Compare à la barre.
+- Que devient la réponse avec l'air ? ¦ Les frottements ralentissent le ballon : il retombe plus tôt. La rotation (effet Magnus) peut aussi le faire plonger ou tourner. ¦ Quelles forces a-t-on oubliées ?
+@plus Le chasseur et le singe ¦ Un singe est accroché à une branche. Le chasseur vise le singe **en ligne droite**. Au moment du tir, le singe se laisse tomber. ¦ Expérience de cours célèbre. Dans un référentiel en chute libre, la pesanteur disparaît : c'est l'idée qui a mené Einstein à la **relativité générale**.
+- Le singe est à une distance horizontale $D$ et à la hauteur $H$. Que vaut $\tan\alpha$ ? ¦ $\frac HD$. ¦ On vise droit sur lui.
+- Quand la flèche arrive-t-elle à $x=D$ ? À quelle hauteur ? ¦ $t=\frac D{v_0\cos\alpha}$, $y=D\tan\alpha-\frac12gt^2=H-\frac12gt^2$. ¦ Équations horaires.
+- Et le singe au même instant ? ¦ $H-\frac12gt^2$ : il est touché, quelle que soit la vitesse (tant que la flèche l'atteint avant le sol). ¦ Chute libre.
+- Explique sans calcul. ¦ Vus depuis un référentiel en chute libre, le singe est immobile et la flèche va tout droit. ¦ Tous tombent de la même façon.

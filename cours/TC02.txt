@@ -1,0 +1,31 @@
+@intro
+Combien de sucre dans ce sirop, de fer dans ce comprimé, d'ions dans cette eau ? On peut le savoir **sans rien détruire**, en mesurant une grandeur physique qui dépend de la concentration : une couleur, une conductivité, un pH.
+@cours
+## pH
+:def pH ¦ $\text{pH}=-\log\frac{[\text H_3\text O^+]}{c^0}$, avec $c^0=1$ mol/L. Donc $[\text H_3\text O^+]=c^010^{-\text{pH}}$.
+:rem Échelle logarithmique ¦ Une unité de pH, c'est un facteur $10$.
+## Absorbance et conductivité
+:prop Beer-Lambert ¦ $A=\varepsilon\ell c$ : l'absorbance est proportionnelle à la concentration, si la solution est assez diluée.
+:fig beer
+:prop Kohlrausch ¦ La conductivité $\sigma=\sum\lambda_i[X_i]$ (en S·m⁻¹, avec les concentrations en **mol·m⁻³**). Pour un seul soluté dilué : $\sigma=kc$.
+:meth Dosage par étalonnage ¦ On mesure plusieurs solutions connues, on trace la droite, on lit la concentration inconnue. La mesure doit tomber **dans** la gamme.
+## Gaz et spectres
+:prop Gaz ¦ $n=\frac{PV}{RT}$ : suivre une pression, c'est compter des molécules.
+:prop Spectroscopies ¦ **UV-visible** : la longueur d'onde du maximum aide à identifier et sert au dosage. **Infrarouge** : les bandes révèlent les liaisons ($\text{C=O}$ vers $1\,700$ cm⁻¹, $\text{O-H}$ large vers $3\,300$ cm⁻¹).
+@app
+= $[\text H_3\text O^+]=10^{-3}$ mol/L. pH ? ¦ 3 ¦ $-\log$ ¦ $3$
+? Le pH passe de 5 à 3. La concentration en $\text H_3\text O^+$ est… ¦ multipliée par 100 ¦ divisée par 100 ¦ multipliée par 2 ¦ divisée par 2 ¦ Deux unités. ¦ $10^2$
+= $A=0{,}60$ pour $c=3{,}0$ mmol/L. $c$ pour $A=0{,}50$, en mmol/L ? ¦ 2.5 ¦ Proportionnalité. ¦ $3{,}0\times\frac{0{,}50}{0{,}60}$
+? Dans la loi de Kohlrausch, les concentrations sont en… ¦ mol/m³ ¦ mol/L ¦ g/L ¦ mol/kg ¦ Unités SI. ¦ 1 mol/L = 1000 mol/m³.
+? L'absorbance sort de la gamme d'étalonnage. Que faire ? ¦ Diluer et recommencer ¦ Prolonger la droite ¦ Changer de couleur ¦ Doubler la mesure ¦ La droite n'est garantie que dans la gamme. ¦ Puis tenir compte de la dilution.
+@pb Un sérum physiologique ¦ L'étiquette indique $0{,}9\,\%$ : $9{,}0$ g de $\text{NaCl}$ par litre ($M=58{,}5$ g/mol). On dilue $20$ fois et on mesure $\sigma=0{,}096$ S/m. $\lambda(\text{Na}^+)=5{,}0$ et $\lambda(\text{Cl}^-)=7{,}6$ mS·m²/mol.
+- Concentration annoncée ? ¦ $\frac{9{,}0}{58{,}5}=0{,}154$ mol/L. ¦ $\frac{c_m}M$
+- Concentration de la solution diluée d'après la mesure ? ¦ $\frac{0{,}096}{12{,}6\times10^{-3}}=7{,}6$ mol/m³ $=7{,}6\times10^{-3}$ mol/L. ¦ $\sigma=(\lambda_1+\lambda_2)c$
+- Et celle du sérum ? ¦ $\times20$ : $0{,}152$ mol/L. ¦ Remonte la dilution.
+- Écart relatif ? Conclus. ¦ $\frac{0{,}002}{0{,}154}\approx1\,\%$ : cohérent avec l'étiquette, aux incertitudes près. ¦ Compare.
+- Pourquoi avoir dilué ? ¦ La loi de Kohlrausch n'est valable qu'en solution diluée. ¦ Domaine de validité.
+@plus Deux colorants, une seule cuve ¦ Un sirop vert contient un colorant bleu $B$ et un jaune $J$. Les absorbances s'ajoutent. ¦ Résoudre un système pour séparer des mélanges : c'est la **chimiométrie**, utilisée pour l'oxygène du sang (oxymètre au doigt).
+- Pourquoi faut-il deux longueurs d'onde ? ¦ Deux inconnues : il faut deux équations. ¦ Compte les inconnues.
+- À $630$ nm, seul $B$ absorbe : $A=0{,}50$, $\varepsilon_B\ell=1{,}0\times10^5$ L/mol. $[B]$ ? ¦ $5{,}0\times10^{-6}$ mol/L. ¦ Beer-Lambert.
+- À $430$ nm : $A=0{,}65$, $\varepsilon_B\ell=1{,}0\times10^4$, $\varepsilon_J\ell=2{,}0\times10^4$. $[J]$ ? ¦ $0{,}65-0{,}05=0{,}60$ : $3{,}0\times10^{-5}$ mol/L. ¦ Retire la part de $B$.
+- Dans quel cas la méthode échoue-t-elle ? ¦ Si les deux spectres sont proportionnels : les deux équations disent la même chose. ¦ Système non inversible.

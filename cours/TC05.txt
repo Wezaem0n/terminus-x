@@ -1,0 +1,31 @@
+@intro
+Ötzi, l'homme des glaces, est mort il y a environ 5 300 ans. Personne n'était là pour noter la date, mais ses atomes de carbone 14 ont compté. Chaque noyau radioactif se désintègre au hasard ; ensemble, ils forment une horloge.
+@cours
+## Noyaux instables
+:prop Diagramme (N, Z) ¦ Les noyaux stables sont près de $N=Z$ jusqu'à $Z\approx20$, puis demandent plus de neutrons. Les autres se transforment.
+:def Radioactivités ¦ $\alpha$ : émission de ${}^4_2\text{He}$. $\beta^-$ : électron ${}^{\ 0}_{-1}\text e$ (un neutron devient proton). $\beta^+$ : positon ${}^0_1\text e$. Souvent accompagnées de rayonnement $\gamma$.
+:prop Lois de conservation ¦ Le nombre de nucléons $A$ et la charge $Z$ se conservent.
+:ex Désintégration $\beta^-$ du carbone 14 ? ¦ ${}^{14}_{\ 6}\text C\to{}^{14}_{\ 7}\text N+{}^{\ 0}_{-1}\text e$ (et un antineutrino).
+## Loi de décroissance
+:prop Loi ¦ $N(t)=N_0\text e^{-\lambda t}$, où $\lambda$ est la constante radioactive (s⁻¹). L'**activité** $A=-\frac{dN}{dt}=\lambda N$ est en becquerels (désintégrations par seconde).
+:demo Démonstration ¦ Pendant $dt$, chaque noyau a la probabilité $\lambda dt$ de se désintégrer. ¦ $dN=-\lambda N\,dt$, donc $N'=-\lambda N$. ¦ $N=N_0\text e^{-\lambda t}$.
+:def Demi-vie ¦ $t_{1/2}=\frac{\ln2}\lambda$. Après $n$ demi-vies, il reste $\frac{N_0}{2^n}$.
+:fig decroit
+:prop Dater ¦ $t=\frac{t_{1/2}}{\ln2}\ln\frac{A_0}A$. On choisit un noyau dont la demi-vie est du même ordre que l'âge.
+@app
+= Demi-vie 8 jours. Fraction restante après 24 jours ? ¦ 0.125 ¦ Trois demi-vies. ¦ $\frac18$
+? ${}^{238}_{\ 92}\text U$ émet une particule $\alpha$. Il devient… ¦ ${}^{234}_{\ 90}\text{Th}$ ¦ ${}^{238}_{\ 93}\text{Np}$ ¦ ${}^{234}_{\ 92}\text U$ ¦ ${}^{236}_{\ 90}\text{Th}$ ¦ $A-4$, $Z-2$ ¦ Conservation.
+? Un noyau de carbone 14 a déjà vécu 10 000 ans. Sa probabilité de se désintégrer demain est… ¦ la même qu'au premier jour ¦ plus grande ¦ plus petite ¦ égale à 1 ¦ Un noyau ne vieillit pas. ¦ Loi sans mémoire.
+= $\lambda=10^{-3}$ s⁻¹, $N=5\times10^6$ noyaux. Activité, en Bq ? ¦ 5000 ¦ $\lambda N$ ¦ $5\times10^3$
+? Pour dater une roche de 2 milliards d'années, le carbone 14 ($5\,730$ ans)… ¦ ne convient pas : il n'en reste plus ¦ est idéal ¦ convient avec un grand échantillon ¦ donne le double ¦ Combien de demi-vies ? ¦ On prend le potassium 40 ou l'uranium.
+@pb La scintigraphie ¦ On injecte du technétium 99m, demi-vie $6{,}0$ h, activité $A_0=600$ MBq. Il émet un rayonnement $\gamma$.
+- Calcule $\lambda$. ¦ $\frac{\ln2}{6{,}0\times3600}=3{,}2\times10^{-5}$ s⁻¹. ¦ Secondes.
+- Combien de noyaux injectés ? ¦ $\frac{A_0}\lambda=1{,}9\times10^{13}$. ¦ $A=\lambda N$
+- Quelle masse ($M=99$ g/mol) ? ¦ $\frac{1{,}87\times10^{13}}{6{,}02\times10^{23}}\times99\approx3{,}1\times10^{-9}$ g. ¦ Passe par les moles.
+- Activité après $24$ h ? ¦ $\frac{600}{2^4}=37{,}5$ MBq. ¦ Quatre demi-vies.
+- Pourquoi cet isotope est-il bien choisi ? ¦ Les $\gamma$ sortent du corps et sont détectables, la demi-vie est assez longue pour l'examen et assez courte pour limiter l'irradiation. ¦ Pense au patient et au détecteur.
+@plus L'horloge sans date de départ ¦ Pour une roche, on ignore souvent $N_0$. L'uranium 238 (demi-vie $4{,}47$ milliards d'années) finit en plomb 206. On suppose qu'il n'y avait pas de plomb au départ. ¦ En 1956, **Clair Patterson** a daté ainsi la Terre : $4{,}55$ milliards d'années. Il a aussi découvert la pollution mondiale au plomb.
+- Exprime le nombre d'atomes de plomb $P$ en fonction de $U(t)$. ¦ $P=U_0-U=U(\text e^{\lambda t}-1)$. ¦ Ce qui a disparu est devenu du plomb.
+- Déduis-en l'âge. ¦ $t=\frac1\lambda\ln\left(1+\frac PU\right)$ : plus besoin de $U_0$. ¦ Isole l'exponentielle.
+- On mesure $\frac PU=0{,}50$. Âge ? ¦ $\frac{4{,}47}{\ln2}\ln1{,}5\approx2{,}6$ milliards d'années. ¦ Remplace.
+- Si la roche a perdu du plomb, l'âge trouvé est-il trop grand ou trop petit ? Comment vérifier ? ¦ Trop petit. On compare avec l'horloge uranium 235 – plomb 207 : les deux doivent donner le même âge. ¦ $P$ est sous-estimé.

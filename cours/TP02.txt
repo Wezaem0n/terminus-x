@@ -1,0 +1,29 @@
+@intro
+Dans une voiture à vitesse constante, tu ne sens rien. Au démarrage, au freinage et **dans les virages**, tu sens quelque chose. Ce que ton corps détecte n'est pas la vitesse : c'est l'accélération.
+@cours
+## Trois vecteurs
+:def Position, vitesse, accélération ¦ $\overrightarrow{OM}(x;y;z)$, $\vec v=\frac{d\overrightarrow{OM}}{dt}$ de coordonnées $(\dot x;\dot y;\dot z)$, $\vec a=\frac{d\vec v}{dt}$ de coordonnées $(\ddot x;\ddot y;\ddot z)$. $v$ en m·s⁻¹, $a$ en m·s⁻².
+:rem Accélérer n'est pas aller plus vite ¦ $\vec a$ mesure tout changement du **vecteur** vitesse : sa valeur ou sa direction.
+## Mouvements à connaître
+:prop Rectiligne ¦ Uniforme : $\vec a=\vec0$, $x=v_0t+x_0$. Uniformément accéléré : $a$ constante, $v=at+v_0$, $x=\frac12at^2+v_0t+x_0$.
+:prop Repère de Frenet ¦ Sur un cercle de rayon $R$ : $\vec a=\frac{dv}{dt}\vec t+\frac{v^2}R\vec n$. $\vec t$ est tangent, dans le sens du mouvement, et $\vec n$ pointe vers le centre.
+:prop Circulaire uniforme ¦ $v$ constante, mais $\vec a$ n'est pas nulle : elle est **centripète**, de valeur $\frac{v^2}R$.
+:fig frenet
+:meth Des coordonnées à la nature du mouvement ¦ On dérive deux fois. $\vec a\cdot\vec v>0$ : accéléré. $<0$ : ralenti. $=0$ : uniforme.
+@app
+= $x=2t^2+3t$ (m, s). Vitesse à $t=2$ s, en m/s ? ¦ 11 ¦ Dérive. ¦ $4t+3$
+= Même mouvement. Accélération, en m/s² ? ¦ 4 ¦ Dérive encore. ¦ Constante.
+= Virage de rayon 50 m à 10 m/s. Accélération, en m/s² ? ¦ 2 ¦ $\frac{v^2}R$ ¦ $\frac{100}{50}$
+? Un manège tourne à vitesse constante. L'accélération d'un cheval est… ¦ dirigée vers le centre ¦ nulle ¦ dirigée vers l'extérieur ¦ tangente au cercle ¦ La direction de $\vec v$ change. ¦ Centripète.
+= De 0 à 108 km/h en 6,0 s, accélération constante, en m/s² ? ¦ 5 ¦ Convertis : 30 m/s. ¦ $\frac{30}6$
+@pb Un drone ¦ Ses coordonnées : $x=3{,}0\,t$ et $y=-0{,}50\,t^2+4{,}0\,t$, en mètres et secondes.
+- Coordonnées de $\vec v$ et $\vec a$ ? ¦ $\vec v(3{,}0\,;-1{,}0t+4{,}0)$, $\vec a(0\,;-1{,}0)$. ¦ Dérive.
+- Valeur de la vitesse à $t=0$ ? ¦ $\sqrt{9+16}=5{,}0$ m/s. ¦ Norme.
+- Quand atteint-il son altitude maximale ? Laquelle ? ¦ $v_y=0$ : $t=4{,}0$ s, $y=8{,}0$ m. ¦ Que vaut $v_y$ au sommet ?
+- Équation de la trajectoire ? ¦ $t=\frac x3$ : $y=-\frac{x^2}{18}+\frac{4x}3$ : une parabole. ¦ Élimine $t$.
+- Le mouvement est-il accéléré à $t=1$ s ? ¦ $\vec a\cdot\vec v=-1{,}0\times3{,}0<0$ : ralenti. ¦ Produit scalaire.
+@plus D'où vient $\frac{v^2}R$ ? ¦ Un point tourne sur un cercle de rayon $R$ : $x=R\cos(\omega t)$, $y=R\sin(\omega t)$. ¦ On obtient sans dessin un résultat qui a occupé **Huygens**. En MPSI, la même méthode donne l'accélération en coordonnées polaires.
+- Calcule $\vec v$ et sa norme. ¦ $(-R\omega\sin\omega t;R\omega\cos\omega t)$, $v=R\omega$. ¦ Composée.
+- Montre que $\vec v\perp\overrightarrow{OM}$. ¦ $-R^2\omega\sin\cos+R^2\omega\cos\sin=0$. ¦ Produit scalaire.
+- Calcule $\vec a$. ¦ $-\omega^2\overrightarrow{OM}$ : vers le centre, de norme $R\omega^2=\frac{v^2}R$. ¦ Dérive encore.
+- Retrouve $\vec v\perp\overrightarrow{OM}$ en dérivant $\overrightarrow{OM}\cdot\overrightarrow{OM}=R^2$. ¦ $2\vec v\cdot\overrightarrow{OM}=0$. De même, si $v$ est constante, $\vec a\perp\vec v$. ¦ Une constante a une dérivée nulle.

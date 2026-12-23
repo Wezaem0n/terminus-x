@@ -1,0 +1,31 @@
+@intro
+La marée, le son, la lumière, la durée des jours : tout ce qui se répète peut se décrire avec des sinus. Et leur dérivée est… un autre sinus, un peu décalé. C'est pour cela qu'ils sont partout en physique.
+@cours
+## Fonctions
+:def Sinus et cosinus ¦ $\cos x$ et $\sin x$ sont l'abscisse et l'ordonnée du point du cercle trigonométrique associé à $x$. Pour tout $x$ : $\cos^2x+\sin^2x=1$.
+:prop Symétries ¦ $\cos$ est **paire** : $\cos(-x)=\cos x$. $\sin$ est **impaire** : $\sin(-x)=-\sin x$. Toutes deux sont **périodiques** de période $2\pi$. On les étudie sur $[0;\pi]$.
+:fig sincos
+## Dérivées
+:prop Formules ¦ $\sin'=\cos$, $\cos'=-\sin$. Plus généralement $(\sin u)'=u'\cos u$ et $(\cos u)'=-u'\sin u$.
+:prop Une limite utile ¦ $\frac{\sin x}x\to1$ quand $x\to0$ : c'est le nombre dérivé de $\sin$ en $0$. En physique, on écrit $\sin\theta\approx\theta$ pour les petits angles (en radians).
+:prop Variations ¦ Sur $[0;\pi]$, $\cos$ décroît de $1$ à $-1$. $\sin$ croît sur $[0;\frac\pi2]$ puis décroît.
+## Équations et inéquations
+:prop Équations ¦ $\cos x=\cos a$ : $x=a+2k\pi$ ou $x=-a+2k\pi$. $\sin x=\sin a$ : $x=a+2k\pi$ ou $x=\pi-a+2k\pi$.
+:ex Résous $\sin x\geq\frac12$ sur $[0;2\pi]$. ¦ Sur le cercle, au-dessus de la hauteur $\frac12$ : $x\in[\frac\pi6;\frac{5\pi}6]$.
+@app
+? La dérivée de $\cos(3x)$ est… ¦ $-3\sin(3x)$ ¦ $3\sin(3x)$ ¦ $-\sin(3x)$ ¦ $-3\cos(3x)$ ¦ $-u'\sin u$ ¦ $u'=3$.
+= $\lim_{x\to0}\frac{\sin(5x)}x$ ? ¦ 5 ¦ $5\times\frac{\sin5x}{5x}$ ¦ $5\times1$
+= Combien de solutions a $\cos x=\frac12$ sur $[0;2\pi]$ ? ¦ 2 ¦ Cercle. ¦ $\frac\pi3$ et $\frac{5\pi}3$.
+? $x\mapsto\sin x\cos x$ est… ¦ impaire ¦ paire ¦ ni paire ni impaire ¦ constante ¦ Remplace $x$ par $-x$. ¦ $-\sin x\cos x$.
+= Période de $\sin(2\pi x)$ ? ¦ 1 ¦ Ajoute 1 à $x$. ¦ $\sin(2\pi x+2\pi)=\sin(2\pi x)$.
+? $\lim_{x\to+\infty}\cos x$… ¦ n'existe pas ¦ vaut $0$ ¦ vaut $1$ ¦ vaut $+\infty$ ¦ Elle oscille. ¦ Elle ne se stabilise jamais.
+@pb Étude complète ¦ $f(x)=\sin x(1+\cos x)$ sur $\mathbb R$.
+- Pourquoi peut-on l'étudier sur $[0;\pi]$ ? ¦ Elle est $2\pi$-périodique et impaire. ¦ Parité, période.
+- Montre que $f'(x)=2\cos^2x+\cos x-1$. ¦ $\cos x(1+\cos x)-\sin^2x$, puis $\sin^2x=1-\cos^2x$. ¦ Produit.
+- Factorise $f'$. ¦ Racines du trinôme $2X^2+X-1$ : $\frac12$ et $-1$. $f'(x)=(2\cos x-1)(\cos x+1)$. ¦ Pose $X=\cos x$.
+- Trouve le maximum sur $[0;\pi]$. ¦ $\cos x+1\geq0$ : le signe est celui de $2\cos x-1$. Maximum en $\frac\pi3$ : $\frac{\sqrt3}2\times\frac32=\frac{3\sqrt3}4$. ¦ Quand $\cos x=\frac12$ ?
+@plus Le plus grand triangle ¦ Un triangle isocèle est inscrit dans un cercle de rayon $1$. Quelle forme donne la plus grande aire ? ¦ Ce sont les problèmes **isopérimétriques** : à contrainte donnée, la forme optimale est souvent la plus symétrique.
+- $\theta$ est l'angle au centre entre le sommet opposé et un point de la base. Avec le centre $O$, la hauteur est $1+\cos x$ où $x=\pi-\theta$, et la demi-base est $\sin x$. Donne l'aire. ¦ $\sin x(1+\cos x)$. ¦ Demi-base fois hauteur.
+- Pour quel $x$ est-elle maximale ? ¦ D'après le problème précédent, $x=\frac\pi3$. ¦ Tu l'as déjà étudiée.
+- Quel est ce triangle ? ¦ Demi-base $\frac{\sqrt3}2$, hauteur $\frac32$, côté $\sqrt{\frac34+\frac94}=\sqrt3$ : la base vaut aussi $\sqrt3$. Il est équilatéral. ¦ Calcule un côté.
+- Pourquoi un triangle non isocèle ne peut-il pas faire mieux ? ¦ À base fixée, on augmente la hauteur en plaçant le sommet au milieu du grand arc : le triangle devient isocèle. ¦ Fixe la base.

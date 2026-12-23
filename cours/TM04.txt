@@ -1,0 +1,30 @@
+@intro
+« L'inflation ralentit » ne veut pas dire que les prix baissent : ils montent, mais moins vite. Dans cette phrase il y a une fonction, sa dérivée et la dérivée de sa dérivée. Savoir de quoi on parle, c'est comprendre ce chapitre.
+@cours
+## Dérivée d'une composée
+:prop Formule ¦ $(g\circ u)'=u'\times(g'\circ u)$. En particulier : $(\text e^u)'=u'\text e^u$, $(u^n)'=nu'u^{n-1}$, $(\sqrt u)'=\frac{u'}{2\sqrt u}$ (là où $u>0$).
+:ex Dérive $f(x)=\sqrt{x^2+1}$. ¦ $u=x^2+1$, $u'=2x$ : $f'(x)=\frac{2x}{2\sqrt{x^2+1}}=\frac x{\sqrt{x^2+1}}$.
+## Convexité
+:def Convexe, concave ¦ $f$ est **convexe** sur $I$ si sa courbe est en dessous de toutes ses sécantes (entre les deux points). Elle est **concave** si elle est au-dessus.
+:fig convexe
+:prop Caractérisations ¦ Pour $f$ deux fois dérivable sur $I$, il y a équivalence entre : $f$ convexe ; $f'$ croissante ; $f''\geq0$ ; la courbe est **au-dessus de ses tangentes**.
+:demo $f''\geq0$ ⇒ au-dessus des tangentes ¦ Soit $a\in I$ et $g(x)=f(x)-f'(a)(x-a)-f(a)$, l'écart à la tangente. ¦ $g'(x)=f'(x)-f'(a)$. Comme $f'$ est croissante, $g'\leq0$ avant $a$ et $g'\geq0$ après. ¦ $g$ a donc un minimum en $a$, qui vaut $g(a)=0$ : $g\geq0$.
+:prop Une inégalité gratuite ¦ $\exp$ est convexe et sa tangente en $0$ est $y=x+1$, donc $\text e^x\geq x+1$ pour tout $x$.
+:def Point d'inflexion ¦ Point où la courbe traverse sa tangente. Pour $f$ deux fois dérivable, c'est là où $f''$ s'annule **en changeant de signe**.
+:rem Piège ¦ $f(x)=x^4$ : $f''(0)=0$, mais $f''$ ne change pas de signe. Pas d'inflexion.
+@app
+? La dérivée de $\text e^{x^2}$ est… ¦ $2x\text e^{x^2}$ ¦ $\text e^{x^2}$ ¦ $\text e^{2x}$ ¦ $x^2\text e^{x^2-1}$ ¦ $u=x^2$ ¦ $u'\text e^u$.
+= $f(x)=(3x-1)^4$. Calcule $f'(1)$. ¦ 96 ¦ $nu'u^{n-1}$ ¦ $4\times3\times2^3=96$.
+= $f(x)=x^3-6x^2$. Abscisse du point d'inflexion ? ¦ 2 ¦ $f''(x)=0$ ¦ $6x-12$ change de signe en $2$.
+? $f'$ est décroissante sur $I$. Alors $f$ est… ¦ concave ¦ convexe ¦ décroissante ¦ négative ¦ $f''\leq0$ ¦ Rien à voir avec le sens de variation de $f$.
+? « Le chômage augmente de moins en moins vite » : la fonction chômage est… ¦ croissante et concave ¦ croissante et convexe ¦ décroissante et convexe ¦ décroissante et concave ¦ $f'>0$ et $f'$ diminue. ¦ $f''<0$.
+@pb Une épidémie ¦ Le nombre de malades, en milliers, après $t$ semaines est $f(t)=t^2\text e^{-t}\times10$ pour $t\geq0$.
+- Montre que $f'(t)=10t(2-t)\text e^{-t}$. ¦ $10(2t\text e^{-t}-t^2\text e^{-t})$, puis on factorise. ¦ Produit.
+- Quand le pic est-il atteint ? Combien de malades ? ¦ En $t=2$ : $40\text e^{-2}\approx5{,}41$, soit environ $5\,400$. ¦ Signe de $2-t$.
+- On donne $f''(t)=10(t^2-4t+2)\text e^{-t}$. Trouve les points d'inflexion. ¦ $\Delta=8$ : $t=2\pm\sqrt2$, soit $0{,}59$ et $3{,}41$, avec changement de signe. ¦ Le signe est celui du trinôme.
+- Que se passe-t-il à $t\approx0{,}59$ pour l'épidémie ? ¦ Elle progresse encore, mais elle commence à ralentir : la vitesse de contagion est maximale. ¦ $f'$ passe par un maximum.
+@plus Moyenne et convexité ¦ Si $f$ est convexe, alors $f\left(\frac{a+b}2\right)\leq\frac{f(a)+f(b)}2$. ¦ Généralisée à $n$ nombres, c'est l'**inégalité de Jensen**, une star des oraux.
+- Explique l'inégalité avec un dessin. ¦ À gauche, la hauteur de la courbe au milieu. À droite, celle de la sécante. La courbe est en dessous. ¦ Que vaut la sécante au milieu ?
+- Applique-la à $f(x)=x^2$. ¦ $\left(\frac{a+b}2\right)^2\leq\frac{a^2+b^2}2$. ¦ Remplace.
+- Applique-la à $\exp$, avec $x=\text e^a$ et $y=\text e^b$. ¦ $\sqrt{xy}\leq\frac{x+y}2$ : la moyenne géométrique ne dépasse pas la moyenne arithmétique. ¦ $\text e^{(a+b)/2}=\sqrt{\text e^a\text e^b}$.
+- Parmi les rectangles de périmètre $20$, lequel a la plus grande aire ? ¦ $x+y=10$, donc $\sqrt{xy}\leq5$ et $xy\leq25$, atteint pour $x=y=5$ : le carré. ¦ Utilise l'inégalité précédente.

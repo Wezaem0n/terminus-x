@@ -1,0 +1,28 @@
+@intro
+En janvier 1610, Galilée pointe vers Jupiter un tube avec deux lentilles. Il voit quatre petits points qui changent de place chaque nuit : des lunes. La Terre n'est donc pas le centre de tout. Voici comment marche ce tube.
+@cours
+## La lunette afocale
+:def Deux lentilles ¦ **Objectif** $L_1$ : grande distance focale $f'_1$, tourné vers l'astre. **Oculaire** $L_2$ : petite distance focale $f'_2$, près de l'œil.
+:def Afocale ¦ Le foyer image de $L_1$ coïncide avec le foyer objet de $L_2$. Un objet à l'infini donne une image à l'infini : l'œil regarde sans se fatiguer. Longueur : $f'_1+f'_2$.
+:fig lunette
+:prop Parcours ¦ L'objectif donne une image intermédiaire $A_1B_1$ dans le plan focal commun. L'oculaire sert de loupe pour la regarder.
+## Grossissement
+:def Grossissement ¦ $G=\frac{\theta'}\theta$ : angle sous lequel on voit l'image, divisé par l'angle à l'œil nu.
+:demo $G=\frac{f'_1}{f'_2}$ ¦ Dans le triangle $O_1F'_1B_1$ : $\tan\theta=\frac{A_1B_1}{f'_1}\approx\theta$. ¦ Dans le triangle $O_2F_2B_1$ : $\tan\theta'=\frac{A_1B_1}{f'_2}\approx\theta'$. ¦ Le rapport : $G=\frac{f'_1}{f'_2}$.
+:rem Grossir ne suffit pas ¦ Le diamètre de l'objectif compte plus : il fixe la quantité de lumière et les détails visibles, limités par la diffraction. L'image est renversée.
+@app
+= $f'_1=900$ mm, $f'_2=10$ mm. $G$ ? ¦ 90 ¦ $\frac{f'_1}{f'_2}$ ¦ $90$
+= Même lunette. Longueur, en cm ? ¦ 91 ¦ $f'_1+f'_2$ ¦ $910$ mm
+? Pour grossir plus, on choisit un oculaire… ¦ de distance focale plus petite ¦ de distance focale plus grande ¦ plus large ¦ plus loin ¦ $f'_2$ au dénominateur. ¦ $G$ augmente.
+? L'image finale d'une lunette afocale se forme… ¦ à l'infini ¦ sur la rétine de l'objectif ¦ au foyer de l'objectif ¦ à 25 cm ¦ Les rayons sortent parallèles. ¦ L'œil est au repos.
+? L'image intermédiaire se trouve… ¦ dans le plan focal image de l'objectif ¦ sur l'oculaire ¦ à l'infini ¦ devant l'objectif ¦ Objet à l'infini. ¦ Au foyer $F'_1$.
+@pb Voir les cratères ¦ Un œil distingue deux points séparés d'un angle de $3{,}0\times10^{-4}$ rad. Lunette : $f'_1=1{,}20$ m, $f'_2=20$ mm, objectif de $8{,}0$ cm. La Lune est à $3{,}84\times10^5$ km.
+- Plus petit détail visible à l'œil nu sur la Lune ? ¦ $3{,}0\times10^{-4}\times3{,}84\times10^5\approx115$ km. ¦ Angle fois distance.
+- Et avec la lunette, si seul le grossissement comptait ? ¦ $G=60$ : environ $1{,}9$ km. ¦ Divise par $G$.
+- La diffraction limite l'angle à $1{,}22\frac\lambda D$, avec $\lambda=550$ nm. Calcule. ¦ $8{,}4\times10^{-6}$ rad. ¦ $D$ est le diamètre de l'objectif.
+- Laquelle des deux limites compte ici ? ¦ Derrière la lunette, l'œil sépare $\frac{3{,}0\times10^{-4}}{60}=5{,}0\times10^{-6}$ rad, mieux que la diffraction. C'est donc la diffraction qui limite, à $8{,}4\times10^{-6}$ rad, soit $3{,}2$ km sur la Lune. ¦ Prends la plus grande des deux.
+@plus Quel télescope choisir ? ¦ Un vendeur propose une lunette de $6$ cm de diamètre, « grossissement $675$ ». ¦ La **limite de diffraction** explique la course aux grands miroirs : $39$ m pour l'ELT, en construction au Chili.
+- Plus petit angle séparable avec $D=6$ cm ? ¦ $1{,}22\times\frac{550\times10^{-9}}{0{,}06}\approx1{,}1\times10^{-5}$ rad. ¦ Diffraction.
+- Quel grossissement suffit pour que l'œil en profite ? ¦ $\frac{3{,}0\times10^{-4}}{1{,}1\times10^{-5}}\approx27$. En pratique on va jusqu'à $2$ fois le diamètre en mm, soit $120$. ¦ Résolution de l'œil.
+- Que voit-on à $675$ ? ¦ Une image très sombre et floue : on agrandit la tache de diffraction, pas les détails. ¦ Y a-t-il plus d'information ?
+- Et la lumière reçue ? Compare à un œil (pupille $6$ mm). ¦ $\left(\frac{60}6\right)^2=100$ fois plus : c'est là le vrai gain, voir des astres peu lumineux. ¦ Rapport des surfaces.

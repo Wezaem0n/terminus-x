@@ -1,0 +1,31 @@
+@intro
+Tu réponds au hasard à un QCM de 10 questions. Quelle chance d'avoir la moyenne ? Chaque question est un petit pari, toujours le même, et indépendant des autres. Quand on compte les succès, une seule loi apparaît : la **loi binomiale**.
+@cours
+## Schéma de Bernoulli
+:def Épreuve de Bernoulli ¦ Expérience à deux issues : succès (probabilité $p$) ou échec ($1-p$). La variable qui vaut $1$ ou $0$ suit la **loi de Bernoulli** : espérance $p$, variance $p(1-p)$.
+:def Schéma de Bernoulli ¦ Répétition de $n$ épreuves de Bernoulli identiques et **indépendantes**.
+:prop Épreuves indépendantes ¦ La probabilité d'une liste d'issues est le produit des probabilités.
+## Loi binomiale
+:prop $\mathcal B(n,p)$ ¦ $X$, nombre de succès d'un schéma de Bernoulli : $P(X=k)=\binom nkp^k(1-p)^{n-k}$.
+:demo La formule ¦ Une liste avec $k$ succès et $n-k$ échecs a pour probabilité $p^k(1-p)^{n-k}$. ¦ Il y a autant de telles listes que de façons de placer les $k$ succès parmi $n$ places : $\binom nk$. ¦ Elles s'excluent : on additionne.
+:fig binom
+:prop Espérance ¦ $E(X)=np$ et $V(X)=np(1-p)$, $\sigma(X)=\sqrt{np(1-p)}$.
+:meth Rédiger ¦ « On répète $n$ fois, de façon identique et indépendante, une épreuve à deux issues. $X$ compte les succès, donc $X$ suit $\mathcal B(n,p)$. » Ces trois arguments sont attendus.
+:prop Au moins un ¦ $P(X\geq1)=1-(1-p)^n$.
+:ex Combien de lancers de dé pour avoir au moins un six avec plus de $90\,\%$ de chances ? ¦ $1-\left(\frac56\right)^n>0{,}9$, donc $n>\frac{\ln0{,}1}{\ln(5/6)}\approx12{,}6$ : $13$ lancers.
+@app
+= $X$ suit $\mathcal B(20;0{,}3)$. $E(X)$ ? ¦ 6 ¦ $np$ ¦ $20\times0{,}3$
+= $X$ suit $\mathcal B(4;0{,}5)$. $P(X=2)$ ? ¦ 0.375 ¦ $\binom42=6$ ¦ $\frac6{16}$
+? Tirer 5 cartes sans remise et compter les as : loi binomiale ? ¦ Non, les tirages ne sont pas indépendants ¦ Oui, $n=5$ ¦ Oui, $p=\frac1{13}$ ¦ Non, il y a plus de deux issues ¦ Sans remise. ¦ La composition change à chaque tirage.
+= $X$ suit $\mathcal B(100;0{,}2)$. $\sigma(X)$ ? ¦ 4 ¦ $\sqrt{np(1-p)}$ ¦ $\sqrt{16}$
+? $X$ suit $\mathcal B(10;0{,}25)$. $P(X\geq1)$ est… ¦ $1-0{,}75^{10}$ ¦ $0{,}25^{10}$ ¦ $1-0{,}25^{10}$ ¦ $10\times0{,}25$ ¦ Contraire : aucun succès. ¦ $P(X=0)=0{,}75^{10}$.
+@pb Surréservation ¦ Un avion a $100$ places. Chaque passager se présente avec probabilité $0{,}95$, indépendamment des autres. La compagnie vend $102$ billets. $X$ est le nombre de passagers présents.
+- Loi de $X$ ? ¦ $102$ épreuves identiques et indépendantes, deux issues : $\mathcal B(102;0{,}95)$. ¦ Trois arguments.
+- Espérance ? ¦ $96{,}9$ : en moyenne, l'avion n'est pas plein. ¦ $np$
+- Calcule la probabilité que des passagers restent à quai. ¦ $P(X=101)+P(X=102)=102\times0{,}95^{101}\times0{,}05+0{,}95^{102}\approx0{,}029+0{,}005=0{,}034$. ¦ $X>100$.
+- Chaque billet rapporte $200$ € et chaque refoulé coûte $600$ €. Est-ce rentable par rapport à 100 billets ? ¦ Gain : $400$ €. Coût moyen : $600\times(0{,}029+2\times0{,}005)\approx24$ €. Oui, financièrement. ¦ Compare le gain sûr et le coût moyen.
+@plus Le dépistage groupé ¦ On teste $n$ personnes par groupes. On mélange les prélèvements : si le mélange est négatif, un seul test suffit pour tout le groupe. Sinon, on reteste chacun. Chaque personne est malade avec probabilité $p$, indépendamment. ¦ Inventée par **Robert Dorfman** en 1943, cette méthode a resservi pendant la pandémie de Covid-19.
+- Pour un groupe de $k$, probabilité que le mélange soit négatif ? ¦ $(1-p)^k$. ¦ Aucun malade.
+- Nombre moyen de tests pour le groupe ? ¦ $(1-p)^k+(k+1)(1-(1-p)^k)=k+1-k(1-p)^k$. ¦ Un test, ou $k+1$.
+- Et par personne ? Calcule pour $p=0{,}01$ et $k=10$. ¦ $1+\frac1k-(1-p)^k$ : $1+0{,}1-0{,}904=0{,}196$. Cinq fois moins de tests. ¦ Divise par $k$.
+- Quand la méthode devient-elle inutile ? ¦ Quand $(1-p)^k<\frac1k$ : si beaucoup de gens sont malades, presque tous les groupes sont positifs. ¦ Compare à 1 test par personne.

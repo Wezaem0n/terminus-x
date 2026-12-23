@@ -1,0 +1,29 @@
+@intro
+Une analyse physique demande des solutions de référence. Le titrage, lui, fait réagir la totalité de l'espèce cherchée. Il suffit de repérer l'instant où il n'en reste plus : **l'équivalence**.
+@cours
+## Préparer
+:def Titre massique et densité ¦ Titre massique $w=\frac{m_s}{m_{tot}}$ (masse de soluté sur masse de solution) et densité $d=\frac{\rho}{\rho_{eau}}$.
+:prop Concentration d'une solution commerciale ¦ $c=\frac{w\,d\,\rho_{eau}}M$, avec $\rho_{eau}=1000$ g/L.
+## Titrer
+:def Équivalence ¦ Les réactifs ont été introduits dans les proportions stœchiométriques. Pour $a\text A+b\text B\to\dots$ : $\frac{n_A}a=\frac{n_B}b$. La réaction doit être rapide, totale et unique.
+:fig phmetrie
+:prop Suivi pH-métrique ¦ Le pH fait un **saut** à l'équivalence. On la repère par les tangentes parallèles ou par le maximum de $\left|\frac{d\text{pH}}{dV}\right|$. Un indicateur coloré convient si sa zone de virage contient le pH à l'équivalence.
+:prop Suivi conductimétrique ¦ La conductivité trace deux droites, l'équivalence est à leur intersection. La pente change parce qu'un ion en remplace un autre plus ou moins mobile.
+:ex Acide chlorhydrique titré par la soude : pourquoi $\sigma$ baisse puis monte ? ¦ Avant : $\text H_3\text O^+$, très mobile, est remplacé par $\text{Na}^+$. Après : on ajoute $\text{HO}^-$ et $\text{Na}^+$ sans réaction.
+@app
+= $20{,}0$ mL d'acide titrés par $10{,}0$ mL de soude à $0{,}10$ mol/L (1 pour 1). $c$ de l'acide, en mol/L ? ¦ 0.05 ¦ $c_AV_A=c_BV_E$ ¦ $\frac{0{,}10\times10}{20}$
+= Solution à $36{,}5\,\%$ en masse de HCl ($M=36{,}5$), $d=1{,}2$. $c$, en mol/L ? ¦ 12 ¦ $\frac{wd\rho}M$ ¦ $\frac{0{,}365\times1200}{36{,}5}$
+? À l'équivalence… ¦ les deux réactifs titré et titrant sont épuisés ¦ le pH vaut toujours 7 ¦ les volumes sont égaux ¦ la réaction commence ¦ Proportions stœchiométriques. ¦ pH = 7 seulement pour acide fort et base forte.
+? Titrage d'un acide faible par la soude : le pH à l'équivalence est… ¦ supérieur à 7 ¦ égal à 7 ¦ inférieur à 7 ¦ égal à 14 ¦ Que reste-t-il ? ¦ La base conjuguée.
+? Le changement de pente en conductimétrie vient… ¦ du remplacement des ions présents ¦ de la température ¦ de la couleur ¦ du volume de la burette ¦ Tous les ions n'ont pas la même conductivité. ¦ Fais le bilan des ions avant et après.
+@pb Le vinaigre ¦ Vinaigre à « $8{,}0°$ » : $8{,}0$ g d'acide éthanoïque ($M=60{,}0$) pour $100$ g. Densité $1{,}01$. On le dilue $10$ fois, puis on titre $10{,}0$ mL par la soude à $0{,}100$ mol/L : $V_E=13{,}4$ mL.
+- Équation du titrage ? ¦ $\text{CH}_3\text{COOH}+\text{HO}^-\to\text{CH}_3\text{COO}^-+\text H_2\text O$. ¦ Transfert de $\text H^+$.
+- Concentration de la solution diluée, puis du vinaigre ? ¦ $\frac{0{,}100\times13{,}4}{10{,}0}=0{,}134$, puis $1{,}34$ mol/L. ¦ Équivalence, puis dilution.
+- Degré d'acidité mesuré ? ¦ $1{,}34\times60=80{,}4$ g/L, et un litre pèse $1010$ g : $\frac{80{,}4}{1010}=7{,}96\,\%$. ¦ Masse d'acide pour 100 g.
+- Conforme ? ¦ Écart de $0{,}5\,\%$ : oui. ¦ Compare à 8,0.
+- Quel indicateur : hélianthine (3,1–4,4) ou phénolphtaléine (8,2–10,0) ? ¦ La phénolphtaléine : le pH à l'équivalence est d'environ $8{,}7$. ¦ Le milieu est basique.
+@plus Le dosage en retour ¦ L'aspirine est peu soluble et réagit lentement. On ajoute un **excès** de soude, on attend, puis on dose ce qui reste. ¦ Mesurer ce qui n'a pas réagi : une stratégie générale quand la réaction directe est lente ou incomplète.
+- Un comprimé réagit avec $20{,}0$ mL de soude à $0{,}500$ mol/L. Quantité introduite ? ¦ $10{,}0$ mmol. ¦ $cV$
+- On dose le reste avec $9{,}0$ mL d'acide à $0{,}500$ mol/L. Combien restait-il ? ¦ $4{,}5$ mmol. ¦ Un pour un.
+- Combien ont été consommées ? ¦ $5{,}5$ mmol. ¦ Différence.
+- À chaud, une molécule d'aspirine ($M=180$) consomme deux $\text{HO}^-$. Masse d'aspirine ? ¦ $2{,}75\times10^{-3}\times180=0{,}495$ g : un comprimé de $500$ mg. ¦ Divise par 2.

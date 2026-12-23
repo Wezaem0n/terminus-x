@@ -1,0 +1,31 @@
+@intro
+Voici, pour beaucoup, la plus belle formule des mathématiques : $\text e^{i\pi}+1=0$. Elle n'a rien de mystique. Elle dit qu'un demi-tour envoie $1$ sur $-1$. Et derrière elle, toutes les formules de trigo deviennent faciles à retrouver.
+@cours
+## Exponentielle imaginaire
+:def Notation ¦ $\text e^{i\theta}=\cos\theta+i\sin\theta$. Forme exponentielle : $z=r\text e^{i\theta}$, $r>0$.
+:prop Règles ¦ $\text e^{i(\theta+\theta')}=\text e^{i\theta}\text e^{i\theta'}$, $\overline{\text e^{i\theta}}=\text e^{-i\theta}$. Multiplier : modules multipliés, arguments ajoutés.
+:prop Formules d'addition ¦ $\cos(a+b)=\cos a\cos b-\sin a\sin b$ ; $\sin(a+b)=\sin a\cos b+\cos a\sin b$.
+:demo Les retrouver ¦ $\text e^{i(a+b)}=(\cos a+i\sin a)(\cos b+i\sin b)$. ¦ On développe et on identifie parties réelle et imaginaire.
+:prop Duplication ¦ $\cos2a=2\cos^2a-1=1-2\sin^2a$, $\sin2a=2\sin a\cos a$.
+## Euler et Moivre
+:prop Moivre ¦ $(\cos\theta+i\sin\theta)^n=\cos n\theta+i\sin n\theta$.
+:prop Euler ¦ $\cos\theta=\frac{\text e^{i\theta}+\text e^{-i\theta}}2$, $\sin\theta=\frac{\text e^{i\theta}-\text e^{-i\theta}}{2i}$.
+:meth Linéariser ¦ Pour écrire $\cos^3x$ sans puissance : Euler, binôme, puis on regroupe les conjugués. $\cos^3x=\frac{\cos3x+3\cos x}4$. Indispensable pour intégrer.
+:meth Angle moitié ¦ $1+\text e^{i\theta}=2\cos\frac\theta2\,\text e^{i\theta/2}$. À retenir : elle revient tout le temps en prépa.
+@app
+? $\text e^{i\pi/2}$ est égal à… ¦ $i$ ¦ $-1$ ¦ $1$ ¦ $-i$ ¦ Quart de tour. ¦ $\cos\frac\pi2=0$, $\sin\frac\pi2=1$.
+= $\left(\text e^{i\pi/6}\right)^{12}$ ? ¦ 1 ¦ $12\times\frac\pi6$ ¦ $\text e^{2i\pi}$
+? $\frac{\text e^{ix}+\text e^{-ix}}2$ est… ¦ $\cos x$ ¦ $\sin x$ ¦ $i\sin x$ ¦ $\text e^{x}$ ¦ Euler. ¦ Partie réelle.
+= $\cos a=\frac35$. $\cos2a$ ? ¦ -0.28 ¦ $2\cos^2a-1$ ¦ $\frac{18}{25}-1=-\frac7{25}$
+? $(1+i)^{20}$ est égal à… ¦ $-1024$ ¦ $1024$ ¦ $1024i$ ¦ $-1024i$ ¦ $\sqrt2^{20}\text e^{5i\pi}$ ¦ $\text e^{5i\pi}=-1$
+@pb Une valeur exacte ¦ $z_1=1+i\sqrt3$, $z_2=1-i$, $Z=\frac{z_1}{z_2}$.
+- Formes exponentielles ? ¦ $2\text e^{i\pi/3}$ et $\sqrt2\text e^{-i\pi/4}$. ¦ Module puis argument.
+- Forme exponentielle de $Z$ ? ¦ $\sqrt2\text e^{7i\pi/12}$. ¦ Soustrais les arguments.
+- Forme algébrique de $Z$ ? ¦ $\frac{(1+i\sqrt3)(1+i)}2=\frac{1-\sqrt3}2+i\frac{1+\sqrt3}2$. ¦ Conjugué.
+- Déduis-en $\cos\frac{7\pi}{12}$. ¦ $\frac{1-\sqrt3}{2\sqrt2}=\frac{\sqrt2-\sqrt6}4$. ¦ Identifie.
+- Calcule $\int_0^{\pi/2}\cos^3x\,dx$. ¦ $\left[\frac{\sin3x}{12}+\frac{3\sin x}4\right]_0^{\pi/2}=-\frac1{12}+\frac34=\frac23$. ¦ Linéarise.
+@plus Additionner des sinus ¦ $S=1+\cos\theta+\cos2\theta+\dots+\cos n\theta$, avec $\theta\neq2k\pi$. ¦ C'est le **noyau de Dirichlet**, au cœur des séries de Fourier : décomposer un son en notes pures.
+- Écris $S$ comme partie réelle d'une somme géométrique. ¦ $\text{Re}\sum_{k=0}^n\text e^{ik\theta}$. ¦ $\cos k\theta=\text{Re}(\text e^{ik\theta})$
+- Calcule cette somme. ¦ $\frac{1-\text e^{i(n+1)\theta}}{1-\text e^{i\theta}}$. ¦ Raison $\text e^{i\theta}\neq1$.
+- Simplifie avec l'angle moitié. ¦ $\text e^{in\theta/2}\frac{\sin\frac{(n+1)\theta}2}{\sin\frac\theta2}$. ¦ $1-\text e^{ix}=-2i\sin\frac x2\,\text e^{ix/2}$
+- Conclus. ¦ $S=\cos\frac{n\theta}2\times\frac{\sin\frac{(n+1)\theta}2}{\sin\frac\theta2}$. ¦ Partie réelle.

@@ -1,0 +1,29 @@
+@intro
+Quel jour de la semaine seras-tu dans mille jours ? Pas besoin de calendrier : $1000=7\times142+6$, donc six jours plus loin. Compter « à un tour près », c'est faire des congruences, et ton numéro de carte bancaire en dépend.
+@cours
+## Divisibilité
+:def Diviseur ¦ $a$ divise $b$ ($a\mid b$) s'il existe un entier $k$ tel que $b=ka$.
+:prop Combinaison ¦ Si $a\mid b$ et $a\mid c$, alors $a\mid bu+cv$ pour tous entiers $u,v$. C'est l'outil numéro un.
+:prop Division euclidienne ¦ Pour $a\in\mathbb Z$ et $b\geq1$, il existe un unique couple $(q,r)$ d'entiers tel que $a=bq+r$ et $0\leq r<b$.
+:ex Division de $-17$ par $5$ ? ¦ $-17=5\times(-4)+3$. Le reste est $3$, jamais négatif.
+## Congruences
+:def Congruence ¦ $a\equiv b\ [n]$ si $n$ divise $a-b$, c'est-à-dire si $a$ et $b$ ont le même reste dans la division par $n$.
+:prop Opérations ¦ On peut additionner, multiplier et élever à une puissance. **On ne peut pas diviser** : $2\times3\equiv2\times0\ [6]$, mais $3\not\equiv0\ [6]$.
+:demo Le produit ¦ $a=b+kn$ et $c=d+\ell n$. ¦ $ac=bd+n(b\ell+dk+k\ell n)$. ¦ Donc $ac\equiv bd\ [n]$.
+:meth Reste d'une grande puissance ¦ Cherche un exposant qui donne $1$ ou $-1$. $2^{100}$ modulo $7$ : $2^3\equiv1$ et $100=3\times33+1$, donc $2^{100}\equiv2$.
+@app
+= Reste de $-23$ dans la division par 7 ? ¦ 5 ¦ Entre 0 et 6. ¦ $-23=7\times(-4)+5$
+= Reste de $3^{50}$ dans la division par 8 ? ¦ 1 ¦ $3^2\equiv1$ ¦ $9\equiv1\ [8]$
+? $n$ divise $n+6$. Combien de valeurs positives de $n$ ? ¦ 4 ¦ 1 ¦ 6 ¦ une infinité ¦ $n\mid(n+6)-n$ ¦ Diviseurs de 6.
+? $2x\equiv4\ [6]$ équivaut à… ¦ $x\equiv2\ [3]$ ¦ $x\equiv2\ [6]$ ¦ $x\equiv4\ [6]$ ¦ $x\equiv8\ [3]$ et $x$ pair ¦ $6\mid2(x-2)$ ¦ $3\mid x-2$.
+= Dernier chiffre de $7^{2026}$ ? ¦ 9 ¦ $7,9,3,1$ ¦ $2026\equiv2\ [4]$
+@pb Critères de divisibilité ¦ $N$ s'écrit $\overline{a_ka_{k-1}\dots a_1a_0}$ en base 10.
+- Montre que $N$ est congru à la somme de ses chiffres modulo $9$. ¦ $10\equiv1\ [9]$ donc $10^j\equiv1$ et $N=\sum a_j10^j\equiv\sum a_j$. ¦ Que vaut $10$ modulo $9$ ?
+- Trouve un critère pour $11$. ¦ $10\equiv-1$ : somme alternée $a_0-a_1+a_2-\dots$ ¦ $10=11-1$
+- $918\,082$ est-il divisible par $11$ ? ¦ $2-8+0-8+1-9=-22$ : oui. ¦ Applique.
+- Montre que $n(n+1)(2n+1)$ est toujours divisible par $6$. ¦ Par $2$ : $n(n+1)$. Par $3$ : si $n\equiv0$ ou $2$, clair. Si $n\equiv1$ : $2n+1\equiv0$. Et un entier divisible par $2$ et $3$ l'est par $6$. ¦ Disjonction des cas.
+@plus La clé de ta carte bancaire ¦ Algorithme de Luhn : en partant de la droite, on double un chiffre sur deux (le deuxième, le quatrième…). Si le double dépasse $9$, on retire $9$. La somme totale doit être multiple de $10$. ¦ Détecter une erreur sans connaître le bon nombre : c'est la **théorie des codes**, qui fait marcher les QR codes et les sondes spatiales.
+- $4539\,1488$ : valide ? ¦ De droite à gauche : $8+7+4+2+9+6+5+8=49$. Non. ¦ $8\to16\to7$.
+- Quel dernier chiffre le rendrait valide ? ¦ $9$ : la somme devient $50$. ¦ Le dernier chiffre n'est pas doublé.
+- Montre qu'une erreur sur un seul chiffre est toujours détectée. ¦ L'application « doubler puis retirer 9 » envoie $0,\dots,9$ sur $0,2,4,6,8,1,3,5,7,9$ : tous différents. La somme change de moins de $10$, sans être nulle. ¦ Deux chiffres différents donnent-ils le même résultat ?
+- Quel échange de deux chiffres voisins passe inaperçu ? ¦ $09\leftrightarrow90$ : $0$ et $9$ sont inchangés par la transformation. ¦ Cherche les chiffres $x$ où la transformation donne $x$.
