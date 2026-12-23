@@ -22,6 +22,73 @@ fig limsuite
 = Théorème ¦ Une suite qui monte toujours, mais qui a un plafond, est obligée de se stabiliser quelque part. ¦ croissante :: elle monte (ou reste) à chaque étape ¦ majorée :: il existe un nombre qu'elle ne dépasse jamais, un plafond ¦ minorée :: pareil avec un plancher ¦ « converge » :: elle a une limite finie ¦ ex: Tu coupes un gâteau : tu manges la moitié, puis la moitié du reste, puis encore la moitié… $\frac12\,;\frac34\,;\frac78…$ Le total monte toujours et ne dépasse jamais 1 gâteau. Il converge (ici, vers 1). ¦ !: Le théorème dit qu'il y a une limite, **pas laquelle**. Pour la trouver, il faut un autre outil, comme l'équation $f(\ell)=\ell$.
 * $q^n\to+\infty$ si $q>1$ ¦ $q^n$ est difficile à suivre. On trouve plus petit que lui une simple droite, $1+na$, qui part déjà à l'infini. Elle le pousse vers le haut. ¦ C'est une preuve par récurrence, les dominos : on suppose l'inégalité vraie au rang $n$, on multiplie les deux côtés par $1+a$ (positif, donc le sens ne change pas), on développe. Le morceau $na^2$ est positif : si on l'enlève, on obtient plus petit. ¦ Un nombre plus grand que 1 s'écrit toujours « 1 plus quelque chose de positif ». Par exemple $1{,}05=1+0{,}05$. On applique Bernoulli. ¦ $a>0$, donc $na$ devient aussi grand qu'on veut. $q^n$ est au-dessus : il part à l'infini aussi.
 * Croissante non majorée ⇒ $+\infty$ ¦ On joue au jeu du défi : l'adversaire dit « dépasse $A$ ! » et il faut gagner à chaque fois. ¦ « Non majorée » veut dire qu'aucun nombre n'est un plafond. Donc $A$ n'en est pas un : au moins un terme le dépasse. On appelle $p$ son rang. ¦ Une fois passé au-dessus, on ne redescend plus, puisque la suite monte. Tous les termes suivants sont donc aussi au-dessus de $A$. ¦ On a gagné le défi pour un $A$ quelconque. C'est mot pour mot la définition d'une limite infinie.
+~ Limite finie ¦ cafe
+| 0,20,0,1 ¦ Tu te sers un café à **84 °C**. La pièce est à **20 °C**.
+| 0,20,0,5 ¦ Toutes les cinq minutes, l'écart avec la pièce est **divisé par 2**. 84, puis 52, puis 36, puis 28…
+| 0,20,0,5 ¦ Devine : si tu attends très, très longtemps, de quelle température le café va-t-il s'approcher ? ¦ ? 20 °C / 0 °C / Il descend sans arrêt ¦ L'écart est toujours divisé par 2. Il devient minuscule, donc le café s'approche de la température de la pièce.
+| 0,20,0,14 ¦ Chaque point est une mesure. Regarde : 24 ; 22 ; 21 ; 20,5 ; 20,25… Le café ne vaut **jamais exactement** 20. Pourtant, on a envie de dire « il arrive à 20 ». Comment le dire proprement ?
+| 0,20,5,14 ¦ Voici l'idée. Un ami te dit : « Moi, je veux 20 °C, **à 5 degrés près**. » On trace un couloir, de 15 à 25. Les points bleus sont dedans.
+| 0,20,5,14 ¦ À partir de quelle mesure le café est-il dans le couloir **pour toujours** ? Compte à partir de 0. ¦ ? La mesure 4 / La mesure 3 / Jamais ¦ Mesure 3 : 28 °C, encore dehors. Mesure 4 : 24 °C, dedans. Et ensuite il ne ressort plus.
+| 0,20,5,14 ¦ Ton ami devient difficile : « Je veux plus précis ! » Resserre le couloir **à moins de 1 degré** et regarde la ligne verticale. ¦ ! 2,Largeur du couloir,0.3,12,0.1,<,1 ¦ Il a fallu attendre un peu plus, mais le café finit **quand même** par y entrer et y rester.
+| 0,20,0.4,14 ¦ Tu peux serrer autant que tu veux : tu gagnes à chaque fois, il suffit d'attendre assez. **C'est exactement ça, une limite.** La limite, ici, c'est 20.
+| 0,30,4,14 ¦ Et pourquoi pas 30 ? Voici un couloir autour de 30. Que fait le café ? ¦ ? Il y passe, puis il ressort / Il y reste / Il n'y entre jamais ¦ Il est à 28 un instant, puis il continue de descendre. Il ne **reste** pas. Donc 30 n'est pas la limite.
+| 1,20,5,14 ¦ Dernier cas : une lampe qui clignote. 20, 60, 20, 60… La moitié des points sont dans le couloir. 20 est-il la limite ? ¦ ? Non / Oui ¦ Elle revient toujours dans le couloir, mais elle en **ressort** toujours aussi. Il faut que tous les points y restent à la fin. Pas de limite.
+| 0,20,2,14 ¦ Maintenant, traduis ce que tu as fait. Le couloir : « **un intervalle ouvert** contenant 20 ». Aussi serré qu'on veut : « **tout** intervalle ». Attendre assez : « **à partir d'un certain rang** ». Ils y restent : « contient **tous les termes** ».
+| 0,20,2,14 ¦ Mets tout bout à bout : « Tout intervalle ouvert contenant 20 contient tous les termes à partir d'un certain rang. » **Tu viens de fabriquer la définition.** On écrit $u_n\to20$.
+~ Limite infinie ¦ barre
+| 0,0,2 ¦ Une vidéo gagne des vues. Jour 1 : 1. Jour 2 : 4. Jour 3 : 9. Jour 4 : 16. Le nombre de vues du jour $n$ est $n^2$.
+| 0,0,13 ¦ Ici, pas de couloir : ça ne se calme pas. Alors on change de jeu. On met une **barre**, et on demande de la dépasser.
+| 0,50,13 ¦ La barre est à 50. À partir de quel jour est-on au-dessus **pour toujours** ? ¦ ? Le jour 8 / Le jour 7 / Le jour 50 ¦ $7^2=49$, juste en dessous. $8^2=64$ : au-dessus, et ensuite ça ne redescend plus.
+| 0,50,13 ¦ Monte la barre jusqu'à plus de 120 et regarde si la suite finit par la dépasser. ¦ ! 1,Hauteur de la barre,10,150,1,>,120 ¦ Toujours dépassée, un peu plus tard. Et si on montait la barre à un million ? Dès le jour 1001.
+| 1,60,13 ¦ Attention, le piège. Voici la charge d'un téléphone : elle **monte toujours**. Tend-elle vers $+\infty$ ? ¦ ? Non / Oui ¦ Mets la barre à 100 : elle ne la dépassera jamais. **Monter toujours** ne suffit pas, il faut dépasser **n'importe quelle** barre.
+| 0,100,13 ¦ Traduis. N'importe quelle barre : « **pour tout réel $A$** ». Dépasser pour toujours : « $u_n>A$ **à partir d'un certain rang** ». C'est la définition de $u_n\to+\infty$.
+~ Opérations ¦ duel
+| 3,0 ¦ Parfois, c'est du bon sens. Une suite énorme plus 3, c'est énorme. Le nombre 5 divisé par quelque chose d'énorme, c'est presque 0.
+| 10,0 ¦ Mais quand deux géants se **battent** ? Bleu : $n^2$. Orange : $n$. On calcule bleu **moins** orange. Ici $n=10$ : $100-10=90$.
+| 100,0 ¦ $n=100$ : $10\,000-100=9\,900$. L'orange est ridicule. À ton avis, vers quoi va $n^2-n$ ? ¦ ? $+\infty$ / 0 / $-\infty$ ¦ Le bleu écrase l'orange, de plus en plus. La différence explose.
+| 100,1 ¦ Même combat, « énorme moins énorme ». Cette fois, bleu : $n+4$, orange : $n$. Vers quoi va la différence ? ¦ ? 4 / $+\infty$ / 0 ¦ Les deux sont énormes, mais le bleu a toujours exactement 4 d'avance.
+| 100,2 ¦ Et si bleu vaut $n$ et orange $n^2$ ? Là, la différence plonge vers $-\infty$. Trois combats « $\infty-\infty$ », trois résultats différents.
+| 100,0 ¦ Voilà ce que veut dire **forme indéterminée** : le nom des combattants (« infini contre infini ») ne suffit pas, il faut regarder **qui est le plus fort**. Il y a quatre combats de ce genre : $\infty-\infty$, $0\times\infty$, $\frac\infty\infty$ et $\frac00$.
+~ Lever l'indétermination ¦ frac
+| 1,0 ¦ On veut la limite de $\frac{2n^2+7n}{n^2+3}$. En haut, deux morceaux : bleu $2n^2$, orange $7n$. En bas : bleu $n^2$, orange $3$. Ici $n=1$.
+| 1,0 ¦ Fais grandir $n$ au-delà de 100. Que devient l'orange ? ¦ ! 0,Valeur de n,1,300,1,>,100 ¦ L'orange disparaît presque ! Il ne reste que le bleu : $\frac{2n^2}{n^2}$, c'est-à-dire **2**.
+| 300,0 ¦ Tu as déjà la réponse : 2. Il reste à le prouver sur la copie. **Étape 1 :** le plus fort, en haut comme en bas, c'est $n^2$.
+| 300,0 ¦ **Étape 2 :** on le met en facteur. $2n^2+7n=n^2\left(2+\frac7n\right)$. Vérifie : $n^2\times\frac7n=7n$. En bas : $n^2\left(1+\frac3{n^2}\right)$.
+| 300,0 ¦ **Étape 3 :** les $n^2$ se simplifient. Il reste $\frac{2+\frac7n}{1+\frac3{n^2}}$. Et $\frac7n$ comme $\frac3{n^2}$ tendent vers 0 : c'est l'orange qui disparaît. Limite : $\frac{2+0}{1+0}=2$.
+| 300,1 ¦ À toi, il manque une étape. $\frac{5n^2-n}{n^2+8}=\frac{n^2(5-\ldots)}{n^2\left(1+\frac8{n^2}\right)}$. Que faut-il à la place des points ? ¦ ? $\frac1n$ / $n$ / $\frac1{n^2}$ ¦ Il faut que $n^2\times{}$ce morceau redonne $n$. Or $n^2\times\frac1n=n$.
+| 300,1 ¦ Termine : vers quoi tend-elle ? ¦ ? 5 / 1 / $+\infty$ ¦ $\frac1n\to0$ et $\frac8{n^2}\to0$ : il reste $\frac51=5$.
+| 300,2 ¦ Tout seul, maintenant : $\frac{3n+1}{n^2}$. Regarde qui est le plus fort. ¦ ? 0 / 3 / $+\infty$ ¦ En haut, le plus fort est $n$, en bas $n^2$. Le bas gagne : $\frac{3n}{n^2}=\frac3n\to0$.
+~ Comparaison ¦ pousse
+| 5 ¦ Deux ballons dans une cheminée. L'orange est **toujours sous** le bleu, et il monte sans arrêt.
+| 14 ¦ L'orange monte à l'infini. Que fait le bleu ? ¦ ? Il monte à l'infini aussi / Il peut s'arrêter / On ne sait pas ¦ S'il s'arrêtait, l'orange finirait par le toucher et le pousser. Il n'a pas le choix.
+| 14 ¦ En maths : bleu $=u_n$, orange $=v_n$. « $u_n\geq v_n$ et $v_n\to+\infty$ » donne « $u_n\to+\infty$ ». Tu n'as même pas besoin de bien connaître $u_n$.
+| 14 ¦ Exemple : $u_n=n+\cos n$ zigzague. Mais $\cos n$ vaut au moins $-1$. Quel ballon orange choisir ? ¦ ? $n-1$ / $n+1$ / $\cos n$ ¦ $n+\cos n\geq n-1$, et $n-1\to+\infty$. Donc $u_n\to+\infty$.
+| 14 ¦ Et si c'est le ballon du **dessus** qui part à l'infini ? Que sait-on de celui du dessous ? ¦ ? Rien / Il monte aussi ¦ Personne ne le pousse. Il peut rester en bas tranquillement.
+~ Gendarmes ¦ gend
+| 9,0,0 ¦ Voici une suite un peu folle. Elle saute en haut, en bas, en haut… Difficile de la suivre.
+| 9,0,1 ¦ Alors on lui met deux **gendarmes**, un au-dessus, un en dessous. Elle n'a pas le droit de sortir.
+| 16,0,1 ¦ Les deux gendarmes marchent vers **2**. Que fait la suite entre eux ? ¦ ? Elle va vers 2 / Elle peut aller vers 3 / Elle continue de sauter autant ¦ Le passage se resserre. Elle peut sauter, mais elle n'a presque plus de place.
+| 16,1,1 ¦ Ici, les gendarmes restent à 1 et à 3 : ils ne se rejoignent pas. Peut-on conclure ? ¦ ? Non / Oui, vers 2 ¦ Il reste de la place : la suite peut sauter pour toujours. Il faut que les deux gendarmes aillent **au même endroit**.
+| 16,0,1 ¦ Sur la copie, pour $u_n=2+\frac{(-1)^n}n$ : $(-1)^n$ vaut $-1$ ou $1$, donc $2-\frac1n\leq u_n\leq2+\frac1n$. Les deux bords tendent vers 2. Donc $u_n\to2$.
+| 16,0,1 ¦ À toi : $\frac{\sin n}n$. Le sinus est toujours entre $-1$ et $1$. Quels gendarmes ? ¦ ? $-\frac1n$ et $\frac1n$ / $-1$ et $1$ / $0$ et $n$ ¦ On divise tout par $n$ : $-\frac1n\leq\frac{\sin n}n\leq\frac1n$. Les deux vont vers 0, donc la suite aussi.
+~ Inégalité de Bernoulli ¦ bern
+| 1 ¦ Tu as 100 €. Deux propositions. **Orange :** 10 € de plus chaque année. **Bleu :** 10 % de plus chaque année.
+| 1 ¦ Après un an, c'est pareil : 110 €. Et après 10 ans, lequel a le plus ? ¦ ? Le bleu / L'orange / Toujours pareil ¦ Le bleu gagne $10\,\%$ de ce qu'il a **déjà gagné**. Ses gains font eux aussi des gains.
+| 10 ¦ Dix ans : 259 € contre 200 €. Avance jusqu'à 40 ans ou plus. ¦ ! 0,Années,1,50,1,>,40 ¦ Une droite contre une courbe qui s'envole. La courbe est **toujours au-dessus** de la droite.
+| 20 ¦ C'est tout ce que dit la formule. Bleu, on multiplie $n$ fois par $1+a$ : $(1+a)^n$. Orange, on ajoute $n$ fois $a$ : $1+na$. Et bleu $\geq$ orange. Ici, $a=0{,}1$.
+~ Limite de $q^n$ ¦ puiss
+| 1.2 ¦ On part de 1 et on multiplie toujours par le même nombre $q$. Ici $q=1{,}2$ : 1 ; 1,2 ; 1,44 ; 1,73…
+| 1.2 ¦ Prédis : si $q=0{,}5$, que se passe-t-il ? ¦ ? Ça tend vers 0 / Ça devient négatif / Ça tend vers 0,5 ¦ Multiplier par 0,5, c'est prendre la moitié. La moitié de la moitié de la moitié… devient minuscule, sans jamais être négative.
+| 0.5 ¦ Trouve toi-même la frontière. Fais passer $q$ au-dessus de 1. ¦ ! 0,Valeur de q,-1.3,1.4,0.05,>,1 ¦ Dès que $q$ dépasse 1, chaque étape agrandit : ça part à l'infini. À 1 pile, rien ne bouge.
+| -0.7 ¦ $q=-0{,}7$ : le signe change à chaque fois. Y a-t-il une limite ? ¦ ? Oui, 0 / Non ¦ Elle saute d'un côté à l'autre, mais de plus en plus près de 0. Elle finit dans n'importe quel couloir.
+| -1.2 ¦ $q=-1{,}2$ : elle saute **et** elle s'éloigne. Pas de limite.
+| 0.5 ¦ Résumé : au-dessus de 1, ça explose. Entre $-1$ et 1, ça s'écrase sur 0. À 1, ça reste à 1. En dessous de $-1$ (ou à $-1$), ça ne se calme jamais.
+~ Théorème ¦ plaf
+| 1,1 ¦ Un gâteau. Tu en manges la moitié. Puis la moitié de ce qui reste. Puis encore la moitié du reste…
+| 4,1 ¦ Tu as mangé $\frac12$, puis $\frac34$, puis $\frac78$, puis $\frac{15}{16}$. Peux-tu finir par avoir mangé **plus** d'un gâteau ? ¦ ? Non, jamais / Oui, au bout d'un moment ¦ Tu ne manges qu'une partie de ce qui reste. Un gâteau entier est un **plafond**.
+| 12,1 ¦ La quantité mangée **monte toujours**, et elle a un **plafond**. Elle ne peut ni redescendre, ni s'envoler. Elle est obligée de se tasser quelque part : elle **converge**.
+| 12,2 ¦ Attention. « Tu n'en mangeras pas plus de 2 » est vrai aussi : 2 est un plafond. La limite est-elle 2 ? ¦ ? Non / Oui ¦ La limite est 1. Le théorème dit qu'il y a une limite, **sans dire laquelle**. Un plafond n'est pas forcément la limite.
+| 12,1 ¦ En mots de maths : monter toujours, c'est « **croissante** ». Avoir un plafond, c'est « **majorée** ». Croissante et majorée, donc convergente.
 @cours
 ## Définitions
 :def Limite finie ¦ $u_n\to\ell$ si tout intervalle ouvert contenant $\ell$ contient tous les termes de la suite à partir d'un certain rang. On dit que la suite **converge**. La limite est alors unique.
