@@ -11,6 +11,41 @@ fig expo
 ? $y'=-2y+10$. Vers quelle valeur va $y$ ? ¦ $y'=0$ donne $y=5$. Et comme l'écart est en $\text e^{-2t}$, il disparaît : $y\to5$.
 * Deux primitives diffèrent d'une constante ¦ On regarde leur différence : sa pente est nulle, donc elle est plate, donc constante.
 * Il n'y en a pas d'autres ¦ On prend une solution quelconque et on la multiplie par ce qui devrait annuler l'exponentielle. On trouve une constante : c'était donc bien une exponentielle.
+~ Primitive ¦ allerretour
+| 0 ¦ Tu sais dériver $x^2$ : ça donne $2x$. Une **primitive**, c'est le chemin inverse : on part de $2x$ et on remonte à $x^2$.
+| 1 ¦ Une primitive de $x^2$ ? On cherche ce qui donne $x^2$ une fois dérivé. ¦ ? $\frac{x^3}3$ / $2x$ / $x^3$ ¦ $x^3$ donnerait $3x^2$, donc on divise par 3.
+| 1 ¦ Tu peux toujours vérifier : dérive ta réponse. Si tu retrouves le départ, c'est gagné.
+~ À une constante près ¦ decale
+| 0,1 ¦ $\frac{x^2}2$ a pour dérivée $x$. En orange, sa pente en $x=1$.
+| 0,1 ¦ Monte la courbe de 2. ¦ ! 0,Constante c,-2,2,0.1,>,2 ¦ La pente n'a pas bougé ! $\frac{x^2}2+2$ est aussi une primitive de $x$.
+| 1,-1 ¦ Combien de primitives pour une fonction ? ¦ ? Une infinité / Une seule / Deux ¦ On ajoute n'importe quelle constante : toutes les $F+c$.
+| -1,1 ¦ Mais si on impose un point, comme $F(0)=-1$, il n'en reste… ¦ ? Qu'une / Aucune ¦ Une seule courbe passe par ce point.
+~ Tableau ¦ allerretour
+| 1 ¦ Pour $x^n$ : on monte l'exposant de 1, et on divise par le nouvel exposant.
+| 1 ¦ Primitive de $x^4$ ? ¦ ? $\frac{x^5}5$ / $4x^3$ / $\frac{x^5}4$ ¦ $\frac{x^{n+1}}{n+1}$ avec $n=4$.
+| 2 ¦ Le cas à part : $\frac1x$. Sa primitive est $\ln x$, sur $]0\,;+\infty[$.
+| 3 ¦ $\cos$ remonte à $\sin$. Et $\sin$ ? ¦ ? $-\cos x$ / $\cos x$ ¦ $\cos$ se dérive en $-\sin$. Il faut un moins pour corriger.
+| 8 ¦ La plus simple : $\text e^x$ est sa propre primitive.
+~ Formes composées ¦ allerretour
+| 5 ¦ $2x\,\text e^{x^2}$. Tu vois $\text e^u$, avec $u=x^2$. Et devant, il y a justement $u'=2x$. On remonte à $\text e^u$.
+| 6 ¦ $\frac{2x}{x^2+1}$ : en bas $u$, en haut $u'$. La primitive est… ¦ ? $\ln(x^2+1)$ / $\frac{x^2}{x^2+1}$ ¦ $\frac{u'}u$ remonte à $\ln u$.
+| 7 ¦ $2x(x^2+1)^2$ : la forme $u'u^n$, qui remonte à $\frac{u^{n+1}}{n+1}$.
+| 5 ¦ Et $x\,\text e^{x^2}$ ? Il manque un 2. On écrit $\frac12\times2x\,\text e^{x^2}$, donc la primitive est… ¦ ? $\frac12\text e^{x^2}$ / $2\text e^{x^2}$ / $\text e^{x^2}$ ¦ On répare avec un nombre, jamais avec un $x$.
+~ $y'=ay$ ¦ pentesde
+| 0.5,0,1 ¦ $y'=0{,}5\,y$ : plus $y$ est grand, plus il grandit vite. Chaque petit trait donne la pente à suivre.
+| 0.5,0,1 ¦ Change le départ. ¦ ! 2,Départ,0.2,3,0.1,>,2 ¦ La courbe suit les traits. À chaque départ, sa solution : $y=C\text e^{0{,}5x}$.
+| -0.8,0,4 ¦ Avec $a$ négatif, la solution… ¦ ? Descend vers 0 / Explose ¦ C'est la radioactivité, ou la décharge d'un condensateur.
+| -0.8,0,4 ¦ Au départ, $x=0$ et $\text e^0=1$. Donc $C$ est… ¦ ? La valeur de départ / Toujours 1 ¦ Ici $C=4$ : $y=4\text e^{-0{,}8x}$.
+~ $y'=ay+b$, $a\neq0$ ¦ pentesde
+| -1,2,4.5 ¦ $y'=-y+2$. Un café qui refroidit. La ligne pointillée est la température de la pièce, 2.
+| -1,2,4.5 ¦ Pars d'en dessous, à 0. ¦ ! 2,Départ,-0.5,4.5,0.1,<,0 ¦ Il se réchauffe. D'où qu'on parte, on finit à 2.
+| -1,2,2 ¦ Si on part exactement de 2 ? ¦ ? On y reste / On monte ¦ C'est la **solution constante** : $y'=0$ donne $y=-\frac ba=2$.
+| -1,2,0.5 ¦ Toutes les solutions : $y=C\text e^{ax}-\frac ba$. On trouve $C$ avec la condition de départ. Ici $C+2=0{,}5$, donc $C=-1{,}5$.
+~ Euler ¦ pasapas
+| 1 ¦ $y'=y$, départ à 1. On fait semblant de ne pas connaître la solution. On suit la pente tout droit, en un seul pas : raté.
+| 2 ¦ En deux pas, on recalcule la pente au milieu. C'est mieux.
+| 2 ¦ Fais plus de pas. ¦ ! 0,Nombre de pas,1,40,1,>,30 ¦ La ligne brisée se colle à la courbe. C'est la méthode d'**Euler**.
+| 8 ¦ La règle : $y_{n+1}=y_n+h\,y'_n$. Avec $y_n=2$, $y'_n=2$ et $h=0{,}1$ ? ¦ ? 2,2 / 2,1 / 4 ¦ $2+0{,}1\times2$.
 @cours
 ## Primitives
 :def Primitive ¦ $F$ est une primitive de $f$ sur $I$ si $F'=f$. Toute fonction continue sur un intervalle en admet.

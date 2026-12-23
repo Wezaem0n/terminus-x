@@ -12,6 +12,39 @@ fig logexp
 * $\ln(ab)=\ln a+\ln b$ ¦ On met les deux côtés dans l'exponentielle. S'ils donnent le même résultat, c'est qu'ils étaient égaux.
 * La dérivée ¦ On part d'une égalité vraie, $\text e^{\ln x}=x$, et on dérive ses deux côtés. La dérivée de $\ln$ apparaît, il suffit de l'isoler.
 * $x\ln x\to0$ en $0^+$ ¦ On change de variable pour se ramener à l'exponentielle, qu'on connaît déjà.
+~ Logarithme népérien ¦ lecture
+| 7.4 ¦ La courbe de $\text e^x$. À quelle puissance faut-il mettre $\text e$ pour trouver $7{,}4$ ? On part de $7{,}4$, on va à la courbe, on descend.
+| 7.4 ¦ On lit 2. On écrit $\ln 7{,}4\approx2$. Le **logarithme** répond à : « quel exposant ? »
+| 7.4 ¦ Descends jusqu'à 1. ¦ ! 0,Nombre a,0.2,8,0.1,<,1 ¦ $\text e^0=1$, donc $\ln1=0$. En dessous de 1, le logarithme est **négatif**.
+| 0.3 ¦ $\ln(-2)$ existe-t-il ? ¦ ? Non / Oui ¦ La courbe est toujours au-dessus de 0 : aucun exposant ne donne $-2$.
+| 2.718 ¦ $\ln$ et l'exponentielle se défont : $\ln(\text e^5)$ vaut… ¦ ? 5 / $\text e^5$ / 1 ¦ Et $\text e^{\ln x}=x$ pour $x>0$.
+~ Équation fonctionnelle ¦ reglecalc
+| 2,3 ¦ Une vieille règle à calcul. Chaque nombre est placé à la distance $\ln$. On met $\ln 2$ et $\ln 3$ bout à bout : on arrive à 6.
+| 2,3 ¦ Fais grandir le bleu jusqu'à 4. ¦ ! 0,a,2,4,0.5,>,4 ¦ $\ln4+\ln3=\ln12$. Additionner les longueurs, c'est **multiplier** les nombres.
+| 3,3 ¦ $\ln 9$, c'est donc… ¦ ? $2\ln3$ / $(\ln3)^2$ / $\ln6$ ¦ $\ln3+\ln3$. En général, $\ln(a^n)=n\ln a$.
+| 2,5 ¦ Dans l'autre sens, $\ln10-\ln2$ ? ¦ ? $\ln5$ / $\ln8$ ¦ Soustraire, c'est diviser : $\ln\frac ab=\ln a-\ln b$.
+~ Résoudre $a^n<b$ ¦ fonte
+| 0 ¦ Chaque jour, il reste $80\,\%$ de la glace. Quand passe-t-on sous $0{,}1$ ?
+| 0 ¦ Avance jour par jour. ¦ ! 0,Jours n,0,15,1,>,11 ¦ Au jour 11. Mais pour 500 jours, il faut mieux que compter.
+| 11 ¦ On prend le logarithme : $n\ln0{,}8<\ln0{,}1$. Puis on divise par $\ln0{,}8$, qui est… ¦ ? Négatif / Positif ¦ $0{,}8<1$. Diviser par un négatif **retourne** l'inégalité.
+| 11 ¦ $n>\dfrac{\ln0{,}1}{\ln0{,}8}\approx10{,}3$. Donc $n=11$, comme sur le dessin.
+~ Dérivée ¦ lnpente
+| 1 ¦ La courbe de $\ln$. En $x=1$, la pente vaut 1.
+| 1 ¦ Va vers la droite jusqu'à 4. ¦ ! 0,x,0.3,5,0.1,>,4 ¦ La pente vaut $0{,}25$, soit $\frac14$. Elle vaut toujours $\frac1x$.
+| 0.5 ¦ Et en $x=0{,}5$ ? ¦ ? 2 / 0,5 / −2 ¦ $\frac1{0{,}5}=2$. Près de 0, ça grimpe très fort.
+| 3 ¦ $\frac1x$ est positif, donc $\ln$ monte toujours. Mais la pente diminue : la courbe est… ¦ ? Concave / Convexe ¦ Elle monte en se fatiguant.
+| 2 ¦ Avec une fonction dedans : $(\ln u)'=\frac{u'}u$. Pour $\ln(x^2+1)$ ? ¦ ? $\frac{2x}{x^2+1}$ / $\frac1{x^2+1}$ ¦ N'oublie pas le $u'$ en haut.
+~ Limites ¦ lnlim
+| 0,0.6 ¦ $x$ en orange, $\ln x$ en bleu. Les deux montent vers $+\infty$.
+| 0,0.6 ¦ Dézoome. ¦ ! 1,Puissance de 10,0.6,4,0.2,>,3 ¦ $\ln$ est écrasé. Pour $x=1\,000$, il n'arrive même pas à 7.
+| 0,3 ¦ Donc $\frac{\ln x}x$ tend vers… ¦ ? 0 / $+\infty$ / 1 ¦ C'est la **croissance comparée** : $x$ gagne toujours contre $\ln x$.
+| 1,0.6 ¦ Près de 0, $\ln x$ part vers $-\infty$ et $x$ vers 0. Qui gagne dans $x\ln x$ ?
+| 1,0.6 ¦ Approche de 0. ¦ ! 1,x,0.005,1,0.005,<,0.02 ¦ $x\ln x\to0$. Là encore, $x$ l'emporte.
+~ Calculer $\ln a$ sans touche ln ¦ briggs
+| 0 ¦ En 1617, pas de calculatrice. Comment trouver $\ln2$ ? Près de 1, c'est facile : $\ln(1+h)\approx h$. Mais 2 est trop loin.
+| 1 ¦ Une racine carrée nous rapproche : $\sqrt2\approx1{,}414$. Et le logarithme est divisé par…  ¦ ? 2 / $\sqrt2$ ¦ $\ln\sqrt a=\frac12\ln a$.
+| 1 ¦ Continue avec 7 racines. ¦ ! 0,Nombre de racines,0,10,1,>,7 ¦ On est tout près de 1. On prend $h$, et on remultiplie par $2^7=128$.
+| 10 ¦ Avec 10 racines : $0{,}6934$. La vraie valeur est $0{,}6931$. Une boucle Python de deux lignes suffit.
 @cours
 ## Définition
 :def Logarithme népérien ¦ Pour $x>0$, $\ln x$ est l'unique réel dont l'exponentielle vaut $x$. Donc $\text e^{\ln x}=x$ pour $x>0$, et $\ln(\text e^x)=x$ pour tout $x$. $\ln1=0$, $\ln\text e=1$.

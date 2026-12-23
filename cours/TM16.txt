@@ -12,6 +12,30 @@ fig hist
 # L'erreur du joueur ¦ Après 10 piles, face n'est **pas** « en retard ». La pièce n'a pas de mémoire. La moyenne se rapproche de $\frac12$ parce que ces 10 piles sont noyées dans la masse, pas parce qu'elles sont compensées.
 * L'idée ¦ La variance additionne des carrés d'écarts. Si beaucoup de valeurs étaient loin, elle serait énorme. Donc une petite variance interdit d'être souvent loin.
 * Démonstration ¦ La probabilité est coincée entre 0 et un nombre qui tend vers 0.
+~ Inégalité ¦ resserre
+| 2,1.5 ¦ La moyenne de deux dés. En orange, les cas à $1{,}5$ ou plus du centre. Quelle chance d'être aussi loin ?
+| 2,1 ¦ Éloigne la limite. ¦ ! 1,Distance δ,1,2.4,0.1,>,2 ¦ Il reste peu d'orange. Plus on s'éloigne, plus c'est rare.
+| 2,2 ¦ **Bienaymé-Tchebychev** donne une borne sans connaître la loi : $\frac{V(X)}{\delta^2}$. La vraie chance est… ¦ ? Plus petite que la borne / Égale à la borne ¦ La borne est large, mais elle marche pour **toutes** les lois.
+| 2,2 ¦ Si $\delta$ double, la borne est divisée par… ¦ ? 4 / 2 ¦ À cause du carré.
+~ Pour une moyenne ¦ resserre
+| 5,1 ¦ La moyenne de 5 dés. En orange, à 1 ou plus du centre.
+| 5,1 ¦ Prends plus de dés. ¦ ! 0,Nombre de dés,2,40,1,>,30 ¦ L'orange disparaît. La borne $\frac V{n\delta^2}$ passe sous $0{,}1$.
+| 20,1 ¦ Où est passé le $n$ ? On utilise la variance de la moyenne, qui est… ¦ ? $\frac Vn$ / $nV$ ¦ C'est le résultat du chapitre d'avant.
+~ Loi des grands nombres ¦ freqs
+| 1 ¦ Cinq personnes lancent une pièce. On trace la part de piles. Après 10 lancers, c'est le bazar.
+| 1 ¦ Continue à lancer. ¦ ! 0,Puissance de 10,0.3,3.4,0.1,>,3 ¦ Toutes les courbes se serrent sur $0{,}5$. C'est la **loi des grands nombres**.
+| 1 ¦ Dix piles de suite. Le suivant sera… ¦ ? Pile ou face, une chance sur deux / Plutôt face ¦ La pièce n'a pas de mémoire. Les écarts ne sont pas rattrapés, ils sont **dilués**.
+| 3.4 ¦ C'est pour ça qu'un casino gagne toujours : lui, il joue des millions de fois.
+~ Taille d'échantillon ¦ sondage
+| 10 ¦ Un sondage. On veut être à moins de 10 points de la vérité, avec $95\,\%$ de confiance.
+| 10 ¦ Sois plus précis. ¦ ! 0,Marge en points,2,10,0.5,<,5 ¦ Marge deux fois plus petite, quatre fois plus de monde.
+| 5 ¦ D'où ça vient : $\frac1{4n\delta^2}\leq0{,}05$. Le 4 vient de $p(1-p)$, qui vaut au plus… ¦ ? $\frac14$ / 1 / $\frac12$ ¦ Le pire cas est $p=\frac12$.
+| 5 ¦ Donc $n\geq\dfrac1{4\times0{,}05\times0{,}05^2}=2\,000$. En vrai, moins suffit : la borne est prudente.
+~ Le marcheur ivre ¦ ivre
+| 5 ¦ Cinq marcheurs. À chaque seconde, un pas en avant ou en arrière, à pile ou face.
+| 5 ¦ Laisse-les marcher. ¦ ! 0,Nombre de pas,1,100,1,>,100 ¦ Ils restent près de la ligne de départ. Les deux courbes sont $\sqrt n$ et $-\sqrt n$.
+| 100 ¦ La position moyenne est… ¦ ? 0 / 10 / 100 ¦ Autant de chances d'avancer que de reculer.
+| 100 ¦ La variance d'un pas est 1, donc $n$ pour $n$ pas. L'écart type est $\sqrt{100}=10$. Pour aller 2 fois plus loin, il faut 4 fois plus de temps.
 @cours
 ## Bienaymé-Tchebychev
 :prop Inégalité ¦ Pour tout $\delta>0$ : $P(|X-E(X)|\geq\delta)\leq\frac{V(X)}{\delta^2}$.
