@@ -6,7 +6,7 @@ Une app pour téléphone : maths, physique, chimie, biologie, économie, histoir
 
 **L'installer sur iPhone :** ouvrir le lien dans Safari, puis Partager, puis « Sur l'écran d'accueil ». Après le premier chargement, elle marche sans connexion.
 
-La progression reste sur l'appareil. Pour la passer sur un autre : Carnet, « Transférer ma progression ».
+La progression reste sur l'appareil. Pour la passer sur un autre : menu en haut à droite, « Code de progression ».
 
 ## Modifier le contenu
 
