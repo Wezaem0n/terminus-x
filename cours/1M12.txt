@@ -62,7 +62,7 @@ fig cercleq
 | 0.1666667,2 ¦ En $\frac\pi6$, c'est l'inverse : on est bas. $\sin\frac\pi6=\frac12$ et $\cos\frac\pi6=\frac{\sqrt3}2$.
 | 0.1666667,2 ¦ Le truc : fais un petit dessin et demande-toi « bas ou haut ? ». La petite valeur va avec le petit côté.
 ~ Symétries du cercle ¦ reflet
-| 0.15,0 ¦ Le point blanc est en $x$. Le point orange est en $-x$ : même chemin, mais dans l'autre sens.
+| 0.15,0 ¦ Le premier point est en $x$. Le point orange est en $-x$ : même chemin, mais dans l'autre sens.
 | 0.15,0 ¦ Compare les deux. Qu'est-ce qui change ? ¦ ? La hauteur change de signe / L'horizontale change de signe / Les deux ¦ Donc $\cos(-x)=\cos x$ et $\sin(-x)=-\sin x$.
 | 0.15,1 ¦ Voici $\pi-x$ : on va jusqu'à gauche, puis on recule de $x$. Même hauteur, horizontale opposée.
 | 0.15,1 ¦ Donc $\sin(\pi-x)$ vaut… ¦ ? $\sin x$ / $-\sin x$ / $\cos x$ ¦ Même hauteur, même sinus. Et $\cos(\pi-x)=-\cos x$.

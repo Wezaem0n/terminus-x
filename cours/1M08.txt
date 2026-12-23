@@ -15,8 +15,8 @@ fig varia
 = Fonction paire, fonction impaire ¦ On compare la réponse pour un nombre et pour son opposé. ¦ $f(-x)$ :: le résultat quand on met l'opposé de $x$ ¦ paire :: même résultat, comme $x^2$ : la courbe se plie en deux le long de l'axe vertical ¦ impaire :: résultat opposé, comme $x^3$ : la courbe se retrouve en faisant un demi-tour ¦ ex: $f(x)=x^2+1$ : $f(-3)=10$ et $f(3)=10$, paire. $f(x)=x^3$ : $f(-2)=-8$ et $f(2)=8$, impaire. ¦ !: La plupart des fonctions ne sont ni l'une ni l'autre. Et un seul exemple ne prouve pas la parité : il faut calculer $f(-x)$ avec la lettre.
 * Idée de la preuve ¦ Tu es au sommet d'une colline. Que tu fasses un pas à droite ou à gauche, tu descends. On traduit cela en pentes. ¦ Un pas à droite ($h>0$) : on descend, donc montée négative divisée par $h$ positif : négatif. ¦ Un pas à gauche ($h<0$) : on descend aussi, mais on divise par un nombre négatif : positif. ¦ Un nombre à la fois $\leq0$ et $\geq0$ ne peut être que 0.
 ~ Théorème fondamental ¦ rando
-| -2,0,0 ¦ Tu marches sur une montagne, toujours de gauche à droite. Le trait blanc, c'est la pente sous tes pieds.
-| -1.6,0,0 ¦ Ici, ça monte. La pente est… ¦ ? Positive / Négative / Nulle ¦ Quand le chemin monte, le trait blanc monte aussi : pente positive.
+| -2,0,0 ¦ Tu marches sur une montagne, toujours de gauche à droite. Le petit trait droit, c'est la pente sous tes pieds.
+| -1.6,0,0 ¦ Ici, ça monte. La pente est… ¦ ? Positive / Négative / Nulle ¦ Quand le chemin monte, le petit trait monte aussi : pente positive.
 | -1.6,0,0 ¦ Continue, passe le sommet, et arrête-toi à l'endroit $x=0$. ¦ ! 0,Position x,-2,2,0.1,>,0 ¦ Tu descends : le chemin est orange et la pente est devenue négative.
 | -1,0,0 ¦ Et tout en haut, en $x=-1$ ? ¦ ? La pente vaut 0 / La pente est la plus grande / Il n'y a pas de pente ¦ Au sommet, on ne monte plus et on ne descend pas encore. Le trait est à plat.
 | 1.6,0,0 ¦ Or la pente en $x$, c'est la dérivée $f'(x)$. Donc le **signe** de la dérivée dit si la fonction monte ou descend.
@@ -38,16 +38,16 @@ fig varia
 | 0,0,1 ¦ Est-ce que 0 est un sommet ou un creux ? ¦ ? Ni l'un ni l'autre / Un sommet / Un creux ¦ Ça montait avant, et ça remonte après. C'est juste un palier.
 | 0,0,1 ¦ Donc $f'(a)=0$ donne un **candidat**. Pour être sûr, il faut que $f'$ **change de signe** : $+$ puis $-$ pour un sommet, $-$ puis $+$ pour un creux.
 ~ Fonction paire, fonction impaire ¦ miroir
-| 0,1.8 ¦ Un papillon, un visage… L'axe vertical sert ici de miroir. Le point blanc est en $x$, le point orange est en face, en $-x$.
+| 0,1.8 ¦ Un papillon, un visage… L'axe vertical sert ici de miroir. Un point est en $x$, le point orange est en face, en $-x$.
 | 0,1.8 ¦ Déplace le point et compare les deux hauteurs. ¦ ! 1,Valeur de x,0.3,2.2,0.1,<,0.8 ¦ Toujours la même hauteur, où que tu sois.
 | 0,1.8 ¦ La hauteur en $-x$ est la même qu'en $x$. Comment l'écrire ? ¦ ? $f(-x)=f(x)$ / $f(-x)=-f(x)$ / $f(x)=0$ ¦ Une telle fonction est dite **paire**. Exemple : $x^2$, car $(-3)^2=3^2$.
-| 1,1.8 ¦ Autre cas. Ici, quand le blanc est en haut, l'orange est en bas, à la même distance de l'axe.
+| 1,1.8 ¦ Autre cas. Ici, quand un point est en haut, l'autre est en bas, à la même distance de l'axe.
 | 1,1.8 ¦ Les hauteurs sont opposées : $f(-x)=-f(x)$. La fonction est **impaire**. Lequel est un exemple ? ¦ ? $x^3$ / $x^2$ / $x^2+1$ ¦ $(-2)^3=-8$ et $2^3=8$ : opposés. Fais tourner la courbe d'un demi-tour autour du centre, elle retombe sur elle-même.
 | 2,1.8 ¦ Et ici ? Ni la même hauteur, ni des hauteurs opposées. La plupart des fonctions ne sont **ni paires ni impaires**.
 | 0,1.8 ¦ Pour tester : remplace $x$ par $-x$, simplifie, compare. Et vérifie que si $x$ est autorisé, $-x$ l'est aussi : sinon, il n'y a rien à comparer.
 ~ Comparer deux courbes, prouver une inégalité ¦ ecart
 | -1 ¦ En bleu, $x^2+2$. En orange, $2x$. Le bleu est-il **toujours** au-dessus ? Le dessin le suggère, mais il ne montre qu'un morceau.
-| -1 ¦ L'astuce : regarder une seule chose, l'**écart** entre les deux, le trait blanc. Si l'écart reste positif, le bleu est toujours… ¦ ? Au-dessus / En dessous / À la même hauteur ¦ Écart = bleu moins orange. Positif veut dire que le bleu est plus haut.
+| -1 ¦ L'astuce : regarder une seule chose, l'**écart** entre les deux, le trait vertical. Si l'écart reste positif, le bleu est toujours… ¦ ? Au-dessus / En dessous / À la même hauteur ¦ Écart = bleu moins orange. Positif veut dire que le bleu est plus haut.
 | -1 ¦ Avance jusqu'à l'endroit où l'écart est le plus petit. ¦ ! 0,Valeur de x,-1,3,0.1,>,1 ¦ Le plus petit écart vaut 1, en $x=1$. Après, il regrandit.
 | 1 ¦ Par le calcul. L'écart : $d(x)=x^2+2-2x$. Sa dérivée : $2x-2$. Où s'annule-t-elle ? ¦ ? En 1 / En 0 / En 2 ¦ Avant 1, elle est négative : l'écart diminue. Après 1, elle est positive : il augmente. Le minimum est donc en 1.
 | 1 ¦ $d(1)=1+2-2=1$. Même au pire endroit, l'écart vaut 1. Il est donc positif **partout** : l'inégalité est prouvée.

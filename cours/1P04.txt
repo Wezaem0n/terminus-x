@@ -13,6 +13,33 @@ fig force
 = Vecteur vitesse ¦ Entre deux photos très proches, on regarde le petit déplacement et on le divise par la durée. ¦ $M_i,M_{i+1}$ :: deux positions qui se suivent sur l'enregistrement ¦ $\overrightarrow{M_iM_{i+1}}$ :: la flèche du petit déplacement ¦ $\Delta t$ :: la durée entre les deux photos ¦ tangent :: dans la direction du mouvement à cet instant ¦ ex: Déplacement de $0{,}2$ m en $0{,}1$ s : $v=2$ m/s. ¦ !: $\approx$ veut dire « à peu près » : c'est exact seulement si $\Delta t$ est minuscule.
 = Variation de vitesse ¦ La flèche à ajouter à l'ancienne vitesse pour avoir la nouvelle. ¦ $\Delta$ (« delta ») :: « différence de » : toujours **après moins avant** ¦ $\vec v_{i+1}$ :: vitesse après ¦ $\vec v_i$ :: vitesse avant ¦ ex: Une balle arrive vers la droite à 5 m/s et repart vers la gauche à 5 m/s. La valeur n'a pas changé, mais $\Delta v=-5-5=-10$ m/s : une grande variation. ¦ !: On soustrait des **flèches**, pas seulement des nombres.
 = Relation approchée ¦ Une force totale change la vitesse, dans sa direction. Plus l'objet est lourd, moins il change. ¦ $\sum\vec F$ :: la somme de toutes les forces ¦ $m$ :: la masse, en kg ¦ $\frac{\Delta\vec v}{\Delta t}$ :: de combien la vitesse change **par seconde** ¦ ex: $m=0{,}5$ kg, force $10$ N pendant $0{,}2$ s : $\Delta v=\frac{10\times0{,}2}{0{,}5}=4$ m/s. ¦ !: Vitesse constante en ligne droite veut dire somme des forces **nulle**, pas « aucune force ».
+~ Vecteur vitesse ¦ mouv
+| 0,0,0 ¦ Une bille roule. On prend une photo toutes les 0,1 s et on superpose tout. Chaque point est une position.
+| 1,0,0 ¦ Une autre bille. Les points s'écartent de plus en plus. Que fait-elle ? ¦ ? Elle accélère / Elle freine / Elle roule à vitesse constante ¦ Même durée entre deux points, mais plus de chemin : elle va plus vite.
+| 1,4,1 ¦ Pour dessiner la vitesse en un point, on vise le point suivant. La flèche donne la direction, le sens, et sa longueur dit si ça va vite.
+| 1,4,1 ¦ En calcul : distance jusqu'au point suivant, divisée par la durée. 8 cm en 0,1 s, ça fait… ¦ ? 0,8 m/s / 8 m/s / 0,08 m/s ¦ $\frac{0{,}08\text{ m}}{0{,}1\text{ s}}=0{,}8$ m/s. Attention à passer en mètres.
+| 3,1,1 ¦ Une balle lancée. La flèche suit toujours le chemin : elle est **tangente** à la trajectoire.
+| 3,1,1 ¦ Fais avancer la balle jusqu'à ce qu'elle redescende. ¦ ! 1,Numéro du point,0,6,1,>,5 ¦ La flèche tourne en même temps que le chemin.
+~ Variation de vitesse ¦ mouv
+| 0,2,2 ¦ Ligne droite, vitesse constante. Flèche bleue, puis flèche verte : ce sont les mêmes.
+| 0,2,3 ¦ La **variation** de vitesse $\Delta\vec v$, c'est ce qu'il faut ajouter à la bleue pour obtenir la verte. Ici ? ¦ ? Rien du tout / Une longue flèche ¦ Même flèche avant et après : $\Delta\vec v=\vec0$.
+| 1,3,3 ¦ Ici ça accélère : la verte est plus longue. La petite flèche orange est ce qui manque. Elle pointe vers l'avant.
+| 2,1,2 ¦ Un manège qui tourne à vitesse constante : 10 km/h tout le temps. Le vecteur vitesse change-t-il ? ¦ ? Oui, il change de direction / Non, 10 c'est 10 ¦ Une flèche, c'est une longueur **et** une direction.
+| 2,1,3 ¦ Voici $\Delta\vec v$ en orange. Compare avec le manège : elle pointe vers le centre du cercle.
+~ Relation approchée ¦ chariot
+| 6,2 ¦ Un chariot de 2 kg, à l'arrêt. On le pousse avec une force de 6 N pendant 1 s. Il gagne 3 m/s.
+| 12,2 ¦ On pousse deux fois plus fort. Il gagne… ¦ ? 6 m/s / 3 m/s / 12 m/s ¦ Deux fois plus de force, deux fois plus de vitesse gagnée.
+| 12,6 ¦ Même force, mais un chariot de 6 kg, trois fois plus lourd. ¦ ? Il gagne 3 fois moins / Il gagne pareil / Il gagne 3 fois plus ¦ La masse, c'est ce qui résiste au changement de vitesse.
+| 12,6 ¦ Tout tient en une ligne : $\Delta\vec v=\frac{\text{force}\times\text{durée}}{\text{masse}}$. C'est la même chose que $m\frac{\Delta\vec v}{\Delta t}=\sum\vec F$.
+| 12,6 ¦ Allège le chariot jusqu'à gagner au moins 4 m/s. ¦ ! 1,Masse (kg),1,8,1,<,3 ¦ $12\div3=4$.
+| 0,2 ¦ Et si les forces se compensent, donc une force totale nulle ? ¦ ? La vitesse ne change pas / Le chariot s'arrête ¦ Rien ne change : s'il roulait, il continue tout droit à la même vitesse. C'est le principe d'inertie.
+~ Exploiter une chronophotographie ¦ mouv
+| 3,2,0 ¦ L'exercice classique : une balle lancée, une photo toutes les 0,1 s. Quelle force agit sur elle ?
+| 3,2,1 ¦ **Étape 1.** On trace la vitesse en un point, vers le point suivant.
+| 3,2,2 ¦ On fait pareil au point d'après, en vert.
+| 3,2,3 ¦ **Étapes 2 et 3.** On reporte les deux flèches au même départ. On relie le bout de la bleue au bout de la verte : c'est $\Delta\vec v$.
+| 3,2,3 ¦ Vers où pointe la flèche orange ? ¦ ? Vers le bas / Vers l'avant / Vers le haut ¦ **Étape 4.** La force a la même direction que $\Delta\vec v$ : c'est le poids.
+| 3,2,3 ¦ Déplace-toi tout au bout du lancer et surveille la flèche orange. ¦ ! 1,Numéro du point,0,6,1,>,6 ¦ Elle n'a pas bougé : toujours vers le bas, toujours la même longueur. Le poids est constant.
 @cours
 ## Vecteur variation de vitesse
 :def Vecteur vitesse ¦ Au point $M_i$ d'un enregistrement, $\vec v_i\approx\dfrac{\overrightarrow{M_iM_{i+1}}}{\Delta t}$. Il est tangent à la trajectoire et dans le sens du mouvement.

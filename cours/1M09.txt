@@ -24,7 +24,7 @@ fig scal
 ~ Avec l'angle ¦ ombre
 | 0,0 ¦ Deux flèches partent de A. L'une a pour longueur 4, l'autre 3. On cherche un nombre qui dit **à quel point elles vont dans le même sens**.
 | 0,0 ¦ Exactement le même sens : on multiplie les longueurs, $4\times3=12$. C'est le maximum.
-| 0,0 ¦ Écarte la flèche blanche jusqu'à 90° et regarde le nombre. ¦ ! 0,Angle en degrés,0,180,5,>,90 ¦ Il descend de 12 jusqu'à 0. À angle droit, les flèches n'ont plus rien en commun.
+| 0,0 ¦ Écarte les deux flèches jusqu'à 90° et regarde le nombre. ¦ ! 0,Angle en degrés,0,180,5,>,90 ¦ Il descend de 12 jusqu'à 0. À angle droit, les flèches n'ont plus rien en commun.
 | 140,0 ¦ Et si on continue au-delà de 90° ? ¦ ? Le nombre devient négatif / Il reste à 0 / Il remonte ¦ Les flèches vont plutôt en sens contraire. Le signe le dit.
 | 60,0 ¦ Ce qui fait passer de 12 à 0, puis en négatif, c'est le **cosinus** de l'angle. Il vaut 1 à 0°, 0 à 90°, $-1$ à 180°.
 | 60,0 ¦ Calcule pour 60°, avec $\cos60°=\frac12$. ¦ ? 6 / 12 / 3,5 ¦ $4\times3\times\frac12=6$.
@@ -32,14 +32,14 @@ fig scal
 ~ Avec le projeté ¦ ombre
 | 40,1 ¦ Imagine le soleil juste au-dessus. La flèche AC fait une **ombre** sur la ligne (AB). C'est le trait épais du bas.
 | 40,1 ¦ Le bout de l'ombre s'appelle $H$, le **projeté orthogonal** de C : on descend tout droit, à angle droit.
-| 40,1 ¦ Le produit scalaire, c'est AB fois la longueur de l'ombre. Couche la flèche blanche vers l'arrière, au moins à 120°. ¦ ! 0,Angle en degrés,0,180,5,>,120 ¦ L'ombre est passée de l'autre côté de A. Elle compte **en négatif**.
+| 40,1 ¦ Le produit scalaire, c'est AB fois la longueur de l'ombre. Couche la flèche vers l'arrière, au moins à 120°. ¦ ! 0,Angle en degrés,0,180,5,>,120 ¦ L'ombre est passée de l'autre côté de A. Elle compte **en négatif**.
 | 90,1 ¦ À 90°, combien mesure l'ombre ? ¦ ? 0 / 3 / 4 ¦ La flèche est toute droite : pas d'ombre. Le produit scalaire vaut 0.
 | 60,1 ¦ Pourquoi est-ce la même chose qu'avec l'angle ? Parce que la longueur de l'ombre, c'est justement $3\times\cos$ de l'angle.
 | 60,1 ¦ À toi. $AB=5$, et l'ombre $AH$ mesure 2, du côté opposé à B. Le produit scalaire ? ¦ ? −10 / 10 / −3 ¦ $5\times2=10$, et l'ombre est du mauvais côté, donc $-10$.
 ~ Symétrie et bilinéarité ¦ relais
 | 0 ¦ On sait multiplier deux flèches. A-t-on le droit de **développer**, comme avec des nombres ? Regardons les ombres.
 | 1 ¦ On avance d'abord selon $\vec v$, puis selon $\vec w$. Chaque morceau fait son ombre sur $\vec u$.
-| 2 ¦ La flèche blanche va directement au bout : c'est $\vec v+\vec w$. Comparée aux deux petites, son ombre est… ¦ ? Leur somme / Plus grande que leur somme / Plus petite que leur somme ¦ Les deux ombres se suivent sans trou ni chevauchement.
+| 2 ¦ La grande flèche va directement au bout : c'est $\vec v+\vec w$. Comparée aux deux petites, son ombre est… ¦ ? Leur somme / Plus grande que leur somme / Plus petite que leur somme ¦ Les deux ombres se suivent sans trou ni chevauchement.
 | 2 ¦ Donc $\vec u\cdot(\vec v+\vec w)=\vec u\cdot\vec v+\vec u\cdot\vec w$. On a le droit de développer.
 | 2 ¦ Si on rend une flèche 3 fois plus longue, son ombre aussi. Donc si $\vec u\cdot\vec v=5$, alors $(3\vec u)\cdot\vec v$ vaut… ¦ ? 15 / 8 / 45 ¦ Un nombre devant sort du produit : $3\times5=15$.
 | 2 ¦ Et l'ordre ne compte pas : $\vec u\cdot\vec v=\vec v\cdot\vec u$, parce que l'angle entre les deux est le même. En résumé : on calcule **comme avec des nombres**.

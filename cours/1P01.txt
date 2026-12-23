@@ -14,6 +14,36 @@ fig hist
 = Type A : plusieurs mesures ¦ On a mesuré plusieurs fois. On prend la moyenne, et on estime son flou à partir de l'étalement des mesures. ¦ $n$ :: le nombre de mesures ¦ $\overline x$ (« x barre ») :: la moyenne ¦ $s$ :: l'étalement des mesures ; la calculatrice le donne ¦ $\sqrt n$ :: plus on mesure, plus la moyenne est sûre ¦ ex: 25 mesures, $s=0{,}5$ s : $u=\frac{0{,}5}{\sqrt{25}}=\frac{0{,}5}5=0{,}1$ s. ¦ !: On divise par $\sqrt n$, pas par $n$ : avec 100 mesures au lieu de 25, on gagne seulement un facteur 2.
 = Type B : une seule mesure ¦ On n'a qu'une valeur. On demande à l'appareil jusqu'où il peut se tromper. ¦ $a$ :: l'erreur maximale annoncée (« à $a$ près ») ¦ $\sqrt3$ :: un coefficient admis, environ $1{,}7$ : l'erreur est rarement la pire possible ¦ ex: Balance « à $0{,}3$ g près » : $u=\frac{0{,}3}{\sqrt3}\approx0{,}17$ g.
 = Comparer à une référence ¦ Ma valeur est-elle d'accord avec la valeur connue ? On compte combien de fois le flou rentre dans l'écart. ¦ $|x-x_{\text{réf}}|$ :: l'écart, sans signe ¦ $z$ :: cet écart compté en « nombre d'incertitudes » ¦ $z\leq2$ :: écart normal pour ce niveau de flou ¦ ex: $g=9{,}7$ avec $u=0{,}1$, référence $9{,}8$ : $z=\frac{0{,}1}{0{,}1}=1$, compatible. ¦ !: Un écart n'est ni grand ni petit tout seul : il l'est **par rapport** à $u$.
+~ Incertitude-type ¦ mesu
+| 1,0 ¦ Un balancier. Tu chronomètres un aller-retour à la main. Voici ta première mesure.
+| 12,0 ¦ Tu recommences, encore et encore. Chaque boule est une mesure. Pourquoi ne tombent-elles pas au même endroit ? ¦ ? Le geste n'est jamais identique / Le balancier change d'avis ¦ Tu appuies un peu trop tôt, un peu trop tard. C'est normal : toute mesure varie.
+| 40,0 ¦ Avec 40 mesures, on voit un tas. Beaucoup au milieu, peu sur les bords.
+| 40,1 ¦ La bande bleue montre la largeur habituelle du tas. Cette largeur du flou, c'est l'idée de l'**incertitude-type**, notée $u(x)$.
+| 40,1 ¦ Une petite incertitude veut dire que les mesures sont… ¦ ? Serrées / Étalées / Fausses ¦ Peu de flou, donc une valeur mieux connue.
+~ Type A : plusieurs mesures ¦ mesu
+| 4,1 ¦ Tu as fait 4 mesures. Quelle valeur annoncer ? ¦ ? La moyenne / La plus grande / La dernière ¦ Les erreurs en trop et en moins se compensent. C'est le trait orange.
+| 4,2 ¦ La moyenne est plus sûre qu'une mesure seule. Son flou est donc plus petit : on divise l'étalement $s$ par $\sqrt n$.
+| 4,2 ¦ Fais plus de mesures et regarde la bande se resserrer. ¦ ! 0,Nombre de mesures,4,60,1,>,40 ¦ Plus tu mesures, mieux tu connais la moyenne.
+| 25,2 ¦ Un calcul : $s=0{,}10$ s avec 25 mesures. Le flou de la moyenne ? ¦ ? 0,02 s / 0,004 s / 0,10 s ¦ $\sqrt{25}=5$ et $0{,}10\div5=0{,}02$.
+| 25,2 ¦ Pour diviser le flou par 2, il faut donc… ¦ ? 4 fois plus de mesures / 2 fois plus de mesures ¦ À cause de la racine : $\sqrt4=2$.
+~ Type B : une seule mesure ¦ regl
+| 1,0 ¦ Un crayon posé contre une règle. Une seule mesure : pas de moyenne possible. Comment estimer le flou ?
+| 6,0 ¦ Regardons de près. Le bout tombe entre deux traits. On lit 23 mm.
+| 6,1 ¦ Tout ce qui tombe dans la bande bleue serait lu « 23 ». La vraie valeur est donc à moins de… ¦ ? 0,5 mm de 23 / 5 mm de 23 / 0,01 mm de 23 ¦ C'est la demi-largeur de la bande. On l'appelle $a$.
+| 6,1 ¦ On divise ensuite par $\sqrt3$ : $u=\frac{0{,}5}{\sqrt3}\approx0{,}3$ mm. Ce $\sqrt3$ vient des probabilités. On l'admet.
+| 6,1 ¦ Et si la notice d'un appareil dit « à 2 g près » ? ¦ ? a = 2 g / a = 4 g / a = 1 g ¦ La notice donne directement la demi-largeur. Donc $u=\frac2{\sqrt3}\approx1{,}2$ g.
+~ Écrire le résultat ¦ arrond
+| 0 ¦ Voici ce qu'affiche la calculatrice pour $g$ et son incertitude. Beaucoup trop de chiffres.
+| 1 ¦ D'abord $u$ : ce n'est qu'une estimation du flou. Un ou deux chiffres suffisent. Ici, $0{,}06$.
+| 2 ¦ Le flou touche les centièmes. Les chiffres d'après ont-ils un sens ? ¦ ? Non / Oui ¦ Si les centièmes sont déjà flous, les millièmes ne veulent rien dire. On les enlève.
+| 3 ¦ Les deux nombres s'arrêtent au même rang, avec l'unité. C'est propre.
+| 3 ¦ À toi : $L=12{,}347$ cm avec $u=0{,}2$ cm. On écrit… ¦ ? L = 12,3 cm / L = 12,35 cm / L = 12 cm ¦ $u$ s'arrête aux dixièmes, $L$ aussi.
+~ Comparer à une référence ¦ cible
+| 0.35,0.25 ¦ En orange, la valeur du livre. En bleu, la tienne. Elles sont différentes. As-tu raté ?
+| 0.35,0.25 ¦ Tout dépend du flou. Bande étroite : à une incertitude près. Bande large : à deux incertitudes près.
+| 0.35,0.25 ¦ La référence tombe dans la bande large. Verdict ? ¦ ? Compatible / Pas compatible ¦ L'écart vaut moins de 2 fois l'incertitude : tout va bien.
+| 0.35,0.1 ¦ Même écart, mais une mesure bien plus précise. Et là ? ¦ ? Pas compatible / Compatible ¦ 3,5 fois le flou, c'est trop pour être du hasard. Il y a une erreur à chercher.
+| 0.35,0.1 ¦ Ce nombre, c'est $z=\frac{\text{écart}}{u}$. Augmente l'incertitude jusqu'à rendre les deux valeurs compatibles. ¦ ! 1,Incertitude u,0.05,0.35,0.005,>,0.175 ¦ Dès que $z\leq2$, on dit que c'est compatible.
 @cours
 ## Évaluer une incertitude
 :def Incertitude-type ¦ $u(x)$ estime la dispersion des valeurs qu'on pourrait raisonnablement attribuer à $x$.

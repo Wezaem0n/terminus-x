@@ -46,7 +46,7 @@ fig parab
 ~ Discriminant ¦ parab
 | 8 ¦ Résoudre $x^2-4x+8=0$, c'est demander : où la courbe touche-t-elle la ligne horizontale ?
 | 8 ¦ Regarde bien. Combien de fois la touche-t-elle ? ¦ ? Jamais / Une fois / Deux fois ¦ Elle passe entièrement au-dessus. L'équation n'a aucune solution.
-| 8 ¦ En bas s'affiche un nombre, $\Delta$. Fais descendre la courbe en baissant $c$, jusqu'à ce qu'elle coupe la ligne en deux points. ¦ ! 0,Valeur de c,-2,8,0.5,<,1 ¦ Deux points blancs, donc deux solutions. Et $\Delta$ est devenu positif.
+| 8 ¦ En bas s'affiche un nombre, $\Delta$. Fais descendre la courbe en baissant $c$, jusqu'à ce qu'elle coupe la ligne en deux points. ¦ ! 0,Valeur de c,-2,8,0.5,<,1 ¦ Deux points, donc deux solutions. Et $\Delta$ est devenu positif.
 | 4 ¦ Entre les deux, il y a un cas très précis : la courbe **frôle** la ligne. Combien vaut $\Delta$ ? ¦ ? 0 / 4 / 16 ¦ Une seule solution, et $\Delta=0$. C'est la frontière entre « aucune » et « deux ».
 | 1 ¦ Donc un seul nombre annonce tout. Négatif : aucune solution. Nul : une. Positif : deux. On l'appelle le **discriminant**, parce qu'il fait le tri.
 | 1 ¦ On le calcule sans rien dessiner : $\Delta=b^2-4ac$. Pour $x^2-4x+1$ : $\Delta=(-4)^2-4\times1\times1=12$.
