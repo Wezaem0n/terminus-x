@@ -1,0 +1,29 @@
+@intro
+Toutes les secondes, plusieurs tonnes d'acier disparaissent en rouille dans le monde : environ $3\,\%$ de la richesse mondiale chaque année. La tour Eiffel est repeinte tous les sept ans environ. La corrosion est une pile qu'on n'a pas voulue, et on la combat avec d'autres piles.
+@cours
+## Corrosion uniforme
+:prop Résultat ¦ Un métal s'oxyde pendant qu'un oxydant (H⁺, O₂ dissous) se réduit **sur lui**. Sans courant extérieur : $i_a+i_c=0$ fixe le **potentiel mixte** $E_{corr}$ et le courant $i_{corr}$.
+:fig courantpot
+:def Domaines ($E$-pH, concentration $10^{-6}$ mol/L) ¦ **Immunité** (métal stable), **corrosion** (ion), **passivation** (oxyde protecteur).
+## Corrosion différentielle
+:prop Deux métaux ¦ En contact dans un électrolyte : le **moins noble** devient anode et se corrode, l'autre est protégé.
+:prop Un seul métal ¦ Hétérogénéité : zones pauvres en O₂ (sous une goutte, dans une fissure) = anodes. Aération différentielle.
+:rem Aggravants ¦ Sel (conduit et détruit les films), acidité, chaleur, contact avec un métal noble, **petite anode et grande cathode**.
+## Protéger
+:meth Méthode ¦ **Revêtement** (peinture, zinc). **Passivation** (inox : $>10{,}5\,\%$ de chrome, aluminium). **Anode sacrificielle** (Zn, Mg). **Courant imposé** (pipelines).
+@app
+? Un bateau en acier porte des blocs de zinc pour… ¦ que le zinc se corrode à sa place ¦ l'alourdir ¦ réfléchir la lumière ¦ augmenter la salinité ¦ Moins noble. ¦ On les remplace régulièrement.
+? Une rayure sur de l'acier étamé (étain) est pire que sur de l'acier galvanisé (zinc) car… ¦ l'étain est plus noble que le fer ¦ l'étain est mou ¦ le zinc est noble ¦ l'étain rouille ¦ Qui est l'anode ? ¦ Le fer, petite anode face à une grande cathode.
+? L'aluminium résiste à l'air grâce… ¦ à une couche d'alumine étanche ¦ à sa noblesse ¦ à son poids ¦ à la peinture ¦ Passivation. ¦ Quelques nanomètres.
+? Sous une goutte d'eau salée, le fer se corrode surtout… ¦ au centre ¦ au bord ¦ partout pareil ¦ en dehors ¦ Moins d'O₂ au centre. ¦ La rouille se dépose entre les deux.
+@pb Protéger une coque ¦ Coque de $1\,000$ m², densité de courant de protection $15$ mA/m². Zinc : $M=65{,}4$ g/mol.
+- Courant total ? ¦ $15$ A. ¦ Multiplie.
+- Charge en un an ? ¦ $4{,}7\times10^8$ C. ¦ $3{,}15\times10^7$ s
+- Masse de zinc consommée ? ¦ $\frac{4{,}7\times10^8\times65{,}4\times10^{-3}}{2\times96\,500}\approx160$ kg. ¦ Faraday.
+- Que ferait-on sans protection, si $i_{corr}=0{,}1$ A/m² ? ¦ $\frac{0{,}1\times3{,}15\times10^7\times0{,}0558}{2\times96\,500\times7\,870}\approx0{,}12$ mm/an de fer. ¦ Épaisseur $=\frac{m}{\rho S}$
+- C'est peu. Pourquoi s'inquiéter ? ¦ La corrosion réelle est localisée : piqûres et fissures percent bien avant la moyenne. ¦ Moyenne trompeuse.
+@plus La statue de la Liberté ¦ Peau de cuivre, squelette de fer, air marin. Eiffel avait prévu de l'amiante et de la gomme-laque comme isolant. ¦ Cent ans plus tard, l'isolant était usé : **corrosion galvanique** massive, restauration de 1986 avec inox et téflon.
+- Quel métal attaqué ? ¦ Le fer : moins noble. ¦ Potentiels.
+- Pourquoi les surfaces aggravaient-elles le cas ? ¦ Grande cathode (cuivre), petite anode (fer) : densité de courant énorme sur le fer. ¦ Même courant total.
+- Pourquoi le cuivre est-il vert et intact ? ¦ Une patine de sulfates et carbonates basiques le protège. ¦ Passivation lente.
+- La rouille occupe plus de volume que le fer. Conséquence ? ¦ Elle a arraché des rivets et bombé la peau ; dans le béton armé, elle le fait éclater. ¦ Pense aux ponts.

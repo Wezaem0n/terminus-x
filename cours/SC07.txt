@@ -1,0 +1,30 @@
+@intro
+Une pile, un clou qui rouille, l'eau de Javel, la respiration : des électrons changent de main. Cette fois, on peut **chiffrer** l'envie de chaque espèce de les prendre. C'est une tension, en volts, donnée par une formule d'une ligne : Nernst.
+@cours
+## Nombre d'oxydation
+:def Définition ¦ Charge fictive si l'atome le plus électronégatif prenait tous les électrons. O : $-II$ (sauf peroxydes $-I$), H : $+I$. Somme = charge. Oxydation : il augmente.
+:rem À connaître ¦ $\text{MnO}_4^-$ (VII), $\text{Cr}_2\text O_7^{2-}$ (VI), $\text H_2\text O_2$ ($-I$), $\text{ClO}^-$ (I), $\text S_2\text O_3^{2-}$.
+## Potentiel
+:prop Nernst ¦ $a\,\text{Ox}+ne^-+q\text H^+=b\,\text{Red}$ : $E=E^0+\frac{0{,}06}n\log\frac{[\text{Ox}]^ah^q}{[\text{Red}]^b}$ à $25$ °C.
+:def Références ¦ ESH : $0$ V. ECS (calomel saturé) : $+0{,}24$ V.
+:prop Prévoir ¦ L'oxydant de plus grand $E^0$ réagit avec le réducteur de plus petit. $K=10^{\frac n{0{,}06}(E^0_1-E^0_2)}$.
+:demo Démonstration ¦ À l'équilibre $E_1=E_2$. ¦ On regroupe les logarithmes : $E_1^0-E_2^0=\frac{0{,}06}n\log K$.
+:def Dismutation ¦ Une espèce est à la fois oxydant et réducteur : $2\,\text H_2\text O_2\to2\,\text H_2\text O+\text O_2$. Inverse : médiamutation.
+## Diagrammes $E$-pH
+:prop Lecture ¦ Domaines de prédominance (dissous) ou d'existence (solides). Deux espèces de domaines **disjoints** réagissent. Verticale : acide-base. Pente : $-0{,}06\frac qn$.
+:prop Eau ¦ Stable entre $E=-0{,}06\,\text{pH}$ et $E=1{,}23-0{,}06\,\text{pH}$.
+@app
+= Nombre d'oxydation de S dans $\text{SO}_4^{2-}$ ? ¦ 6 ¦ $x-8=-2$ ¦ $+VI$
+? $E^0(\text{Cu}^{2+}/\text{Cu})=0{,}34$ V, $E^0(\text{Zn}^{2+}/\text{Zn})=-0{,}76$ V. Réaction spontanée : ¦ $\text{Cu}^{2+}+\text{Zn}$ ¦ $\text{Zn}^{2+}+\text{Cu}$ ¦ aucune ¦ $\text{Cu}+\text{Zn}$ ¦ Plus grand oxydant, plus petit réducteur. ¦ Pile Daniell.
+= Pente (en valeur absolue, en mV par unité de pH) si $q=n$ ? ¦ 60 ¦ $0{,}06\frac qn$ ¦ $60$
+? L'or se trouve à l'état natif car… ¦ son potentiel est très élevé ¦ il est lourd ¦ il est jaune ¦ il est rare ¦ Difficile à oxyder. ¦ Domaine d'immunité immense.
+@pb Une pile de concentration ¦ Deux électrodes d'argent, dans $\text{AgNO}_3$ à $c_1=0{,}10$ et $c_2=1{,}0\times10^{-3}$ mol/L. $E^0=0{,}80$ V.
+- Potentiels ? ¦ $0{,}74$ et $0{,}62$ V. ¦ Nernst.
+- Fem et polarité ? ¦ $0{,}12$ V, le $+$ du côté concentré. ¦ Différence.
+- Que se passe-t-il ? Quand s'arrête-t-elle ? ¦ Dépôt côté concentré, dissolution côté dilué, jusqu'à l'égalité des concentrations. ¦ $E_1=E_2$
+- On ajoute un excès de $\text{Cl}^-$ ($0{,}10$ mol/L) côté $2$ : $E$ devient $0{,}275$ V. $K_s$ d'AgCl ? ¦ $[\text{Ag}^+]=10^{\frac{0{,}275-0{,}80}{0{,}06}}=10^{-8{,}75}$, $K_s=10^{-9{,}75}$. ¦ Mesurer une trace avec un voltmètre.
+@plus Lire un diagramme pour ne pas s'empoisonner ¦ Eau de Javel : $\text{ClO}^-$ et $\text{Cl}^-$ en milieu basique. $\text{HClO}$ : $\text pK_a=7{,}5$. ¦ Chaque année, des mélanges de produits ménagers envoient des gens aux urgences. Les **diagrammes $E$-pH** expliquent pourquoi.
+- Au-dessus de pH $7{,}5$, quelle espèce domine ? ¦ $\text{ClO}^-$. ¦ $\text pK_a$
+- En milieu acide, $\text{HClO}$ et $\text{Cl}^-$ ont des domaines disjoints. Réaction ? ¦ $\text{HClO}+\text{Cl}^-+\text H^+\to\text{Cl}_2+\text H_2\text O$ : médiamutation. ¦ $+I$ et $-I$
+- Conséquence avec un détartrant ? ¦ Dégagement de dichlore, gaz toxique : ne jamais mélanger javel et acide. ¦ D'où vient l'acide ?
+- Pourquoi vend-on la javel à pH $11$ ou plus ? ¦ Pour rester loin du domaine du dichlore. ¦ Stabilité.

@@ -1,0 +1,27 @@
+@intro
+Thermodynamiquement, ta voiture devrait être un tas de rouille, et l'eau devrait se décomposer dès $1{,}23$ V. En pratique, il faut $1{,}8$ V. Entre « possible » et « ça se passe », il y a une courbe : le courant en fonction du potentiel.
+@cours
+## Courbes $i$-$E$
+:def Définition ¦ Courant $i>0$ pour l'**oxydation**, $<0$ pour la réduction : il mesure la **vitesse** de réaction, $v=\frac{i}{nF}$. Une électrode au repos : $i=0$.
+:prop Rapide ou lent ¦ Rapide : le moindre écart à $E_{Nernst}$ donne un courant. Lent : il faut un **surpotentiel** $\eta_a>0$ ou $\eta_c<0$. Dépend du métal : pour H₂, faible sur platine, fort sur plomb ou zinc.
+:fig courantpot
+:prop Courant limite ¦ Quand la **diffusion** ne suit plus : palier proportionnel à la concentration (et à la surface). Pas de palier si le réactif est le métal ou le solvant.
+:prop Plusieurs espèces ¦ Les courants s'ajoutent : vagues successives, de l'espèce la plus facile à la plus difficile.
+:prop Solvant ¦ L'eau limite le domaine observable : « murs » $\text H_2\text O/\text H_2$ et $\text O_2/\text H_2\text O$, élargis par les surpotentiels.
+## Mesurer
+:meth Trois électrodes ¦ Travail (étudiée), **référence** (potentiel connu, sans courant), contre-électrode (ferme le circuit). Le potentiostat impose $E$.
+@app
+? Le palier de diffusion double quand… ¦ la concentration double ¦ le potentiel double ¦ $n$ est divisé par 2 ¦ le métal change ¦ Apport de matière. ¦ Base d'un dosage.
+? Aucun courant ne doit passer dans la référence pour… ¦ garder son potentiel constant ¦ économiser ¦ éviter la rouille ¦ chauffer moins ¦ $i=0$ : Nernst. ¦ D'où la troisième électrode.
+? Oxyder le zinc métallique donne un palier ? ¦ Non ¦ Oui ¦ À froid ¦ Si le courant est faible ¦ Le réactif est l'électrode. ¦ Pas de diffusion limitante.
+? Un système lent sur une électrode peut être rapide sur une autre. ¦ Vrai ¦ Faux ¦ Vrai si $T=0$ ¦ Faux dans l'eau ¦ Catalyse. ¦ D'où le platine.
+@pb Zinc dans l'acide ¦ $E^0(\text{Zn}^{2+}/\text{Zn})=-0{,}76$ V, pH $0$. Surpotentiel de réduction de $\text H^+$ sur zinc : $\approx-0{,}75$ V, sur platine $\approx0$.
+- La réaction est-elle permise par la thermodynamique ? ¦ $0>-0{,}76$ : oui, $K=10^{25}$. ¦ Nernst.
+- Le zinc très pur réagit à peine. Pourquoi ? ¦ $\text H^+$ ne se réduit sur zinc que vers $-0{,}75$ V : les deux courbes se recouvrent à peine, courant minuscule. ¦ Trace-les.
+- On touche le zinc avec un fil de platine. Que voit-on ? ¦ Un fort dégagement de H₂… **sur le platine**. ¦ Où est-ce facile ?
+- Et le zinc ? ¦ Il s'oxyde plus vite, ses électrons passent dans le platine. ¦ Pile en court-circuit.
+@plus Mesurer son sucre avec une goutte ¦ Un lecteur de glycémie applique une tension fixe à une bandelette contenant une enzyme. ¦ L'**ampérométrie** : un palier de diffusion dans la poche de millions de diabétiques.
+- L'enzyme transfère deux électrons du glucose à un médiateur, oxydé à l'électrode. Que mesure-t-on ? ¦ Un courant proportionnel à la concentration de glucose. ¦ Palier.
+- Pourquoi choisir un potentiel sur le palier ? ¦ Le courant n'y dépend plus de $E$, seulement de la concentration. ¦ Robustesse.
+- Le paracétamol ou la vitamine C peuvent fausser la mesure. Pourquoi ? ¦ Ils s'oxydent aussi : les courants s'ajoutent. ¦ Vagues.
+- Comment l'éviter ? ¦ Un médiateur qui s'oxyde à potentiel plus bas, sous la vague des gêneurs. ¦ Où se placer ?

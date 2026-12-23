@@ -1,0 +1,26 @@
+@intro
+Une patineuse ramène les bras et tourne trois fois plus vite, sans que personne ne la pousse. Un chat lâché sur le dos retombe sur ses pattes. Une grandeur se conserve en cachette : le **moment cinétique**.
+@cours
+## Définitions
+:def Moment cinétique ¦ $\vec L_O=\overrightarrow{OM}\wedge m\vec v$. Par rapport à un axe $\Delta$ : $L_\Delta=\vec L_O\cdot\vec u_\Delta$. Cercle : $mr^2\dot\theta$.
+:def Moment d'une force ¦ $\vec{\mathcal M}_O=\overrightarrow{OM}\wedge\vec F$. En valeur : force $\times$ **bras de levier**.
+## Théorème
+:prop TMC ¦ $O$ fixe dans un référentiel galiléen : $\frac{d\vec L_O}{dt}=\sum\vec{\mathcal M}_O$.
+:demo Démonstration ¦ $\frac{d\vec L_O}{dt}=\vec v\wedge m\vec v+\overrightarrow{OM}\wedge m\vec a$. ¦ Le premier terme est nul, le second est $\overrightarrow{OM}\wedge\sum\vec F$.
+:prop Conservation ¦ Moment nul (force centrale, système isolé) : $\vec L_O$ constant.
+:meth Quand l'utiliser ¦ Dès qu'une force passe par un point fixe : on projette sur l'axe et elle disparaît (tension d'un pendule, réaction d'un pivot).
+@app
+? Une force dirigée vers $O$ a pour moment en $O$… ¦ zéro ¦ $Fr$ ¦ $-Fr$ ¦ $mr^2$ ¦ Bras de levier nul. ¦ Force centrale.
+= Clé de 0,30 m, force de 100 N perpendiculaire. Moment, en N·m ? ¦ 30 ¦ $Fd$ ¦ $30$
+= Une masse sur un fil tourne à 2 rad/s. On divise le rayon par 2. Nouvelle vitesse angulaire, en rad/s ? ¦ 8 ¦ $mr^2\omega$ constant. ¦ $2\times4$
+? Où pousser une porte pour l'ouvrir facilement ? ¦ Loin des gonds ¦ Près des gonds ¦ Au milieu ¦ Peu importe ¦ Bras de levier. ¦ La poignée est au bon endroit.
+@pb Le palet et le trou ¦ Un palet $m$ tourne sans frottement sur une table, attaché à un fil qui passe par un trou au centre. On tire lentement : $r_0\to r_1$.
+- Qu'est-ce qui se conserve ? ¦ $L=mr^2\dot\theta$ : la tension est centrale. ¦ Moment nul.
+- Nouvelle vitesse ? ¦ $v_1=v_0\frac{r_0}{r_1}$. ¦ $mrv$
+- Variation d'énergie cinétique ? ¦ $\frac12mv_0^2\left(\frac{r_0^2}{r_1^2}-1\right)>0$. ¦ Calcule.
+- D'où vient-elle ? Vérifie. ¦ Du travail de la main : $\int_{r_1}^{r_0}\frac{L^2}{mr^3}dr$, même valeur. ¦ $T=\frac{mv^2}r$
+@plus Pourquoi la Lune s'éloigne ¦ Les marées freinent la rotation de la Terre. La Lune s'éloigne de $3{,}8$ cm par an, mesurés au laser grâce aux miroirs d'Apollo. ¦ Des coraux fossiles montrent des années de $400$ jours il y a $400$ millions d'années : la **conservation** se lit dans la pierre.
+- Que se conserve-t-il pour l'ensemble Terre-Lune ? ¦ Le moment cinétique total. ¦ Système presque isolé.
+- La Terre ralentit. Que fait celui de la Lune ? ¦ Il augmente. ¦ Compensation.
+- Or $L=m\sqrt{GMr}$ sur une orbite circulaire. Conclus. ¦ $r$ augmente. ¦ $v=\sqrt{\frac{GM}r}$
+- La Lune va-t-elle plus vite ? ¦ Non, moins vite : $v$ diminue quand $r$ augmente, bien que $L$ augmente. ¦ Paradoxe apparent.

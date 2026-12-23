@@ -1,0 +1,31 @@
+@intro
+Une chanson sur ton téléphone n'est qu'une liste de nombres : $44\,100$ par seconde. Pourquoi celui-là ? Parce que ton oreille s'arrête à $20\,000$ Hz, et qu'un théorème exige un peu plus du double. En dessous, des sons fantômes apparaissent.
+@cours
+## Spectres et filtres
+:prop Résultat ¦ Signal périodique : raies à $nf$. Un filtre linéaire multiplie chaque raie par $|\underline H(jn\omega)|$ et la déphase.
+:fig timbre
+## Échantillonner
+:def Définition ¦ On prélève $s(kT_e)$, $f_e=\frac1{T_e}$.
+:prop Spectre échantillonné ¦ Celui de $s$, répété autour de chaque multiple de $f_e$ : $|nf_e\pm f|$.
+:prop Nyquist-Shannon ¦ Pas de perte si $f_e>2f_{max}$. Sinon, **repliement** : une fréquence $f>\frac{f_e}2$ apparaît à $|f-nf_e|$.
+:fig echant
+:meth En pratique ¦ Filtre passe-bas **anti-repliement** avant l'échantillonnage. Durée d'acquisition $T_a$ : résolution $\Delta f=\frac1{T_a}$.
+:prop Quantification ¦ $N$ bits : $2^N$ niveaux, pas $\frac{\text{plage}}{2^N}$.
+## Filtrage numérique
+:meth Méthode ¦ On remplace la dérivée : $\tau\dot s+s=e$ devient $s_n=s_{n-1}+\frac{T_e}\tau(e_{n-1}-s_{n-1})$. Il faut $T_e\ll\tau$.
+@app
+= Signal de 3 kHz échantillonné à 5 kHz. Fréquence apparente, en kHz ? ¦ 2 ¦ $|3-5|$ ¦ $2$
+= Fréquence d'échantillonnage minimale pour 4 kHz, en kHz ? ¦ 8 ¦ $2f_{max}$ ¦ $8$
+? Pour séparer deux raies à 440 et 441 Hz, il faut enregistrer au moins… ¦ 1 s ¦ 1 ms ¦ 0,1 s ¦ 1 min ¦ $\Delta f=\frac1{T_a}$ ¦ $1$ s
+? Les roues d'une voiture qui tournent à l'envers dans un film illustrent… ¦ le repliement ¦ la diffraction ¦ l'effet Doppler ¦ la résonance ¦ 24 images par seconde. ¦ Échantillonnage trop lent.
+@pb Numériser la voix ¦ Téléphone fixe : bande $300$–$3\,400$ Hz, $f_e=8{,}0$ kHz, $8$ bits.
+- Critère respecté ? ¦ $8>6{,}8$ : oui. ¦ Shannon.
+- Un sifflement à $5{,}0$ kHz entre sans filtre. Qu'entend-on ? ¦ $3{,}0$ kHz. ¦ Repliement.
+- Filtre d'ordre 1 à $3{,}4$ kHz : suffisant ? ¦ À $5$ kHz, gain $\frac1{\sqrt{1+(5/3{,}4)^2}}=0{,}56$ : non, il faut un ordre bien plus élevé. ¦ Module.
+- Débit ? ¦ $64$ kbit/s. ¦ $8\,000\times8$
+- CD : $44{,}1$ kHz, $16$ bits, stéréo ? Rapport avec un MP3 à $128$ kbit/s ? ¦ $1\,411$ kbit/s, $11$ fois plus. ¦ Multiplie.
+@plus Comment Shazam reconnaît une chanson ¦ Ton téléphone enregistre $10$ s dans un bar bruyant. ¦ Des **empreintes spectrales** : on ne compare pas les sons, on compare des constellations de points.
+- Pourquoi comparer directement les signaux échoue-t-il ? ¦ Bruit, volume, décalage de temps, haut-parleur : la forme d'onde change complètement. ¦ Qu'est-ce qui varie ?
+- On découpe en fenêtres de $0{,}1$ s. Résolution en fréquence ? ¦ $10$ Hz. ¦ $\frac1{T_a}$
+- Pourquoi garder seulement les pics les plus forts ? ¦ Ils survivent au bruit. ¦ Robustesse.
+- Pourquoi mémoriser des **paires** (deux fréquences et leur écart de temps) ? ¦ L'écart ne dépend pas du moment où l'on commence, et une paire est bien plus rare qu'une note : la recherche est quasi immédiate. ¦ Invariance.

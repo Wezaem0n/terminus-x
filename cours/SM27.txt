@@ -1,0 +1,27 @@
+@intro
+La température dépend de la latitude **et** de la longitude. Le profit, du prix et de la publicité. Dans quelle direction ça monte le plus vite ? Où est le sommet ? Une réponse à tout : le **gradient**, une flèche qui montre la pente.
+@cours
+## Continuité et dérivées
+:def Dérivées partielles ¦ On dérive par rapport à une variable, l'autre étant fixée : $\frac{\partial f}{\partial x}$, $\frac{\partial f}{\partial y}$.
+:rem Piège ¦ Avoir des dérivées partielles n'implique même pas être continue : $\frac{xy}{x^2+y^2}$ en $0$. Il faut $C^1$.
+:prop DL d'ordre 1 ¦ $f$ de classe $C^1$ : $f(a+h)=f(a)+\nabla f(a)\cdot h+o(\|h\|)$. Plan tangent : $z=f(a)+\nabla f(a)\cdot(M-a)$.
+:def Gradient ¦ $\nabla f=\left(\frac{\partial f}{\partial x},\frac{\partial f}{\partial y}\right)$. Dérivée selon $u$ : $\nabla f\cdot u$. Il pointe vers la plus forte pente, **orthogonal aux lignes de niveau**.
+:prop Règle de la chaîne ¦ $\frac d{dt}f(x(t),y(t))=x'\frac{\partial f}{\partial x}+y'\frac{\partial f}{\partial y}$.
+## Extremums
+:prop Condition nécessaire ¦ Extremum local sur un **ouvert** : $\nabla f=0$ (point critique). Réciproque fausse : col de $x^2-y^2$.
+:meth Étudier un point critique ¦ Signe de $f(a+h)-f(a)$ : compléter des carrés, ou tester deux directions pour trouver un col. Étudier le bord à part.
+@app
+= $f(x,y)=x^2y$. $\frac{\partial f}{\partial x}(3,2)$ ? ¦ 12 ¦ $2xy$ ¦ $12$
+? $(0;0)$ est, pour $x^2-y^2$, … ¦ un col ¦ un minimum ¦ un maximum ¦ non critique ¦ Deux directions. ¦ Selle de cheval.
+= $f(x,y)=3x+4y$. Plus grande dérivée directionnelle (vecteur unitaire) ? ¦ 5 ¦ $\|\nabla f\|$ ¦ $5$
+? Le gradient en un point est orthogonal… ¦ à la ligne de niveau ¦ à l'axe des $x$ ¦ au plan tangent toujours ¦ à rien ¦ $f$ constante le long de la ligne. ¦ Règle de la chaîne.
+@pb Un point critique, trois natures ¦ $f(x,y)=x^3+y^3-3xy$.
+- Points critiques ? ¦ $x^2=y$, $y^2=x$ : $(0;0)$ et $(1;1)$. ¦ $x^4=x$
+- Nature de $(0;0)$ ? ¦ $f(t,0)=t^3$ change de signe : ni maximum ni minimum. ¦ Direction $x$.
+- Nature de $(1;1)$ ? ¦ $f(1+h,1+k)+1=3(h^2-hk+k^2)+h^3+k^3$. Or $h^2-hk+k^2\geq\frac12(h^2+k^2)$ domine les cubes : minimum local. ¦ Développe.
+- Est-il global ? ¦ Non : $f(t,0)\to-\infty$. ¦ Va loin.
+@plus La montagne et la bille ¦ Une IA cherche le minimum d'une fonction de millions de variables. Elle suit $x_{k+1}=x_k-\eta\nabla f(x_k)$. ¦ C'est la **descente de gradient**, moteur de tout l'apprentissage profond. Tu l'as déjà manipulée dans Culture G.
+- Pour $f(x)=\frac a2x^2$, calcule $x_k$. ¦ $(1-\eta a)^kx_0$. ¦ Géométrique.
+- Quelles valeurs de $\eta$ convergent ? ¦ $0<\eta<\frac2a$. ¦ $|1-\eta a|<1$
+- Pour $\frac12(x^2+100y^2)$ ? ¦ Il faut $\eta<\frac2{100}$, et alors $x$ avance très lentement ($0{,}98^k$ au mieux). ¦ Deux courbures.
+- Que faire ? ¦ Changer l'échelle des variables, ajouter de l'élan, ou utiliser les dérivées secondes (Newton). ¦ Le problème vient du rapport $100$.

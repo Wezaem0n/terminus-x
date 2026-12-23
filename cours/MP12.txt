@@ -1,0 +1,27 @@
+@intro
+Pourquoi le ciel est-il bleu, et le Soleil couchant rouge ? Pourquoi la lumière du ciel est-elle polarisée, ce que les abeilles voient et pas toi ? Une charge qu'on secoue rayonne. Tout le reste en découle.
+@cours
+## Dipôle oscillant
+:prop Zone de rayonnement ¦ $r\gg\lambda\gg a$ : $\vec E=\frac{\mu_0\sin\theta}{4\pi r}\ddot p\left(t-\frac rc\right)\vec u_\theta$, $\vec B=\frac{\vec u_r\wedge\vec E}c$ (admis). Localement plane, en $\frac1r$, retardée.
+:prop Indicatrice ¦ Puissance $\propto\sin^2\theta$ : rien dans l'axe, maximum perpendiculairement.
+:prop Puissance totale ¦ $\langle\mathcal P\rangle=\frac{\mu_0p_0^2\omega^4}{12\pi c}$.
+:demo Démonstration ¦ $\langle\Pi\rangle=\frac{\langle E^2\rangle}{\mu_0c}=\frac{\mu_0p_0^2\omega^4\sin^2\theta}{32\pi^2cr^2}$. ¦ On intègre sur la sphère : $2\pi\int_0^\pi\sin^3\theta d\theta=\frac{8\pi}3$.
+## Diffusion
+:prop Électron élastiquement lié ¦ $\ddot x+\frac{\omega_0}Q\dot x+\omega_0^2x=-\frac{eE_0}m\cos\omega t$ : $p=-ex$ oscille et rayonne.
+:prop Trois régimes ¦ $\omega\ll\omega_0$ : **Rayleigh**, $\mathcal P\propto\omega^4\propto\frac1{\lambda^4}$. $\omega\approx\omega_0$ : résonance. $\omega\gg\omega_0$ : **Thomson**, indépendant de $\omega$.
+:rem Nuages ¦ Gouttes grandes devant $\lambda$ : toutes les couleurs diffusées pareil, donc blanc.
+@app
+= Rayleigh : rapport des puissances diffusées à 400 et 800 nm ? ¦ 16 ¦ $2^4$ ¦ $16$
+? Une antenne verticale rayonne au maximum… ¦ horizontalement ¦ vers le haut ¦ vers le bas ¦ partout pareil ¦ $\sin^2\theta$ ¦ Rien dans l'axe.
+? Une charge en mouvement rectiligne uniforme… ¦ ne rayonne pas ¦ rayonne ¦ rayonne en $\frac1{r^2}$ ¦ rayonne dans l'axe ¦ $\ddot p$ ¦ Il faut une accélération.
+? Au coucher, le Soleil est rouge car… ¦ le bleu a été diffusé sur un long trajet ¦ il est plus froid ¦ l'air est rouge ¦ il s'éloigne ¦ Que reste-t-il ? ¦ Atmosphère traversée environ 40 fois plus épaisse.
+@pb La polarisation du ciel ¦ Lumière solaire non polarisée arrivant selon $\vec u_z$ sur une molécule.
+- Dans quel plan oscillent les dipôles induits ? ¦ $(x,y)$, au hasard. ¦ $\vec E\perp\vec u_z$
+- On regarde selon $\vec u_x$, à $90°$ du Soleil. Quelle composante voit-on ? ¦ Seulement $p_y$ : la lumière est polarisée rectilignement. ¦ Rien dans l'axe du dipôle.
+- Et dans la direction du Soleil ? ¦ Les deux : non polarisée. ¦ Symétrie.
+- Comment les Vikings auraient-ils pu s'en servir ? ¦ Un cristal qui trie les polarisations indique la direction du Soleil même caché. ¦ « Pierre de soleil ».
+@plus La mort de l'atome classique ¦ Selon Maxwell, l'électron de l'hydrogène, en orbite, accélère, donc rayonne et tombe. ¦ La **catastrophe** qui a rendu la mécanique quantique nécessaire.
+- Puissance pour un mouvement circulaire ? ¦ Larmor : $\frac{\mu_0e^2a^2}{6\pi c}$. ¦ Deux dipôles en quadrature.
+- Accélération à $r=53$ pm ? ¦ $\frac{e^2}{4\pi\varepsilon_0mr^2}=9\times10^{22}$ m/s². ¦ Coulomb.
+- Puissance ? ¦ $4{,}6\times10^{-8}$ W. ¦ Calcule.
+- Énergie : $13{,}6$ eV $=2{,}2\times10^{-18}$ J. Durée de vie, en ordre de grandeur ? ¦ $\sim5\times10^{-11}$ s (le calcul complet donne $1{,}6\times10^{-11}$). Nous ne devrions pas exister. ¦ Division.

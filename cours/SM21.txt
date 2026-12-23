@@ -1,0 +1,26 @@
+@intro
+Combien de grilles de loto ? De mots de passe ? De façons de distribuer des cadeaux ? Dénombrer n'exige presque aucun théorème, mais une discipline de fer : dire **exactement** ce qu'on compte, une fois et une seule.
+@cours
+## Principes
+:prop Bijection ¦ Deux ensembles finis en bijection ont le même cardinal. Compter, c'est souvent trouver un codage.
+:prop Bergers ¦ Si chaque élément de $F$ a exactement $k$ antécédents : $|E|=k|F|$.
+:prop Réunion ¦ $|A\cup B|=|A|+|B|-|A\cap B|$. Produit : $|A\times B|=|A||B|$.
+## Applications
+:prop Nombre d'applications ¦ De $E$ ($p$ éléments) dans $F$ ($n$) : $n^p$. Injections : $\frac{n!}{(n-p)!}$. Bijections : $n!$. Parties : $2^n$. Strictement croissantes de $\{1..p\}$ dans $\{1..n\}$ : $\binom np$.
+:prop Combinaisons ¦ $\binom nk$, Pascal, binôme, **Vandermonde** : $\sum_k\binom ak\binom b{n-k}=\binom{a+b}n$.
+:meth Double comptage ¦ Compter le même ensemble de deux façons donne une identité, sans calcul.
+@app
+= Nombre d'injections de 3 éléments dans 5 ? ¦ 60 ¦ $5\times4\times3$ ¦ $60$
+= Anagrammes de ANANAS ? ¦ 60 ¦ $\frac{6!}{3!\,2!}$ ¦ A×3, N×2, S×1
+? Nombre de surjections de $n$ éléments sur 2 ? ¦ $2^n-2$ ¦ $2^n$ ¦ $n^2$ ¦ $\binom n2$ ¦ Enlève les constantes. ¦ Deux applications constantes.
+= Parties de $\{1..10\}$ contenant 1 et pas 2 ? ¦ 256 ¦ Choix sur les 8 autres. ¦ $2^8$
+@pb Nombres de Fibonacci cachés ¦ $a_n$ : nombre de parties de $\{1,\dots,n\}$ sans deux entiers consécutifs.
+- Calcule $a_1,a_2,a_3$. ¦ $2,3,5$. ¦ N'oublie pas la partie vide.
+- Relation de récurrence ? ¦ Sans $n$ : $a_{n-1}$. Avec $n$ (donc sans $n-1$) : $a_{n-2}$. ¦ $n$ est-il dedans ?
+- Combien de ces parties ont $k$ éléments ? ¦ $\binom{n-k+1}k$ : on place $k$ croix dans les intervalles entre $n-k$ points. ¦ Codage.
+- Quelle identité obtient-on ? ¦ $\sum_k\binom{n-k+1}k=F_{n+2}$ (avec $F_1=F_2=1$). ¦ Additionne.
+@plus Le crible et les chapeaux ¦ $n$ personnes reprennent un chapeau au hasard. $d_n$ : nombre de cas où personne n'a le sien. ¦ La **formule du crible** (inclusion-exclusion) donne aussi l'indicatrice d'Euler et le nombre de surjections.
+- Écris $|A\cup B\cup C|$. ¦ $|A|+|B|+|C|-|AB|-|AC|-|BC|+|ABC|$. ¦ Diagramme.
+- $A_i$ : « $i$ a son chapeau ». Cardinal de l'intersection de $k$ d'entre eux ? ¦ $(n-k)!$. ¦ $k$ sont fixés.
+- Déduis-en $d_n$. ¦ $\sum_{k=0}^n(-1)^k\binom nk(n-k)!=n!\sum_{k=0}^n\frac{(-1)^k}{k!}$. ¦ Complémentaire de la réunion.
+- Limite de $\frac{d_n}{n!}$ ? ¦ $\frac1{\text e}\approx37\,\%$, presque atteinte dès $n=6$. ¦ Série exponentielle.

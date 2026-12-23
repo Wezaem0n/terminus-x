@@ -1,0 +1,27 @@
+@intro
+Une pile de lampe torche affiche $1{,}5$ V. Ce nombre est une **énergie chimique** déguisée. Entre les volts de l'électricien et les joules du chimiste, il y a une formule courte, et un nombre d'électrons.
+@cours
+## Le lien
+:prop Résultat ¦ Pour $\alpha\,\text{Ox}_1+\beta\,\text{Red}_2=\dots$ échangeant $n$ électrons : $\Delta_rG=-nF(E_1-E_2)$, $\Delta_rG^0=-nF(E_1^0-E_2^0)$, $F=96\,500$ C/mol.
+:demo Démonstration ¦ Fonctionnement réversible à $T,P$ : $dG=\delta W_{el}$. ¦ $\Delta_rGd\xi=-e\,dq=-e\,nFd\xi$.
+:prop Demi-équation ¦ On associe à $\text{Ox}+ne^-=\text{Red}$ : $\Delta_{1/2}G^0=-nFE^0$. On **additionne les $\Delta G^0$**, jamais les $E^0$.
+:ex $E^0(\text{Fe}^{3+}/\text{Fe})$ avec $0{,}77$ (3→2) et $-0{,}44$ V (2→0) ? ¦ $3E=1\times0{,}77+2\times(-0{,}44)$ : $E=-0{,}04$ V.
+## Grandeurs de pile
+:prop Résultat ¦ $e=-\frac{\Delta_rG}{nF}$, $\frac{de^0}{dT}=\frac{\Delta_rS^0}{nF}$ : la température d'une pile donne une entropie avec un voltmètre.
+:prop Diagrammes ¦ Dismutation d'une espèce si le potentiel **à sa droite** (réduction) est supérieur à celui **à sa gauche** (Latimer).
+@app
+? Pour combiner deux demi-équations, on additionne… ¦ les $nE^0$ ¦ les $E^0$ ¦ les $n$ seulement ¦ les pH ¦ Ce sont les énergies qui s'ajoutent. ¦ $\Delta G^0=-nFE^0$
+= $e^0=1{,}0$ V, $n=2$. $-\Delta_rG^0$, en kJ/mol ? ¦ 193 ¦ $nFe$ ¦ $2\times96{,}5$
+? Une pile spontanée a… ¦ $\Delta_rG<0$ et $e>0$ ¦ $\Delta_rG>0$ ¦ $e<0$ ¦ $\Delta_rG=0$ ¦ Signes opposés. ¦ $\Delta_rG=-nFe$
+= Couples : $0{,}52$ V ($\text{Cu}^+/\text{Cu}$) et $0{,}16$ V ($\text{Cu}^{2+}/\text{Cu}^+$). $E^0(\text{Cu}^{2+}/\text{Cu})$, en V ? ¦ 0.34 ¦ Moyenne pondérée. ¦ $\frac{0{,}52+0{,}16}2$
+@pb Le cuivre qui se détruit ¦ $\text{Cu}^+$ en solution.
+- Écris sa dismutation. ¦ $2\,\text{Cu}^+=\text{Cu}+\text{Cu}^{2+}$. ¦ Oxydant et réducteur.
+- $\Delta_rG^0$ et $K^0$ ? ¦ $-F(0{,}52-0{,}16)=-34{,}7$ kJ/mol, $K^0=10^{0{,}36/0{,}06}=10^6$. ¦ $n=1$
+- $\text{Cu}^+$ est-il stable ? ¦ Non, il se dismute. ¦ $K\gg1$
+- $\text pK_s(\text{CuCl})=6{,}7$. Avec $[\text{Cl}^-]=1$ mol/L, nouveau potentiel du couple $\text{CuCl/Cu}$ ? ¦ $0{,}52+0{,}06\log10^{-6{,}7}=0{,}12$ V. ¦ Nernst.
+- Et de $\text{Cu}^{2+}/\text{CuCl}$ ? Conclus. ¦ $0{,}16+0{,}06\times6{,}7=0{,}56$ V : l'ordre s'inverse, le cuivre (I) est stabilisé. ¦ Précipiter change tout.
+@plus La pile la plus vieille du monde ¦ À Oxford, deux piles font sonner une clochette depuis 1840. ¦ L'**Oxford Electric Bell** : une leçon sur la différence entre tension, courant et énergie.
+- Les piles donnent $2$ kV en tout. Une bille transporte environ $1$ nC par coup. Énergie par coup ? ¦ $\sim2$ µJ. ¦ $qU$
+- Deux coups par seconde depuis $180$ ans : combien de coups ? ¦ $10^{10}$. ¦ $5{,}7\times10^9$ s
+- Charge totale, quantité d'électrons ? ¦ $10$ C, $10^{-4}$ mol. ¦ $\frac QF$
+- Conclus. ¦ Quelques milligrammes de réactif suffisent : ce n'est pas magique, seulement très économe. ¦ $M\sim65$ g/mol

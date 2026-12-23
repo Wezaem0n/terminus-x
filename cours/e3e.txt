@@ -1,0 +1,31 @@
+@intro
+Le conteneur, une simple boîte en métal inventée en 1956, a peut-être plus changé le monde que tous les traités. Charger un bateau coûtait presque $6$ dollars la tonne. Avec lui : $16$ cents. Ton tee-shirt peut faire le tour du monde pour quelques centimes.
+@cours
+## Deux mondialisations
+:prop 1870–1914 ¦ Vapeur, télégraphe, canal de Suez, étalon-or. Commerce, capitaux et surtout **migrations** massives.
+:prop L'entre-deux-guerres ¦ Repli : tarif **Hawley-Smoot** (1930), blocs monétaires. Le commerce mondial s'effondre.
+:prop Depuis 1945 ¦ **GATT** (1947), puis **OMC** (1995) : non-discrimination, règlement des différends. Conteneur, numérique, entrée de la Chine (2001). Depuis 2008, ralentissement, puis retour des droits de douane et des politiques industrielles.
+## Théories
+:prop Classiques ¦ Smith (avantage absolu), **Ricardo** (comparatif), **HOS** : on exporte ce qui utilise le facteur abondant. **Stolper-Samuelson** : le facteur rare y perd.
+:rem Paradoxe de Leontief (1953) ¦ Les États-Unis, riches en capital, exportaient des biens riches en travail… **qualifié**.
+:prop Nouvelles théories ¦ Krugman : rendements croissants et goût de la variété, d'où le commerce **intrabranche**. Vernon : cycle du produit. Melitz : seules les entreprises les plus productives exportent.
+## Intégrer, protéger
+:prop Balassa ¦ Zone de libre-échange, union douanière, marché commun, union économique, intégration totale. **Viner** : création ou **détournement** de trafic.
+:prop Protectionnisme ¦ Éducateur (List), stratégique (Brander-Spencer), non tarifaire. **Triangle de Rodrik** : on ne peut avoir à la fois hypermondialisation, souveraineté nationale et démocratie.
+@app
+? Selon HOS, un pays riche en main-d'œuvre exporte… ¦ des biens intensifs en travail ¦ des biens intensifs en capital ¦ rien ¦ des services seulement ¦ Facteur abondant. ¦ Textile, par exemple.
+? La France et l'Allemagne s'échangent des voitures : c'est du commerce… ¦ intrabranche ¦ interbranche ¦ de dépendance ¦ déloyal ¦ Même branche. ¦ Krugman.
+? Le protectionnisme éducateur est… ¦ temporaire ¦ définitif ¦ réservé aux écoles ¦ interdit par List ¦ Le temps de grandir. ¦ Industries naissantes.
+? Un accord régional qui fait acheter à un partenaire moins efficace qu'un pays tiers crée… ¦ un détournement de trafic ¦ une création de trafic ¦ un dumping ¦ une dévaluation ¦ Viner. ¦ Le tarif fausse le choix.
+? Stolper-Samuelson prédit que, dans un pays riche, l'ouverture nuit surtout… ¦ aux travailleurs peu qualifiés ¦ aux ingénieurs ¦ aux actionnaires ¦ à tous ¦ Facteur rare. ¦ D'où des gagnants et des perdants.
+@pb Un droit de douane, qui paie ? ¦ Petit pays. Demande $D=100-P$, offre nationale $S=P-20$. Prix mondial $30$. On instaure un droit de $10$.
+- Importations avant ? ¦ $70-10=60$. ¦ $D-S$ à $30$.
+- Après ? ¦ $60-20=40$. ¦ Prix intérieur $40$.
+- Perte des consommateurs ? ¦ $10\times\frac{70+60}2=650$. ¦ Trapèze.
+- Gain des producteurs, recette de l'État ? ¦ $10\times\frac{10+20}2=150$ et $10\times40=400$. ¦ Trapèze et rectangle.
+- Bilan pour le pays ? ¦ $150+400-650=-100$ : perte sèche. ¦ Additionne.
+@plus Pourquoi gardons-nous des tarifs inefficaces ? ¦ Un droit de douane sur le sucre coûte $10$ € par an à chacun de $50$ millions de consommateurs et rapporte $100\,000$ € à chacun de $3\,000$ producteurs. ¦ L'**économie politique** du protectionnisme, inspirée d'Olson et de l'école du *public choice*.
+- Coût total, gain total ? ¦ $500$ M€ contre $300$ M€ : le pays perd $200$ M€. ¦ Multiplie.
+- Qui ira manifester ? ¦ Les producteurs : l'enjeu individuel est énorme. ¦ $10$ € ou $100\,000$ € ?
+- Pourquoi un élu les écoute-t-il ? ¦ Les gagnants savent à qui ils doivent leur gain, les perdants ne voient rien. ¦ Visibilité.
+- Comment faire accepter une ouverture ? ¦ Compenser les perdants avec une partie du gain total, former, étaler dans le temps, et le faire vraiment. ¦ $200$ M€ sont disponibles.

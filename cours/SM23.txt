@@ -1,0 +1,29 @@
+@intro
+Une loterie rapporte en moyenne $2$ € pour un billet à $3$ €. Voilà pour l'espérance. Mais elle ne dit pas si tu gagneras $2$ € à coup sûr ou un million une fois sur un million. Pour cela, il y a la variance.
+@cours
+## Espérance
+:def Définition ¦ $E(X)=\sum_xxP(X=x)$. Linéaire, croissante.
+:prop Transfert ¦ $E(f(X))=\sum f(x)P(X=x)$ : pas besoin de la loi de $f(X)$.
+:prop Produit ¦ Si $X$ et $Y$ sont **indépendantes**, $E(XY)=E(X)E(Y)$.
+:meth Indicatrices ¦ $E(\mathbf1_A)=P(A)$. Écrire une variable de comptage comme somme d'indicatrices évite presque toujours de chercher sa loi.
+## Variance
+:prop Formules ¦ $V(X)=E(X^2)-E(X)^2$, $V(aX+b)=a^2V(X)$. $\mathcal B(n,p)$ : $np$ et $npq$. Uniforme sur $\{1..n\}$ : $\frac{n+1}2$ et $\frac{n^2-1}{12}$.
+:def Covariance ¦ $\text{Cov}(X,Y)=E(XY)-E(X)E(Y)$. $V(X+Y)=V(X)+V(Y)+2\text{Cov}(X,Y)$. Indépendantes $\Rightarrow$ décorrélées, **réciproque fausse**.
+## Inégalités
+:prop Markov ¦ $X\geq0$, $a>0$ : $P(X\geq a)\leq\frac{E(X)}a$.
+:demo Démonstration ¦ $X\geq a\mathbf1_{X\geq a}$. ¦ On prend l'espérance.
+:prop Bienaymé-Tchebychev ¦ $P(|X-E(X)|\geq\varepsilon)\leq\frac{V(X)}{\varepsilon^2}$ : Markov appliqué à $(X-E(X))^2$.
+@app
+= $X\sim\mathcal B(10;0{,}5)$. $E(X^2)$ ? ¦ 27.5 ¦ $V+E^2$ ¦ $2{,}5+25$
+? $X$ uniforme sur $\{-1,0,1\}$, $Y=X^2$. Elles sont… ¦ décorrélées et dépendantes ¦ indépendantes ¦ corrélées ¦ égales ¦ $E(X^3)=0$ ¦ Mais $Y$ est fonction de $X$.
+= $V(X)=4,V(Y)=9,\text{Cov}=-3$. $V(X+Y)$ ? ¦ 7 ¦ Formule. ¦ $13-6$
+? $X\geq0$, $E(X)=2$. $P(X\geq10)$ est au plus… ¦ $0{,}2$ ¦ $0{,}5$ ¦ $0{,}02$ ¦ $1$ ¦ Markov. ¦ $\frac2{10}$
+@pb Points fixes d'une permutation ¦ $\sigma$ est tirée au hasard dans $S_n$, $X$ compte ses points fixes ($n\geq2$).
+- $E(X)$ ? ¦ $\sum P(\sigma(i)=i)=n\times\frac1n=1$. ¦ Indicatrices.
+- $E(X^2)$ ? ¦ $n\times\frac1n+n(n-1)\times\frac1{n(n-1)}=2$. ¦ $\left(\sum\mathbf1_i\right)^2$
+- $V(X)$ ? ¦ $1$. ¦ $E(X^2)-1$
+- Majore $P(X\geq5)$. ¦ $\leq P(|X-1|\geq4)\leq\frac1{16}$. ¦ Bienaymé-Tchebychev.
+@plus Le théorème de Weierstrass par les pièces ¦ $f$ continue sur $[0;1]$, $S_n\sim\mathcal B(n,x)$, $B_n(x)=E\left(f\left(\frac{S_n}n\right)\right)$. ¦ Toute fonction continue sur un segment est limite uniforme de polynômes : **Bernstein** le prouve en 1912 avec des probabilités. Les courbes de Bézier de tes polices de caractères en descendent.
+- Montre que $B_n$ est un polynôme en $x$. ¦ $\sum f\left(\frac kn\right)\binom nkx^k(1-x)^{n-k}$. ¦ Transfert.
+- Par Heine, prends $\eta$ associé à $\varepsilon$. Majore $|B_n(x)-f(x)|$. ¦ $\leq\varepsilon+2M\,P\left(\left|\frac{S_n}n-x\right|>\eta\right)$. ¦ Près ou loin.
+- Conclus. ¦ $\leq\varepsilon+\frac{2M}{4n\eta^2}\leq2\varepsilon$ pour $n$ grand, **indépendamment de $x$**. ¦ $x(1-x)\leq\frac14$

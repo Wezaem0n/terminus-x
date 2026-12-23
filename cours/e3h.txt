@@ -1,0 +1,31 @@
+@intro
+Une économie ne marche pas droit : elle accélère, freine, dérape. Faut-il la laisser retrouver l'équilibre toute seule, ou prendre le volant ? Keynes répondait : « à long terme, nous serons tous morts ».
+@cours
+## Les cycles
+:def Vocabulaire ¦ Expansion, crise, récession (en pratique, deux trimestres de baisse du PIB), reprise. **Écart de production** : PIB effectif moins PIB potentiel.
+:prop Durées ¦ Kitchin ($3$–$4$ ans, stocks), **Juglar** ($8$–$10$ ans, crédit et investissement), Kondratiev ($50$ ans).
+:prop Explications ¦ Accélérateur et multiplicateur (Samuelson, 1939), cycle du crédit (Minsky : « la stabilité engendre l'instabilité »), chocs réels de productivité (Kydland-Prescott).
+## Politique budgétaire
+:prop Le multiplicateur ¦ Plus fort en récession, avec des taux bas et dans une économie fermée. **Stabilisateurs automatiques** : impôts et allocations amortissent sans décision.
+:prop Limites ¦ **Éviction** (taux), fuite par les importations, délais, **équivalence ricardienne** (Barro : on épargne pour les impôts futurs).
+## Politique monétaire
+:prop Canaux ¦ Taux, crédit, change, prix des actifs, anticipations. **Règle de Taylor** : $i=r^*+\pi+0{,}5(\pi-\pi^*)+0{,}5\,y$.
+:prop Limites ¦ **Trappe à liquidité** : à taux zéro, elle perd sa force. D'où l'assouplissement quantitatif et le guidage des anticipations.
+:prop Policy mix ¦ Combiner les deux. **Carré magique** de Kaldor : croissance, emploi, prix, solde extérieur.
+@app
+? Les allocations chômage qui augmentent en récession sont… ¦ un stabilisateur automatique ¦ une relance votée ¦ une politique monétaire ¦ une éviction ¦ Sans décision. ¦ Elles soutiennent la demande.
+? La trappe à liquidité apparaît quand… ¦ les taux sont proches de zéro ¦ l'inflation est forte ¦ la monnaie manque ¦ le budget est équilibré ¦ Keynes. ¦ Baisser encore n'a plus d'effet.
+= Règle de Taylor : $r^*=2$, $\pi=4$, $\pi^*=2$, $y=0$. Taux directeur, en % ? ¦ 7 ¦ $2+4+0{,}5\times2$ ¦ $7$
+? Pour Barro, une baisse d'impôt financée par la dette… ¦ est épargnée par les ménages ¦ est toujours dépensée ¦ crée de l'inflation ¦ réduit la dette ¦ Impôts futurs. ¦ Équivalence ricardienne.
+? Pour Minsky, une longue période calme… ¦ pousse à prendre trop de risques ¦ garantit la stabilité ¦ réduit la dette ¦ supprime les crises ¦ Euphorie. ¦ Paradoxe de la tranquillité.
+@pb Relancer, oui mais combien ? ¦ PIB $1\,000$, potentiel $1\,050$. Propension à consommer $0{,}8$, taux d'imposition $25\,\%$, propension à importer $0{,}2$.
+- Multiplicateur en économie fermée sans impôt ? ¦ $\frac1{1-0{,}8}=5$. ¦ Formule de base.
+- Avec impôts et importations ? ¦ $\frac1{1-0{,}8\times0{,}75+0{,}2}=\frac1{0{,}6}\approx1{,}67$. ¦ Ce qui fuit.
+- Dépense nécessaire pour combler l'écart ? ¦ $\frac{50}{1{,}67}=30$. ¦ Écart sur multiplicateur.
+- Effet net sur le déficit ? ¦ Recettes : $0{,}25\times50=12{,}5$. Déficit $+17{,}5$, pas $+30$. ¦ L'activité rapporte des impôts.
+- Pourquoi un petit pays ouvert hésite-t-il ? ¦ Avec une propension à importer de $0{,}6$, le multiplicateur tombe à $1$. ¦ Recalcule.
+@plus L'oscillateur de Samuelson ¦ $C_t=cY_{t-1}$, $I_t=v(C_t-C_{t-1})$, $G$ constant. ¦ Des cycles peuvent naître **de l'intérieur**, sans aucun choc extérieur. C'est une récurrence linéaire d'ordre 2 : tes maths de prépa au service de l'économie.
+- Écris $Y_t$. ¦ $Y_t=G+c(1+v)Y_{t-1}-cvY_{t-2}$. ¦ $Y=C+I+G$
+- Valeur d'équilibre ? ¦ $\frac G{1-c}$ : le multiplicateur. ¦ $Y$ constant.
+- Équation caractéristique ? Condition d'oscillation ? ¦ $r^2-c(1+v)r+cv=0$, discriminant négatif : $c(1+v)^2<4v$. ¦ Second degré.
+- $c=0{,}8$, $v=1$ : comportement ? ¦ $3{,}2<4$ : oscillations. Module $\sqrt{cv}\approx0{,}89<1$ : elles s'amortissent. ¦ Produit des racines.

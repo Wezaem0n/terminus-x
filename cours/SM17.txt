@@ -1,0 +1,28 @@
+@intro
+Une photo que tu fais tourner, une ombre au sol, une dérivée : trois transformations qui respectent les additions. Pour les connaître entièrement, il suffit de savoir ce qu'elles font à une base. Et une égalité gouverne tout : le **théorème du rang**.
+@cours
+## Noyau et image
+:def Définition ¦ $\ker f=\{x,f(x)=0\}$, $\text{Im}f=f(E)$. $f$ injective $\iff\ker f=\{0\}$.
+:prop Équations $f(x)=b$ ¦ Vide, ou $x_0+\ker f$. Valable pour les systèmes, les récurrences, les équations différentielles.
+:prop Théorème du rang ¦ $E$ de dimension finie : $\dim E=\dim\ker f+\text{rg}f$.
+:demo Démonstration ¦ $S$ un supplémentaire de $\ker f$. $f|_S$ est injective : $S\cap\ker f=\{0\}$. ¦ Son image est $\text{Im}f$ : $f(x_K+x_S)=f(x_S)$. ¦ $\dim S=\text{rg}f$, puis $\dim E=\dim\ker f+\dim S$.
+:prop Conséquence ¦ Si $\dim E=\dim F$ finie : injective $\iff$ surjective $\iff$ bijective.
+## Projecteurs, symétries, hyperplans
+:prop Projecteur ¦ $p\circ p=p\iff$ projection sur $\text{Im}p=\ker(p-\text{id})$ parallèlement à $\ker p$, et $E=\text{Im}p\oplus\ker p$.
+:prop Symétrie ¦ $s\circ s=\text{id}$, $s=2p-\text{id}$, $E=\ker(s-\text{id})\oplus\ker(s+\text{id})$.
+:prop Hyperplan ¦ Noyau d'une forme linéaire non nulle. Dimension $n-1$. Deux formes de même noyau sont proportionnelles.
+@app
+= $f:\mathbb R^5\to\mathbb R^3$ surjective. $\dim\ker f$ ? ¦ 2 ¦ Rang. ¦ $5-3$
+? Il existe une application linéaire injective $\mathbb R^4\to\mathbb R^3$. ¦ Faux ¦ Vrai ¦ Vrai si elle est continue ¦ Vrai si elle est nulle ¦ Rang au plus 3. ¦ Noyau de dimension au moins 1.
+? $f^2=0$ entraîne… ¦ $\text{Im}f\subset\ker f$ ¦ $\ker f\subset\text{Im}f$ ¦ $f=0$ ¦ $f$ bijective ¦ $f(f(x))=0$ ¦ Et $\text{rg}f\leq\frac n2$.
+? La dérivation sur $\mathbb R[X]$ est… ¦ surjective et non injective ¦ injective ¦ bijective ¦ ni l'un ni l'autre ¦ Constantes, primitives. ¦ Possible en dimension infinie.
+@pb Suites de noyaux ¦ $f$ endomorphisme de $E$, $\dim E=n$.
+- Montre $\ker f=\ker f^2\iff\text{Im}f\cap\ker f=\{0\}$. ¦ $\Rightarrow$ : $y=f(x)$, $f(y)=0$ : $x\in\ker f^2=\ker f$, $y=0$. $\Leftarrow$ : si $f^2(x)=0$, $f(x)$ est dans l'intersection. ¦ Deux sens.
+- Montre qu'alors $E=\ker f\oplus\text{Im}f$. ¦ Somme directe et dimensions (rang). ¦ $\dim$
+- Donne un $f$ où c'est faux. ¦ $f(x,y)=(y,0)$. ¦ $f^2=0$
+- Si $f^n=0$ et $f^{n-1}\neq0$, trouve une base simple. ¦ $x$ avec $f^{n-1}(x)\neq0$ : $(x,f(x),\dots,f^{n-1}(x))$ est libre. ¦ Applique $f^{n-1}$ à une relation.
+@plus Tout polynôme est une différence ¦ $\Delta(P)=P(X+1)-P(X)$ sur $\mathbb R_n[X]$. ¦ Le **calcul des différences finies**, cousin discret de la dérivation, donne toutes les sommes de puissances.
+- Noyau ? Image ? ¦ Les constantes ; $\mathbb R_{n-1}[X]$, par le rang et le degré. ¦ $P-P(0)$ a une infinité de racines.
+- Déduis-en qu'il existe $P$ avec $\Delta P=X^3$, puis une formule pour $\sum_{k=0}^{n}k^3$. ¦ $P(n+1)-P(0)$ : un polynôme de degré $4$ en $n$. ¦ Télescopage.
+- On pose $H_k=\frac{X(X-1)\dots(X-k+1)}{k!}$. Calcule $\Delta H_k$. ¦ $H_{k-1}$. ¦ Pascal.
+- Quels polynômes envoient $\mathbb Z$ dans $\mathbb Z$ ? ¦ Les combinaisons **entières** des $H_k$ : $P=\sum\Delta^kP(0)H_k$. ¦ Analogue de Taylor.

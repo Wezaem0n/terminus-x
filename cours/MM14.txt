@@ -1,0 +1,28 @@
+@intro
+On peut ranger toute la loi d'une variable dans une seule fonction, la **génératrice**. Additionner des variables devient multiplier des fonctions. Et une question qui a intrigué l'Angleterre victorienne devient facile : pourquoi les noms de famille s'éteignent-ils ?
+@cours
+## Moments
+:prop Résultat ¦ $X$ d'espérance finie si $(xP(X=x))$ est sommable. $X$ à valeurs dans $\mathbb N$ : $E(X)=\sum_{n\geq1}P(X\geq n)$.
+:prop Transfert, linéarité ¦ Comme en sup. $E(XY)=E(X)E(Y)$ si indépendantes.
+:prop $L^2$ ¦ $E(X^2)<\infty$ : espérance finie, variance définie. Cauchy-Schwarz : $E(XY)^2\leq E(X^2)E(Y^2)$, donc $|\rho|\leq1$.
+:prop Loi faible ¦ $X_i$ indépendantes de même loi dans $L^2$ : $P\left(\left|\frac{S_n}n-m\right|\geq\varepsilon\right)\leq\frac{\sigma^2}{n\varepsilon^2}\to0$.
+## Fonctions génératrices
+:def Définition ¦ $X$ à valeurs dans $\mathbb N$ : $G_X(t)=E(t^X)=\sum P(X=n)t^n$. Rayon $\geq1$, $G(1)=1$, caractérise la loi.
+:prop Moments ¦ $E(X)=G'(1)$, $V(X)=G''(1)+G'(1)-G'(1)^2$.
+:prop Somme ¦ Indépendantes : $G_{X+Y}=G_XG_Y$.
+:prop À connaître ¦ $\mathcal B(n,p)$ : $(q+pt)^n$. Géométrique : $\frac{pt}{1-qt}$. Poisson : $\text e^{\lambda(t-1)}$.
+@app
+= $G_X(t)=\frac{1+t+t^2}3$. $E(X)$ ? ¦ 1 ¦ $G'(1)$ ¦ $\frac{1+2}3$
+? $G_X(t)=\text e^{3(t-1)}$. Loi ? ¦ Poisson(3) ¦ binomiale ¦ géométrique ¦ uniforme ¦ À connaître. ¦ $\lambda=3$
+? $G_X(0)$ vaut… ¦ $P(X=0)$ ¦ $1$ ¦ $E(X)$ ¦ $0$ ¦ Premier terme. ¦ Seul $n=0$ reste.
+= $P(X\geq n)=2^{-n}$ pour $n\geq1$. $E(X)$ ? ¦ 1 ¦ $\sum2^{-n}$ ¦ $1$
+@pb Somme aléatoire ¦ $N$ clients, chacun achète $X_i$ articles ; $N,X_1,X_2,\dots$ indépendantes, $X_i$ de même loi. $S=\sum_{i=1}^NX_i$.
+- $G_S$ ? ¦ $\sum_nP(N=n)G_X(t)^n=G_N(G_X(t))$. ¦ Conditionne par $N$.
+- $E(S)$ ? ¦ $E(N)E(X)$ (Wald). ¦ Dérive la composée.
+- $N\sim\mathcal P(\lambda)$, $X\sim\mathcal B(p)$. Loi de $S$ ? ¦ $\text e^{\lambda p(t-1)}$ : $\mathcal P(\lambda p)$. ¦ Remplace.
+- Interprète et compare à $N-S$. ¦ Trier un flux de Poisson donne deux flux de Poisson, et on montre qu'ils sont indépendants. ¦ Remarquable.
+@plus L'extinction des familles ¦ Chaque homme a un nombre aléatoire de fils, de génératrice $G$, moyenne $m$. On part d'un seul. $q_n$ : probabilité d'extinction avant la génération $n$. ¦ Le processus de **Galton-Watson** (1874) modélise aussi les réactions en chaîne et le début d'une épidémie : $m$ est le $R_0$.
+- Relation ? ¦ $q_0=0$, $q_{n+1}=G(q_n)$. ¦ Conditionne par la première génération.
+- Limite ? ¦ $q_n$ croît vers $q$, le plus petit point fixe de $G$ sur $[0;1]$. ¦ Récurrence monotone.
+- $G$ est convexe et $G(1)=1$. Discute (hors du cas où tout le monde a exactement un fils). ¦ $m\leq1$ : $q=1$, extinction presque sûre. $m>1$ : $q<1$. ¦ Pente en $1$.
+- $R_0=2$, loi de Poisson. Probabilité que l'épidémie s'éteigne seule ? ¦ $q=\text e^{2(q-1)}$ : $q\approx0{,}20$. ¦ Point fixe.

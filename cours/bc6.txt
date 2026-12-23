@@ -1,0 +1,31 @@
+@intro
+Une plante ne peut ni fuir, ni draguer, ni porter ses enfants. Elle a donc inventé la publicité, le nectar, le parachute et le fruit. Et nous, sans le vouloir, on est devenus son plus gros service de livraison.
+@cours
+## La fleur
+:def Organisation ¦ De l'extérieur vers l'intérieur : sépales, pétales, **étamines** (pollen, mâle), **pistil** (ovules, femelle). Beaucoup de fleurs sont hermaphrodites.
+:prop Un modèle génétique : ABC ¦ Trois groupes de gènes combinés décident de chaque cercle. Un gène muté peut remplacer les étamines par des pétales : c'est le secret des roses doubles.
+## Se rencontrer
+:def Pollinisation ¦ Transport du pollen : vent (beaucoup de pollen, fleurs discrètes) ou animaux (couleurs, parfum, nectar).
+:prop Coévolution ¦ Fleur et pollinisateur s'influencent mutuellement. Une longue trompe favorise un long tube, et inversement.
+:prop Double fécondation ¦ L'ovule devient **graine** (embryon et réserves), l'ovaire devient **fruit**.
+## Voyager
+:prop Dissémination ¦ Vent (érable, pissenlit), animaux (fruits mangés, crochets), eau (noix de coco), explosion.
+## Domestiquer
+:prop Sélection par l'humain ¦ Depuis environ $10\,000$ ans. Le **syndrome de domestication** : grains gros, qui ne tombent plus, plante qui dépend de nous. Outils modernes : hybrides, transgénèse, édition du génome (CRISPR).
+:rem Le revers ¦ Perte de diversité : un parasite peut détruire tout un champ de plantes identiques.
+@app
+? Une fleur sans couleur ni parfum qui produit énormément de pollen compte sur… ¦ le vent ¦ les abeilles ¦ les oiseaux ¦ l'eau ¦ Qui n'a pas besoin de publicité ? ¦ Graminées, par exemple.
+? Le fruit vient de… ¦ l'ovaire ¦ l'étamine ¦ la graine ¦ la feuille ¦ Il entoure les graines. ¦ L'ovule donne la graine.
+? Les épis de blé cultivé gardent leurs grains car… ¦ les humains ont récolté et ressemé ceux qui ne tombaient pas ¦ le climat a changé ¦ le blé a voulu nous aider ¦ on les colle ¦ Sélection involontaire. ¦ Le grain tombé n'était pas récolté.
+? L'embryon de la plante se trouve dans… ¦ la graine ¦ le pollen ¦ le pétale ¦ la racine ¦ Avec ses réserves. ¦ Issu de l'ovule fécondé.
+? Un champ de clones est risqué parce que… ¦ une même maladie peut tout détruire ¦ il pousse moins vite ¦ il consomme plus d'eau ¦ il n'a pas de fleurs ¦ Diversité. ¦ Famine irlandaise de 1845.
+@pb Le papillon que Darwin n'a jamais vu ¦ En 1862, Darwin reçoit une orchidée de Madagascar dont le nectar est au fond d'un tube de $30$ cm. Il prédit un papillon à trompe de $30$ cm. On le décrit en 1903.
+- Sur quoi repose sa prédiction ? ¦ Une fleur ne peut maintenir un tel tube que si un animal la pollinise. ¦ À quoi sert le nectar ?
+- Pourquoi un tube plus long avantage-t-il la fleur ? ¦ Le papillon doit s'enfoncer à fond et touche mieux le pollen. ¦ Contact.
+- Et une trompe plus longue, le papillon ? ¦ Il atteint tout le nectar. ¦ Nourriture.
+- Décris l'escalade et ses limites. ¦ Chacun pousse l'autre à s'allonger, jusqu'à ce que le coût (énergie, vol, danger) l'emporte. ¦ Course aux armements.
+@plus La mathématique du tournesol ¦ Dans un tournesol, compte les spirales : $34$ dans un sens, $55$ dans l'autre. ¦ La **phyllotaxie** : deux physiciens français, Douady et Couder, ont reproduit ces spirales en 1992 avec des gouttes de liquide magnétique.
+- Que remarques-tu ? ¦ Deux nombres de Fibonacci voisins. ¦ $1,1,2,3,5,8,13,21…$
+- Chaque nouvelle graine est décalée d'un angle fixe. Que se passe-t-il avec $90°$ ? ¦ Quatre branches et du vide entre elles. ¦ Après quatre graines ?
+- Quel type d'angle évite tout alignement ? ¦ Une fraction de tour irrationnelle, et la plus « mal approchée » par des fractions : liée au nombre d'or, $137{,}5°$. ¦ Que donne une fraction $\frac pq$ ?
+- La plante calcule-t-elle ? ¦ Non : chaque nouvelle pousse apparaît là où il y a le plus de place, et cet angle en résulte. ¦ Règle locale, ordre global.

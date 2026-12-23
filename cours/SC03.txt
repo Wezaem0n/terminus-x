@@ -1,0 +1,29 @@
+@intro
+Deux crayons suffisent : un trait pour une liaison, un trait pour un doublet. Avec ces dessins inventés par Gilbert Lewis en 1916, on devine la forme d'une molécule, sa polarité, et même l'endroit où elle va réagir.
+@cours
+## Lewis
+:meth Construire ¦ Compter les électrons de valence, diviser par $2$ : nombre de doublets. Relier, compléter les octets, placer les charges formelles.
+:prop Règles ¦ Duet pour H, **octet** pour la 2ᵉ période. Au-delà : **hypervalence** possible (P, S). Déficit : B, Al (acides de Lewis). Nombre impair : radical (NO).
+:def Mésomérie ¦ Plusieurs schémas pour une espèce : la réalité est une moyenne. $\text{CO}_3^{2-}$ : trois liaisons identiques.
+:prop Liaisons ¦ Plus l'ordre augmente, plus elle est courte et solide. C–C $154$ pm, $347$ kJ/mol ; C=C $134$ pm, $614$ ; C≡C $120$ pm, $839$.
+## Géométrie
+:prop VSEPR ¦ $\text{AX}_n\text E_m$ : les doublets se repoussent. $n+m=2$ linéaire, $3$ trigonal, $4$ tétraédrique. Un doublet non liant prend plus de place : angles réduits.
+:fig molec
+## Polarité
+:def Électronégativité ¦ Augmente vers la droite et vers le haut. **Moment dipolaire** du $-$ vers le $+$, $\mu=\delta e\,d$, en debyes.
+:prop Molécule ¦ $\vec\mu=\sum\vec\mu_i$ : la symétrie peut l'annuler (CO₂, CCl₄).
+@app
+= Nombre de doublets dans le schéma de $\text{CO}_2$ ? ¦ 8 ¦ $4+2\times6=16$ électrons. ¦ $8$
+? $\text{NH}_3$ est de type… ¦ $\text{AX}_3\text E_1$ ¦ $\text{AX}_3$ ¦ $\text{AX}_4$ ¦ $\text{AX}_2\text E_2$ ¦ Un doublet non liant. ¦ Pyramide.
+? Laquelle est apolaire ? ¦ $\text{BF}_3$ ¦ $\text{NF}_3$ ¦ $\text{HF}$ ¦ $\text H_2\text O$ ¦ Symétrie plane. ¦ Trois moments à 120°.
+? Dans $\text O_3$, les deux liaisons ont… ¦ la même longueur ¦ des longueurs différentes ¦ un ordre 2 ¦ un ordre 1 ¦ Mésomérie. ¦ Ordre $1{,}5$.
+@pb Le dioxyde d'azote et ses cousins ¦ N ($5$ électrons de valence), O ($6$).
+- Schéma de $\text{NO}_2^-$ ? ¦ $18$ électrons, $9$ doublets : $\text O=\text N-\text O^-$ avec un doublet sur N, deux formes mésomères. ¦ Compte.
+- Géométrie de $\text{NO}_2^-$ et de $\text{NO}_2^+$ ? ¦ $\text{AX}_2\text E$ : coudée ($115°$). $\text{AX}_2$ : linéaire ($180°$). ¦ VSEPR.
+- $\text{NO}_2$ a un seul électron célibataire sur N. Angle attendu ? ¦ Entre les deux : $134°$. Un électron repousse moins qu'un doublet. ¦ Intermédiaire.
+- Pourquoi se dimérise-t-il à froid ? ¦ Deux électrons célibataires forment une liaison N–N : $\text N_2\text O_4$, incolore. ¦ Que cherchent les radicaux ?
+@plus Pourquoi l'eau est spéciale ¦ $\mu(\text H_2\text O)=1{,}85$ D, liaisons O–H de $96$ pm, angle $104{,}5°$. $1$ D $=3{,}34\times10^{-30}$ C·m. ¦ Ce petit dipôle fait marcher ton **micro-ondes**, dissout le sel et stabilise ton ADN.
+- Moment d'une liaison O–H ? ¦ $\frac{1{,}85}{2\cos52{,}25°}=1{,}51$ D. ¦ Projette.
+- Charge partielle sur H ? ¦ $\delta=\frac{1{,}51\times3{,}34\times10^{-30}}{1{,}6\times10^{-19}\times96\times10^{-12}}\approx0{,}33$. ¦ $\mu=\delta ed$
+- Si l'eau était linéaire ? ¦ Apolaire : gaz à température ambiante, pas de dissolution des sels, pas de vie telle qu'on la connaît. ¦ Que vaut $\mu$ ?
+- Comment un micro-ondes chauffe-t-il ? ¦ Le champ oscille à $2{,}45$ GHz : les dipôles tentent de suivre et frottent sur leurs voisins. ¦ Couple sur un dipôle.

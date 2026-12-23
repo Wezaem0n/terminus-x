@@ -1,0 +1,27 @@
+@intro
+Un test fiable à $99\,\%$ te dit malade. Quelle est la probabilité que tu le sois ? Peut-être $10\,\%$. Les probabilités ne pardonnent pas l'intuition : il faut un univers, une mesure, et la formule de Bayes.
+@cours
+## Espaces finis
+:def Probabilité ¦ $P:\mathcal P(\Omega)\to[0;1]$, $P(\Omega)=1$, additive sur les événements incompatibles.
+:prop Trois formules ¦ **Composées** : $P(A_1\cap\dots\cap A_n)=P(A_1)P_{A_1}(A_2)\dots$ **Totales** : $P(B)=\sum P(A_i)P_{A_i}(B)$ pour un système complet. **Bayes** : $P_B(A_i)=\frac{P(A_i)P_{A_i}(B)}{P(B)}$.
+:rem Indépendance ¦ Deux à deux n'implique pas **mutuelle**. Deux dés : « premier pair », « second pair », « somme paire ».
+## Variables aléatoires
+:def Lois usuelles ¦ **Uniforme** ; **Bernoulli** $\mathcal B(p)$ ; **binomiale** $\mathcal B(n,p)$ : $P(X=k)=\binom nkp^kq^{n-k}$.
+:def Couples ¦ Loi **conjointe** $P(X=x,Y=y)$. Les **marginales** s'obtiennent en sommant, mais ne redonnent pas la conjointe.
+:prop Indépendance ¦ $P(X=x,Y=y)=P(X=x)P(Y=y)$ pour tous $x,y$. Alors $f(X)$ et $g(Y)$ aussi (coalitions).
+:prop Somme ¦ $X_i$ indépendantes $\mathcal B(p)$ : $\sum X_i$ suit $\mathcal B(n,p)$. Convolution : $P(X+Y=n)=\sum_kP(X=k)P(Y=n-k)$ (indépendantes).
+@app
+= Prévalence 1 %, sensibilité 100 %, faux positifs 9 %. $P$(malade sachant positif), en % (arrondi) ? ¦ 10 ¦ Bayes. ¦ $\frac{1}{1+8{,}91}$
+? $A$ et $B$ incompatibles de probabilités non nulles sont… ¦ dépendants ¦ indépendants ¦ complémentaires ¦ certains ¦ $P(A\cap B)=0$ ¦ $\neq P(A)P(B)$
+? $X\sim\mathcal B(3,p)$, $Y\sim\mathcal B(5,p)$ indépendantes. $X+Y\sim$ ¦ $\mathcal B(8,p)$ ¦ $\mathcal B(8,2p)$ ¦ $\mathcal B(15,p)$ ¦ uniforme ¦ 8 épreuves. ¦ Même $p$ nécessaire.
+= Deux dés. $P(\text{somme}=7)$, sous la forme $\frac1m$. $m$ ? ¦ 6 ¦ $\frac6{36}$ ¦ $6$
+@pb L'urne de Pólya ¦ Une urne : $1$ blanche, $1$ noire. On tire une boule, on la remet avec une autre de la même couleur. $X_n$ : nombre de blanches après $n$ tirages.
+- Loi de $X_1$, $X_2$ ? ¦ Uniforme sur $\{1,2\}$ ; $X_2$ : $\frac12\times\frac23=\frac13$ pour $1,2,3$. ¦ Arbre.
+- Conjecture la loi de $X_n$. ¦ Uniforme sur $\{1,\dots,n+1\}$. ¦ Regarde.
+- Démontre-la. ¦ $P(X_{n+1}=k)=\frac1{n+1}\left[\frac{k-1}{n+2}+\frac{n+2-k}{n+2}\right]=\frac1{n+2}$. ¦ Totales.
+- Probabilité que le $n$-ième tirage soit blanc ? ¦ $\frac12$, par symétrie des couleurs. ¦ Sans calcul.
+@plus Le secrétaire ¦ On voit $n$ candidats dans un ordre aléatoire. Après chacun, on l'embauche ou on le perd à jamais. On veut **le meilleur**. ¦ Le problème de l'**arrêt optimal** : appartements, places de parking… et amour, d'après certains livres.
+- Stratégie : observer $r$ candidats sans choisir, puis prendre le premier meilleur que tous les précédents. Si le meilleur est en position $k>r$, quand gagne-t-on ? ¦ Si le meilleur des $k-1$ premiers est parmi les $r$ premiers : probabilité $\frac r{k-1}$. ¦ Qui nous arrêterait avant ?
+- Probabilité de gagner ? ¦ $\frac rn\sum_{k=r+1}^n\frac1{k-1}$. ¦ Totales.
+- Approche-la avec $x=\frac rn$. ¦ $-x\ln x$. ¦ Somme et intégrale.
+- Optimise. ¦ $x=\frac1{\text e}$ : laisser passer $37\,\%$ des candidats, et réussir dans $37\,\%$ des cas, même avec un million de candidats. ¦ Dérive.

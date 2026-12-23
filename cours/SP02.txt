@@ -1,0 +1,29 @@
+@intro
+Pourquoi les lumières baissent-elles un instant quand le frigo démarre ? Pourquoi un voltmètre fausse-t-il parfois ce qu'il mesure ? Deux lois, celles de Kirchhoff, et un modèle, celui de Thévenin, suffisent.
+@cours
+## Lois
+:def ARQS ¦ Circuit petit devant $\lambda=\frac cf$ : l'intensité est la même partout dans une branche. À $50$ Hz, $\lambda=6\,000$ km ; à $1$ GHz, $30$ cm.
+:prop Kirchhoff ¦ Nœuds : $\sum i_{entrants}=\sum i_{sortants}$. Mailles : $\sum\pm u=0$.
+:prop Dipôles (récepteur) ¦ $u=Ri$ ; $i=C\frac{du}{dt}$, $E=\frac12Cu^2$ ; $u=L\frac{di}{dt}$, $E=\frac12Li^2$. Puissance reçue $p=ui$.
+:prop Continuité ¦ $u_C$ et $i_L$ sont continues.
+## Simplifier
+:def Thévenin ¦ Source réelle : $u=E-ri$.
+:fig pile
+:prop Associations ¦ Série : $R_1+R_2$. Parallèle : $\frac1R=\frac1{R_1}+\frac1{R_2}$.
+:prop Ponts diviseurs ¦ Tension (même courant) : $u_2=\frac{R_2}{R_1+R_2}u$. Courant (même tension) : $i_2=\frac{R_1}{R_1+R_2}i$.
+:rem Impédances d'entrée et de sortie ¦ Pour ne pas perturber : résistance d'entrée grande devant celle de sortie. Voltmètre : $10$ MΩ, oscilloscope : $1$ MΩ, GBF : $50$ Ω.
+@app
+= 6 Ω et 3 Ω en parallèle, en Ω ? ¦ 2 ¦ $\frac{18}9$ ¦ $2$
+? La tension d'un condensateur… ¦ est continue ¦ peut sauter ¦ est nulle ¦ est constante ¦ Énergie. ¦ Un saut demanderait une puissance infinie.
+= GBF de 10 V à vide, $r=50$ Ω, chargé par 50 Ω. Tension, en V ? ¦ 5 ¦ Pont diviseur. ¦ $10\times\frac{50}{100}$
+? Bobine en régime permanent continu : équivalente à… ¦ un fil ¦ un interrupteur ouvert ¦ une pile ¦ un condensateur ¦ $\frac{di}{dt}=0$ ¦ $u=0$
+@pb Mesurer sans déranger ¦ Un pont de deux résistances $R$ sous $E=10$ V. On mesure la tension d'une résistance avec un oscilloscope, $R_e=1{,}0$ MΩ.
+- Tension vraie ? ¦ $5{,}0$ V. ¦ Pont.
+- Mesurée si $R=1{,}0$ kΩ ? ¦ $R//R_e\approx999$ Ω : $4{,}998$ V. ¦ Parallèle.
+- Et si $R=1{,}0$ MΩ ? ¦ $R//R_e=0{,}5$ MΩ : $\frac{0{,}5}{1{,}5}\times10=3{,}3$ V. ¦ Recommence.
+- Règle à retenir ? ¦ L'instrument doit avoir une résistance bien plus grande que celles du circuit. ¦ Compare.
+@plus Le transfert de puissance maximal ¦ Une source $(E,r)$ alimente $R$. ¦ L'**adaptation d'impédance** : antennes, enceintes, et même osselets de l'oreille.
+- Puissance reçue par $R$ ? ¦ $\frac{RE^2}{(R+r)^2}$. ¦ $Ri^2$
+- Pour quel $R$ est-elle maximale ? ¦ $R=r$, $P=\frac{E^2}{4r}$. ¦ Dérive, ou $(R+r)^2\geq4Rr$.
+- Rendement alors ? ¦ $50\,\%$. ¦ $\frac R{R+r}$
+- Pourquoi EDF ne fait-elle pas cela ? ¦ On veut le rendement, pas la puissance maximale : $R\gg r$. ¦ Que perd-on dans la source ?

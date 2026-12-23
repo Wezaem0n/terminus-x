@@ -1,0 +1,28 @@
+@intro
+Sans frottement, tu ne pourrais ni marcher, ni freiner, ni tenir un verre, ni garder un nœud. Trois lois très simples de Coulomb (celui de l'électricité) le décrivent. Elles contiennent un piège : parfois ça glisse, parfois non, et il faut **supposer** puis vérifier.
+@cours
+## Lois de Coulomb
+:def Définition ¦ Vitesse de glissement $\vec v_g=\vec v(I\in1)-\vec v(I\in2)$. Réaction $\vec R=\vec N+\vec T$.
+:prop Glissement ($\vec v_g\neq\vec0$) ¦ $\vec T$ opposée à $\vec v_g$, $\|\vec T\|=f\|\vec N\|$.
+:prop Non-glissement ¦ $\|\vec T\|\leq f\|\vec N\|$ : $\vec T$ est une **inconnue**.
+:fig coulomb
+:rem Remarque ¦ $f$ ne dépend ni de l'aire de contact, ni de la vitesse. Pneu sur sec : $0{,}8$ ; sur glace : $0{,}1$.
+:meth Hypothèse, calcul, vérification ¦ Suppose l'un des deux cas, résous, vérifie l'inégalité ou le signe. En cas d'échec, l'autre cas.
+## Énergie
+:prop Résultat ¦ Puissance **totale** des actions de contact : $\vec T\cdot\vec v_g\leq0$. Nulle sans glissement. Sur un seul solide, le frottement peut être moteur (tapis roulant, marche).
+:prop Cône ¦ $\vec R$ reste dans un cône de demi-angle $\varphi$, $\tan\varphi=f$ : arc-boutement.
+@app
+= $f=0{,}5$, $N=200$ N. Force horizontale maximale sans glisser, en N ? ¦ 100 ¦ $fN$ ¦ $100$
+? Sur une pente, l'angle limite de glissement vérifie… ¦ $\tan\alpha=f$ ¦ $\sin\alpha=f$ ¦ $\cos\alpha=f$ ¦ $\alpha=f$ ¦ $T=mg\sin\alpha$, $N=mg\cos\alpha$ ¦ La masse ne compte pas.
+? Un frein ABS évite le blocage car… ¦ le contact non glissant freine mieux et laisse diriger ¦ il chauffe moins ¦ il est plus léger ¦ il augmente $N$ ¦ Adhérence > glissement. ¦ Et $\vec T$ garde une direction libre.
+= Freinage maximal avec $f=0{,}8$, $g=10$, en m/s² ? ¦ 8 ¦ $fg$ ¦ $8$
+@pb La caisse sur le camion ¦ Une caisse $m$ est posée sur un camion qui démarre à $a$ constante, coefficient $f$.
+- Condition pour ne pas glisser ? ¦ $T=ma\leq fmg$ : $a\leq fg$. ¦ La caisse suit.
+- Qui fait avancer la caisse ? ¦ Le frottement, dirigé vers l'avant. ¦ Seule force horizontale.
+- Si $a>fg$, mouvement par rapport au camion ? ¦ Accélération relative $fg-a<0$ : elle recule. ¦ $T=fmg$
+- Elle tombe après avoir reculé de $L$. Durée ? Énergie dissipée ? ¦ $t=\sqrt{\frac{2L}{a-fg}}$, $fmgL$. ¦ $T\times$ glissement relatif.
+@plus Faire deux tours suffit ¦ Un marin retient un paquebot avec une corde enroulée sur une bitte d'amarrage. ¦ La **formule du cabestan** (Euler-Eytelwein) : une exponentielle qui sauve des grimpeurs tous les jours.
+- Équilibre d'un petit arc $d\theta$ : composantes ? ¦ $dN=T\,d\theta$ et $dT=f\,dN$ à la limite. ¦ Projette.
+- Intègre. ¦ $T_2=T_1\text e^{f\theta}$. ¦ $\frac{dT}T=f\,d\theta$
+- $f=0{,}3$, trois tours : rapport ? ¦ $\text e^{0{,}3\times6\pi}\approx286$. ¦ Calcule.
+- Pourquoi un nœud tient-il ? ¦ La corde s'enroule sur elle-même et se serre : plus on tire, plus $N$ augmente. ¦ Même exponentielle.

@@ -1,0 +1,28 @@
+@intro
+Quatre lignes. En 1864, Maxwell ajoute un terme à des équations connues, par souci de cohérence. Il en sort une onde qui avance à $3\times10^8$ m/s. C'est la vitesse de la lumière. « La lumière **est** une onde électromagnétique » : l'une des plus belles surprises de l'histoire.
+@cours
+## Les équations
+:prop Maxwell ¦ $\text{div}\vec E=\frac\rho{\varepsilon_0}$ (Gauss) ; $\text{div}\vec B=0$ ; $\overrightarrow{\text{rot}}\vec E=-\frac{\partial\vec B}{\partial t}$ (Faraday) ; $\overrightarrow{\text{rot}}\vec B=\mu_0\vec j+\mu_0\varepsilon_0\frac{\partial\vec E}{\partial t}$ (Ampère).
+:prop Intégrales ¦ **Ostrogradski** : flux sortant $=\iiint\text{div}$. **Stokes** : circulation $=\iint\overrightarrow{\text{rot}}$. D'où Gauss, flux conservatif, Faraday, Ampère généralisé.
+:prop Conservation de la charge ¦ $\text{div}\vec j+\frac{\partial\rho}{\partial t}=0$.
+:demo Démonstration ¦ On prend la divergence d'Ampère : $0=\mu_0\text{div}\vec j+\mu_0\varepsilon_0\frac\partial{\partial t}\frac\rho{\varepsilon_0}$. ¦ Sans le terme de Maxwell, la charge ne serait conservée qu'en régime stationnaire.
+## Conséquences
+:prop Dans le vide ¦ $\Delta\vec E=\frac1{c^2}\frac{\partial^2\vec E}{\partial t^2}$, $c=\frac1{\sqrt{\mu_0\varepsilon_0}}$.
+:demo Démonstration ¦ $\overrightarrow{\text{rot}}\,\overrightarrow{\text{rot}}\vec E=\overrightarrow{\text{grad}}\,\text{div}\vec E-\Delta\vec E=-\Delta\vec E$. ¦ $=-\frac\partial{\partial t}\overrightarrow{\text{rot}}\vec B=-\mu_0\varepsilon_0\frac{\partial^2\vec E}{\partial t^2}$.
+:prop Statique ¦ $\vec E=-\overrightarrow{\text{grad}}V$ ; Poisson : $\Delta V=-\frac\rho{\varepsilon_0}$ ; Laplace dans le vide.
+:rem ARQS magnétique ¦ On néglige $\varepsilon_0\frac{\partial\vec E}{\partial t}$ devant $\vec j$ si $L\ll cT$.
+@app
+? L'absence de monopôle magnétique s'écrit… ¦ $\text{div}\vec B=0$ ¦ $\overrightarrow{\text{rot}}\vec B=0$ ¦ $\text{div}\vec E=0$ ¦ $\vec B=0$ ¦ Flux nul. ¦ Lignes fermées.
+? Un champ $\vec B$ variable crée… ¦ un champ $\vec E$ qui tourne ¦ des charges ¦ un champ $\vec E$ radial ¦ rien ¦ Faraday. ¦ $\overrightarrow{\text{rot}}\vec E\neq0$
+? Entre les plaques d'un condensateur en charge, $\vec j=\vec0$ mais $\vec B$… ¦ existe quand même ¦ est nul ¦ est infini ¦ est radial ¦ Courant de déplacement. ¦ $\varepsilon_0\frac{\partial\vec E}{\partial t}$
+? $V$ vérifie $\Delta V=0$ dans une région vide. $V$ y a un maximum local strict ? ¦ Impossible ¦ Toujours ¦ Au centre ¦ Si $V>0$ ¦ Pas de piège électrostatique. ¦ Théorème d'Earnshaw.
+@pb Le condensateur qui rayonne presque ¦ Armatures circulaires de rayon $a$, $\vec E=E_0\cos\omega t\,\vec u_z$ uniforme au premier ordre.
+- $\vec B$ créé pour $r<a$ ? ¦ Orthoradial : $2\pi rB=\mu_0\varepsilon_0\pi r^2\dot E$, $B=-\frac{\omega r}{2c^2}E_0\sin\omega t$. ¦ Ampère-Maxwell.
+- Ce $\vec B$ crée une correction $\vec E_1$. Ordre de grandeur ? ¦ $\frac{E_1}{E_0}\sim\frac{\omega^2r^2}{4c^2}$. ¦ Faraday.
+- Quand est-elle négligeable ? ¦ $a\ll\frac c\omega$ : ARQS. ¦ Longueur d'onde.
+- À $50$ Hz, $a=10$ cm ? Et à $3$ GHz ? ¦ $10^{-15}$ : oui. $\frac{\omega a}c=6$ : non, c'est une cavité résonante. ¦ Calcule.
+@plus La vitesse d'un théoricien ¦ En 1856, Weber et Kohlrausch mesurent $\frac1{\sqrt{\mu_0\varepsilon_0}}$ avec un condensateur et un galvanomètre, sans la moindre lumière. ¦ L'**unification** : électricité, magnétisme et optique d'un coup. La physique cherche encore à refaire ce tour avec les autres forces.
+- $\mu_0=4\pi\times10^{-7}$, $\varepsilon_0=8{,}85\times10^{-12}$ SI. Calcule. ¦ $3{,}00\times10^8$ m/s. ¦ Racine.
+- Pourquoi est-ce troublant ? ¦ Deux constantes d'électricité statique et de magnétisme donnent la vitesse de la lumière. ¦ Coïncidence ?
+- Par rapport à **qui** cette vitesse est-elle $c$ ? Les équations ne le disent pas. ¦ Même valeur dans tout référentiel galiléen : cela contredit l'addition des vitesses. ¦ Galilée ?
+- Quelle théorie en sort en 1905 ? ¦ La relativité restreinte, née de cette question. ¦ « Sur l'électrodynamique des corps en mouvement ».

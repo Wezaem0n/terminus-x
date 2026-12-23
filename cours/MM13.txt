@@ -1,0 +1,28 @@
+@intro
+Lancer une pièce jusqu'au premier pile : il faut un univers infini. Et là, « de probabilité nulle » ne veut plus dire impossible. Il faut redéfinir proprement ce qu'on a le droit de mesurer : c'est ce qu'a fait Kolmogorov en 1933.
+@cours
+## Cadre
+:prop Dénombrable ¦ $\mathbb N,\mathbb Z,\mathbb Q$, produit fini, réunion dénombrable de dénombrables. Pas $\mathbb R$, ni $\{0,1\}^{\mathbb N}$.
+:def Espace probabilisé ¦ Tribu $\mathcal A$ (complémentaire, réunion dénombrable). $P$ $\sigma$-additive.
+:prop Continuité monotone ¦ $A_n$ croissante : $P\left(\bigcup A_n\right)=\lim P(A_n)$. Décroissante : intersection. Sous-additivité : $P\left(\bigcup A_n\right)\leq\sum P(A_n)$.
+:def Presque sûr ¦ $P(A)=1$.
+## Variables discrètes
+:prop Géométrique ¦ $P(X=n)=pq^{n-1}$, $n\geq1$ : premier succès. **Sans mémoire** : $P(X>n+k\,|\,X>n)=P(X>k)$. $E=\frac1p$, $V=\frac q{p^2}$.
+:prop Poisson ¦ $P(X=n)=\text e^{-\lambda}\frac{\lambda^n}{n!}$, $E=V=\lambda$. Événements rares : $\mathcal B(n,p_n)$ avec $np_n\to\lambda$.
+:demo Limite ¦ $\binom nkp_n^k(1-p_n)^{n-k}\sim\frac{(np_n)^k}{k!}\text e^{n\ln(1-p_n)}$. ¦ $\to\frac{\lambda^k}{k!}\text e^{-\lambda}$.
+:prop Coalitions ¦ Des fonctions de paquets disjoints de variables mutuellement indépendantes sont indépendantes.
+@app
+= $X$ géométrique, $p=0{,}2$. $E(X)$ ? ¦ 5 ¦ $\frac1p$ ¦ $5$
+? On lance une pièce équilibrée à l'infini. Ne jamais avoir pile est… ¦ possible mais de probabilité nulle ¦ impossible ¦ de probabilité $\frac12$ ¦ certain ¦ $\lim2^{-n}$ ¦ Continuité décroissante.
+? $X\sim\mathcal P(2)$, $Y\sim\mathcal P(3)$ indépendantes. $X+Y\sim$ ¦ $\mathcal P(5)$ ¦ $\mathcal P(6)$ ¦ $\mathcal B(5,p)$ ¦ géométrique ¦ Banque de cas. ¦ Paramètres ajoutés.
+? Existe-t-il une loi uniforme sur $\mathbb N$ ? ¦ Non ¦ Oui ¦ Oui, de paramètre 0 ¦ Seulement sur les pairs ¦ $\sum c$ ¦ $0$ ou $+\infty$.
+@pb Borel-Cantelli ¦ $A_n$ des événements, $B=\bigcap_n\bigcup_{k\geq n}A_k$.
+- Que signifie $B$ ? ¦ Une infinité de $A_k$ se réalisent. ¦ Traduis.
+- Si $\sum P(A_n)<+\infty$, montre que $P(B)=0$. ¦ $P(B)\leq\sum_{k\geq n}P(A_k)\to0$. ¦ Reste.
+- Si elle diverge et que les $A_n$ sont indépendants, montre que $P(B)=1$. ¦ $P\left(\bigcap_{k=n}^N\bar A_k\right)=\prod(1-P(A_k))\leq\text e^{-\sum P(A_k)}\to0$. ¦ $1-x\leq\text e^{-x}$
+- Un singe tape au hasard à l'infini. Écrira-t-il *Hamlet* ? ¦ Presque sûrement, et une infinité de fois : blocs disjoints, probabilité constante non nulle. ¦ Deuxième cas.
+@plus Le bus qui n'arrive jamais ¦ À un arrêt, les bus passent au hasard, en moyenne un toutes les $10$ minutes. ¦ Le **paradoxe de l'inspection** : tes amis ont en moyenne plus d'amis que toi, et la classe d'un élève moyen est plus grande que la classe moyenne.
+- Modèle discret : un bus à chaque minute avec probabilité $\frac1{10}$. Tu arrives. Attente moyenne ? ¦ $10$ minutes, même si le dernier vient de partir ou est loin : sans mémoire. ¦ Géométrique.
+- Et le temps écoulé depuis le bus précédent ? ¦ Environ $10$ aussi, par symétrie. ¦ Retourne le temps.
+- Durée moyenne de l'intervalle où tu tombes ? ¦ Environ $20$ minutes. ¦ Somme.
+- Contradiction avec « toutes les $10$ minutes » ? ¦ Non : tu tombes plus souvent dans les longs intervalles, qui occupent plus de temps. ¦ Qui a le plus de chances d'être choisi ?

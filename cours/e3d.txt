@@ -1,0 +1,32 @@
+@intro
+En 1908, Ford met $12$ heures et demie à monter une voiture. En 1914, $93$ minutes. Aujourd'hui, Apple ne possède presque aucune usine. L'histoire de l'entreprise, c'est celle d'une question : que faire soi-même, que laisser aux autres ?
+@cours
+## Pourquoi des entreprises ?
+:prop Coase (1937) ¦ Utiliser le marché coûte : chercher, négocier, contrôler. L'entreprise existe quand organiser en interne revient moins cher que ces **coûts de transaction**.
+:prop Williamson ¦ Ils augmentent avec la **spécificité des actifs**, l'incertitude et l'opportunisme. D'où l'intégration, la sous-traitance ou les formes hybrides (franchise, réseau).
+## Transformations
+:prop De l'atelier au réseau ¦ Entreprise familiale, grande entreprise managériale (Chandler : la « main visible »), forme U puis forme **M** (divisions), groupe multinational, chaîne de valeur mondiale, plateforme.
+:prop Production ¦ Taylor, Ford, puis **Toyota** : juste-à-temps, qualité totale, zéro stock.
+## Concurrence imparfaite
+:prop Oligopoles ¦ **Cournot** : on choisit les quantités, le prix reste supérieur au coût. **Bertrand** : on choisit les prix, deux suffisent à le ramener au coût marginal. **Stackelberg** : un meneur. **Cartel** : instable, chacun veut tricher.
+:prop Autres stratégies ¦ Différenciation (Chamberlin), barrières à l'entrée, discrimination par les prix. **Marchés contestables** (Baumol) : la menace d'entrée suffit à discipliner.
+## Les hommes
+:prop Sociologie du travail ¦ Mayo (relations humaines), Maslow, Herzberg, **Crozier et Friedberg** (chacun garde une zone d'incertitude), Sainsaulieu (identités au travail).
+:prop Gouvernance ¦ Des managers aux actionnaires (années 1980), puis RSE et sociétés à mission (loi Pacte, 2019).
+@app
+? Une entreprise internalise une activité quand… ¦ les coûts de transaction dépassent les coûts d'organisation ¦ le marché est parfait ¦ l'activité est standard ¦ elle manque d'argent ¦ Coase. ¦ Comparer deux coûts.
+? Deux vendeurs identiques se battent par les prix. Selon Bertrand, le prix… ¦ tombe au coût marginal ¦ reste au niveau du monopole ¦ double ¦ est imprévisible ¦ Chacun baisse d'un centime. ¦ Résultat radical.
+? Le juste-à-temps vise à… ¦ supprimer les stocks ¦ augmenter les stocks ¦ fixer les prix ¦ réduire les salaires ¦ Toyota. ¦ Fragile en cas de rupture d'approvisionnement.
+? Pour Crozier, le pouvoir dans l'organisation vient… ¦ de la maîtrise d'une incertitude ¦ du seul titre ¦ de l'âge ¦ du salaire ¦ Le seul à savoir réparer la machine. ¦ *Le Phénomène bureaucratique*.
+? Un cartel est instable car… ¦ chacun gagne à tricher ¦ il est trop cher ¦ les prix y sont bas ¦ la loi l'exige ¦ Dilemme du prisonnier. ¦ Et il est interdit.
+@pb Le duopole de Cournot ¦ Demande $P=100-Q$, coût marginal $10$, deux entreprises.
+- Profit de l'entreprise 1 ? ¦ $q_1(90-q_1-q_2)$. ¦ $(P-10)q_1$
+- Sa meilleure réponse ? ¦ $q_1=\frac{90-q_2}2$. ¦ Dérive.
+- Équilibre ? ¦ $q_1=q_2=30$, $P=40$, profit $900$ chacune. ¦ Symétrie.
+- Et en cartel ? ¦ $Q=45$, $P=55$, profit total $2\,025$, soit $1\,012{,}5$ chacune. ¦ Monopole partagé.
+- Si l'une respecte le cartel ($22{,}5$), que gagne l'autre à tricher ? ¦ Meilleure réponse $33{,}75$, $P=43{,}75$, profit $1\,139$ : elle triche. ¦ $\frac{90-22{,}5}2$
+@plus Général Motors et ses carrosseries ¦ Années 1920 : Fisher Body fabrique des carrosseries avec des presses qui ne servent qu'à General Motors. ¦ Le **problème du hold-up** : un classique des contrats incomplets, et de la question « faire ou faire faire ? ».
+- Une fois les presses achetées, que peut faire GM ? ¦ Exiger une baisse de prix : les presses ne valent rien ailleurs. ¦ Qui est captif ?
+- Fisher le prévoit. Conséquence ? ¦ Il investit moins : tout le monde y perd. ¦ Anticipe.
+- Donne deux solutions. ¦ Contrat long et précis, ou fusion : GM rachète Fisher en 1926. ¦ Marché ou hiérarchie.
+- Pourquoi un contrat ne règle-t-il pas tout ? ¦ On ne peut pas tout prévoir : la demande explose, qui s'adapte ? ¦ Contrats incomplets.

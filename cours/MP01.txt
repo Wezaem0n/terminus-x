@@ -1,0 +1,29 @@
+@intro
+Dans un manège, une force invisible te pousse vers l'extérieur. Pour ton ami au sol, elle n'existe pas : tu vas juste tout droit. Qui a raison ? Les deux, à condition d'ajouter des **forces d'inertie** quand on calcule depuis le manège. La Terre aussi est un manège.
+@cours
+## Changer de référentiel
+:prop Vitesses ¦ $\vec v_a=\vec v_r+\vec v_e$. Translation : $\vec v_e=\vec v(O')$. Rotation uniforme : $\vec v_e=\vec\Omega\wedge\overrightarrow{OM}$. Vitesse d'entraînement : celle du **point coïncident**.
+:prop Accélérations ¦ $\vec a_a=\vec a_r+\vec a_e+\vec a_c$. Rotation uniforme : $\vec a_e=-\Omega^2\overrightarrow{HM}$, $\vec a_c=2\vec\Omega\wedge\vec v_r$ (**Coriolis**).
+## Dynamique
+:prop Résultat ¦ $m\vec a_r=\sum\vec F+\vec F_{ie}+\vec F_{ic}$, $\vec F_{ie}=-m\vec a_e$ (centrifuge $m\Omega^2\overrightarrow{HM}$), $\vec F_{ic}=-2m\vec\Omega\wedge\vec v_r$.
+:prop Énergie ¦ Coriolis ne travaille pas. Centrifuge : $E_p=-\frac12m\Omega^2r^2$.
+## Sur Terre
+:rem Trois référentiels ¦ Copernic, géocentrique (translation), terrestre (rotation, $\Omega=7{,}3\times10^{-5}$ rad/s).
+:prop Pesanteur ¦ Le poids contient la force centrifuge : $g$ varie de $0{,}3\,\%$ entre pôle et équateur de ce fait.
+:rem Coriolis ¦ Déviation vers la droite dans l'hémisphère nord : cyclones, vents, pendule de Foucault. Négligeable dans un lavabo.
+@app
+? Dans un ascenseur en chute libre, le poids apparent est… ¦ nul ¦ doublé ¦ inchangé ¦ négatif ¦ $\vec F_{ie}=-m\vec g$ ¦ Impesanteur.
+? Un objet immobile dans le référentiel tournant subit… ¦ la centrifuge, pas Coriolis ¦ Coriolis seulement ¦ les deux ¦ aucune ¦ $\vec v_r=\vec0$ ¦ $\vec F_{ic}=\vec0$
+= Bus qui freine à 2 m/s² ; passager de 70 kg. Force d'inertie, en N ? ¦ 140 ¦ $ma_e$ ¦ $140$
+? Un train file vers le nord à Paris. Coriolis le pousse vers… ¦ l'est ¦ l'ouest ¦ le nord ¦ le haut ¦ À droite du mouvement. ¦ Rail droit plus usé.
+@pb La déviation vers l'est ¦ On lâche une bille de $h=158$ m dans un puits à la latitude $\lambda=49°$.
+- Mouvement au premier ordre ? ¦ Chute libre : $v_r=gt$ vers le bas. ¦ Coriolis est petite.
+- Force de Coriolis ? ¦ $2m\Omega gt\cos\lambda$ vers l'est. ¦ Produit vectoriel.
+- Déviation ? ¦ $x=\frac13\Omega g\cos\lambda\,t^3$, $t=\sqrt{\frac{2h}g}$. ¦ Intègre deux fois.
+- Valeur ? ¦ $t=5{,}7$ s : $2{,}9$ cm. Reich a mesuré $28$ mm en 1831. ¦ Calcule.
+- Explique sans force d'inertie. ¦ En haut, la bille tourne plus vite avec la Terre qu'en bas : elle garde son avance. ¦ Vu du référentiel géocentrique.
+@plus Le pendule de Foucault ¦ En 1851, au Panthéon, un pendule de $67$ m montre à la foule que la Terre tourne. ¦ La **transformation de Larmor** : on élimine Coriolis en changeant de repère, comme pour un électron dans un champ magnétique.
+- Équations pour de petites oscillations ? ¦ $\ddot x-2\Omega'\dot y+\omega_0^2x=0$, $\ddot y+2\Omega'\dot x+\omega_0^2y=0$, $\Omega'=\Omega\sin\lambda$. ¦ Coriolis horizontale.
+- Pose $u=x+iy$. ¦ $\ddot u+2i\Omega'\dot u+\omega_0^2u=0$. ¦ Combine.
+- Solution pour $\Omega'\ll\omega_0$ ? ¦ $u=\text e^{-i\Omega't}(A\text e^{i\omega_0t}+B\text e^{-i\omega_0t})$. ¦ Équation caractéristique.
+- Interprète et calcule la période à Paris. ¦ Le plan tourne à $\Omega\sin\lambda$ : $\frac{23{,}93}{\sin48{,}85°}\approx31{,}8$ h. ¦ $\frac{2\pi}{\Omega'}$

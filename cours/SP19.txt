@@ -1,0 +1,26 @@
+@intro
+En 1820, pendant un cours, Ørsted branche une pile et voit une boussole bouger. Électricité et magnétisme, qu'on croyait étrangers, sont une seule famille. Six ans plus tard, tout est compris, et les moteurs suivent.
+@cours
+## Champ magnétique
+:prop Sources ¦ Courants et aimants. Lignes de champ **fermées**, qui tournent autour des courants (main droite). Resserrées : champ plus intense.
+:prop Ordres de grandeur ¦ Terre $5\times10^{-5}$ T, aimant $0{,}1$ à $1$ T, IRM $3$ T. Solénoïde long : $B=\mu_0nI$, $\mu_0=4\pi\times10^{-7}$ H/m.
+:def Moment magnétique ¦ $\vec{\mathcal M}=IS\vec n$, en A·m². Un aimant en a un aussi.
+## Actions
+:prop Laplace ¦ $d\vec F=Id\vec\ell\wedge\vec B$. Barre perpendiculaire à $\vec B$ uniforme : $F=ILB$.
+:prop Couple ¦ Dans $\vec B$ uniforme : force totale nulle, $\vec\Gamma=\vec{\mathcal M}\wedge\vec B$, $E_p=-\vec{\mathcal M}\cdot\vec B$. Le moment s'aligne sur le champ : boussole.
+:rem Moteurs ¦ Un champ **tournant** entraîne un aimant (synchrone) : deux bobines perpendiculaires en quadrature.
+@app
+= Barre de 0,1 m, 10 A, 0,5 T. Force, en N ? ¦ 0.5 ¦ $ILB$ ¦ $0{,}5$
+? Une spire dans un champ uniforme subit… ¦ un couple ¦ une force totale ¦ les deux ¦ rien ¦ Forces opposées. ¦ Elle tourne sans se déplacer.
+? L'équilibre stable d'une boussole est… ¦ $\vec{\mathcal M}$ de même sens que $\vec B$ ¦ de sens opposé ¦ perpendiculaire ¦ quelconque ¦ $E_p=-\mathcal MB\cos\theta$ ¦ Minimum en $\theta=0$.
+= Spire de 0,01 m² parcourue par 5 A : moment, en A·m² ? ¦ 0.05 ¦ $IS$ ¦ $0{,}05$
+@pb Mesurer le champ terrestre ¦ Une boussole ($J$, $\mathcal M$) oscille autour de sa position d'équilibre dans $B_H$ horizontal.
+- Équation ? ¦ $J\ddot\theta=-\mathcal MB_H\sin\theta$. ¦ TMC.
+- Période des petites oscillations ? ¦ $T=2\pi\sqrt{\frac J{\mathcal MB_H}}$. ¦ Linéarise.
+- On ajoute un champ connu $B_1$ parallèle. $T'$ ? ¦ $B_H$ devient $B_H+B_1$. ¦ Remplace.
+- $T=2{,}0$ s, $T'=1{,}0$ s avec $B_1=6{,}0\times10^{-5}$ T. $B_H$ ? ¦ $\frac{B_H+B_1}{B_H}=4$ : $2{,}0\times10^{-5}$ T. Plus besoin de $J$ ni de $\mathcal M$. ¦ Rapport au carré.
+@plus Le canon à rails ¦ Deux rails parallèles, une barre mobile, un courant de $1$ MA. ¦ Testé par plusieurs marines, étudié pour lancer des satellites : la force est là, mais les **rails fondent**.
+- $B\approx5$ T, $L=0{,}1$ m. Force ? ¦ $5\times10^5$ N. ¦ $ILB$
+- Projectile de $5$ kg, $6$ m de rail. Vitesse ? ¦ $\sqrt{\frac{2FL_r}m}\approx1{,}1$ km/s. ¦ Énergie.
+- Comment obtenir le courant ? ¦ Décharger d'énormes condensateurs en quelques millisecondes. ¦ $\frac12Cu^2$
+- Pourquoi les rails s'écartent-ils et s'usent-ils ? ¦ Ils se repoussent (courants opposés), et l'effet Joule crée des arcs. ¦ $RI^2$

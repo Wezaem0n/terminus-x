@@ -1,0 +1,27 @@
+@intro
+Bouche une pompe à vélo et appuie : elle chauffe. Tu n'as pas allumé de feu, tu as **travaillé**. Chaleur et travail sont deux façons de transférer de l'énergie, et on peut souvent choisir laquelle.
+@cours
+## Transformations
+:def Définition ¦ **Isochore** ($V$), **isobare** ($P$), **isotherme** ($T$) : constantes tout du long. **Monobare**, **monotherme** : l'extérieur est constant. **Adiabatique** : $Q=0$. **Quasi-statique** : suite d'équilibres.
+:rem Vitesse et chaleur ¦ Rapide : adiabatique (pas le temps). Très lente avec parois conductrices : isotherme.
+## Travail des forces de pression
+:prop Résultat ¦ $\delta W=-P_{ext}dV$. Quasi-statique : $W=-\int PdV$, l'aire sous la courbe $(P,V)$ au signe près. Cycle horaire : moteur.
+:prop Cas ¦ Isochore $0$. Monobare $-P_{ext}\Delta V$. Isotherme réversible d'un gaz parfait $-nRT\ln\frac{V_f}{V_i}$.
+:demo Isotherme ¦ $P=\frac{nRT}V$, $W=-nRT\int\frac{dV}V$.
+## Transfert thermique
+:def Modes ¦ Conduction, convection, rayonnement. **Thermostat** : température constante quoi qu'il échange.
+@app
+? Compresser un gaz donne un travail reçu… ¦ positif ¦ négatif ¦ nul ¦ imprévisible ¦ $dV<0$ ¦ $W>0$
+= Monobare : $P=10^5$ Pa, $\Delta V=2$ L. $W$ reçu, en J ? ¦ -200 ¦ $-P\Delta V$ ¦ $-200$
+? $W$ et $Q$ sont… ¦ des échanges qui dépendent du chemin ¦ des fonctions d'état ¦ toujours positifs ¦ égaux ¦ On n'écrit pas $\Delta W$. ¦ Contrairement à $U$.
+? Une réaction rapide dans un ballon épais est modélisée… ¦ adiabatique ¦ isotherme ¦ isochore toujours ¦ réversible ¦ Pas le temps d'échanger. ¦ $Q\approx0$
+@pb Deux chemins ¦ $1{,}0$ mol de gaz parfait à $300$ K passe de $V_1$ à $V_2=2V_1$.
+- Travail reçu en isotherme quasi-statique ? ¦ $-RT\ln2=-1{,}73$ kJ. ¦ Formule.
+- En monobare contre $P_{ext}=P_2=\frac{P_1}2$ ? ¦ $-P_2V_1=-\frac{RT}2=-1{,}25$ kJ. ¦ $P_{ext}$ constante.
+- Compare. ¦ La détente lente fournit plus de travail. ¦ Aires.
+- $Q$ dans chaque cas si $T_f=300$ K ? ¦ $+1{,}73$ et $+1{,}25$ kJ, car $\Delta U=0$. ¦ Premier principe.
+@plus Le travail du cœur ¦ À chaque battement, il éjecte $70$ mL sous $13$ kPa environ. ¦ Un diagramme $(P,V)$ du **ventricule** est un outil de cardiologie : l'aire du cycle est le travail de chaque battement.
+- Travail par battement ? ¦ $13\,000\times7\times10^{-5}=0{,}91$ J. ¦ $P\Delta V$
+- Puissance à $70$ battements/min ? ¦ $1{,}1$ W. ¦ Par seconde.
+- Or il consomme environ $10$ W. Rendement ? ¦ $\approx10\,\%$. ¦ Rapport.
+- Effet d'une hypertension ? ¦ À débit égal, travail plus grand : le muscle s'épaissit, puis s'épuise. ¦ $P$ augmente.

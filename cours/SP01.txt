@@ -1,0 +1,31 @@
+@intro
+Un poisson voit le monde entier dans un disque au-dessus de sa tête. Une vidéo traverse l'Atlantique dans un fil de verre plus fin qu'un cheveu. Même loi, trois siècles et demi d'âge : Snell-Descartes.
+@cours
+## Rayons
+:def Indice ¦ $n=\frac cv\geq1$. Dans le milieu, $\lambda=\frac{\lambda_0}n$, la fréquence ne change pas. Optique géométrique : valable si les obstacles sont grands devant $\lambda$.
+:prop Snell-Descartes ¦ Rayons dans le plan d'incidence. Réflexion : $r=-i$. Réfraction : $n_1\sin i_1=n_2\sin i_2$.
+:prop Réflexion totale ¦ Si $n_1>n_2$ et $i_1>i_{lim}=\arcsin\frac{n_2}{n_1}$.
+:prop Fibre à saut d'indice ¦ Guidage si l'angle d'entrée vérifie $\sin\theta\leq\sqrt{n_c^2-n_g^2}$ (**ouverture numérique**).
+:demo Démonstration ¦ Sur la gaine : $\sin i\geq\frac{n_g}{n_c}$. ¦ À l'entrée : $\sin\theta=n_c\sin r=n_c\cos i=\sqrt{n_c^2-n_c^2\sin^2i}\leq\sqrt{n_c^2-n_g^2}$.
+## Lentilles
+:prop Gauss ¦ Rayons proches de l'axe et peu inclinés : **stigmatisme** approché.
+:prop Conjugaison ¦ Descartes : $\frac1{\overline{OA'}}-\frac1{\overline{OA}}=\frac1{f'}$, $\gamma=\frac{\overline{OA'}}{\overline{OA}}$. Newton : $\overline{F'A'}\cdot\overline{FA}=-f'^2$.
+:fig lentille
+:prop Projeter ¦ Objet et écran à distance $D$ : possible si $D\geq4f'$.
+:rem Œil et photo ¦ L'œil accommode de $25$ cm à l'infini, résolution $1'$. Photo : l'ouverture règle lumière et profondeur de champ.
+@app
+= Verre d'indice 1,5. Vitesse de la lumière, en 10⁸ m/s ? ¦ 2 ¦ $\frac cn$ ¦ $\frac3{1{,}5}$
+? La réflexion totale peut se produire en passant… ¦ de l'eau à l'air ¦ de l'air à l'eau ¦ du vide au verre ¦ jamais ¦ $n_1>n_2$ ¦ Vers le moins réfringent.
+= $f'=20$ cm, objet à 60 cm. Position de l'image, en cm ? ¦ 30 ¦ $\frac1{20}-\frac1{60}$ ¦ $\frac1{30}$
+= $f'=10$ cm. Distance minimale objet-écran pour une image nette, en cm ? ¦ 40 ¦ $4f'$ ¦ $40$
+@pb Dispersion dans une fibre ¦ $n_c=1{,}48$, $n_g=1{,}46$, longueur $L=1{,}0$ km.
+- Ouverture numérique, angle maximal ? ¦ $\sqrt{1{,}48^2-1{,}46^2}=0{,}242$, soit $14°$. ¦ Formule.
+- Durée du trajet direct ? ¦ $\frac{n_cL}c=4{,}93$ µs. ¦ $v=\frac c{n_c}$
+- Et du rayon le plus incliné ? ¦ Longueur $\frac L{\sin i_{lim}}=L\frac{n_c}{n_g}$ : retard $\delta t=\frac{n_cL}c\left(\frac{n_c}{n_g}-1\right)=68$ ns. ¦ Allongement.
+- Débit maximal approximatif ? ¦ Impulsions espacées d'au moins $\delta t$ : environ $15$ Mbit/s. ¦ $\frac1{\delta t}$
+- Comment faire mieux ? ¦ Fibre à gradient d'indice, ou monomode. ¦ Égaliser les temps.
+@plus Le maître-nageur ¦ Il court à $v_1$ sur le sable et nage à $v_2<v_1$. Quel chemin vers le nageur ? ¦ Le **principe de Fermat** : la lumière suit le trajet de durée stationnaire. Généralisé, il devient le principe de moindre action de toute la physique.
+- Écris le temps pour un point d'entrée $x$. ¦ $T=\frac{\sqrt{a^2+x^2}}{v_1}+\frac{\sqrt{b^2+(d-x)^2}}{v_2}$. ¦ Deux segments.
+- Annule la dérivée. ¦ $\frac{\sin i_1}{v_1}=\frac{\sin i_2}{v_2}$. ¦ Reconnais les sinus.
+- Compare à l'optique. ¦ Avec $v=\frac cn$ : Snell-Descartes. ¦ Remplace.
+- Comment la lumière « sait-elle » ? ¦ Elle explore tous les chemins ; seuls ceux voisins du temps stationnaire arrivent en phase et s'additionnent. ¦ Pense aux interférences.

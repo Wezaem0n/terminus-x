@@ -1,0 +1,26 @@
+@intro
+En sup, on savait dire si une série converge. En spé, on veut plus : à quelle **vitesse** ? Le reste de $\sum\frac1{n^2}$ après mille termes est environ $\frac1{1000}$. Savoir cela sans calcul, c'est la moitié des exercices de concours.
+@cours
+## Dans un espace de dimension finie
+:prop Résultat ¦ Convergence absolue ($\sum\|u_n\|$) $\Rightarrow$ convergence. Pour des matrices : $\sum\frac{A^n}{n!}$ et, si $\|A\|<1$ (norme d'algèbre), $\sum A^n=(I-A)^{-1}$.
+## Outils
+:prop D'Alembert ¦ $\left|\frac{u_{n+1}}{u_n}\right|\to\ell$ : $\ell<1$ converge absolument, $\ell>1$ diverge, $\ell=1$ on ne sait pas.
+:prop Série-intégrale ¦ $f$ positive décroissante : $\sum f(n)$ et $\int f$ de même nature. Reste de Riemann : $R_n\sim\frac1{(a-1)n^{a-1}}$ ; somme partielle ($a<1$) $\sim\frac{n^{1-a}}{1-a}$.
+:prop Sommation des comparaisons ¦ $v_n\geq0$. $\sum v_n$ **converge** : $u_n\sim v_n\Rightarrow$ restes équivalents. **Diverge** : sommes partielles équivalentes. De même avec $o$, $O$.
+:demo Restes, cas $o$ ¦ Pour $n\geq N$ : $|u_n|\leq\varepsilon v_n$. ¦ On somme de $n+1$ à l'infini : $|R_n(u)|\leq\varepsilon R_n(v)$.
+:meth Suite et série ¦ Étudier $u_n$ par $\sum(u_{n+1}-u_n)$ : même nature.
+@app
+? $\sum\frac{n^2}{2^n}$… ¦ converge ¦ diverge ¦ diverge grossièrement ¦ semi-converge ¦ D'Alembert. ¦ $\ell=\frac12$
+? $\sum_{k=1}^n\frac1{\sqrt k}\sim$ ¦ $2\sqrt n$ ¦ $\sqrt n$ ¦ $\ln n$ ¦ $\frac1{\sqrt n}$ ¦ Intégrale. ¦ $\int\frac{dx}{\sqrt x}$
+? $\frac{u_{n+1}}{u_n}\to1$. Alors $\sum u_n$… ¦ peut converger ou diverger ¦ converge ¦ diverge ¦ est géométrique ¦ $\frac1n$ et $\frac1{n^2}$. ¦ Cas douteux.
+? Reste de $\sum\frac1{n^3}$ : $R_n\sim$ ¦ $\frac1{2n^2}$ ¦ $\frac1{n^3}$ ¦ $\frac1{n^2}$ ¦ $\frac1{3n^2}$ ¦ $a-1=2$ ¦ $\int_n^\infty$
+@pb Une suite récurrente au scalpel ¦ $u_0\in]0;\pi[$, $u_{n+1}=\sin u_n$.
+- Limite ? ¦ Décroissante, positive, point fixe $0$. ¦ $\sin x<x$
+- Trouve $a$ tel que $u_{n+1}^a-u_n^a$ ait une limite finie non nulle. ¦ $u_{n+1}=u_n\left(1-\frac{u_n^2}6+o(u_n^2)\right)$ : $u_{n+1}^a-u_n^a\sim-\frac a6u_n^{a+2}$, $a=-2$, limite $\frac13$. ¦ DL.
+- Conclus. ¦ Sommation (ou Cesàro) : $\frac1{u_n^2}\sim\frac n3$, $u_n\sim\sqrt{\frac3n}$. ¦ Somme les différences.
+- Nature de $\sum u_n$, $\sum u_n^3$ ? ¦ Diverge ; converge. ¦ Riemann.
+@plus Stirling, en trois actes ¦ $u_n=\frac{n!\,\text e^n}{n^n\sqrt n}$. ¦ La formule de **Stirling**, outil des probabilités, de la physique statistique et de l'algorithmique.
+- Étudie $\ln u_{n+1}-\ln u_n$. ¦ $1-\left(n+\frac12\right)\ln\left(1+\frac1n\right)=-\frac1{12n^2}+o\left(\frac1{n^2}\right)$. ¦ DL à l'ordre 3.
+- Conclus sur $u_n$. ¦ La série converge, donc $\ln u_n$ aussi : $u_n\to C>0$. ¦ Suite et série.
+- Avec $\binom{2n}n\sim\frac{4^n}{\sqrt{\pi n}}$ (Wallis), trouve $C$. ¦ $\binom{2n}n\sim\frac{C\,\sqrt{2n}\,4^n}{C^2n}=\frac{\sqrt2\,4^n}{C\sqrt n}$ : $C=\sqrt{2\pi}$. ¦ Remplace.
+- Terme suivant ? ¦ Reste : $\ln\frac{\sqrt{2\pi}}{u_n}\sim-\frac1{12n}$, donc $n!=\sqrt{2\pi n}\left(\frac n{\text e}\right)^n\left(1+\frac1{12n}+o\left(\frac1n\right)\right)$. ¦ Sommation des restes.

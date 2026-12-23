@@ -1,0 +1,30 @@
+@intro
+Tu connais une dizaine de fonctions. En voici une poignée d'autres, nées d'une seule question : comment **revenir en arrière** ? Quel angle a pour sinus $0{,}3$ ? Quelle forme prend une chaîne qui pend entre deux clous ?
+@cours
+## Dériver
+:prop Réciproque ¦ $f$ bijective, dérivable, $f'(x)\neq0$ : $(f^{-1})'(y)=\frac1{f'(f^{-1}(y))}$.
+:demo Démonstration ¦ On dérive $f(f^{-1}(y))=y$ : $f'(f^{-1}(y))\times(f^{-1})'(y)=1$. (Dérivabilité admise ici.)
+:def Puissances ¦ $x^a=\text e^{a\ln x}$ pour $x>0$. $(x^a)'=ax^{a-1}$. Pour $u^v$, toujours revenir à l'exponentielle.
+## Circulaires réciproques
+:def Arcsin, Arccos, Arctan ¦ $\arcsin:[-1;1]\to[-\frac\pi2;\frac\pi2]$, $\arccos:[-1;1]\to[0;\pi]$, $\arctan:\mathbb R\to]-\frac\pi2;\frac\pi2[$.
+:prop Dérivées ¦ $\arcsin'=\frac1{\sqrt{1-x^2}}$, $\arccos'=-\frac1{\sqrt{1-x^2}}$, $\arctan'=\frac1{1+x^2}$.
+:rem Piège ¦ $\sin(\arcsin x)=x$ toujours, mais $\arcsin(\sin x)=x$ seulement sur $[-\frac\pi2;\frac\pi2]$.
+:prop À connaître ¦ $\arcsin x+\arccos x=\frac\pi2$ ; $\arctan x+\arctan\frac1x=\pm\frac\pi2$ selon le signe de $x$.
+## Hyperboliques
+:def ch, sh, th ¦ $\text{ch}\,x=\frac{\text e^x+\text e^{-x}}2$, $\text{sh}\,x=\frac{\text e^x-\text e^{-x}}2$, $\text{th}=\frac{\text{sh}}{\text{ch}}$. $\text{ch}^2-\text{sh}^2=1$, $\text{ch}'=\text{sh}$, $\text{sh}'=\text{ch}$.
+:prop Fonction complexe ¦ $f=u+iv$ : $f'=u'+iv'$. $\left(\text e^{\varphi}\right)'=\varphi'\text e^\varphi$.
+@app
+? $\arcsin\left(\sin\frac{3\pi}4\right)$ vaut… ¦ $\frac\pi4$ ¦ $\frac{3\pi}4$ ¦ $-\frac\pi4$ ¦ $\frac\pi2$ ¦ Il faut retomber dans l'intervalle. ¦ Même sinus.
+= $\text{ch}^2(5)-\text{sh}^2(5)$ ? ¦ 1 ¦ Identité. ¦ $1$
+? La dérivée de $x^x$ est… ¦ $x^x(1+\ln x)$ ¦ $x\cdot x^{x-1}$ ¦ $x^x\ln x$ ¦ $x^x$ ¦ $\text e^{x\ln x}$ ¦ $(x\ln x)'=1+\ln x$
+? $\lim_{+\infty}\arctan x$ ? ¦ $\frac\pi2$ ¦ $+\infty$ ¦ $1$ ¦ $\pi$ ¦ Borne de l'intervalle. ¦ Asymptote.
+@pb La formule de Machin ¦ On veut calculer $\pi$ avec de petits nombres.
+- Calcule $\tan2a$ si $\tan a=\frac15$. ¦ $\frac{2/5}{1-1/25}=\frac5{12}$. ¦ Duplication.
+- Puis $\tan4a$. ¦ $\frac{10/12}{1-25/144}=\frac{120}{119}$. ¦ Recommence.
+- Calcule $\tan\left(4a-\frac\pi4\right)$. ¦ $\frac{120/119-1}{1+120/119}=\frac1{239}$. ¦ Soustraction.
+- Conclus soigneusement. ¦ $\frac\pi4=4\arctan\frac15-\arctan\frac1{239}$, car $0<4a<\frac\pi2$ met les deux membres dans le bon intervalle. ¦ Vérifie l'intervalle.
+@plus La chaînette ¦ Une chaîne pend entre deux points. Son profil vérifie $y''=k\sqrt{1+y'^2}$. ¦ Retournée, la **chaînette** donne l'arche idéale : la Gateway Arch de Saint-Louis et les voûtes de Gaudí en sont proches.
+- Vérifie que $y=\frac1k\text{ch}(kx)$ convient. ¦ $y'=\text{sh}(kx)$, $y''=k\,\text{ch}(kx)=k\sqrt{1+\text{sh}^2}$. ¦ Dérive deux fois.
+- Galilée croyait que c'était une parabole. Pourquoi ne se voit-il pas presque ? ¦ $\text{ch}\,x\approx1+\frac{x^2}2$ près de $0$ : pour une chaîne tendue, elles se confondent. ¦ Développe près de $0$.
+- Longueur entre $-a$ et $a$ : $\int\sqrt{1+y'^2}$. Calcule. ¦ $\int_{-a}^a\text{ch}(kx)dx=\frac2k\text{sh}(ka)$. ¦ Simplifie la racine.
+- Pourquoi l'arche retournée tient-elle ? ¦ Dans la chaîne, tout est en traction pure. Retournée, tout est en compression pure : idéal pour la pierre. ¦ Change le signe des forces.

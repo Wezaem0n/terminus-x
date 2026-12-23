@@ -1,0 +1,30 @@
+@intro
+Le diamant et la mine de ton crayon sont faits des mêmes atomes. L'un raye le verre, l'autre s'effrite sur le papier. Toute la différence est dans le rangement. Ce chapitre, c'est de la géométrie dans un cube.
+@cours
+## Empiler
+:def Définition ¦ **Amorphe** (verre) ou **cristallin** (motif répété). Plusieurs cristaux pour un même corps : **allotropie**.
+:def Maille ¦ **Population** : sommet $\frac18$, arête $\frac14$, face $\frac12$, intérieur $1$. **Coordinence** : nombre de plus proches voisins. **Compacité** : volume occupé sur volume de la maille.
+:prop CFC ¦ $4$ atomes, contact sur la diagonale d'une face : $a\sqrt2=4R$, coordinence $12$, compacité $\frac{\pi\sqrt2}6=74\,\%$ (le maximum).
+:fig maille
+:demo Compacité ¦ $C=\frac{4\times\frac43\pi R^3}{a^3}$ avec $a=2\sqrt2R$. ¦ $\frac{16\pi}{3\times16\sqrt2}=\frac\pi{3\sqrt2}=0{,}74$.
+:prop Masse volumique ¦ $\rho=\frac{ZM}{N_Aa^3}$.
+## Trous
+:prop Sites du CFC ¦ $4$ **octaédriques** (centre et milieux des arêtes) de rayon $(\sqrt2-1)R=0{,}414R$ ; $8$ **tétraédriques** (centres des petits cubes), $0{,}225R$.
+## Quatre familles
+:prop Résultat ¦ **Métaux** : électrons libres, conducteurs, malléables. **Covalents** (diamant) : durs, fondent très haut. **Ioniques** (NaCl) : cassants, conducteurs fondus. **Moléculaires** (glace) : mous, fondent bas.
+@app
+= Population d'une maille cubique centrée ? ¦ 2 ¦ $8\times\frac18+1$ ¦ $2$
+? Un cristal qui conduit seulement fondu est… ¦ ionique ¦ métallique ¦ covalent ¦ moléculaire ¦ Ions libérés. ¦ NaCl.
+= Nombre de sites tétraédriques par maille CFC ? ¦ 8 ¦ Un par petit cube. ¦ $8$
+? Dans le CFC, les atomes se touchent selon… ¦ la diagonale d'une face ¦ l'arête ¦ la diagonale du cube ¦ rien ¦ $a\sqrt2=4R$ ¦ Le centre d'une face touche les sommets.
+@pb Le cuivre et le sel ¦ Cuivre : CFC, $a=361$ pm, $M=63{,}5$ g/mol. NaCl : $\text{Cl}^-$ en CFC, $\text{Na}^+$ dans les sites octaédriques, $a=564$ pm.
+- Rayon et masse volumique du cuivre ? ¦ $R=128$ pm ; $\rho=\frac{4\times63{,}5\times10^{-3}}{6{,}02\times10^{23}\times(3{,}61\times10^{-10})^3}\approx8{,}97\times10^3$ kg/m³. ¦ Formules.
+- Pourcentage de vide ? ¦ $26\,\%$. ¦ Compacité.
+- NaCl : population ? Neutre ? ¦ $4\,\text{Cl}^-$, $1+12\times\frac14=4\,\text{Na}^+$ : oui. ¦ Compte.
+- $r(\text{Cl}^-)=181$ pm. Rayon de $\text{Na}^+$ ? ¦ $\frac a2-181=101$ pm. ¦ Contact sur l'arête.
+- Les $\text{Cl}^-$ se touchent-ils ? ¦ $\frac{a\sqrt2}2=399>362$ : non, les cations les écartent. ¦ Diagonale de face.
+@plus Quatre siècles pour empiler des oranges ¦ En 1611, Kepler affirme que $74\,\%$ est le maximum possible. ¦ Démontré par **Thomas Hales** en 1998, vérifié par ordinateur en 2014. En dimension $8$ et $24$, Maryna Viazovska a résolu le problème : médaille Fields 2022.
+- Le cubique simple : compacité ? ¦ $\frac\pi6=52\,\%$. ¦ $a=2R$
+- Billes versées en vrac ? ¦ Environ $64\,\%$, expérimental. ¦ Désordre.
+- Des M&M's en vrac atteignent $68$ à $71\,\%$. Pourquoi ? ¦ Aplatis, ils peuvent tourner : plus de contacts, donc un tas plus dense. ¦ Degrés de liberté.
+- Deux empilements ont $74\,\%$ : ABCABC (CFC) et ABAB (hexagonal). Combien d'autres ? ¦ Une infinité : à chaque couche, on choisit entre deux positions. ¦ Suites de lettres.

@@ -1,0 +1,26 @@
+@intro
+Peut-on échanger une limite et une intégrale ? Parfois non : une bosse peut s'enfuir à l'infini en gardant son aire. Le théorème de **convergence dominée** donne une condition simple : mettre toutes les fonctions sous un même toit d'aire finie.
+@cours
+## Convergence dominée
+:prop Résultat ¦ $f_n\to f$ simplement (continues par morceaux) et $|f_n|\leq\varphi$, $\varphi$ **intégrable et indépendante de $n$** : $\int f_n\to\int f$.
+:meth Rédiger ¦ 1. Limite simple. 2. Régularité. 3. Domination, écrite noir sur blanc.
+:prop Terme à terme ¦ $\sum f_n$ converge simplement, $f_n$ intégrables et $\sum\int|f_n|<+\infty$ : $\int\sum f_n=\sum\int f_n$. Pour des $f_n\geq0$ : égalité dans $[0;+\infty]$.
+## Paramètre
+:prop Continuité ¦ $g(x)=\int_If(x,t)dt$ : $f$ continue en $x$, et $|f(x,t)|\leq\varphi(t)$ intégrable (sur tout segment en $x$).
+:prop Dérivation ¦ Si de plus $\frac{\partial f}{\partial x}$ existe, continue en $x$, dominée : $g'(x)=\int\frac{\partial f}{\partial x}(x,t)dt$.
+:rem Astuce ¦ Domination **locale** : on se place sur $[a;b]$, pas sur tout l'intervalle.
+@app
+? $f_n=\mathbf1_{[n;n+1]}$. $\int f_n$ et $\int\lim f_n$ : ¦ $1$ et $0$ ¦ $0$ et $0$ ¦ $1$ et $1$ ¦ $0$ et $1$ ¦ La bosse s'enfuit. ¦ Pas de domination.
+? $\lim\int_0^{+\infty}\text e^{-t^n}dt$ ? ¦ 1 ¦ 0 ¦ $+\infty$ ¦ $\frac1{\text e}$ ¦ $\mathbf1_{[0;1[}$ ¦ Dominée par $1$ puis $\text e^{-t}$.
+? $\int_0^1\frac{\ln t}{t-1}dt=\sum_{n\geq0}\int_0^1-t^n\ln t\,dt$ ? ¦ $\frac{\pi^2}6$ ¦ $1$ ¦ $+\infty$ ¦ $\ln2$ ¦ $\frac1{(n+1)^2}$ ¦ Termes positifs.
+? Dériver $\int_0^{+\infty}\text e^{-xt}dt$ donne… ¦ $-\int t\text e^{-xt}dt$ ¦ $\int\text e^{-xt}dt$ ¦ $0$ ¦ $\text e^{-x}$ ¦ Dérive en $x$. ¦ $-\frac1{x^2}$
+@pb Une gaussienne et son cosinus ¦ $g(x)=\int_0^{+\infty}\text e^{-t^2}\cos(xt)dt$.
+- Montre que $g$ est $C^1$. ¦ $\left|t\text e^{-t^2}\sin(xt)\right|\leq t\text e^{-t^2}$, intégrable. ¦ Domination.
+- Exprime $g'$ par IPP. ¦ $g'(x)=-\frac x2g(x)$. ¦ $-t\text e^{-t^2}$ est une dérivée.
+- Conclus. ¦ $g(x)=\frac{\sqrt\pi}2\text e^{-x^2/4}$. ¦ Équation d'ordre 1.
+- Interprète. ¦ La transformée de Fourier d'une gaussienne est une gaussienne : plus l'une est large, plus l'autre est étroite. Heisenberg n'est pas loin. ¦ Change d'échelle.
+@plus Gauss sans changement de variable en 2D ¦ $F(x)=\left(\int_0^x\text e^{-t^2}dt\right)^2$, $G(x)=\int_0^1\frac{\text e^{-x^2(1+t^2)}}{1+t^2}dt$. ¦ La « méthode de **Feynman** » : dériver sous l'intégrale. Il s'en vantait dans ses mémoires.
+- Dérive $G$. ¦ $-2x\text e^{-x^2}\int_0^1\text e^{-x^2t^2}dt=-2\text e^{-x^2}\int_0^x\text e^{-u^2}du$. ¦ $u=xt$
+- Compare à $F'$. ¦ $F'+G'=0$. ¦ Produit.
+- Valeur de $F+G$ ? ¦ $G(0)=\frac\pi4$. ¦ $x=0$
+- Conclus. ¦ $G\to0$ en $+\infty$ : $\int_0^{+\infty}\text e^{-t^2}dt=\frac{\sqrt\pi}2$. ¦ Limite.

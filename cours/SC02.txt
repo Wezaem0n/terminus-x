@@ -1,0 +1,29 @@
+@intro
+Le bois et l'air devraient brûler tout seuls : la réaction est favorable. Pourtant ta table est toujours là. Il faut franchir une barrière. La cinétique étudie cette barrière, et comment la contourner.
+@cours
+## Vitesse
+:def Définition ¦ $v=\frac1{\nu_i}\frac{d[A_i]}{dt}$ ($\nu_i<0$ pour un réactif), volume constant.
+:prop Loi de vitesse ¦ $v=k[\text A]^p[\text B]^q$ quand il existe un ordre ; $p+q$ : ordre global. Expérimental, sauf pour un acte élémentaire.
+## Intégrer
+:prop $\text A\to$ produits ¦ Ordre $0$ : $[\text A]=a-kt$, $t_{1/2}=\frac a{2k}$. Ordre $1$ : $\ln[\text A]=\ln a-kt$, $t_{1/2}=\frac{\ln2}k$. Ordre $2$ : $\frac1{[\text A]}=\frac1a+kt$, $t_{1/2}=\frac1{ka}$.
+:fig decroit
+:meth Trouver l'ordre ¦ **Intégrale** : quelle droite s'aligne ? **Différentielle** : $\ln v$ contre $\ln[\text A]$, pente $p$. **Demi-réaction** : comment $t_{1/2}$ dépend-il de $a$ ?
+:meth Simplifier ¦ **Dégénérescence** : B en grand excès, $k_{app}=k[\text B]_0^q$. Mélange stœchiométrique : ordre global.
+## Température
+:prop Arrhenius ¦ $k=A\text e^{-E_a/RT}$. $\ln\frac{k_2}{k_1}=-\frac{E_a}R\left(\frac1{T_2}-\frac1{T_1}\right)$. Un catalyseur offre un chemin de plus petite $E_a$.
+@app
+? $t_{1/2}$ ne dépend pas de la concentration initiale. Ordre ? ¦ 1 ¦ 0 ¦ 2 ¦ 3 ¦ $\frac{\ln2}k$ ¦ Signature de l'ordre 1.
+= On double $[\text A]$, la vitesse est multipliée par 4. Ordre partiel ? ¦ 2 ¦ $2^p=4$ ¦ $2$
+? $k$ en L·mol⁻¹·s⁻¹ : ordre… ¦ 2 ¦ 1 ¦ 0 ¦ 3 ¦ $v$ en mol·L⁻¹·s⁻¹. ¦ $\frac{v}{c^2}$
+? Un catalyseur modifie… ¦ $E_a$ ¦ $K^0$ ¦ l'état final ¦ la stœchiométrie ¦ Nouveau chemin. ¦ Dans les deux sens.
+@pb Une décomposition ¦ $\text A\to\text B$. À $300$ K : $[\text A]=100,71,50,35$ mmol/L à $0,10,20,30$ min. À $320$ K, $t_{1/2}=5{,}0$ min.
+- Ordre ? ¦ $100\to50$ et $71\to35$ : $20$ min chacun. Ordre 1. ¦ Demi-réaction.
+- $k_{300}$ et $k_{320}$ ? ¦ $0{,}0347$ et $0{,}139$ min⁻¹. ¦ $\frac{\ln2}{t_{1/2}}$
+- $E_a$ ? ¦ $\frac{R\ln4}{1/300-1/320}\approx55$ kJ/mol. ¦ Arrhenius.
+- Durée pour $99\,\%$ à $320$ K ? ¦ $\frac{\ln100}{0{,}139}=33$ min. ¦ Exponentielle.
+- À quelle température la conserver $1$ an avec $5\,\%$ de perte ? ¦ $k=9{,}8\times10^{-8}$ min⁻¹ : $\frac1T=\frac1{300}+\frac{R}{E_a}\ln\frac{0{,}0347}{9{,}8\times10^{-8}}$, $T\approx190$ K. ¦ Extrapolation prudente.
+@plus L'explosion ¦ Une réaction libère de la chaleur, ce qui l'accélère, ce qui libère plus de chaleur… ¦ L'**emballement thermique** : Seveso (1976), batteries au lithium. Modèle de Semenov (Nobel 1956).
+- Écris le bilan : chaleur produite et évacuée. ¦ $mc\dot T=q\,\text e^{-E_a/RT}-h(T-T_0)$. ¦ Production, fuite.
+- Trace les deux termes en fonction de $T$. ¦ Une courbe qui monte de plus en plus vite et une droite. ¦ Intersections ?
+- Deux intersections : laquelle est stable ? ¦ La plus froide : au-dessus, la fuite l'emporte. La plus chaude est un seuil. ¦ Signe de $\dot T$.
+- Que se passe-t-il si le refroidissement faiblit ? ¦ La droite s'abaisse, les deux points se rejoignent et disparaissent : plus d'équilibre, explosion. ¦ Tangence.

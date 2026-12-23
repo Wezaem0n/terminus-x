@@ -1,0 +1,32 @@
+@intro
+Pourquoi le deuxième croissant te fait-il moins plaisir que le premier ? Pourquoi une usine s'arrête-t-elle de produire alors que ses machines tournent encore ? Même réponse : on décide **à la marge**, sur l'unité de plus.
+@cours
+## Le consommateur
+:def Utilité ¦ Satisfaction procurée. L'**utilité marginale** (celle de la dernière unité) décroît.
+:def Courbe d'indifférence ¦ Paniers qui donnent la même satisfaction. Sa pente est le **taux marginal de substitution** : combien de $y$ on cède pour une unité de $x$.
+:prop Choix optimal ¦ Sous la contrainte $p_xx+p_yy=R$ : $\frac{U_x}{p_x}=\frac{U_y}{p_y}$. Le dernier euro dépensé rapporte autant de plaisir partout.
+:demo Pourquoi ¦ Si $\frac{U_x}{p_x}>\frac{U_y}{p_y}$, transférer un euro de $y$ vers $x$ augmente l'utilité. ¦ On continue jusqu'à l'égalité, car $U_x$ baisse et $U_y$ monte.
+:def Élasticités ¦ Prix : $\varepsilon=\frac{\Delta Q/Q}{\Delta P/P}$. Revenu : bien inférieur ($<0$), normal, supérieur ($>1$). Croisée : substituts ($>0$), compléments ($<0$).
+:prop Effets substitution et revenu ¦ Une hausse de prix pousse vers les autres biens et appauvrit.
+## Le producteur
+:def Coûts ¦ Fixe, variable, total. Moyen $CM=\frac{CT}Q$, marginal $Cm=CT'(Q)$. Le coût marginal coupe le coût moyen en son **minimum**.
+:prop Décision ¦ En concurrence, on produit jusqu'à $P=Cm$. À court terme, on ferme si $P$ est sous le minimum du coût variable moyen. À long terme, l'entrée de concurrents ramène $P$ au minimum du coût moyen : profit économique nul.
+## Équilibre et bien-être
+:def Optimum de Pareto ¦ On ne peut plus améliorer le sort de quelqu'un sans dégrader celui d'un autre. L'équilibre concurrentiel est un optimum de Pareto… qui peut être très inégal.
+@app
+? $U_x=10$, $p_x=2$, $U_y=12$, $p_y=4$. Il faut acheter… ¦ plus de $x$ ¦ plus de $y$ ¦ rien de plus ¦ autant des deux ¦ Compare par euro. ¦ $5>3$
+= Le prix monte de 10 %, la quantité baisse de 5 %. Élasticité-prix ? ¦ -0.5 ¦ Rapport. ¦ $\frac{-5}{10}$
+= $CT=Q^2+100$. Quantité qui minimise le coût moyen ? ¦ 10 ¦ $Cm=CM$ ¦ $2Q=Q+\frac{100}Q$
+? Un bien dont la demande baisse quand on s'enrichit est… ¦ inférieur ¦ supérieur ¦ normal ¦ complémentaire ¦ Pâtes premier prix. ¦ Élasticité-revenu négative.
+? Une situation où un seul a tout est… ¦ un optimum de Pareto possible ¦ toujours inefficace ¦ impossible ¦ juste ¦ Peut-on aider les autres sans lui prendre ? ¦ Efficace ne veut pas dire juste.
+@pb Optimiser sous contrainte ¦ $U(x,y)=xy$, $p_x=2$, $p_y=5$, $R=100$.
+- Écris la contrainte. ¦ $2x+5y=100$. ¦ Dépense égale revenu.
+- Trouve le panier optimal. ¦ $\frac y2=\frac x5$, donc $2x=5y=50$ : $x=25$, $y=10$. ¦ $U_x=y$, $U_y=x$.
+- $p_x$ passe à $4$. Nouveau panier ? ¦ $x=12{,}5$, $y=10$. ¦ Moitié du budget pour chaque bien.
+- Combien de revenu faut-il pour retrouver l'utilité $250$ avec les nouveaux prix ? ¦ $x=\frac R8$, $y=\frac R{10}$ : $\frac{R^2}{80}=250$, $R\approx141$. ¦ Exprime $U$ en fonction de $R$.
+- Interprète. ¦ La hausse du prix équivaut à une perte de pouvoir d'achat d'environ $29\,\%$ : c'est l'idée d'un indice du coût de la vie. ¦ $1-\frac{100}{141}$
+@plus Homo œconomicus existe-t-il ? ¦ On te donne $100$ €. Tu proposes un partage à un inconnu : s'il refuse, personne n'a rien. ¦ Le **jeu de l'ultimatum** (Werner Güth, 1982) a ouvert la voie à l'économie comportementale.
+- Que prédit la théorie standard ? ¦ Offrir $1$ €, qui sera accepté : $1>0$. ¦ Raisonne à rebours.
+- En réalité, l'offre typique est de $40$ à $50\,\%$, et moins de $20\,\%$ est souvent refusé. Que révèle le refus ? ¦ Payer pour punir une injustice : l'équité entre dans l'utilité. ¦ Que perd celui qui refuse ?
+- L'offreur généreux est-il altruiste ? ¦ Pas forcément : il peut craindre le refus. ¦ Deux explications.
+- Comment les séparer ? ¦ Avec le jeu du dictateur, où l'autre ne peut pas refuser : les dons baissent, sans tomber à zéro. ¦ Supprime la menace.

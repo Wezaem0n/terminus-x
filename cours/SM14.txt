@@ -1,0 +1,27 @@
+@intro
+$\frac5{x^2+x-6}$ : comment l'intégrer ? En remarquant que c'est $\frac1{x-2}-\frac1{x+3}$. Défaire une addition de fractions, voilà tout le chapitre. C'est mécanique, et indispensable pour les intégrales et les sommes.
+@cours
+## Fractions
+:def $\mathbb K(X)$ ¦ Quotients de polynômes. Degré : $\deg A-\deg B$. **Zéros** et **pôles** se lisent sur la forme irréductible.
+## Décomposer
+:prop Sur $\mathbb C$ ¦ $F=E+\sum$ des $\frac{c}{(X-a)^k}$, pour chaque pôle $a$ et $k$ jusqu'à sa multiplicité. $E$ est la partie entière (quotient de la division).
+:prop Sur $\mathbb R$ ¦ On ajoute des termes $\frac{aX+b}{(X^2+pX+q)^k}$ pour les trinômes sans racine réelle.
+:prop Pôle simple ¦ Si $F=\frac AB$ et $a$ pôle simple : coefficient $\frac{A(a)}{B'(a)}$, ou « multiplier par $X-a$ puis évaluer en $a$ ».
+:demo Démonstration ¦ $B=(X-a)Q$ avec $Q(a)=B'(a)\neq0$. ¦ $(X-a)F=\frac AQ$, qui vaut $c$ en $a$ : $c=\frac{A(a)}{B'(a)}$.
+:meth Gagner du temps ¦ Parité, conjugaison, limite de $xF(x)$ en $+\infty$, valeur en un point simple.
+:prop À retenir ¦ $\frac{P'}P=\sum\frac{m_i}{X-a_i}$ pour $P$ scindé de racines $a_i$ de multiplicités $m_i$.
+@app
+? Coefficient de $\frac1{X-1}$ dans $\frac1{(X-1)(X+1)}$ ? ¦ $\frac12$ ¦ $1$ ¦ $-\frac12$ ¦ $2$ ¦ Multiplie et évalue. ¦ $\frac1{1+1}$
+= Partie entière de $\frac{X^3}{X^2-1}$ évaluée en 5 ? ¦ 5 ¦ $E=X$ ¦ $X^3=X(X^2-1)+X$
+? $\frac{X+1}{X^2-1}$ a pour pôle(s)… ¦ $1$ seulement ¦ $1$ et $-1$ ¦ $-1$ seulement ¦ aucun ¦ Simplifie d'abord. ¦ $\frac1{X-1}$
+= $\int_2^3\frac{2\,dx}{x^2-1}=\ln m$. $m$ ? ¦ 1.5 ¦ $\ln\frac{x-1}{x+1}$ ¦ $\frac{1/2}{1/3}$
+@pb Somme et intégrale ¦ $F=\frac1{X(X+1)(X+2)}$.
+- Décompose. ¦ $\frac{1/2}X-\frac1{X+1}+\frac{1/2}{X+2}$. ¦ Trois pôles simples.
+- Calcule $S_n=\sum_{k=1}^nF(k)$. ¦ $F(k)=\frac12\left[\frac1{k(k+1)}-\frac1{(k+1)(k+2)}\right]$ : $S_n=\frac14-\frac1{2(n+1)(n+2)}$. ¦ Télescope.
+- Limite ? ¦ $\frac14$. ¦ $n\to\infty$
+- Calcule $\int_1^{+\infty}F$. ¦ $\left[\frac12\ln\frac{x(x+2)}{(x+1)^2}\right]_1^{+\infty}=\frac12\ln\frac43$. ¦ Regroupe les logarithmes.
+@plus Où sont les racines de $P'$ ? ¦ $P\in\mathbb C[X]$ non constant, de racines $a_i$. ¦ Le théorème de **Gauss-Lucas** : les racines de la dérivée sont dans l'enveloppe convexe de celles de $P$. Rolle, version plane.
+- Si $P'(z)=0$ et $P(z)\neq0$, que donne $\frac{P'}P$ ? ¦ $\sum\frac{m_i}{z-a_i}=0$. ¦ Évalue.
+- Multiplie par des conjugués. ¦ $\sum\frac{m_i(\bar z-\bar a_i)}{|z-a_i|^2}=0$. ¦ $\frac1w=\frac{\bar w}{|w|^2}$
+- Conclus. ¦ En conjuguant : $z=\frac{\sum\lambda_ia_i}{\sum\lambda_i}$ avec $\lambda_i=\frac{m_i}{|z-a_i|^2}>0$ : un barycentre à poids positifs. ¦ Isole $z$.
+- Et si toutes les racines de $P$ sont réelles ? ¦ L'enveloppe est un segment réel : $P'$ aussi est scindé sur $\mathbb R$. ¦ Cas particulier.

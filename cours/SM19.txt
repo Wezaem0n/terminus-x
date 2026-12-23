@@ -1,0 +1,27 @@
+@intro
+Un seul nombre dit si un système a une solution unique, si des vecteurs forment une base, et par combien une transformation multiplie les volumes. Ce nombre est le **déterminant**, et sa définition cachée est une histoire de mélanges de cartes.
+@cours
+## Permutations
+:prop $S_n$ ¦ $n!$ éléments. Toute permutation est produit de cycles à supports disjoints (unique), et produit de transpositions.
+:prop Signature ¦ Unique morphisme $\varepsilon:S_n\to\{\pm1\}$ valant $-1$ sur les transpositions. Cycle de longueur $p$ : $(-1)^{p-1}$.
+## Déterminant
+:def Formule ¦ $\det A=\sum_{\sigma\in S_n}\varepsilon(\sigma)\prod_ia_{\sigma(i),i}$. Forme $n$-linéaire alternée des colonnes.
+:prop Règles ¦ $\det(AB)=\det A\det B$, $\det A^T=\det A$, $\det(\lambda A)=\lambda^n\det A$. $A$ inversible $\iff\det A\neq0$.
+:prop Calculer ¦ Ajouter à une colonne une combinaison des **autres** : inchangé. Échanger deux colonnes : signe. Triangulaire (par blocs) : produit des diagonaux. Développement selon une ligne ou colonne, signes $(-1)^{i+j}$.
+:prop Vandermonde ¦ $\det(x_i^{j-1})=\prod_{i<j}(x_j-x_i)$.
+:prop Comatrice ¦ $A\,\text{Com}(A)^T=\det(A)I$. Utile en théorie, trop lente en pratique.
+@app
+= Signature du cycle $(1\,2\,3\,4)$ ? ¦ -1 ¦ $(-1)^{p-1}$ ¦ $(-1)^3$
+= $A\in M_3$, $\det A=5$. $\det(2A)$ ? ¦ 40 ¦ $\lambda^n$ ¦ $8\times5$
+? $\det(A+B)$ est égal à… ¦ rien de simple ¦ $\det A+\det B$ ¦ $\det A\det B$ ¦ $\det(AB)$ ¦ $A=B=I_2$ ¦ $4\neq2$
+? $A\in M_3(\mathbb R)$ antisymétrique. $\det A$ ? ¦ 0 ¦ 1 ¦ -1 ¦ dépend de $A$ ¦ $\det A^T=\det(-A)$ ¦ $\det A=-\det A$
+@pb Un déterminant tridiagonal ¦ $D_n$ : $3$ sur la diagonale, $1$ au-dessus, $2$ en dessous, $0$ ailleurs.
+- $D_1$, $D_2$ ? ¦ $3$, $7$. ¦ Direct.
+- Relation de récurrence ? ¦ En développant selon la première colonne : $D_n=3D_{n-1}-2D_{n-2}$. ¦ Deux développements.
+- Résous. ¦ $r^2-3r+2=0$ : $D_n=\lambda+\mu2^n$, $D_n=2^{n+1}-1$. ¦ $D_1=3$, $D_2=7$
+- $D_n$ est-elle parfois inversible dans $M_n(\mathbb Z)$ ? ¦ Il faudrait $\det=\pm1$ : jamais pour $n\geq1$. ¦ Comatrice à coefficients entiers.
+@plus Combien d'arbres ? ¦ Un graphe complet à $n$ sommets : combien de façons de garder $n-1$ arêtes en restant connecté ? ¦ La **formule de Cayley** ($n^{n-2}$) et le théorème matrice-arbre de Kirchhoff, né de l'étude des circuits électriques.
+- Compte pour $n=3$ et $4$. ¦ $3$ et $16$. ¦ Pour $4$ : $4$ étoiles et $12$ chemins.
+- Kirchhoff : ce nombre est le déterminant de la matrice $(n-1)\times(n-1)$ avec $n-1$ sur la diagonale et $-1$ ailleurs. Écris-la avec $J$. ¦ $nI-J$. ¦ Matrice de uns.
+- Calcule-le. ¦ On ajoute toutes les lignes à la première : elle devient $(1,\dots,1)$. On l'ajoute aux autres : triangulaire avec $1,n,\dots,n$. $n^{n-2}$. ¦ $n-1-(n-2)=1$
+- Vérifie pour $n=4$. ¦ $16$. ¦ $4^2$

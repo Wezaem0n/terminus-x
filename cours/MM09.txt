@@ -1,0 +1,31 @@
+@intro
+$x^n$ sur $[0;1]$ : chaque fonction est continue, chaque point a une limite, et pourtant la limite est cassée en $1$. Cauchy lui-même s'est trompé là-dessus. Le remède : ne pas regarder point par point, mais **tout le monde à la fois**.
+@cours
+## Deux convergences
+:def Définition ¦ **Simple** : $f_n(x)\to f(x)$ pour chaque $x$. **Uniforme** : $\sup_x|f_n(x)-f(x)|\to0$.
+:fig unif
+:meth Pratique ¦ Limite simple d'abord, puis étudier $\|f_n-f\|_\infty$ (dérivée), ou trouver $x_n$ où l'écart ne tend pas vers $0$.
+:prop Continuité ¦ Limite uniforme (sur tout segment suffit) de fonctions continues : continue.
+:demo Démonstration ¦ $|f(x)-f(a)|\leq|f(x)-f_n(x)|+|f_n(x)-f_n(a)|+|f_n(a)-f(a)|$. ¦ $n$ fixé rend le premier et le troisième $\leq\varepsilon$, puis la continuité de $f_n$ règle le deuxième.
+## Théorèmes
+:prop Intégration sur un segment ¦ Uniforme : $\int f_n\to\int f$.
+:prop Dérivation ¦ $f_n$ de classe $C^1$, $f_n\to f$ simplement, $f_n'\to g$ uniformément sur tout segment : $f$ est $C^1$ et $f'=g$. (C'est la convergence des **dérivées** qui compte.)
+:prop Convergence normale ¦ $\sum\|f_n\|_\infty$ converge $\Rightarrow$ uniforme et absolue.
+:prop Double limite ¦ $\sum f_n$ uniformément convergente au voisinage de $a$ : $\lim_a\sum f_n=\sum\lim_af_n$.
+:prop Weierstrass ¦ Continue sur un segment : limite uniforme de polynômes.
+@app
+? $f_n(x)=x^n$ sur $[0;\frac12]$ : convergence… ¦ uniforme ¦ simple seulement ¦ aucune ¦ vers 1 ¦ $\sup=2^{-n}$ ¦ Et même sur $[0;a]$, $a<1$.
+? $\sum\frac{\cos nx}{n^2}$ sur $\mathbb R$ converge… ¦ normalement ¦ simplement seulement ¦ nulle part ¦ sauf en 0 ¦ $\frac1{n^2}$ ¦ Somme continue.
+? $f_n(x)=\frac{\sin(n^2x)}n$. $f_n\to0$ uniformément ; $f_n'$… ¦ ne converge pas ¦ tend vers 0 ¦ tend vers 1 ¦ est bornée ¦ $n\cos(n^2x)$ ¦ On ne dérive pas une limite uniforme.
+= $\lim\int_0^1\frac{n+x}{n+1}dx$ ? ¦ 1 ¦ Uniforme vers 1. ¦ $1$
+@pb La fonction zêta ¦ $\zeta(x)=\sum_{n\geq1}\frac1{n^x}$ sur $]1;+\infty[$.
+- Continuité ? ¦ Normale sur $[a;+\infty[$, $a>1$ : $\frac1{n^x}\leq\frac1{n^a}$. ¦ Sur des segments.
+- Classe $C^\infty$ ? ¦ $\sum\frac{(-\ln n)^k}{n^x}$ converge normalement sur $[a;+\infty[$. ¦ Croissances comparées.
+- Limite en $+\infty$ ? ¦ $1$, par double limite. ¦ Normale près de $+\infty$.
+- Équivalent en $1^+$ ? ¦ $\int_1^{+\infty}\frac{dt}{t^x}\leq\zeta(x)\leq1+\int$ : $\zeta(x)\sim\frac1{x-1}$. ¦ Série-intégrale.
+- Converge-t-elle uniformément sur $]1;+\infty[$ ? ¦ Non : la double limite en $1$ donnerait la convergence de $\sum\frac1n$. ¦ Absurde.
+@plus Une fonction continue sans aucune tangente ¦ $f(x)=\sum_{n\geq0}\frac{\{4^nx\}}{4^n}$, où $\{y\}$ est la distance de $y$ à l'entier le plus proche. ¦ **Weierstrass** (1872) choque ses collègues : « une plaie lamentable », écrit Hermite. Aujourd'hui, les cours de Bourse et le mouvement brownien ressemblent à ça.
+- Continue ? ¦ Normale : $\leq\frac{1}{2\cdot4^n}$. ¦ Majore.
+- Pour $h=\pm\frac{4^{-m}}2$, que vaut $\{4^n(x+h)\}-\{4^nx\}$ quand $n>m$ ? ¦ $0$ : $4^nh$ est entier. ¦ Périodicité.
+- Pour $n\leq m$, on choisit le signe de $h$ pour qu'aucun demi-entier ne soit entre $4^mx$ et $4^m(x+h)$. Taux d'accroissement ? ¦ $\sum_{n=0}^m\pm1$, un entier. ¦ Pentes $\pm1$.
+- Conclus. ¦ Un entier de même parité que $m+1$ : il change de parité à chaque $m$, donc ne converge pas. $f$ n'est dérivable nulle part. ¦ Parité.

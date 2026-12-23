@@ -1,0 +1,27 @@
+@intro
+Une boîte de conserve et une bouteille d'eau dévalent une pente. Laquelle gagne ? La réponse ne dépend pas de la masse, mais de la façon dont elle est **répartie**. Bienvenue chez le solide.
+@cours
+## Décrire
+:def Solide ¦ Distances constantes. **Translation** : tous les points ont la même vitesse. **Rotation** autour d'un axe fixe : $v=r\omega$.
+:def Moment d'inertie ¦ $J_\Delta=\sum m_ir_i^2$ : résistance à la mise en rotation. Cerceau $mR^2$, disque $\frac12mR^2$, boule $\frac25mR^2$, tige (centre) $\frac1{12}m\ell^2$.
+## Lois
+:prop TMC scalaire ¦ $L_\Delta=J\omega$, $J\ddot\theta=\sum\mathcal M_\Delta$.
+:def Couple, pivot ¦ Couple : forces de somme nulle et de moment $\Gamma$ indépendant du point. Pivot **parfait** : moment nul sur l'axe.
+:prop Énergie ¦ $E_c=\frac12J\omega^2$, $\mathcal P=\mathcal M_\Delta\omega$. Solide : les forces intérieures ne travaillent pas. Système déformable : si.
+:prop Pendule pesant ¦ $J\ddot\theta=-mgd\sin\theta$, $T_0=2\pi\sqrt{\frac J{mgd}}$ ($d=OG$).
+@app
+= Disque : $m=2$ kg, $R=1$ m. $J$, en kg·m² ? ¦ 1 ¦ $\frac12mR^2$ ¦ $1$
+? À masse et rayon égaux, le plus dur à faire tourner est… ¦ le cerceau ¦ le disque ¦ la boule ¦ tous pareils ¦ Masse loin de l'axe. ¦ $mR^2$
+? Une patineuse replie les bras : son énergie cinétique… ¦ augmente, grâce à ses muscles ¦ diminue ¦ est constante ¦ s'annule ¦ $\frac{L^2}{2J}$ ¦ Forces intérieures.
+= $J=2$, couple 6 N·m. Accélération angulaire, en rad/s² ? ¦ 3 ¦ $\frac\Gamma J$ ¦ $3$
+@pb Poulie réelle ¦ Une masse $m$ pend à un fil enroulé sur un cylindre plein (masse $M$, rayon $R$) tournant sur un pivot parfait.
+- Équations ? ¦ $m\ddot z=mg-T$ et $\frac12MR^2\ddot\theta=TR$. ¦ Deux systèmes.
+- Lien ? ¦ $\ddot z=R\ddot\theta$. ¦ Fil sans glissement.
+- Accélération ? ¦ $\ddot z=\frac g{1+\frac M{2m}}$. ¦ Élimine $T$.
+- Vérifie par l'énergie. ¦ $\frac12m\dot z^2+\frac14M\dot z^2-mgz$ constante, on dérive. ¦ $\frac12J\omega^2$
+- Cas limites ? ¦ $M\to0$ : chute libre. $M\to\infty$ : immobile. ¦ Toujours.
+@plus La course dans la pente ¦ Un objet rond de moment $J=\beta mR^2$ roule sans glisser. ¦ C'est aussi un moyen de deviner si une **sphère** est creuse sans l'ouvrir, et c'est ainsi qu'on connaît le noyau de la Terre ($\beta=0{,}33$ au lieu de $0{,}4$).
+- Énergie cinétique totale ? ¦ $\frac12mv^2+\frac12J\frac{v^2}{R^2}=\frac12(1+\beta)mv^2$. ¦ Translation et rotation.
+- Accélération ? ¦ $\frac{g\sin\alpha}{1+\beta}$. ¦ Dérive l'énergie.
+- Classe : cerceau, cylindre, boule, bloc qui glisse. ¦ Bloc, boule, cylindre, cerceau. Ni $m$ ni $R$ n'interviennent. ¦ $\beta=0,\frac25,\frac12,1$
+- Et une bouteille d'eau contre une bouteille gelée ? ¦ L'eau liquide ne tourne presque pas : $\beta$ plus petit, elle gagne au départ. ¦ Qu'est-ce qui tourne ?

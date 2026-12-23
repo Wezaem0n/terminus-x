@@ -1,0 +1,28 @@
+@intro
+Un gaz traverse une turbine, un compresseur, un détendeur : il entre d'un côté, sort de l'autre. Impossible de suivre « un système fermé » ? Si, à condition de choisir astucieusement. Le résultat est l'équation de base de tous les ingénieurs de l'énergie.
+@cours
+## Forme différentielle
+:prop Résultat ¦ $dU=\delta W+\delta Q$, $dS=\frac{\delta Q}{T_e}+\delta S_c$. **Identité thermodynamique** : $dU=TdS-PdV$, $dH=TdS+VdP$.
+:meth En déduire une entropie ¦ Gaz parfait : $dS=C_V\frac{dT}T+nR\frac{dV}V$. On intègre.
+## Systèmes ouverts stationnaires
+:prop Premier principe ¦ $\Delta\left(h+\frac12c^2+gz\right)=w_u+q$, par kilogramme. $w_u$ : travail **utile** (hors pression d'entrée et de sortie). En puissance : $D_m\Delta(\dots)=\mathcal P_u+\mathcal P_{th}$.
+:demo Démonstration ¦ Système fermé : fluide de l'organe + masse $dm$ entrante. ¦ Travail des forces de pression amont et aval : $P_ev_edm-P_sv_sdm$. ¦ On regroupe $u+Pv=h$.
+:prop Deuxième principe ¦ $\Delta s=s_e+s_c$, $s_c\geq0$.
+:prop Organes ¦ Compresseur, turbine : $w_u=\Delta h$ (calorifugés). Échangeur : $q=\Delta h$. **Détendeur** : $\Delta h=0$ (isenthalpique). Tuyère : $\frac12\Delta c^2=-\Delta h$.
+:rem Diagrammes ¦ $(P,h)$ des frigoristes, $(T,s)$ : on y lit tout directement.
+@app
+? Un détendeur calorifugé conserve… ¦ l'enthalpie ¦ l'énergie interne ¦ l'entropie ¦ la pression ¦ Ni travail utile ni chaleur. ¦ Joule-Thomson.
+= Turbine calorifugée : $h$ passe de 3 400 à 2 400 kJ/kg, débit 10 kg/s. Puissance, en MW ? ¦ 10 ¦ $D_m\Delta h$ ¦ $10$
+? $w_u$ exclut… ¦ le travail des pressions d'entrée et de sortie ¦ le travail de la turbine ¦ la chaleur ¦ rien ¦ Il est dans $h$. ¦ D'où l'intérêt de $h$.
+= Tuyère : $\Delta h=-500$ kJ/kg, vitesse initiale nulle. Vitesse de sortie, en m/s ? ¦ 1000 ¦ $\sqrt{2|\Delta h|}$ ¦ $\sqrt{10^6}$
+@pb Une pompe à chaleur en $(P,h)$ ¦ Cycle : $1$ vapeur saturante, $2$ sortie du compresseur, $3$ liquide saturant, $4$ sortie du détendeur. $h_1=400$, $h_2=435$, $h_3=h_4=250$ kJ/kg.
+- Identifie les organes entre chaque point. ¦ Compresseur, condenseur, détendeur, évaporateur. ¦ Suis le cycle.
+- Travail et chaleurs massiques ? ¦ $w=35$, $q_c=-185$, $q_f=150$ kJ/kg. ¦ $\Delta h$
+- Efficacité ? ¦ $\frac{185}{35}=5{,}3$. ¦ Utile sur payé.
+- Débit pour chauffer avec $8$ kW ? Puissance du compresseur ? ¦ $43$ g/s, $1{,}5$ kW. ¦ Division.
+- Températures : $0$ et $45$ °C. Compare à Carnot. ¦ $\frac{318}{45}=7{,}1$ : $75\,\%$ du maximum. ¦ $\frac{T_c}{T_c-T_f}$
+@plus Un avion sans hélice ¦ Turboréacteur : l'air entre à $T_1$, est comprimé ($T_2$), chauffé ($T_3$), détendu dans une turbine qui n'entraîne que le compresseur, puis dans une tuyère. ¦ Le **cycle de Brayton** : avions et centrales à gaz.
+- Énergie de la turbine ? ¦ $T_3-T_4=T_2-T_1$. ¦ $w_u=c_P\Delta T$
+- Taux de compression $30$, $\gamma=1{,}4$, $T_1=250$ K, compression réversible : $T_2$ ? ¦ $250\times30^{0{,}286}=661$ K. ¦ Laplace.
+- $T_3=1\,600$ K : $T_4$ ? ¦ $1\,189$ K. ¦ Bilan.
+- La détente se poursuit réversiblement jusqu'à la pression initiale : $T_5=\frac{1\,600}{30^{0{,}286}}=605$ K. Vitesse d'éjection ($c_P=1{,}0$ kJ/kg/K) ? ¦ $\sqrt{2\times10^3\times584}\approx1{,}1$ km/s. ¦ Tuyère.

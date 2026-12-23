@@ -1,0 +1,30 @@
+@intro
+Assis dans le train, tu ne bouges pas. Vu du quai, tu files à $300$ km/h. Vu du Soleil, à $107\,000$. Avant de demander « pourquoi ça bouge ? », il faut dire : par rapport à **qui**, et avec quelles coordonnées.
+@cours
+## Repérage
+:def Référentiel ¦ Un solide de référence et une horloge. Position, vitesse et trajectoire en dépendent.
+:prop Cartésiennes ¦ $\vec v=\dot x\vec u_x+\dot y\vec u_y+\dot z\vec u_z$, base fixe.
+:prop Cylindriques ¦ $\overrightarrow{OM}=r\vec u_r+z\vec u_z$, $\vec v=\dot r\vec u_r+r\dot\theta\vec u_\theta+\dot z\vec u_z$, $\vec a=(\ddot r-r\dot\theta^2)\vec u_r+(r\ddot\theta+2\dot r\dot\theta)\vec u_\theta+\ddot z\vec u_z$.
+:demo Vitesse ¦ $\dot{\vec u_r}=\dot\theta\vec u_\theta$ et $\dot{\vec u_\theta}=-\dot\theta\vec u_r$ : la base tourne. ¦ On dérive $r\vec u_r$ comme un produit.
+:rem Sphériques ¦ $\overrightarrow{OM}=r\vec u_r$, $d\overrightarrow{OM}=dr\,\vec u_r+r\,d\theta\,\vec u_\theta+r\sin\theta\,d\varphi\,\vec u_\varphi$.
+## Mouvements
+:prop Circulaire ¦ $\vec v=R\omega\vec u_\theta$, $\vec a=-R\omega^2\vec u_r+R\dot\omega\vec u_\theta$.
+:fig frenet
+:prop Accélération constante ¦ Parabole ou droite. Rectiligne : $v^2-v_0^2=2a\Delta x$.
+:prop Frenet ¦ $\vec a=\dot v\vec t+\frac{v^2}{R}\vec n$, $R$ rayon de courbure.
+:meth Choisir ¦ Rotation ou centre : cylindriques. Champ uniforme : cartésiennes.
+@app
+= Freinage de 20 m/s à 0 sur 40 m. Décélération, en m/s² ? ¦ 5 ¦ $v^2=2ad$ ¦ $\frac{400}{80}$
+? En cylindriques, $\frac{d\vec u_r}{dt}$ vaut… ¦ $\dot\theta\vec u_\theta$ ¦ $\vec0$ ¦ $\dot r\vec u_r$ ¦ $-\dot\theta\vec u_r$ ¦ La base tourne. ¦ Perpendiculaire à $\vec u_r$.
+= Roue de rayon 0,3 m à 20 rad/s. Vitesse du bord, en m/s ? ¦ 6 ¦ $R\omega$ ¦ $6$
+? Accélération nulle signifie… ¦ mouvement rectiligne uniforme ou repos ¦ vitesse nulle ¦ mouvement circulaire ¦ chute libre ¦ $\vec v$ constant. ¦ Vecteur !
+@pb La spirale ¦ Une fourmi part du centre d'un disque tournant à $\omega$ constant et marche vers le bord à $v_0$ constante par rapport au disque : $r=v_0t$, $\theta=\omega t$.
+- Trajectoire vue du sol ? ¦ $r=\frac{v_0}\omega\theta$ : spirale d'Archimède. ¦ Élimine $t$.
+- Vitesse ? ¦ $v_0\vec u_r+v_0\omega t\,\vec u_\theta$, norme $v_0\sqrt{1+\omega^2t^2}$. ¦ Cylindriques.
+- Accélération ? ¦ $-v_0\omega^2t\,\vec u_r+2v_0\omega\,\vec u_\theta$. ¦ $\ddot r=0$
+- Interprète le terme $2v_0\omega$. ¦ En s'éloignant, elle doit tourner plus vite : le disque la pousse de côté. Dans le référentiel du disque, c'est l'accélération de Coriolis. ¦ $2\dot r\dot\theta$
+@plus Trois chiens ¦ Trois chiens aux sommets d'un triangle équilatéral de côté $a$ courent chacun vers le suivant, à la vitesse $v$. ¦ Une **symétrie** qui se conserve transforme un problème impossible en une ligne.
+- Quelle figure forment-ils à chaque instant ? ¦ Un triangle équilatéral, plus petit et tourné. ¦ Symétrie.
+- Vitesse de rapprochement du centre ? ¦ $v\cos30°=\frac{\sqrt3}2v$. ¦ Angle entre $\vec v$ et le centre.
+- Durée avant la rencontre ? ¦ Distance au centre $\frac a{\sqrt3}$ : $t=\frac{2a}{3v}$. ¦ Division.
+- Combien de tours font-ils autour du centre ? ¦ Une infinité : $r\dot\theta=\frac v2$ avec $r\to0$. Spirale logarithmique, de longueur finie. ¦ $\int\frac{dt}r$

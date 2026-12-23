@@ -1,0 +1,31 @@
+@intro
+Faraday passe un aimant dans une bobine : l'aiguille bouge. « À quoi ça sert ? », lui demande-t-on. « À quoi sert un nouveau-né ? » Aujourd'hui, presque toute l'électricité du monde est produite ainsi.
+@cours
+## Lois
+:def Flux ¦ $\Phi=\vec B\cdot S\vec n$ (uniforme), en webers.
+:prop Faraday ¦ $e=-\frac{d\Phi}{dt}$, en convention générateur avec l'orientation choisie.
+:prop Lenz ¦ L'induction **s'oppose** à la cause qui lui donne naissance. À utiliser pour vérifier tous les signes.
+## Circuit fixe
+:prop Auto-induction ¦ $\Phi_p=Li$, $e=-L\frac{di}{dt}$. Solénoïde : $L=\frac{\mu_0N^2S}\ell$.
+:prop Mutuelle ¦ $u_1=L_1\dot i_1+M\dot i_2$. **Transformateur** idéal : $\frac{u_2}{u_1}=\frac{N_2}{N_1}$. Énergie $\frac12L_1i_1^2+\frac12L_2i_2^2+Mi_1i_2$.
+## Circuit mobile
+:prop Rails de Laplace ¦ Barre à la vitesse $v$ : $|e|=BLv$, force de freinage $\frac{B^2L^2}Rv$.
+:fig rails
+:prop Bilan ¦ $e\,i+\mathcal P_{Laplace}=0$ : conversion parfaite entre électrique et mécanique.
+:rem Applications ¦ Alternateur, haut-parleur, freinage par **courants de Foucault**, plaque à induction.
+@app
+= Le flux passe de 0,2 à 0 Wb en 0,1 s. $|e|$, en V ? ¦ 2 ¦ $\frac{\Delta\Phi}{\Delta t}$ ¦ $2$
+? Un aimant tombe dans un tube de cuivre. Il… ¦ est freiné ¦ accélère davantage ¦ colle au tube ¦ ne sent rien ¦ Lenz. ¦ Courants de Foucault.
+= Transformateur, 1000 spires au primaire, 50 au secondaire, 240 V. Sortie, en V ? ¦ 12 ¦ Rapport. ¦ $240\times\frac1{20}$
+? Un transformateur en courant continu établi… ¦ ne transmet rien ¦ fonctionne ¦ double la tension ¦ inverse le signe ¦ $\frac{d\Phi}{dt}=0$ ¦ Il faut une variation.
+@pb La barre freinée ¦ Rails horizontaux écartés de $L$, résistance $R$, $\vec B$ vertical. Barre $m$ lancée à $v_0$, sans frottement.
+- Fem et courant ? ¦ $i=\frac{BLv}R$ en valeur. ¦ Faraday.
+- Équation du mouvement ? ¦ $m\dot v=-\frac{B^2L^2}Rv$. ¦ Laplace, Lenz.
+- $v(t)$ et distance d'arrêt ? ¦ $v_0\text e^{-t/\tau}$, $\tau=\frac{mR}{B^2L^2}$, $d=v_0\tau$. ¦ Premier ordre.
+- Énergie dissipée ? ¦ $\int Ri^2=\frac12mv_0^2$. ¦ Bilan.
+- On ajoute un générateur $E$. Vitesse finale ? ¦ $\frac E{BL}$ : la fem compense exactement $E$, plus de courant. ¦ Moteur à vide.
+@plus L'alternateur et le réseau ¦ Une bobine de $N$ spires, de surface $S$, tourne à $\omega$ dans $B$. ¦ Fréquence du réseau européen : $50$ Hz partout, au même instant. Une chute à $49$ Hz déclenche des **délestages** : la fréquence est le pouls du système.
+- Fem ? ¦ $NBS\omega\sin\omega t$. ¦ $\Phi=NBS\cos\omega t$
+- Elle débite dans $R$. Couple à fournir ? ¦ $\Gamma=\frac{e^2}{R\omega}=\frac{(NBS)^2\omega}R\sin^2\omega t$ : toujours résistant. ¦ Puissance.
+- Des millions de gens allument leur chauffage. Que devient $\omega$ ? ¦ Le couple résistant augmente, l'alternateur ralentit : la fréquence baisse. ¦ $J\dot\omega$
+- Pourquoi les masses tournantes sont-elles utiles ? ¦ $\frac12J\omega^2$ amortit les à-coups, le temps que la production s'ajuste. Les panneaux solaires n'en ont pas. ¦ Volant d'inertie.

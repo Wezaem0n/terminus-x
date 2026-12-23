@@ -1,0 +1,29 @@
+@intro
+Pourquoi deux lampes ne font-elles jamais de franges, alors qu'un laser en fait partout ? Parce que la lumière ordinaire est faite de milliards de petits trains d'ondes désordonnés. Il faut diviser **chaque train** et le faire interférer avec lui-même.
+@cours
+## Décrire
+:prop Résultat ¦ Chemin optique $(SM)=\int n\,d\ell$, déphasage $\frac{2\pi}{\lambda_0}(SM)$. Une traversée de foyer ou une réflexion sur plus réfringent ajoute $\pi$.
+:prop Malus ¦ Les rayons sont orthogonaux aux surfaces d'ondes. Onde sphérique $\leftrightarrow$ point, plane $\leftrightarrow$ faisceau parallèle. Entre deux points conjugués, le chemin optique est constant.
+:prop Cohérence temporelle ¦ Trains de durée $\tau_c$, longueur $\ell_c=c\tau_c$, $\Delta\nu\,\tau_c\sim1$, $\ell_c\sim\frac{\lambda^2}{\Delta\lambda}$. Blanche : $1$ µm. Lampe spectrale : mm à cm. Laser : m et plus.
+:def Intensité ¦ $I\propto\langle s^2\rangle$ : les capteurs sont trop lents pour suivre $5\times10^{14}$ Hz.
+## Superposer
+:prop Incohérentes ¦ $I=I_1+I_2$.
+:prop Cohérentes ¦ $I=I_1+I_2+2\sqrt{I_1I_2}\cos\Delta\varphi$. **Contraste** $C=\frac{I_{max}-I_{min}}{I_{max}+I_{min}}=\frac{2\sqrt{I_1I_2}}{I_1+I_2}$.
+:meth Conditions ¦ Même source, division d'onde, $|\delta|<\ell_c$, polarisations non perpendiculaires.
+## Réseaux
+:prop Résultat ¦ $N$ fentes, pas $a$ : maximums pour $\sin\theta-\sin i=k\frac\lambda a$. Largeur en $\frac1N$, intensité en $N^2$. Sépare les couleurs, le rouge le plus dévié.
+@app
+= $I_1=4$, $I_2=1$. $I_{max}$ ? ¦ 9 ¦ $(\sqrt{I_1}+\sqrt{I_2})^2$ ¦ $9$
+? Lame de verre ($n$, épaisseur $e$) sur un trajet : différence de marche ajoutée ? ¦ $(n-1)e$ ¦ $ne$ ¦ $e$ ¦ $2ne$ ¦ Elle remplace de l'air. ¦ $ne-e$
+? Doubler le nombre de fentes éclairées d'un réseau… ¦ affine les raies ¦ les écarte ¦ change leur couleur ¦ ne change rien ¦ $\frac1N$ ¦ Meilleure résolution.
+= 500 traits/mm : pas, en µm ? ¦ 2 ¦ $\frac1{500}$ mm ¦ $2$
+@pb Analyser une lampe ¦ Réseau de $600$ traits/mm, incidence normale, lampe au sodium ($589{,}0$ et $589{,}6$ nm).
+- Angle à l'ordre 1 ? ¦ $\sin\theta=0{,}3534$, $20{,}7°$. ¦ $k\frac\lambda a$
+- Écart angulaire entre les raies ? ¦ $\frac{\Delta\lambda}{a\cos\theta}=3{,}8\times10^{-4}$ rad. ¦ Différentie.
+- Combien de fentes pour les séparer ? ¦ $\frac\lambda{\Delta\lambda}=kN$ : $N\approx980$, soit $1{,}6$ mm éclairés. ¦ Pouvoir de résolution.
+- Nombre d'ordres visibles ? ¦ $|k|\leq\frac a\lambda=2{,}8$ : $5$ ordres. ¦ $|\sin\theta|\leq1$
+@plus Une image sans lentille ¦ Un hologramme enregistre l'interférence entre la lumière d'un objet et un faisceau de référence. ¦ **Dennis Gabor** (Nobel 1971). Les interféromètres de radiotélescopes font de même : l'image du trou noir M87* en 2019 est une reconstruction d'interférences.
+- Pourquoi une photo ordinaire perd-elle le relief ? ¦ Elle n'enregistre que l'intensité, pas la phase. ¦ $\langle s^2\rangle$
+- Que contient $|r+o|^2$ ? ¦ $|r|^2+|o|^2+r^*o+ro^*$ : la phase de $o$ y est cachée. ¦ Développe.
+- On éclaire la plaque avec $r$. Que contient l'onde transmise ? ¦ $r(r^*o)=|r|^2o$ : l'onde de l'objet, complète, en 3D. ¦ Multiplie.
+- On casse l'hologramme en deux. Que voit-on dans un morceau ? ¦ Tout l'objet, mais d'un choix de points de vue plus réduit et moins net. ¦ Chaque point a reçu la lumière de tout l'objet.

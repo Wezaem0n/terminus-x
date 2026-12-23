@@ -1,0 +1,27 @@
+@intro
+Quand tu allumes une lampe, par où passe l'énergie ? Pas par le cuivre : les électrons avancent d'un millimètre par seconde. Elle voyage dans l'espace **autour** du fil. Un vecteur dit où elle va : celui de Poynting.
+@cours
+## Céder de l'énergie à la matière
+:prop Résultat ¦ Puissance volumique $\vec j\cdot\vec E$. $\vec B$ ne travaille pas.
+:prop Ohm local ¦ $\vec j=\gamma\vec E$. Joule : $\gamma E^2$. Cylindre : $R=\frac\ell{\gamma S}$. Cuivre : $\gamma=6\times10^7$ S/m.
+:demo Modèle de Drude ¦ $m\dot{\vec v}=-e\vec E-\frac m\tau\vec v$. ¦ Régime permanent : $\vec v=-\frac{e\tau}m\vec E$. ¦ $\vec j=-ne\vec v$ : $\gamma=\frac{ne^2\tau}m$.
+## Énergie du champ
+:prop Résultat ¦ Densité $u=\frac12\varepsilon_0E^2+\frac{B^2}{2\mu_0}$. Vecteur de **Poynting** $\vec\Pi=\frac{\vec E\wedge\vec B}{\mu_0}$ (W/m²).
+:prop Bilan ¦ $\frac{\partial u}{\partial t}+\text{div}\vec\Pi=-\vec j\cdot\vec E$ : l'énergie qui part = celle qui sort + celle cédée à la matière.
+:prop Onde plane dans le vide ¦ $\|\vec\Pi\|=\varepsilon_0cE^2=uc$. Moyenne : $\frac12\varepsilon_0cE_0^2$.
+@app
+? L'effet Joule par unité de volume vaut… ¦ $\gamma E^2$ ¦ $\gamma E$ ¦ $\frac{E^2}\gamma$ ¦ $\varepsilon_0E^2$ ¦ $\vec j\cdot\vec E$ ¦ Ou $\frac{j^2}\gamma$.
+? $\vec\Pi$ d'une onde plane est dirigé… ¦ dans le sens de propagation ¦ selon $\vec E$ ¦ selon $\vec B$ ¦ à l'opposé ¦ $\vec E\wedge\vec B$ ¦ Trièdre direct.
+= Laser de 1 mW, section 1 mm². Intensité, en W/m² ? ¦ 1000 ¦ $\frac PS$ ¦ $10^3$
+? On double $E_0$. L'intensité est multipliée par… ¦ 4 ¦ 2 ¦ $\sqrt2$ ¦ 8 ¦ $E_0^2$ ¦ $4$
+@pb Le fil qui chauffe, vu de l'extérieur ¦ Fil cylindrique $(a,\ell,\gamma)$ parcouru par $I$ uniforme et constant.
+- $\vec E$ dans le fil et à sa surface ? ¦ $\frac I{\gamma\pi a^2}\vec u_z$ (composante tangentielle continue). ¦ Ohm.
+- $\vec B$ à la surface ? ¦ $\frac{\mu_0I}{2\pi a}\vec u_\theta$. ¦ Ampère.
+- $\vec\Pi$ ? ¦ $-\frac{I^2}{2\pi^2a^3\gamma}\vec u_r$ : il **entre** dans le fil. ¦ $\vec u_z\wedge\vec u_\theta=-\vec u_r$
+- Flux à travers la surface ? ¦ $\frac{I^2\ell}{\gamma\pi a^2}=RI^2$. ¦ $2\pi a\ell$
+- Interprète. ¦ L'énergie dissipée arrive par les côtés, depuis le champ, pas par le bout du fil. ¦ D'où vient-elle ?
+@plus Naviguer avec la lumière ¦ La lumière pousse : pression $\frac Ic$ sur une surface absorbante, $\frac{2I}c$ sur un miroir. ¦ Les **voiles solaires** : la sonde japonaise IKAROS l'a fait en 2010. Les pinces optiques (Ashkin, Nobel 2018) utilisent la même force pour tenir une bactérie.
+- Près de la Terre, $I=1\,360$ W/m². Pression sur un miroir ? ¦ $9{,}1$ µPa. ¦ $\frac{2I}c$
+- Voile de $1$ km², $5$ t en tout. Accélération ? ¦ $1{,}8$ mm/s². ¦ $\frac{PS}m$
+- Vitesse gagnée en un an, à accélération constante ? ¦ $57$ km/s. ¦ $3{,}15\times10^7$ s
+- Pourquoi est-ce optimiste ? ¦ $I$ décroît en $\frac1{r^2}$, et il y a la gravitation du Soleil. ¦ On s'éloigne.

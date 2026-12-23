@@ -1,0 +1,28 @@
+@intro
+Les heures sur une horloge, les rotations d'un cube, les déplacements d'un Rubik's Cube, les entiers avec l'addition : des mondes différents, les **mêmes** règles. L'algèbre abstraite démontre une fois, et applique partout.
+@cours
+## Groupes
+:def Groupe ¦ $(G,*)$ : loi associative, un neutre, chaque élément a un inverse. Abélien si commutatif. Exemples : $(\mathbb Z,+)$, $(\mathbb C^*,\times)$, $(\mathbb U,\times)$, $S_n$.
+:prop Sous-groupe ¦ $H\subset G$ non vide avec $\forall x,y\in H,xy^{-1}\in H$.
+:def Morphisme ¦ $f(xy)=f(x)f(y)$. Alors $f(e)=e$, $f(x^{-1})=f(x)^{-1}$. Noyau et image sont des sous-groupes.
+:prop Injectivité ¦ $f$ est injectif $\iff\ker f=\{e\}$.
+:demo Démonstration ¦ $\Rightarrow$ : seul $e$ s'envoie sur $e$. ¦ $\Leftarrow$ : $f(x)=f(y)$ donne $f(xy^{-1})=e$, donc $xy^{-1}=e$.
+## Anneaux et corps
+:def Anneau ¦ $(A,+,\times)$ : groupe abélien pour $+$, $\times$ associative avec neutre $1$, distributive. **Intègre** : commutatif, non nul, $ab=0\Rightarrow a=0$ ou $b=0$. **Corps** : commutatif, tout non nul est inversible.
+:prop Calcul ¦ Si $a$ et $b$ **commutent** : binôme et $a^n-b^n$. Les inversibles $A^\times$ forment un groupe.
+:rem Pièges ¦ Les matrices : non commutatives, non intègres. Les fonctions : $fg=0$ sans que l'une soit nulle.
+@app
+? Lequel est un groupe ? ¦ $(\mathbb Q^*,\times)$ ¦ $(\mathbb N,+)$ ¦ $(\mathbb Z,\times)$ ¦ $(\mathbb Z^*,\times)$ ¦ Inverses. ¦ Les autres en manquent.
+? Noyau de $\exp:(\mathbb C,+)\to(\mathbb C^*,\times)$ ? ¦ $2i\pi\mathbb Z$ ¦ $\{0\}$ ¦ $i\mathbb R$ ¦ $\mathbb R$ ¦ $\text e^z=1$ ¦ Pas injectif.
+? Un anneau intègre fini est… ¦ un corps ¦ nul ¦ non commutatif ¦ infini ¦ $x\mapsto ax$ est injective. ¦ Donc surjective : $1$ est atteint.
+= Nombre d'inversibles de l'anneau $\mathbb Z$ ? ¦ 2 ¦ $\pm1$ ¦ $\{1,-1\}$
+@pb Le théorème de Lagrange ¦ $G$ groupe fini, $H$ sous-groupe. On pose $x\sim y$ si $x^{-1}y\in H$.
+- Montre que c'est une relation d'équivalence. ¦ $e\in H$ ; inverse ; $x^{-1}z=(x^{-1}y)(y^{-1}z)$. ¦ Trois propriétés.
+- Quelle est la classe de $x$ ? Son cardinal ? ¦ $xH$, de même cardinal que $H$ car $h\mapsto xh$ est injective. ¦ $y=xh$
+- Conclus. ¦ Les classes partagent $G$ en paquets de $|H|$ : $|H|$ divise $|G|$. ¦ Partition.
+- Un groupe d'ordre premier $p$ : quels sous-groupes ? ¦ $\{e\}$ et $G$ seulement : il est engendré par n'importe quel $x\neq e$. ¦ Diviseurs de $p$.
+@plus Le jeu du taquin ¦ Dans un taquin $4\times4$, Sam Loyd offrait $1\,000$ dollars à qui échangerait seulement $14$ et $15$. ¦ Un **invariant** prouve l'impossibilité d'un coup. Même principe pour le Rubik's Cube et ses $4{,}3\times10^{19}$ positions.
+- Chaque coup échange le trou avec une case. Effet sur la signature de la permutation ? ¦ Elle est multipliée par $-1$. ¦ Transposition.
+- Et sur la couleur de la case du trou (damier) ? ¦ Elle change aussi. ¦ Case voisine.
+- Trouve l'invariant. ¦ Signature $\times$ couleur du trou. ¦ Deux changements de signe.
+- Conclus. ¦ Au départ et à l'arrivée voulue, le trou est au même endroit, mais la signature a changé : impossible. Loyd ne risquait rien. ¦ Compare.

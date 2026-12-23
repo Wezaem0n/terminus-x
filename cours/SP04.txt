@@ -1,0 +1,28 @@
+@intro
+Une balançoire, un pont, un atome, un quartz de montre, une corde de guitare : pousse-les un peu, ils oscillent. Pousse-les **au bon rythme**, et tout s'emballe. L'oscillateur est l'exercice que tu referas toute ta vie.
+@cours
+## Libre
+:prop Harmonique ¦ $\ddot x+\omega_0^2x=0$ : $x=A\cos(\omega_0t+\varphi)$. Ressort : $\sqrt{\frac km}$. LC : $\frac1{\sqrt{LC}}$. Énergie constante, échangée entre deux formes.
+:prop Amorti ¦ $\ddot x+\frac{\omega_0}Q\dot x+\omega_0^2x=0$. RLC série : $Q=\frac1R\sqrt{\frac LC}$.
+:prop Trois régimes ¦ $Q>\frac12$ : **pseudo-périodique**, $\text e^{-\omega_0t/2Q}\cos(\omega t+\varphi)$, $\omega=\omega_0\sqrt{1-\frac1{4Q^2}}$. $Q=\frac12$ : **critique**, le plus rapide sans dépassement. $Q<\frac12$ : **apériodique**.
+:fig amorti
+:rem Lire $Q$ ¦ Environ $Q$ oscillations visibles.
+## Forcé
+:def Complexes ¦ $\underline x=X\text e^{j\varphi}\text e^{j\omega t}$, dériver = multiplier par $j\omega$. Impédances : $R$, $jL\omega$, $\frac1{jC\omega}$.
+:prop Résonance en intensité ¦ RLC série : $I=\frac{E/R}{\sqrt{1+Q^2\left(\frac\omega{\omega_0}-\frac{\omega_0}\omega\right)^2}}$. Maximum en $\omega_0$ toujours, bande passante $\Delta\omega=\frac{\omega_0}Q$.
+:prop Résonance en tension ou élongation ¦ Seulement si $Q>\frac1{\sqrt2}$, à $\omega_r=\omega_0\sqrt{1-\frac1{2Q^2}}$. Pour $Q\gg1$ : amplitude $QE$.
+@app
+= $k=100$ N/m, $m=1$ kg. $\omega_0$, en rad/s ? ¦ 10 ¦ $\sqrt{\frac km}$ ¦ $10$
+? Un amortisseur de voiture vise… ¦ un régime proche du critique ¦ $Q$ très grand ¦ aucune perte ¦ la résonance ¦ Revenir vite sans rebondir. ¦ $Q$ voisin de $\frac12$.
+= $f_0=1000$ Hz, $Q=20$. Bande passante, en Hz ? ¦ 50 ¦ $\frac{f_0}Q$ ¦ $50$
+? À très basse fréquence, le condensateur d'un RLC série… ¦ bloque le courant ¦ est un fil ¦ dissipe ¦ explose ¦ $\frac1{jC\omega}$ ¦ Interrupteur ouvert.
+@pb Mesurer un amortissement ¦ RLC série, $L=10$ mH, $C=1{,}0$ µF. L'amplitude de $u_C$ passe de $10$ V à $5{,}0$ V en $4$ pseudo-périodes.
+- $\omega_0$ et $f_0$ ? ¦ $10^4$ rad/s, $1{,}59$ kHz. ¦ $\frac1{\sqrt{LC}}$
+- Décrément logarithmique $\delta$ ? ¦ $\frac14\ln2=0{,}173$. ¦ $\delta=\frac1n\ln\frac{u_0}{u_n}$
+- $Q$ ? ¦ $\delta\approx\frac\pi Q$ : $Q\approx18$. ¦ $\frac{\omega_0T}{2Q}$
+- $R$ totale ? ¦ $\frac1Q\sqrt{\frac LC}=\frac{100}{18}\approx5{,}5$ Ω. ¦ Définition de $Q$.
+@plus Verre brisé, pont effondré ¦ Un chanteur casse un verre. En 1850, un pont d'Angers s'effondre sous des soldats. ¦ Attention : le pont de **Tacoma** (1940) n'est pas une résonance simple, mais une instabilité aéroélastique auto-entretenue. Bon piège d'oral.
+- Verre : $f_0=500$ Hz, on l'entend tinter $1$ s environ. Estime $Q$. ¦ Quelques centaines à mille : environ $Q$ oscillations visibles. ¦ $f_0\times1$ s
+- Précision nécessaire de la note ? ¦ $\Delta f=\frac{f_0}Q\sim1$ Hz. ¦ Bande passante.
+- Pourquoi faire rompre le pas aux soldats ? ¦ Pour ne pas forcer à une fréquence propre du pont. ¦ Fréquence de marche : environ $2$ Hz.
+- Comment protège-t-on une tour ? ¦ Un pendule de plusieurs centaines de tonnes, accordé sur la tour et amorti, absorbe son énergie (Taipei 101). ¦ Deux oscillateurs couplés.

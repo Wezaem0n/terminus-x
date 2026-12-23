@@ -1,0 +1,27 @@
+@intro
+Une facture par client et par mois : on peut additionner ligne par ligne ou colonne par colonne, le total est le même. Avec une infinité de cases, attention : parfois les deux totaux diffèrent. Il faut une condition, la **sommabilité**.
+@cours
+## Positifs
+:def Définition ¦ $\sum_{i\in I}u_i\in[0;+\infty]$ : borne supérieure des sommes finies. Sommable si finie. Aucune question d'ordre.
+:prop Paquets ¦ $I=\bigsqcup I_k$ : $\sum_Iu_i=\sum_k\sum_{I_k}u_i$, toujours vrai pour des positifs.
+:prop Fubini positif ¦ $\sum_m\sum_nu_{mn}=\sum_n\sum_mu_{mn}$ (dans $[0;+\infty]$).
+## Complexes
+:def Définition ¦ $(u_i)$ sommable si $\sum|u_i|<+\infty$. Alors paquets et Fubini s'appliquent.
+:meth La démarche ¦ **1.** Mettre des valeurs absolues et calculer dans $[0;+\infty]$, librement. **2.** Si c'est fini, refaire le calcul sans.
+:prop Produit de Cauchy ¦ $\sum a_n$, $\sum b_n$ absolument convergentes : $\left(\sum a_n\right)\left(\sum b_n\right)=\sum_n\sum_{k=0}^na_kb_{n-k}$.
+:ex $\text e^z\text e^{z'}=\text e^{z+z'}$ ¦ $\sum_k\frac{z^k}{k!}\frac{z'^{n-k}}{(n-k)!}=\frac{(z+z')^n}{n!}$.
+@app
+? Pour des termes positifs, échanger deux sommes infinies est… ¦ toujours permis ¦ jamais permis ¦ permis si la somme est finie seulement ¦ faux ¦ Fubini positif. ¦ Quitte à trouver $+\infty$ des deux côtés.
+= $\sum_{(p,q)\in\mathbb N^2}\frac1{2^p3^q}$ ? ¦ 3 ¦ Produit. ¦ $2\times\frac32$
+? $\left(\frac{(-1)^n}n\right)_{n\geq1}$ est… ¦ non sommable ¦ sommable ¦ de somme nulle ¦ positive ¦ Valeurs absolues. ¦ La série converge pourtant.
+? $\left(\sum_{n\geq0}x^n\right)^2$ pour $|x|<1$ ? ¦ $\sum(n+1)x^n$ ¦ $\sum x^{2n}$ ¦ $\sum x^n$ ¦ $\sum nx^n$ ¦ Cauchy. ¦ $n+1$ termes égaux.
+@pb Zêta et compagnie ¦ $\zeta(s)=\sum_{n\geq1}\frac1{n^s}$, $s>1$.
+- Calcule $\sum_{k\geq2}(\zeta(k)-1)$. ¦ $\sum_{n\geq2}\sum_{k\geq2}\frac1{n^k}=\sum_{n\geq2}\frac1{n(n-1)}=1$. ¦ Fubini positif.
+- Montre que $\zeta(s)^2=\sum\frac{d(n)}{n^s}$, $d(n)$ nombre de diviseurs. ¦ $\sum_{a,b}\frac1{(ab)^s}$, paquets $ab=n$. ¦ Regroupe.
+- $\sum_{n\geq1}nx^n$ pour $|x|<1$ ? ¦ $\sum_{n\geq1}\sum_{k=1}^nx^n=\sum_{k\geq1}\frac{x^k}{1-x}=\frac x{(1-x)^2}$. ¦ $n=\sum_{k=1}^n1$
+- Applique à $E(X)$ pour $X$ géométrique. ¦ $\sum npq^{n-1}=\frac1p$. ¦ $x=q$
+@plus Le produit d'Euler ¦ $s>1$. ¦ $\zeta(s)=\prod_p\frac1{1-p^{-s}}$ : le pont entre analyse et nombres premiers, traversé par **Riemann** et sa fameuse hypothèse à un million de dollars.
+- Développe $\frac1{1-p^{-s}}$. ¦ $\sum_kp^{-ks}$. ¦ Géométrique.
+- Fais le produit pour $2$ et $3$. ¦ $\sum\frac1{n^s}$ sur les $n=2^a3^b$. ¦ Familles sommables.
+- Et pour tous les $p\leq N$ ? Encadre. ¦ Somme sur les $n$ dont les facteurs premiers sont $\leq N$ : elle est comprise entre $\sum_{n\leq N}\frac1{n^s}$ et $\zeta(s)$. ¦ Quels entiers obtient-on ?
+- Que se passe-t-il avec $s=1$ ? ¦ $\prod_{p\leq N}\frac1{1-1/p}\geq\sum_{n\leq N}\frac1n\to+\infty$ : infinité de premiers, et même $\sum\frac1p$ diverge. ¦ Prends le logarithme.

@@ -1,0 +1,28 @@
+@intro
+Ta calculatrice ne connaît pas le sinus. Elle connaît l'addition et la multiplication, et remplace $\sin x$ par un polynôme. Quel polynôme, et avec quelle erreur ? Les **développements limités** répondent. C'est l'outil numéro un des concours.
+@cours
+## Comparer
+:def $o$, $O$, $\sim$ ¦ $u=o(v)$ : $\frac uv\to0$. $u=O(v)$ : $\frac uv$ borné. $u\sim v$ : $\frac uv\to1$, soit $u=v+o(v)$.
+:rem Interdits ¦ On ne somme pas les équivalents, on ne compose pas à gauche ($\text e^u\sim\text e^v$ exige $u-v\to0$). Produits, quotients, puissances fixes : oui.
+## Développements limités
+:prop Taylor-Young ¦ $f$ de classe $C^n$ : $f(a+h)=\sum_{k=0}^n\frac{f^{(k)}(a)}{k!}h^k+o(h^n)$.
+:prop En $0$ ¦ $\text e^x=\sum\frac{x^k}{k!}$ ; $\cos x=1-\frac{x^2}2+\frac{x^4}{24}-\dots$ ; $\sin x=x-\frac{x^3}6+\dots$ ; $\frac1{1-x}=\sum x^k$ ; $\ln(1+x)=x-\frac{x^2}2+\frac{x^3}3-\dots$ ; $(1+x)^a=1+ax+\frac{a(a-1)}2x^2+\dots$ ; $\tan x=x+\frac{x^3}3+o(x^3)$ ; $\arctan x=x-\frac{x^3}3+\dots$
+:meth Opérations ¦ Somme, produit (on tronque), composée (vérifier que l'intérieur tend vers $0$), primitive (terme à terme, avec la constante).
+## S'en servir
+:meth Limites, tangentes, asymptotes ¦ Le premier terme non nul donne l'équivalent. L'ordre $2$ donne la position par rapport à la tangente. En $+\infty$, on pose $h=\frac1x$.
+:prop Stirling ¦ $n!\sim\sqrt{2\pi n}\left(\frac n{\text e}\right)^n$.
+@app
+= $\lim_{x\to0}\frac{1-\cos x}{x^2}$ ? ¦ 0.5 ¦ $\cos x=1-\frac{x^2}2+o(x^2)$ ¦ $\frac12$
+? $\lim\left(1+\frac3n\right)^n$ ? ¦ $\text e^3$ ¦ $1$ ¦ $\text e$ ¦ $+\infty$ ¦ $\text e^{n\ln(1+3/n)}$ ¦ $n\times\frac3n$
+? $\sqrt{n+1}-\sqrt n\sim$ ¦ $\frac1{2\sqrt n}$ ¦ $0$ ¦ $\frac1{\sqrt n}$ ¦ $\sqrt n$ ¦ $\sqrt n\left(\sqrt{1+\frac1n}-1\right)$ ¦ $\frac1{2n}\sqrt n$
+= Coefficient de $x^3$ dans le DL de $\text e^x\sin x$ : multiplie-le par 3 ? ¦ 1 ¦ $\frac12-\frac16$ ¦ $\frac13$
+@pb Étude locale ¦ $f(x)=\frac{\ln(1+x)}x$ prolongée en $0$.
+- DL à l'ordre $2$ ? ¦ $1-\frac x2+\frac{x^2}3+o(x^2)$. ¦ Divise le DL.
+- Que vaut $f(0)$ ? $f$ est-elle dérivable en $0$ ? ¦ $f(0)=1$, oui : $f'(0)=-\frac12$. ¦ DL d'ordre 1.
+- Tangente et position ? ¦ $y=1-\frac x2$, courbe au-dessus. ¦ Signe de $\frac{x^2}3$.
+- $\lim_{n}n\left[\text e-\left(1+\frac1n\right)^n\right]$ ? ¦ $\left(1+\frac1n\right)^n=\text e^{f(1/n)}=\text e\left(1-\frac1{2n}+o\right)$ : limite $\frac{\text e}2$. ¦ Utilise $f$.
+@plus Une racine de plus en plus précise ¦ Pour $n\geq1$, $x_n$ est la solution de $\tan x=x$ dans $]n\pi-\frac\pi2;n\pi+\frac\pi2[$. ¦ Le **développement asymptotique** d'une solution qu'on ne sait pas calculer : un classique absolu des oraux. Ces nombres donnent aussi les zéros de la tache de diffraction.
+- Équivalent simple ? ¦ $x_n\sim n\pi$. ¦ Encadrement.
+- Exprime $x_n$ avec arctan. Précise. ¦ $x_n=n\pi+\arctan x_n=n\pi+\frac\pi2+o(1)$. ¦ $\arctan(+\infty)$
+- Terme suivant ? ¦ $\arctan x_n=\frac\pi2-\arctan\frac1{x_n}=\frac\pi2-\frac1{n\pi}+o\left(\frac1n\right)$. ¦ $\arctan x+\arctan\frac1x$
+- Teste pour $n=1$. ¦ $\frac{3\pi}2-\frac1\pi\approx4{,}39$ ; en fait $4{,}493$. Mieux : $\frac{3\pi}2-\frac2{3\pi}\approx4{,}50$. ¦ Calcule.

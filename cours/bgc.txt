@@ -1,0 +1,29 @@
+@intro
+Un kilo et demi, la consistance d'un flan, $86$ milliards de neurones. Tout ce que tu as vécu, aimé ou appris est là. Et pendant que tu lis cette phrase, il est en train de se modifier.
+@cours
+## Une carte
+:prop Grandes régions ¦ **Lobe frontal** : décision, mouvement volontaire. **Pariétal** : toucher, espace. **Temporal** : audition, mémoire, langage. **Occipital** : vision. **Cervelet** : précision du geste. **Tronc cérébral** : respiration, cœur, éveil.
+:rem Croisement ¦ L'hémisphère gauche commande la moitié droite du corps. Mais l'idée « cerveau gauche logique, cerveau droit créatif » est un mythe.
+## Voir et entendre
+:prop La vue ¦ La cornée et le cristallin forment l'image sur la rétine. **Bâtonnets** : lumière faible, sans couleur. **Cônes** : trois types, couleurs et détails. Le cortex analyse séparément formes, couleurs et mouvements.
+:prop L'ouïe ¦ Tympan, osselets, **cochlée** : des cellules ciliées sensibles chacune à une fréquence. Détruites par le bruit, elles ne repoussent pas.
+## Se transformer
+:def Plasticité ¦ Une synapse souvent utilisée se renforce, une synapse inutilisée s'affaiblit. Base de l'apprentissage.
+:prop Mémoire ¦ De travail (quelques secondes), épisodique, sémantique, des gestes. L'**hippocampe** forme les souvenirs, le **sommeil** les consolide.
+:prop Stress et addictions ¦ Stress bref : utile (adrénaline, cortisol). Chronique : il abîme mémoire et sommeil. Les drogues détournent le **circuit de la récompense** (dopamine) ; le cerveau adolescent, encore en construction, y est plus sensible.
+@app
+? Une lésion du lobe occipital touche surtout… ¦ la vision ¦ l'audition ¦ le langage ¦ l'équilibre ¦ À l'arrière du crâne. ¦ Cortex visuel.
+? Dans la pénombre, tu ne distingues pas les couleurs car… ¦ seuls les bâtonnets fonctionnent ¦ les cônes sont saturés ¦ la pupille se ferme ¦ le cerveau dort ¦ Quels capteurs sont sensibles ? ¦ Les cônes demandent plus de lumière.
+? Une victime d'AVC ne bouge plus le bras droit. La lésion est probablement… ¦ dans l'hémisphère gauche ¦ dans l'hémisphère droit ¦ dans le bras ¦ dans le cervelet ¦ Croisement. ¦ Signe d'urgence : appelle le 15.
+? Pour retenir, le plus efficace est de… ¦ se tester à intervalles espacés ¦ relire plusieurs fois ¦ surligner ¦ réviser toute la nuit ¦ Plasticité et sommeil. ¦ Récupérer l'information renforce la trace.
+? L'hippocampe sert surtout à… ¦ former de nouveaux souvenirs ¦ respirer ¦ voir ¦ digérer ¦ Cas du patient H.M. ¦ Aussi à se repérer dans l'espace.
+@pb Le patient H.M. ¦ En 1953, on retire à Henry Molaison ses deux hippocampes pour soigner son épilepsie. Il ne forme plus aucun souvenir conscient, mais se souvient de son enfance.
+- Où ne sont **pas** stockés les vieux souvenirs ? ¦ Dans l'hippocampe : il sert à les former, pas à les garder pour toujours. ¦ Qu'a-t-il gardé ?
+- Il apprend à dessiner en regardant dans un miroir, et progresse chaque jour, en croyant à chaque fois que c'est la première. Interprète. ¦ La mémoire des gestes est distincte de la mémoire des événements. ¦ Deux systèmes.
+- Il peut répéter un numéro s'il n'est pas distrait. Quelle mémoire est intacte ? ¦ La mémoire de travail. ¦ Quelques secondes.
+- Pourquoi ce seul cas a-t-il autant compté ? ¦ Il dissocie les fonctions : ce qui reste et ce qui disparaît prouvent des systèmes séparés. ¦ Logique de la dissociation.
+@plus La courbe de l'oubli ¦ En 1885, Hermann Ebbinghaus apprend des syllabes sans sens et mesure ce qu'il oublie. Modèle simple : $R=\text e^{-t/s}$, où $s$ est la solidité du souvenir. ¦ C'est le principe des applis de **répétition espacée** : réviser juste avant d'oublier.
+- $s=2$ jours. Que reste-t-il après $1$ jour ? $4$ jours ? ¦ $61\,\%$ puis $14\,\%$. ¦ Exponentielle.
+- On révise quand $R=0{,}7$. Au bout de combien de temps ? ¦ $t=-s\ln0{,}7\approx0{,}36s$, soit $0{,}7$ jour. ¦ Logarithme.
+- Chaque révision multiplie $s$ par $2{,}5$. Donne les intervalles suivants. ¦ $1{,}8$, $4{,}5$, $11$, $28$ jours : une suite géométrique. ¦ Multiplie.
+- Compare avec cinq relectures le même soir. ¦ Le souvenir était encore frais : aucune des relectures ne le renforce beaucoup. ¦ À quel moment faut-il faire un effort ?

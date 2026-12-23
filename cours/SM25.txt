@@ -1,0 +1,30 @@
+@intro
+Achille parcourt $\frac12$, puis $\frac14$, puis $\frac18$… Une infinité d'étapes, une distance totale de $1$. Mais avec $1+\frac12+\frac13+\frac14+\dots$, on dépasse n'importe quel nombre. Où est la frontière entre les deux ?
+@cours
+## Convergence
+:def Série ¦ $\sum u_n$ converge si $S_n=\sum_{k\leq n}u_k$ converge. Reste $R_n=S-S_n\to0$.
+:rem Divergence grossière ¦ Si $u_n\not\to0$, elle diverge. Réciproque fausse : $\sum\frac1n$.
+:prop Références ¦ Géométrique : $|q|<1$, somme $\frac1{1-q}$. Exponentielle : $\sum\frac{z^n}{n!}=\text e^z$. **Riemann** : $\sum\frac1{n^a}$ converge $\iff a>1$.
+## Termes positifs
+:prop Comparaison ¦ $0\leq u_n\leq v_n$ : si $\sum v_n$ converge, $\sum u_n$ aussi. $u_n\sim v_n$ (positifs) : même nature.
+:prop Série-intégrale ¦ $f$ décroissante : $\int_n^{n+1}f\leq f(n)\leq\int_{n-1}^nf$. Donne aussi des équivalents de sommes et de restes.
+:meth Réflexe ¦ $n^au_n\to0$ avec $a>1$ : convergence. $nu_n\to+\infty$ : divergence.
+## Signe quelconque
+:prop Convergence absolue ¦ $\sum|u_n|$ converge $\Rightarrow\sum u_n$ converge.
+:prop Séries alternées ¦ $\sum(-1)^na_n$ avec $a_n$ décroissante vers $0$ : converge, et $|R_n|\leq a_{n+1}$.
+:demo Démonstration ¦ $S_{2n}$ décroît, $S_{2n+1}$ croît, leur différence $a_{2n+1}\to0$ : adjacentes. ¦ La somme est entre deux sommes partielles consécutives, d'où la majoration du reste.
+@app
+? $\sum\frac{n+1}{n^3+2}$… ¦ converge ¦ diverge ¦ diverge grossièrement ¦ on ne sait pas ¦ $\sim\frac1{n^2}$ ¦ Riemann, $a=2$.
+= $\sum_{n=0}^{+\infty}\left(\frac23\right)^n$ ? ¦ 3 ¦ Géométrique. ¦ $\frac1{1-2/3}$
+? $\sum\frac{(-1)^n}{\sqrt n}$… ¦ converge sans converger absolument ¦ converge absolument ¦ diverge ¦ diverge grossièrement ¦ Alternée ; $\frac1{\sqrt n}$ ? ¦ Semi-convergente.
+? $\sum\sin\frac1n$… ¦ diverge ¦ converge ¦ converge vers 0 ¦ est alternée ¦ $\sim\frac1n$ ¦ Termes positifs.
+@pb Bertrand et un piège ¦ Deux études.
+- Nature de $\sum_{n\geq2}\frac1{n\ln n}$ ? ¦ $\int\frac{dx}{x\ln x}=\ln\ln x\to+\infty$ : diverge. ¦ Série-intégrale.
+- Et $\sum\frac1{n(\ln n)^2}$ ? ¦ $-\frac1{\ln x}$ a une limite finie : converge. ¦ Même méthode.
+- $u_n=\frac{(-1)^n}{\sqrt n+(-1)^n}$. Montre que $u_n\sim\frac{(-1)^n}{\sqrt n}$. ¦ Le quotient $\frac{\sqrt n}{\sqrt n+(-1)^n}\to1$. ¦ Divise.
+- Pourtant $\sum u_n$ diverge. Pourquoi ? ¦ $u_n=\frac{(-1)^n}{\sqrt n}-\frac1n+O\left(\frac1{n^{3/2}}\right)$. L'équivalent ne suffit pas quand le signe varie. ¦ DL.
+@plus Réarranger l'infini ¦ $1-\frac12+\frac13-\frac14+\dots=\ln2$. ¦ Théorème de réarrangement de **Riemann** : une série semi-convergente peut prendre n'importe quelle somme si on change l'ordre. L'addition infinie n'est pas commutative.
+- Démontre cette valeur. ¦ $\sum_{k=0}^{n}(-1)^k\int_0^1t^kdt=\int_0^1\frac{1-(-t)^{n+1}}{1+t}dt\to\ln2$. ¦ Géométrique sous l'intégrale.
+- On prend un positif puis deux négatifs : $1-\frac12-\frac14+\frac13-\frac16-\frac18+\dots$ Regroupe. ¦ $\left(1-\frac12\right)-\frac14+\left(\frac13-\frac16\right)-\frac18\dots=\frac12-\frac14+\frac16-\dots=\frac12\ln2$. ¦ Le positif avec le premier négatif.
+- Comment atteindre $10$ ? ¦ Des positifs jusqu'à dépasser $10$, un négatif, des positifs… : possible car $\sum\frac1{2k+1}$ diverge et les termes tendent vers $0$. ¦ Procède par ajustements.
+- Quand l'ordre ne compte-t-il pas ? ¦ Convergence absolue : c'est la sommabilité. ¦ Chapitre suivant.

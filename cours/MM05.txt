@@ -1,0 +1,27 @@
+@intro
+Quand dit-on que deux signaux, deux images ou deux fonctions sont « proches » ? Il faut une **norme**. Mais selon le choix, deux fonctions peuvent être voisines ou très éloignées. En dimension finie, miracle : le choix ne compte plus.
+@cours
+## Normes
+:def Définition ¦ $N(x)=0\Rightarrow x=0$, $N(\lambda x)=|\lambda|N(x)$, $N(x+y)\leq N(x)+N(y)$. $\|\cdot\|_1,\|\cdot\|_2,\|\cdot\|_\infty$ ; pour les fonctions : $\int|f|$, $\sqrt{\int f^2}$, $\sup|f|$.
+:prop Équivalence ¦ $\alpha N\leq N'\leq\beta N$ : mêmes suites convergentes. Toujours vrai en **dimension finie**. Pour réfuter : une suite dont le rapport des normes n'est pas borné.
+## Topologie
+:def Ouvert, fermé ¦ Ouvert : chaque point a une boule dedans. Fermé : complémentaire ouvert, ou **stable par limite de suites**.
+:prop Opérations ¦ Réunion quelconque et intersection finie d'ouverts : ouvert. L'inverse pour les fermés.
+:def Adhérence, intérieur, densité ¦ $x\in\bar A$ : limite d'une suite de $A$. $A$ dense : $\bar A=E$. $\mathbb Q$ dans $\mathbb R$, $GL_n$ dans $M_n$.
+:demo $GL_n(\mathbb K)$ est dense ¦ $A-\frac1pI$ est inversible sauf si $\frac1p$ est valeur propre. ¦ Il n'y en a qu'un nombre fini : pour $p$ grand, c'est inversible et tend vers $A$.
+:def Valeur d'adhérence ¦ Limite d'une suite extraite.
+@app
+? Sur $C([0;1])$, $f_n(x)=x^n$. $\|f_n\|_1$ et $\|f_n\|_\infty$ : ¦ $\to0$ et $=1$ ¦ $\to0$ et $\to0$ ¦ $=1$ et $\to0$ ¦ $\to1$ et $\to1$ ¦ $\frac1{n+1}$ ¦ Normes non équivalentes.
+? $\mathbb Z$ dans $\mathbb R$ est… ¦ fermé ¦ ouvert ¦ dense ¦ borné ¦ Suite convergente d'entiers. ¦ Stationnaire.
+? $]0;1]$ est… ¦ ni ouvert ni fermé ¦ ouvert ¦ fermé ¦ les deux ¦ $0$ et $1$. ¦ Aucun des deux.
+? Un sous-espace vectoriel ouvert de $E$ est… ¦ $E$ ¦ $\{0\}$ ¦ quelconque ¦ un hyperplan ¦ Il contient une boule autour de 0. ¦ Homothéties.
+@pb La densité au travail ¦ On veut $\chi_{AB}=\chi_{BA}$ pour $A,B\in M_n(\mathbb C)$.
+- Montre-le si $A$ est inversible. ¦ $AB=A(BA)A^{-1}$ : semblables. ¦ Conjugue.
+- Passe au cas général. ¦ $A_p\to A$ inversibles ; les coefficients de $\chi$ sont des polynômes en ceux de la matrice, donc continus. ¦ Limite.
+- Même méthode : $\text{Com}(AB)=\text{Com}(A)\text{Com}(B)$. ¦ Vrai pour des inversibles ($\text{Com}(M)=\det M\,(M^{-1})^T$), puis densité. ¦ Inverse.
+- Les matrices diagonalisables sont-elles denses dans $M_n(\mathbb C)$ ? ¦ Oui : on trigonalise et on perturbe la diagonale pour la rendre distincte. ¦ $T+\varepsilon D$
+@plus Un ensemble bizarre : la poussière de Cantor ¦ On part de $[0;1]$, on enlève le tiers central, et on recommence dans chaque morceau, à l'infini. ¦ Première **fractale** (1883) : on la retrouve dans les anneaux de Saturne et les systèmes chaotiques.
+- Est-il fermé ? ¦ Intersection de fermés : oui. ¦ $K=\bigcap K_n$
+- Longueur restante ? ¦ $\left(\frac23\right)^n\to0$. ¦ Géométrique.
+- Est-il pour autant dénombrable ? ¦ Non : ses points sont ceux dont l'écriture en base $3$ n'utilise que $0$ et $2$, en bijection avec les suites de deux symboles. ¦ Gauche ou droite à chaque étape.
+- Dimension $d$ telle que $3^d=2$ ? ¦ $\frac{\ln2}{\ln3}\approx0{,}63$ : entre le point et la ligne. ¦ Tripler l'échelle donne 2 copies.

@@ -1,0 +1,28 @@
+@intro
+Tu coupes un interrupteur : la lumière s'éteint, mais ton écran reste allumé une fraction de seconde. Quelque part, un condensateur se vide. Le régime transitoire, c'est ce moment entre deux équilibres.
+@cours
+## Équation canonique
+:prop Forme ¦ $\tau\frac{dx}{dt}+x=x_\infty$, solution $x=x_\infty+(x_0-x_\infty)\text e^{-t/\tau}$.
+:prop Constantes ¦ RC : $\tau=RC$. RL : $\tau=\frac LR$. À $3\tau$ : $95\,\%$. À $5\tau$ : $99\,\%$.
+:fig rc
+:meth En quatre temps ¦ **1.** Valeurs juste avant. **2.** Continuité de $u_C$ ou $i_L$. **3.** Équation par mailles et nœuds. **4.** Valeur finale : condensateur ouvert, bobine en fil.
+## Énergie
+:prop Charge du RC ¦ Générateur : $CE^2$. Condensateur : $\frac12CE^2$. Dissipé : $\frac12CE^2$, quelle que soit $R$.
+:demo Démonstration ¦ On multiplie la maille par $i$ : $Ei=Ri^2+\frac d{dt}\left(\frac12Cu^2\right)$. ¦ On intègre : $E\times CE=W_J+\frac12CE^2$.
+## Euler
+:meth Méthode ¦ $x_{n+1}=x_n+\Delta t\,\frac{x_\infty-x_n}\tau$. Stable si $\Delta t<2\tau$, précis si $\Delta t\ll\tau$.
+@app
+= $L=0{,}2$ H, $R=10$ Ω. $\tau$, en ms ? ¦ 20 ¦ $\frac LR$ ¦ $0{,}02$ s
+? À $t=0^+$, une bobine initialement sans courant se comporte comme… ¦ un interrupteur ouvert ¦ un fil ¦ une résistance ¦ une pile ¦ $i$ continue. ¦ $i(0^+)=0$
+= Après $2\tau$, part restante de l'écart, en % (arrondi) ? ¦ 14 ¦ $\text e^{-2}$ ¦ $13{,}5$
+? Doubler $R$ dans un RC en charge change… ¦ la durée, pas l'énergie finale stockée ¦ l'énergie finale ¦ la tension finale ¦ rien ¦ $\tau=RC$ ¦ $\frac12CE^2$
+@pb Circuit à deux résistances ¦ $E$, $R_1$ en série avec ($C$ en parallèle avec $R_2$). $C$ déchargé, on ferme à $t=0$.
+- Tension finale ? ¦ $\frac{R_2}{R_1+R_2}E$. ¦ Condensateur ouvert.
+- Équation sur $u_C$ ? ¦ $\frac{E-u}{R_1}=C\dot u+\frac u{R_2}$. ¦ Nœud.
+- Constante de temps ? ¦ $\tau=C\frac{R_1R_2}{R_1+R_2}$. ¦ Forme canonique.
+- Retrouve-la avec Thévenin. ¦ Vu de $C$ : source $\frac{R_2E}{R_1+R_2}$ et résistance $R_1//R_2$. ¦ Remplace le reste du circuit.
+@plus L'étincelle ¦ On ouvre brusquement un circuit où une bobine est parcourue par $I_0$. ¦ C'est ainsi que l'**allumage** d'une voiture tire $20\,000$ V d'une batterie de $12$ V, et qu'un hacheur alimente ton ordinateur.
+- Que devient $L\frac{di}{dt}$ si $i$ passe de $5$ A à $0$ en $1$ µs, $L=10$ mH ? ¦ $50\,000$ V. ¦ Calcule.
+- Que se passe-t-il physiquement ? ¦ L'air s'ionise : étincelle, le courant continue de passer. ¦ $i$ doit rester continue.
+- Où va l'énergie ? ¦ $\frac12LI_0^2=0{,}125$ J dans l'étincelle. ¦ Énergie magnétique.
+- Comment protéger un transistor ? ¦ Une diode en parallèle sur la bobine (« roue libre ») laisse le courant s'éteindre doucement. ¦ Offre-lui un chemin.

@@ -1,0 +1,28 @@
+@intro
+Une fonction convexe est un bol : une bille y trouve toujours le fond, et il n'y en a qu'un niveau. C'est pour cela que les ingénieurs, les économistes et les IA prient pour que leurs problèmes soient convexes.
+@cours
+## Définition
+:def Convexe ¦ $f((1-t)x+ty)\leq(1-t)f(x)+tf(y)$ pour tous $x,y\in I$ et $t\in[0;1]$ : la courbe est sous ses cordes.
+:fig convexe
+:prop Pentes ¦ $f$ est convexe si et seulement si, pour tout $a$, $x\mapsto\frac{f(x)-f(a)}{x-a}$ est croissante.
+:prop Jensen ¦ Pour $\lambda_i\geq0$ de somme $1$ : $f\left(\sum\lambda_ix_i\right)\leq\sum\lambda_if(x_i)$.
+:demo Récurrence ¦ $n=2$ : définition. Au rang $n+1$, si $\lambda_{n+1}\neq1$, on pose $s=1-\lambda_{n+1}$ et $y=\sum_{i\leq n}\frac{\lambda_i}sx_i$. ¦ $f(sy+\lambda_{n+1}x_{n+1})\leq sf(y)+\lambda_{n+1}f(x_{n+1})$. ¦ On applique l'hypothèse à $f(y)$.
+## Avec les dérivées
+:prop Dérivable ¦ Convexe $\iff f'$ croissante $\iff$ courbe au-dessus de ses tangentes. Deux fois dérivable : $f''\geq0$.
+:prop Inégalités de convexité ¦ $\text e^x\geq1+x$ ; $\ln(1+x)\leq x$ ; sur $[0;\frac\pi2]$, $\frac2\pi x\leq\sin x\leq x$.
+:rem Minimum ¦ Pour une fonction convexe, un minimum local est global, et un point critique est un minimum.
+@app
+? Laquelle est concave ? ¦ $\ln$ ¦ $\exp$ ¦ $x^2$ ¦ $|x|$ ¦ $f''\leq0$ ¦ $-\frac1{x^2}$
+? $f$ et $g$ convexes. Lequel est toujours convexe ? ¦ $f+g$ ¦ $fg$ ¦ $f-g$ ¦ $\min(f,g)$ ¦ Additionne les inégalités. ¦ $\max(f,g)$ l'est aussi.
+? Une fonction convexe et bornée sur $\mathbb R$ est… ¦ constante ¦ nulle ¦ affine non constante ¦ impossible ¦ Une pente non nulle mène à l'infini. ¦ Pentes croissantes.
+? $\ln\frac{a+b}2\geq\frac{\ln a+\ln b}2$ car $\ln$ est… ¦ concave ¦ convexe ¦ croissante ¦ positive ¦ Milieu. ¦ Inégalité de Jensen renversée.
+@pb La grande chaîne des moyennes ¦ $x_1,\dots,x_n>0$.
+- Montre que $\sqrt[n]{x_1\dots x_n}\leq\frac{x_1+\dots+x_n}n$. ¦ Jensen sur $\ln$, puis exponentielle. ¦ Concavité.
+- Déduis-en la moyenne harmonique. ¦ Applique à $\frac1{x_i}$ : $\frac n{\sum1/x_i}\leq\sqrt[n]{\prod x_i}$. ¦ Inverse.
+- Montre $\left(\frac{\sum x_i}n\right)^2\leq\frac{\sum x_i^2}n$. ¦ Jensen sur $x^2$. ¦ Carré.
+- Parmi les boîtes de volume $1$, laquelle a la plus petite somme de dimensions ? ¦ $x+y+z\geq3$ : le cube. ¦ Première inégalité.
+@plus Young, Hölder, Minkowski ¦ $p,q>1$ avec $\frac1p+\frac1q=1$. ¦ Ces inégalités définissent les **espaces $L^p$**, cadre de l'analyse moderne.
+- Montre que $ab\leq\frac{a^p}p+\frac{b^q}q$ pour $a,b>0$. ¦ Concavité de $\ln$ : $\ln\left(\frac{a^p}p+\frac{b^q}q\right)\geq\frac1p\ln a^p+\frac1q\ln b^q=\ln(ab)$. ¦ Poids $\frac1p$ et $\frac1q$.
+- Si $\sum a_i^p=\sum b_i^q=1$, majore $\sum a_ib_i$. ¦ $\leq\frac1p+\frac1q=1$. ¦ Somme.
+- Cas général ? ¦ $\sum a_ib_i\leq\left(\sum a_i^p\right)^{1/p}\left(\sum b_i^q\right)^{1/q}$ : on divise par les normes. ¦ Normalise.
+- Que donne $p=2$ ? ¦ Cauchy-Schwarz. ¦ $q=2$

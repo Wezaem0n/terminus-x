@@ -1,0 +1,30 @@
+@intro
+Comment dériver une fonction qui prend une matrice et rend un nombre ? Oublie la pente : une dérivée, c'est **la meilleure approximation linéaire**. Avec cette idée, tout devient plus simple, et on sait trouver les sommets de paysages à mille dimensions.
+@cours
+## Différentielle
+:def Définition ¦ $f(a+h)=f(a)+df(a)\cdot h+o(\|h\|)$, $df(a)$ linéaire. $df(a)\cdot v$ est la dérivée selon $v$.
+:prop Résultat ¦ $C^1\iff$ dérivées partielles continues. $df(a)\cdot h=\sum h_i\partial_if(a)$. Jacobienne. Euclidien : $df(a)\cdot h=(\nabla f(a)|h)$.
+:prop Chaîne ¦ $d(g\circ f)(a)=dg(f(a))\circ df(a)$ : produit de jacobiennes.
+:ex $f(M)=M^2$ ? ¦ $(M+H)^2=M^2+MH+HM+H^2$ : $df(M)\cdot H=MH+HM$.
+:prop Connexe ¦ $U$ ouvert connexe par arcs, $df=0$ : $f$ constante.
+## Vecteurs tangents
+:prop Résultat ¦ $X=\{g=0\}$, $g$ de classe $C^1$, $dg(x)\neq0$ : espace tangent $\ker dg(x)$.
+## Optimiser
+:prop Premier ordre ¦ Extremum sur un ouvert : $df=0$. Sous la contrainte $g=0$ ($dg\neq0$) : $\nabla f=\lambda\nabla g$ (**multiplicateur de Lagrange**).
+:prop Second ordre ¦ $C^2$ : $\partial_i\partial_jf=\partial_j\partial_if$ (Schwarz), **hessienne** symétrique. $f(a+h)=f(a)+(\nabla f|h)+\frac12h^TH_fh+o(\|h\|^2)$. Point critique : $H_f$ définie positive $\Rightarrow$ minimum local strict ; une valeur propre $<0$ : pas de minimum.
+:demo Suffisance ¦ $h^THh\geq\lambda_{min}\|h\|^2$ (spectral). ¦ $f(a+h)-f(a)\geq\|h\|^2\left(\frac{\lambda_{min}}2+o(1)\right)>0$.
+@app
+? Différentielle de $X\mapsto X^TAX$ ($A$ symétrique) : $h\mapsto$ ¦ $2X^TAh$ ¦ $h^TAh$ ¦ $AX$ ¦ $2AX$ ¦ Développe. ¦ Gradient $2AX$.
+? Hessienne de valeurs propres 3 et −1 en un point critique : ¦ col ¦ minimum ¦ maximum ¦ on ne sait pas ¦ Deux directions. ¦ Ni l'un ni l'autre.
+? $d(\det)(I)\cdot H$ ? ¦ $\text{tr}H$ ¦ $\det H$ ¦ $H$ ¦ $0$ ¦ $\det(I+tH)=1+t\,\text{tr}H+\dots$ ¦ Chapitre fonctions vectorielles.
+= Maximum de $x+y$ sur $x^2+y^2=2$ ? ¦ 2 ¦ $\nabla f=\lambda\nabla g$ ¦ $x=y=1$
+@pb Le théorème spectral par l'optimisation ¦ $A$ symétrique réelle, $f(x)=x^TAx$ sur la sphère unité $S$.
+- $f$ atteint-elle son maximum ? ¦ $S$ compacte, $f$ continue. ¦ Compacité.
+- Condition au maximum $x_0$ ? ¦ $2Ax_0=\lambda\,2x_0$. ¦ Lagrange, $g=\|x\|^2-1$.
+- Conclus. ¦ $x_0$ est vecteur propre, $\lambda=f(x_0)$ est la plus grande valeur propre. ¦ $x_0^TAx_0$
+- Et les autres ? ¦ On recommence sur $x_0^\perp$, stable par $A$. ¦ Récurrence.
+@plus Entropie maximale ¦ On cherche $(p_1,\dots,p_n)$ de somme $1$ qui maximise $H=-\sum p_i\ln p_i$. ¦ Le **maximum d'entropie** relie information (Shannon), thermodynamique (Boltzmann) et IA (softmax).
+- Sans autre contrainte ? ¦ $-\ln p_i-1=\lambda$ : tous égaux, $\frac1n$. ¦ Lagrange.
+- On impose l'énergie moyenne $\sum p_iE_i=E$. ¦ $p_i=\frac1Z\text e^{-\beta E_i}$. ¦ Deux multiplicateurs.
+- Où as-tu déjà vu cette loi ? ¦ Facteur de Boltzmann en physique, et choix des mots par une IA, où $\frac1\beta$ s'appelle aussi « température ». ¦ Culture G.
+- Pourquoi est-ce bien un maximum ? ¦ $-x\ln x$ est concave. ¦ Convexité.

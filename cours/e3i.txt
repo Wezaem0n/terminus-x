@@ -1,0 +1,33 @@
+@intro
+Une flûte et trois enfants. Anne est la seule à savoir en jouer. Bob est si pauvre qu'il n'a aucun jouet. Carla l'a fabriquée. À qui la donner ? Amartya Sen ouvre ainsi *L'Idée de justice* : trois réponses solides, et aucune façon de les départager par le calcul.
+@cours
+## Théories de la justice
+:prop Utilitarisme (Bentham, Mill) ¦ Maximiser la somme des utilités. Critique : on peut sacrifier une minorité.
+:prop Rawls (1971) ¦ Voile d'ignorance. **1.** Libertés égales. **2.** Inégalités admises si les positions sont ouvertes à tous et si elles profitent aux plus défavorisés (**maximin**).
+:prop Nozick (1974) ¦ Une répartition est juste si les acquisitions et les échanges l'ont été. L'impôt redistributif s'apparente à du travail forcé.
+:prop Sen ¦ Ce qui compte n'est pas les ressources mais les **capabilités** : ce que chacun peut réellement faire et être.
+:prop Walzer, Dworkin ¦ Chaque bien a sa règle de partage (Walzer). Compenser la malchance, pas les choix (Dworkin).
+## L'État-providence
+:prop Trois modèles (Esping-Andersen, 1990) ¦ **Libéral** (ciblé, États-Unis), **conservateur-corporatiste** (assurances liées au travail, Allemagne, France), **social-démocrate** (universel, Suède).
+:prop Triple crise (Rosanvallon, 1981) ¦ Financement, efficacité, légitimité.
+:prop Dilemmes ¦ Incitations et trappes à inactivité, **paradoxe de la redistribution** (Korpi et Palme : les systèmes trop ciblés finissent par redistribuer moins), **seau percé** d'Okun.
+## Réformer
+:prop Pistes ¦ Investissement social (petite enfance, formation), activation, flexicurité danoise, revenu universel, réformes des retraites.
+:rem Évaluer ¦ Expériences aléatoires (Duflo, Banerjee, Kremer, Nobel 2019), expériences naturelles. Problème : ce qui marche ici marche-t-il ailleurs ?
+@app
+? Donner la flûte à Carla, qui l'a fabriquée, suit… ¦ Nozick ¦ Rawls ¦ Bentham ¦ Sen seulement ¦ Droit sur son travail. ¦ Bob pour Rawls, Anne pour les utilitaristes.
+? La Suède illustre le modèle… ¦ social-démocrate ¦ libéral ¦ corporatiste ¦ résiduel ¦ Universel et généreux. ¦ Esping-Andersen.
+? Un vélo donne plus de liberté à une personne valide qu'à une personne handicapée. Argument de… ¦ Sen ¦ Nozick ¦ Hayek ¦ Friedman ¦ Capabilités. ¦ Mêmes ressources, possibilités différentes.
+= En travaillant, on gagne 500 € mais on perd 400 € d'aides. Taux marginal implicite, en % ? ¦ 80 ¦ $\frac{400}{500}$ ¦ Trappe à inactivité.
+? Le « seau percé » d'Okun signifie que… ¦ redistribuer coûte un peu d'efficacité ¦ l'État est corrompu ¦ l'eau manque ¦ l'impôt est inutile ¦ Une partie se perd. ¦ Combien accepte-t-on de perdre ?
+@pb Un revenu universel ? ¦ Pays de $50$ millions d'adultes, PIB $2\,500$ Md€. On verse $800$ € par mois à chacun.
+- Coût brut ? ¦ $50\times10^6\times9\,600=480$ Md€, soit $19\,\%$ du PIB. ¦ Par an.
+- On supprime $150$ Md€ d'aides devenues inutiles et on finance le reste par un impôt proportionnel sur $1\,500$ Md€ de revenus. Taux ? ¦ $\frac{330}{1\,500}=22\,\%$. ¦ Reste à financer.
+- À partir de quel revenu mensuel est-on perdant ? ¦ $0{,}22R=800$ : $R\approx3\,640$ € (sans compter les aides supprimées). ¦ Impôt égal versement.
+- Donne un argument pour et un contre. ¦ Pour : simple, sans stigmate, sans trappe. Contre : coût, moins ciblé, effet incertain sur le travail. ¦ Équité et efficacité.
+- Pourquoi les tests limités dans le temps prouvent-ils peu ? ¦ Les gens savent que cela s'arrête, et personne ne paie l'impôt correspondant. ¦ Que mesure-t-on vraiment ?
+@plus Faut-il un essai clinique pour lutter contre la pauvreté ? ¦ Au Kenya, distribuer des vermifuges coûtait très peu par année d'école gagnée, bien moins que des uniformes ou des manuels. ¦ Les expériences de **Esther Duflo** ont changé l'aide au développement, et déclenché une vive controverse.
+- Pourquoi tirer au sort les écoles ? ¦ Pour que les groupes soient comparables. ¦ Biais de sélection.
+- Un enfant traité protège aussi ses voisins. Quel effet sur l'étude ? ¦ L'écart entre groupes sous-estime l'effet réel. ¦ Externalité positive.
+- D'autres chercheurs retrouvent des effets plus faibles. Que faire ? ¦ Répliquer, partager les données, faire des synthèses. ¦ Une étude ne suffit pas.
+- Quelle critique plus profonde fait Angus Deaton ? ¦ Savoir **que** cela marche ne dit pas **pourquoi**, ni si cela marchera ailleurs ; et les grandes questions (institutions, croissance) ne se tirent pas au sort. ¦ Validité externe.

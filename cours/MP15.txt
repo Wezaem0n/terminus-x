@@ -1,0 +1,27 @@
+@intro
+Newton : donne-moi les forces, je te donne la trajectoire. Schrödinger, 1926 : donne-moi l'énergie potentielle, je te donne… une onde de probabilité. L'équation est parfaitement déterministe. Ce qu'elle décrit ne l'est pas.
+@cours
+## Fonction d'onde
+:def Définition ¦ $\psi(x,t)$ complexe. $|\psi|^2dx$ : probabilité d'être entre $x$ et $x+dx$. Normée : $\int|\psi|^2dx=1$.
+:prop Schrödinger ¦ $i\hbar\frac{\partial\psi}{\partial t}=-\frac{\hbar^2}{2m}\frac{\partial^2\psi}{\partial x^2}+V(x)\psi$. Linéaire : superposition.
+:prop États stationnaires ¦ $\psi=\varphi(x)\text e^{-iEt/\hbar}$, $-\frac{\hbar^2}{2m}\varphi''+V\varphi=E\varphi$. $|\psi|^2$ ne dépend pas du temps.
+:demo Démonstration ¦ On sépare $\psi=\varphi(x)f(t)$ : $i\hbar\frac{f'}f=-\frac{\hbar^2}{2m}\frac{\varphi''}\varphi+V$. ¦ Un membre ne dépend que de $t$, l'autre que de $x$ : une constante, notée $E$.
+## Particule libre
+:prop Résultat ¦ $\varphi=A\text e^{ikx}$, $E=\frac{\hbar^2k^2}{2m}$, $p=\hbar k$ (de Broglie). Non normalisable.
+:prop Paquet d'ondes ¦ Superposition d'ondes planes. $v_g=\frac{d\omega}{dk}=\frac{\hbar k}m=\frac pm$ : la vitesse de la particule. $\Delta x\Delta p\geq\frac\hbar2$. Il s'étale.
+:prop Courant ¦ $\vec J=|\psi|^2\frac{\hbar\vec k}m$ pour une onde plane.
+@app
+? $|\psi|^2$ s'exprime (à une dimension) en… ¦ m⁻¹ ¦ m ¦ J ¦ sans unité ¦ $|\psi|^2dx$ est une probabilité. ¦ Densité.
+? La superposition de deux états stationnaires d'énergies différentes… ¦ évolue dans le temps ¦ est stationnaire ¦ est impossible ¦ a une énergie nulle ¦ Terme croisé en $\cos\frac{(E_1-E_2)t}\hbar$ ¦ Battements.
+? Vitesse de phase d'une particule libre : ¦ $\frac v2$ ¦ $v$ ¦ $2v$ ¦ $c$ ¦ $\frac\omega k=\frac{\hbar k}{2m}$ ¦ Sans signification physique directe.
+? Connaître parfaitement $p$ implique… ¦ position totalement inconnue ¦ position connue ¦ énergie nulle ¦ $\psi=0$ ¦ Onde plane infinie. ¦ Heisenberg.
+@pb L'étalement ¦ Paquet gaussien : $\Delta x(t)=\Delta x_0\sqrt{1+\left(\frac{\hbar t}{2m\Delta x_0^2}\right)^2}$.
+- $\Delta p$ minimal ? ¦ $\frac\hbar{2\Delta x_0}$. ¦ Heisenberg.
+- Interprète la formule aux temps longs. ¦ $\Delta x\approx\frac{\Delta p}mt$ : les composantes rapides prennent de l'avance. ¦ Dispersion des vitesses.
+- Électron, $\Delta x_0=0{,}1$ nm : temps d'étalement ? ¦ $\frac{2m\Delta x_0^2}\hbar=1{,}7\times10^{-16}$ s. ¦ Calcule.
+- Poussière de $1$ µg, $\Delta x_0=1$ nm ? ¦ $2\times10^7$ s, plus de six mois ; bille de $1$ g : environ $600\,000$ ans. ¦ $m=10^{-9}$ kg
+@plus Deux fentes, trois phrases ¦ $\psi=\psi_1+\psi_2$. ¦ Le « seul mystère » de la mécanique quantique, disait **Feynman**. L'intrication (Aspect, Nobel 2022) en est la version à deux particules.
+- $|\psi|^2$ ? ¦ $|\psi_1|^2+|\psi_2|^2+2\text{Re}(\psi_1^*\psi_2)$. ¦ Terme d'interférence.
+- Un détecteur marque la fente : l'état devient $\psi_1|1\rangle+\psi_2|2\rangle$. Pourquoi les franges disparaissent-elles ? ¦ $\langle1|2\rangle=0$ tue le terme croisé. ¦ États du détecteur.
+- Faut-il que quelqu'un **regarde** le détecteur ? ¦ Non : il suffit que l'information existe. ¦ La formule parle-t-elle d'observateur ?
+- Pourquoi ne voit-on pas de chat dans deux états ? ¦ Air et lumière « mesurent » sans arrêt les gros objets : décohérence en un temps infime. ¦ Haroche, Nobel 2012.

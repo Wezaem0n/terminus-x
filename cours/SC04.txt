@@ -1,0 +1,29 @@
+@intro
+Un gecko pèse $70$ g et marche au plafond, sans colle ni ventouse. Ses pattes ont des centaines de milliers de poils qui touchent le mur de si près que des forces minuscules, entre molécules, suffisent à le tenir.
+@cours
+## Interactions
+:prop Van der Waals ¦ En $-\frac1{r^6}$ : dipôle permanent-permanent (Keesom), permanent-induit (Debye), induit-induit (**London**, toujours présente). $\sim1$ à $10$ kJ/mol.
+:prop London ¦ Augmente avec la **polarisabilité**, donc la taille et le nombre d'électrons.
+:def Liaison hydrogène ¦ $\text D-\text H\cdots|\text A$, avec D et A parmi N, O, F. Dirigée, $\sim10$ à $40$ kJ/mol. Contre $400$ pour une liaison covalente.
+## Conséquences
+:meth Comparer des températures d'ébullition ¦ **1.** Liaisons H ? **2.** Taille (London). **3.** Polarité. Halogènes : F₂ gaz, Br₂ liquide, I₂ solide.
+:rem Piège ¦ Liaison H **intramoléculaire** : moins d'attaches avec les voisines, température plus basse.
+## Solvants
+:def Trois caractères ¦ **Polaire** ($\mu\neq0$), **protique** (H lié à N ou O), **dispersant** ($\varepsilon_r$ grand, sépare les ions). Eau : les trois, $\varepsilon_r=80$.
+:prop Mise en solution ¦ Ionisation, dissociation, solvatation. **Qui se ressemble s'assemble.**
+@app
+? $\text H_2\text O$ bout à 100 °C, $\text H_2\text S$ à −60 °C car… ¦ l'eau forme des liaisons hydrogène ¦ l'eau est plus lourde ¦ le soufre est un métal ¦ $\text H_2\text S$ est ionique ¦ S n'est pas assez électronégatif. ¦ L'inverse de ce que donnerait London seul.
+? Le diiode se dissout le mieux dans… ¦ le cyclohexane ¦ l'eau ¦ l'eau salée ¦ l'éthanol dilué ¦ Apolaire. ¦ Deux apolaires.
+? L'éthanol est… ¦ protique et polaire ¦ aprotique ¦ apolaire ¦ ionique ¦ O–H ¦ Miscible à l'eau.
+? Du pentane et du 2,2-diméthylpropane, lequel bout le plus haut ? ¦ Le pentane ¦ Le ramifié ¦ Pareil ¦ Aucun ne bout ¦ Surface de contact. ¦ Une boule touche moins ses voisines.
+@pb Extraction du diiode ¦ $V=100$ mL d'eau contenant $n_0$ de $\text I_2$. Coefficient de partage avec le cyclohexane $K=\frac{[\text I_2]_{org}}{[\text I_2]_{aq}}=90$.
+- Fraction restante après une extraction avec $V'$ ? ¦ $\frac1{1+K\frac{V'}V}$. ¦ Conservation.
+- $V'=20$ mL ? ¦ $\frac1{19}=5{,}3\,\%$. ¦ Remplace.
+- Deux fois $10$ mL ? ¦ $\frac1{10^2}=1\,\%$. ¦ Au carré.
+- Conclus. ¦ À volume égal, plusieurs petites extractions valent mieux qu'une grande. ¦ Compare.
+- Limite pour une infinité de fractions ? ¦ $\text e^{-KV'/V}=\text e^{-18}$. ¦ $\left(1+\frac xn\right)^{-n}$
+@plus La force du gecko ¦ Chaque patte porte environ $5\times10^8$ spatules de $200$ nm de côté. Force de van der Waals par spatule : environ $100$ nN. ¦ La **bio-inspiration** : des adhésifs réutilisables imitent ces poils, jusque dans des robots grimpeurs.
+- Force maximale par patte ? ¦ $50$ N en théorie. On mesure $10$ N : tout ne touche pas. ¦ Multiplie.
+- Compare au poids. ¦ $0{,}7$ N : une seule patte suffit largement. ¦ $mg$
+- Comment se décolle-t-il ? ¦ Il change l'angle des poils : ils se pèlent un par un, comme un ruban adhésif. ¦ Tirer ou peler.
+- Pourquoi cela marche-t-il aussi sous vide et sur du verre ? ¦ Les forces de London existent entre toutes les molécules : ni ventouse, ni colle. ¦ Quelle interaction est universelle ?

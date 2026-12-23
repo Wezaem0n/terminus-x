@@ -1,0 +1,29 @@
+@intro
+Résoudre trois équations à trois inconnues, tu sais faire. Et un million à un million ? C'est ce que fait un logiciel pour prévoir la météo. Même méthode, le pivot de Gauss, connue en Chine il y a deux mille ans.
+@cours
+## Opérations
+:prop Produit ¦ $(AB)_{ij}=\sum_ka_{ik}b_{kj}$. Associatif, non commutatif. $E_{ij}E_{kl}=\delta_{jk}E_{il}$. $(AB)^T=B^TA^T$.
+:def Particulières ¦ Symétriques ($A^T=A$), antisymétriques ($A^T=-A$), diagonales, triangulaires (stables par produit).
+:meth Puissances ¦ $A=\lambda I+N$ avec $N$ nilpotente : binôme, car $I$ et $N$ commutent. Ou un polynôme annulateur.
+## Inversion
+:def $GL_n(\mathbb K)$ ¦ Matrices inversibles. $(AB)^{-1}=B^{-1}A^{-1}$, $(A^T)^{-1}=(A^{-1})^T$.
+:prop Opérations élémentaires ¦ Sur les lignes : multiplier à **gauche** par une matrice inversible. Sur les colonnes : à droite.
+:prop Critère ¦ $A$ inversible $\iff AX=0\Rightarrow X=0\iff$ le pivot donne $n$ pivots. Triangulaire : inversible si et seulement si la diagonale est sans zéro.
+:meth Calculer $A^{-1}$ ¦ On applique les mêmes opérations à $A$ et à $I$ jusqu'à $(I\,|\,A^{-1})$, ou on résout $AX=Y$.
+## Systèmes
+:prop Structure ¦ Solutions de $AX=B$ : vide, ou $X_0+\{X,AX=0\}$. Compatible si $B$ est combinaison des colonnes de $A$.
+@app
+= $A=\begin{pmatrix}1&1\\0&1\end{pmatrix}$. Coefficient en haut à droite de $A^{50}$ ? ¦ 50 ¦ $I+N$, $N^2=0$ ¦ $I+50N$
+? $AB=0$ avec $A$ inversible entraîne… ¦ $B=0$ ¦ $A=0$ ¦ $BA=I$ ¦ rien ¦ Multiplie par $A^{-1}$. ¦ $B=A^{-1}0$
+? $(AB)^{-1}$ vaut… ¦ $B^{-1}A^{-1}$ ¦ $A^{-1}B^{-1}$ ¦ $AB$ ¦ $(BA)^{-1}$ ¦ Chaussettes, chaussures. ¦ On inverse l'ordre.
+? $A^2-3A+2I=0$. Alors $A$ est… ¦ inversible, $A^{-1}=\frac{3I-A}2$ ¦ nulle ¦ non inversible ¦ égale à $I$ ¦ Factorise par $A$. ¦ $A(3I-A)=2I$
+@pb Une matrice de uns ¦ $J$ est la matrice $n\times n$ remplie de $1$, $A=J+aI$.
+- Calcule $J^2$. ¦ $nJ$. ¦ Une case.
+- Montre que $A^2-(n+2a)A+a(n+a)I=0$. ¦ $A^2=nJ+2aJ+a^2I$ et $J=A-aI$. ¦ Remplace $J$.
+- Quand $A$ est-elle inversible ? Inverse ? ¦ $a\neq0$ et $a\neq-n$ : $A^{-1}=\frac1a\left(I-\frac1{n+a}J\right)$. ¦ Isole $I$.
+- Pour $a=-n$, trouve $X\neq0$ avec $AX=0$. ¦ Le vecteur rempli de $1$. ¦ $JX=nX$
+@plus Tout éteindre ¦ Le jeu Lights Out : une grille $n\times n$ de lampes ; appuyer sur l'une change son état et celui de ses voisines. ¦ On peut toujours éteindre une grille entièrement allumée (théorème de **Sutner**, 1989) : de l'algèbre linéaire sur le corps à deux éléments.
+- Pourquoi l'ordre des appuis ne compte-t-il pas ? Et appuyer deux fois ? ¦ Les effets s'ajoutent modulo $2$ ; deux appuis s'annulent. ¦ $1+1=0$
+- Traduis le problème. ¦ $AX=B$ dans $\mathbb Z/2\mathbb Z$, $A$ symétrique avec des $1$ sur la diagonale, $B$ rempli de $1$. ¦ Qui agit sur qui ?
+- Soit $Y$ avec $AY=0$. Montre que $B^TY=0$. ¦ $0=Y^TAY=\sum a_{ii}y_i^2+2\sum_{i<j}a_{ij}y_iy_j=\sum y_i^2=\sum y_i$. ¦ Modulo $2$, $y^2=y$.
+- On admet que $AX=B$ a une solution si $B$ est orthogonal à tout $Y$ de $\ker A^T$. Conclus. ¦ $A^T=A$ : toujours possible. ¦ Assemble.

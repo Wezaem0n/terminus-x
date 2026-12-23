@@ -1,0 +1,27 @@
+@intro
+La trompette de Gabriel a un volume fini et une surface infinie : on peut la remplir de peinture, mais pas la peindre. Intégrer jusqu'à l'infini réserve ce genre de surprises. Il faut savoir quand l'aire est finie.
+@cours
+## Convergence
+:def Définition ¦ $\int_a^bf$ ($f$ continue par morceaux sur $[a;b[$) converge si $\int_a^xf$ a une limite finie en $b$.
+:prop Références ¦ $\int_1^{+\infty}\frac{dt}{t^a}$ : $a>1$. $\int_0^1\frac{dt}{t^a}$ : $a<1$. $\int_0^{+\infty}\text e^{-at}dt$ : $a>0$. $\int_0^1\ln t\,dt=-1$.
+:prop Intégrable ¦ $\int|f|$ converge. Entraîne la convergence, réciproque fausse : $\int_0^{+\infty}\frac{\sin t}tdt$.
+:prop Comparaison ¦ $f=O(g)$ ou $f\sim g$ avec $g$ intégrable de signe constant. **Réflexe** : $t^af(t)\to0$ avec $a>1$ en $+\infty$.
+## Calculer
+:prop Changement de variable ¦ $\varphi$ bijective, strictement monotone, $C^1$ : mêmes nature et valeur.
+:prop IPP ¦ Si $uv$ a des limites finies aux bornes, $\int u'v$ et $\int uv'$ sont de même nature.
+:prop Comparaisons intégrées ¦ Comme pour les séries : intégrable $\to$ restes $\int_x^b$ ; non intégrable $\to$ intégrales partielles.
+@app
+? $\int_0^{+\infty}\frac{dt}{1+t^2}$ ? ¦ $\frac\pi2$ ¦ $+\infty$ ¦ $\pi$ ¦ $1$ ¦ $\arctan$ ¦ $\frac\pi2-0$
+? $\int_0^1\frac{dt}{\sqrt t}$… ¦ converge ¦ diverge ¦ vaut 1 ¦ vaut $+\infty$ ¦ $a=\frac12$ ¦ Vaut 2.
+= $\int_0^{+\infty}t^4\text e^{-t}dt$ ? ¦ 24 ¦ $\Gamma(5)$ ¦ $4!$
+? $f$ positive, continue, $\int_0^{+\infty}f$ converge. Alors $f\to0$ ? ¦ Pas forcément ¦ Oui ¦ Oui si bornée ¦ Non, jamais ¦ Des pics de plus en plus fins. ¦ Vrai si $f$ est monotone ou uniformément continue.
+@pb L'intégrale de Dirichlet ¦ $I=\int_0^{+\infty}\frac{\sin t}tdt$.
+- Montre qu'elle converge. ¦ IPP sur $[1;+\infty[$ : $\left[-\frac{\cos t}t\right]-\int\frac{\cos t}{t^2}$. ¦ Primitive de $\sin$.
+- Montre qu'elle n'est pas absolument convergente. ¦ $|\sin t|\geq\sin^2t=\frac{1-\cos2t}2$ : $\int\frac1{2t}$ diverge. ¦ Minore.
+- On sait que $\int_0^{\pi/2}\frac{\sin(2n+1)t}{\sin t}dt=\frac\pi2$. Compare avec $\int_0^{\pi/2}\frac{\sin(2n+1)t}tdt$. ¦ La différence tend vers $0$ : $\frac1{\sin t}-\frac1t$ se prolonge en $C^1$, Riemann-Lebesgue. ¦ IPP.
+- Conclus. ¦ $I=\frac\pi2$ avec $u=(2n+1)t$. ¦ Changement de variable.
+@plus La fonction Gamma ¦ $\Gamma(x)=\int_0^{+\infty}t^{x-1}\text e^{-t}dt$. ¦ **Euler** prolonge la factorielle : combien font $\frac12!$ ? La réponse contient $\pi$.
+- Pour quels $x$ converge-t-elle ? ¦ $x>0$ (problème en $0$ : $t^{x-1}$). ¦ Deux bornes.
+- Relation ? ¦ $\Gamma(x+1)=x\Gamma(x)$, donc $\Gamma(n+1)=n!$. ¦ IPP.
+- Calcule $\Gamma\left(\frac12\right)$. ¦ $t=u^2$ : $2\int_0^{+\infty}\text e^{-u^2}du=\sqrt\pi$. ¦ Gauss.
+- Volume de la boule unité en dimension $n$ : $\frac{\pi^{n/2}}{\Gamma\left(\frac n2+1\right)}$. Limite ? ¦ $0$ : en grande dimension, la boule est presque vide, tout est dans les coins du cube. ¦ La factorielle gagne.

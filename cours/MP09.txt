@@ -1,0 +1,28 @@
+@intro
+On déplace la lampe de quelques millimètres : les franges glissent. On élargit la fente : elles s'effacent. On met de la lumière blanche : elles se colorent, puis plus rien. Chaque disparition raconte quelque chose sur la source, et même sur la taille des étoiles.
+@cours
+## Champ d'interférences
+:prop Résultat ¦ Source ponctuelle : franges **partout** dans la zone commune (non localisées). Écran parallèle aux trous : rectilignes, $i=\frac{\lambda D}a$.
+:fig young
+:prop Montage de Fraunhofer ¦ Source et écran aux foyers de deux lentilles : $\delta=\frac{ax}{f'}$, $i=\frac{\lambda f'}a$.
+:def Ordre d'interférence ¦ $p=\frac\delta\lambda$. Entier : brillant. Demi-entier : sombre.
+## Perdre le contraste
+:prop Source déplacée ¦ De $b$ parallèlement aux trous, à distance $d$ : $\delta=\frac{ax}D+\frac{ab}d$. Les franges se translatent.
+:meth Critère ¦ Brouillage quand $|\Delta p|>\frac12$ entre le **centre** et le bord de la source (ou du spectre).
+:prop Cohérence spatiale ¦ Source de largeur $b$ : bonnes franges si $b<\frac{\lambda d}a$.
+:prop Cohérence temporelle ¦ Franges visibles si $|\delta|<\ell_c\approx\frac{\lambda^2}{\Delta\lambda}$. Lumière blanche : frange centrale blanche, quelques franges irisées, puis **blanc d'ordre supérieur** (spectre cannelé).
+@app
+? Élargir la fente source perpendiculairement à l'axe des trous… ¦ ne brouille pas ¦ brouille ¦ change $i$ ¦ colore ¦ $\delta$ inchangée. ¦ On gagne de la lumière.
+? En lumière blanche, la frange centrale est… ¦ blanche ¦ rouge ¦ noire ¦ bleue ¦ $\delta=0$ pour toutes. ¦ Elle sert de repère.
+= $\delta=3$ µm, $\lambda=600$ nm. Ordre ? ¦ 5 ¦ $\frac\delta\lambda$ ¦ Brillante.
+? Un filtre coloré plus étroit… ¦ augmente le nombre de franges visibles ¦ le diminue ¦ change $a$ ¦ rapproche les franges ¦ $\ell_c$ augmente. ¦ $\frac{\lambda^2}{\Delta\lambda}$
+@pb Mesurer un indice de gaz ¦ Fraunhofer. Deux cuves de $L=20{,}0$ cm devant les trous, $\lambda=546$ nm. On remplace l'air d'une cuve par un autre gaz.
+- Différence de marche ajoutée ? ¦ $(n_{gaz}-n_{air})L$. ¦ Chemin optique.
+- Les franges défilent de $57$ interfranges. $\Delta n$ ? ¦ $\frac{57\lambda}L=1{,}56\times10^{-4}$. ¦ $\Delta p$
+- $n_{air}=1{,}00029$ : quel gaz ? ¦ $1{,}00045$ : le dioxyde de carbone. ¦ Compare.
+- Pourquoi suivre la frange centrale en lumière blanche ? ¦ On la reconnaît, alors que les franges monochromatiques sont toutes pareilles. ¦ Comment compter après un saut ?
+@plus Mesurer une étoile ¦ En 1920, Michelson et Pease mesurent le diamètre de Bételgeuse avec deux miroirs écartés de $a$. ¦ L'**interférométrie stellaire** : le VLTI au Chili combine des télescopes séparés de $130$ m.
+- L'étoile a un diamètre angulaire $\alpha$. Pour un modèle de fente, quand les franges disparaissent-elles ? ¦ $a\alpha=\lambda$. ¦ $\frac bd=\alpha$
+- Pour un disque : $a\alpha=1{,}22\lambda$. Ils trouvent $a=3{,}07$ m à $575$ nm. $\alpha$ ? ¦ $2{,}3\times10^{-7}$ rad, $0{,}047''$. ¦ Calcule.
+- Distance alors admise : $1{,}7\times10^{18}$ m ($180$ al). Diamètre ? ¦ $3{,}9\times10^{11}$ m, soit $280$ soleils. Avec la distance actuelle, environ trois fois plus loin : bien davantage. ¦ $\alpha d$
+- À sa surface, à la place du Soleil, jusqu'où irait-elle ? ¦ Au-delà de l'orbite de Mars. ¦ $1$ ua $=1{,}5\times10^{11}$ m

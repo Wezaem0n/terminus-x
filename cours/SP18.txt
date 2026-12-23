@@ -1,0 +1,30 @@
+@intro
+En 1824, un ingénieur de $27$ ans se demande quelle est la meilleure machine à vapeur possible. Sa réponse ne dépend ni du métal, ni du fluide, ni de l'ingénieur : seulement de deux températures. Sadi Carnot était polytechnicien.
+@cours
+## Machines dithermes
+:prop Bilan sur un cycle ¦ $W+Q_c+Q_f=0$ et **Clausius** : $\frac{Q_c}{T_c}+\frac{Q_f}{T_f}\leq0$.
+:rem Kelvin ¦ Pas de moteur monotherme : il faut une source froide.
+:def Moteur ¦ $W<0$, $Q_c>0$, $Q_f<0$. Rendement $\eta=\frac{-W}{Q_c}$.
+:def Récepteurs ¦ Réfrigérateur : $e=\frac{Q_f}W$. Pompe à chaleur : $e=\frac{-Q_c}W$.
+## Limites de Carnot
+:prop Résultat ¦ $\eta\leq1-\frac{T_f}{T_c}$ ; frigo $e\leq\frac{T_f}{T_c-T_f}$ ; pompe $e\leq\frac{T_c}{T_c-T_f}$. Égalité si réversible.
+:demo Moteur ¦ $\eta=1+\frac{Q_f}{Q_c}$. ¦ Clausius : $\frac{Q_f}{Q_c}\leq-\frac{T_f}{T_c}$.
+:fig carnot
+## En vrai
+:rem Ordres de grandeur ¦ Essence $\approx35\,\%$, centrale nucléaire $33\,\%$, cycle combiné gaz $60\,\%$, pompe à chaleur $e\approx3$ à $4$. **Cogénération** : on utilise aussi la chaleur perdue.
+@app
+= $T_c=600$ K, $T_f=300$ K. Rendement maximal, en % ? ¦ 50 ¦ Carnot. ¦ $1-\frac12$
+? Laisser la porte du frigo ouverte dans une pièce fermée… ¦ réchauffe la pièce ¦ la refroidit ¦ ne change rien ¦ arrête le frigo ¦ $|Q_c|=Q_f+W$ ¦ Il rejette plus qu'il ne prend.
+= Pompe à chaleur, $e=4$, 1 kW électrique. Chauffage, en kW ? ¦ 4 ¦ $eW$ ¦ $4$
+? Une pompe à chaleur est moins efficace… ¦ quand il fait très froid dehors ¦ quand il fait doux ¦ la nuit seulement ¦ jamais ¦ $T_c-T_f$ grand. ¦ $\frac{T_c}{T_c-T_f}$
+@pb Le cycle d'Otto ¦ Moteur à essence idéal : compression adiabatique réversible $1\to2$ (taux $a=\frac{V_1}{V_2}$), chauffage isochore $2\to3$, détente adiabatique $3\to4$, refroidissement isochore $4\to1$.
+- Exprime $Q_c$ et $Q_f$. ¦ $C_V(T_3-T_2)$ et $C_V(T_1-T_4)$. ¦ Isochores.
+- Laplace ? ¦ $T_2=T_1a^{\gamma-1}$, $T_3=T_4a^{\gamma-1}$. ¦ $TV^{\gamma-1}$
+- Rendement ? ¦ $1-a^{1-\gamma}$. ¦ Factorise.
+- $a=9$, $\gamma=1{,}4$ ? ¦ $58\,\%$. En réalité $35\,\%$ : pertes, frottements, combustion non instantanée. ¦ Calcule.
+- Pourquoi ne pas prendre $a=20$ ? ¦ Le mélange s'enflamme tout seul (cliquetis). Le diesel l'exploite : il comprime de l'air seul. ¦ $T_2=T_1a^{0{,}4}$
+@plus Un moteur sur l'océan ¦ Sous les tropiques, $25$ °C en surface et $5$ °C à $1\,000$ m. ¦ L'**énergie thermique des mers**, idée du Français Arsène d'Arsonval (1881), et le problème général de la basse température.
+- Rendement de Carnot ? ¦ $1-\frac{278}{298}=6{,}7\,\%$. ¦ Kelvins.
+- En réalité $3\,\%$. Chaleur à prélever pour $10$ MW ? ¦ $330$ MW. ¦ Division.
+- L'eau de surface se refroidit de $3$ °C dans l'échangeur. Débit ? ¦ $\frac{3{,}3\times10^8}{4\,180\times3}\approx26$ t/s. ¦ $D c\Delta T$
+- À puissance maximale (et non rendement maximal), on montre $\eta=1-\sqrt{\frac{T_f}{T_c}}$. Teste sur une centrale $570$/$300$ K. ¦ $27\,\%$ contre $47\,\%$ pour Carnot ; réel : $33\,\%$. Bien plus réaliste. ¦ Curzon-Ahlborn.

@@ -1,0 +1,28 @@
+@intro
+Une photo compressée, un pont qui vibre, un classement de pages web, une molécule : chercher les **directions qui ne tournent pas**. Dans ces directions, une matrice géante devient une simple multiplication par un nombre.
+@cours
+## Éléments propres
+:def Définition ¦ $f(x)=\lambda x$, $x\neq0$. $E_\lambda=\ker(f-\lambda\text{id})$.
+:prop Somme directe ¦ Des sous-espaces propres associés à des valeurs propres distinctes sont en somme directe. Donc au plus $n$ valeurs propres.
+:demo Démonstration ¦ $x_1+\dots+x_k=0$ avec $x_i\in E_{\lambda_i}$. ¦ On applique $\prod_{j\neq i}(f-\lambda_j\text{id})$ : il reste $\prod_{j\neq i}(\lambda_i-\lambda_j)x_i=0$. ¦ Donc $x_i=0$.
+:prop Polynôme caractéristique ¦ $\chi_A=\det(XI-A)=X^n-\text{tr}(A)X^{n-1}+\dots+(-1)^n\det A$. Racines = valeurs propres. $1\leq\dim E_\lambda\leq m_\lambda$.
+## Diagonaliser
+:prop Critères ¦ Diagonalisable $\iff\sum\dim E_\lambda=n\iff\chi$ scindé et $\dim E_\lambda=m_\lambda$. **Suffisant** : $n$ valeurs propres distinctes.
+:meth Pratique ¦ $\chi$, racines, noyaux. $A=PDP^{-1}$, $A^k=PD^kP^{-1}$. Vérifier avec la trace.
+:prop Stabilité ¦ $F$ stable : matrice triangulaire par blocs. Si $fg=gf$, les $E_\lambda(f)$ sont stables par $g$.
+@app
+= Valeurs propres de $\begin{pmatrix}2&1\\1&2\end{pmatrix}$ : la plus grande ? ¦ 3 ¦ $X^2-4X+3$ ¦ $1$ et $3$
+? $\begin{pmatrix}1&1\\0&1\end{pmatrix}$ est… ¦ non diagonalisable ¦ diagonalisable ¦ non inversible ¦ symétrique ¦ $\dim E_1=1$ ¦ Sinon elle serait égale à $I$.
+? 0 est valeur propre de $A$ si et seulement si… ¦ $A$ n'est pas inversible ¦ $A=0$ ¦ $\text{tr}A=0$ ¦ $A$ est nilpotente ¦ Noyau. ¦ $\det A=0$
+= $A\in M_3$ de valeurs propres 1, 2, 5. $\det A$ ? ¦ 10 ¦ Produit. ¦ $10$
+@pb Une matrice à paramètre ¦ $A=J+(a-1)I$ : $a$ sur la diagonale, $1$ ailleurs, taille $n\geq2$.
+- Rang et noyau de $J$ ? ¦ $1$, hyperplan $\sum x_i=0$. ¦ Colonnes égales.
+- Éléments propres de $J$ ? ¦ $0$ (dimension $n-1$) et $n$ (vecteur de uns). ¦ $Ju=nu$
+- Ceux de $A$ ? ¦ $a-1$ ($n-1$) et $a-1+n$ ($1$) : diagonalisable. ¦ Translation.
+- $\det A$ ? ¦ $(a-1)^{n-1}(a+n-1)$. ¦ Produit.
+- $A^k$ ? ¦ $(a-1)^k\left(I-\frac Jn\right)+(a-1+n)^k\frac Jn$. ¦ Projecteurs $\frac Jn$ et $I-\frac Jn$.
+@plus Les nombres qui gouvernent un réseau ¦ Un graphe à $n$ sommets, $A$ sa matrice d'adjacence. ¦ La **théorie spectrale des graphes** : communautés sur les réseaux sociaux, PageRank, et le lien avec la chimie de Hückel.
+- Que compte $\text{tr}(A^3)$ ? ¦ $6$ fois le nombre de triangles. ¦ Chemins fermés de longueur 3.
+- Exprime-la avec les valeurs propres. ¦ $\sum\lambda_i^3$. ¦ $A$ symétrique, diagonalisable.
+- Si le graphe est $d$-régulier, trouve une valeur propre. ¦ $d$, vecteur de uns ; et $|\lambda|\leq d$ pour toutes. ¦ Lignes.
+- Graphe biparti : que dire du spectre ? ¦ Symétrique : si $(x,y)$ est propre pour $\lambda$, $(x,-y)$ l'est pour $-\lambda$. ¦ Blocs $\begin{pmatrix}0&B\\B^T&0\end{pmatrix}$.

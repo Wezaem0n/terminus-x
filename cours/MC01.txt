@@ -1,0 +1,27 @@
+@intro
+Combien de chaleur dégage un litre d'essence ? On pourrait le brûler et mesurer. Mais pour une réaction trop lente, trop dangereuse, ou jamais tentée ? On la calcule, en passant par un autre chemin. Hess l'a compris en 1840 : l'enthalpie se moque du trajet.
+@cours
+## Grandeurs de réaction
+:def État standard ¦ Corps pur ou soluté idéal à $P^0=1$ bar, à la température $T$.
+:def Enthalpie standard de réaction ¦ $\Delta_rH^0=\sum\nu_iH^0_{m,i}$, en kJ/mol. $<0$ : **exothermique**. $>0$ : endothermique. **Ellingham** : constante en $T$ (hors changement d'état).
+:def Formation ¦ $\Delta_fH^0$ : former une mole depuis les corps simples dans leur état de référence. Nulle pour ceux-ci (O₂, N₂, H₂, C graphite).
+:prop Loi de Hess ¦ $\Delta_rH^0=\sum\nu_i\Delta_fH^0_i$.
+:demo Démonstration ¦ $H$ est une fonction d'état : on défait tous les réactifs en corps simples, puis on refait les produits. ¦ Les corps simples s'éliminent, car la réaction est équilibrée.
+## Transferts thermiques
+:prop Isotherme, monobare ¦ $Q=\xi\,\Delta_rH^0$.
+:prop Température de flamme ¦ **Adiabatique** monobare : $\Delta H=0$, donc $\xi\Delta_rH^0+\sum n_iC_{P,i}(T_f-T_i)=0$, somme sur **tout** ce qui est présent à la fin, azote compris.
+@app
+? $\Delta_fH^0(\text O_2)$ vaut… ¦ $0$ ¦ $498$ ¦ $-286$ ¦ dépend de la quantité ¦ Corps simple. ¦ État de référence.
+= $\Delta_fH^0$ : CO₂ −394, H₂O(ℓ) −286, CH₄ −75. Combustion du méthane, en kJ/mol ? ¦ -891 ¦ Hess. ¦ $-394-572+75$
+? Une poche de froid instantanée utilise une réaction… ¦ endothermique ¦ exothermique ¦ nucléaire ¦ isotherme ¦ Elle prend la chaleur. ¦ $\Delta_rH^0>0$
+? Brûler dans l'air plutôt que dans l'O₂ pur donne une flamme… ¦ moins chaude ¦ plus chaude ¦ identique ¦ invisible ¦ L'azote doit être chauffé. ¦ Capacité thermique en plus.
+@pb Flamme de dihydrogène ¦ $\text H_2+\frac12\text O_2\to\text H_2\text O_{(g)}$, $\Delta_rH^0=-242$ kJ/mol. $C_P$ : H₂O(g) $42$, N₂ $33$ J/K/mol (moyennes à haute température). Départ $298$ K.
+- Composition finale dans l'air ($4$ N₂ pour $1$ O₂), par mole de H₂ ? ¦ $1$ mol H₂O, $2$ mol N₂. ¦ Tableau.
+- $T_f$ ? ¦ $298+\frac{242\,000}{42+66}\approx2\,540$ K. ¦ Bilan.
+- Dans l'O₂ pur ? ¦ $298+\frac{242\,000}{42}\approx6\,060$ K. ¦ Sans azote.
+- On mesure environ $3\,100$ K dans O₂. Pourquoi ? ¦ À cette température, l'eau se dissocie (réaction endothermique), et il y a des pertes. ¦ Quelle hypothèse casse ?
+@plus La thermite ¦ $2\,\text{Al}+\text{Fe}_2\text O_3\to\text{Al}_2\text O_3+2\,\text{Fe}$, $\Delta_fH^0$ : Al₂O₃ $-1\,676$, Fe₂O₃ $-824$ kJ/mol. ¦ Elle a longtemps soudé les **rails** : du fer liquide, coulé sur place, sans électricité.
+- $\Delta_rH^0$ ? ¦ $-852$ kJ/mol. ¦ Hess.
+- Le fer fond à $1\,811$ K. Avec $C_P$ total $\approx220$ J/K/mol, température atteinte sans fusion ? ¦ $\approx4\,170$ K : tout fond. ¦ Adiabatique.
+- D'où vient toute cette énergie ? ¦ L'aluminium se lie bien plus fort à l'oxygène que le fer. ¦ Compare les $\Delta_fH^0$.
+- Pourquoi une canette ne brûle-t-elle pas dans l'air ? ¦ Une couche d'alumine étanche la protège, et l'énergie d'activation est grande. ¦ Thermodynamique ou cinétique ?

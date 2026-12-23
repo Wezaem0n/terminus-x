@@ -1,0 +1,28 @@
+@intro
+Dans $\mathbb Z/12\mathbb Z$, l'arithmétique d'une horloge, $3\times4=0$. Dans $\mathbb Z/13\mathbb Z$, jamais. Cette différence sépare un anneau quelconque d'un **corps**, et elle protège les échanges sur Internet.
+@cours
+## Groupes
+:def Ordre ¦ $\langle a\rangle=\{a^k\}$ ; l'ordre de $a$ est le plus petit $d\geq1$ avec $a^d=e$. $a^n=e\iff d\mid n$.
+:prop Lagrange pour les éléments ¦ $G$ fini : l'ordre de tout élément divise $|G|$, donc $a^{|G|}=e$.
+:demo Cas abélien ¦ $x\mapsto ax$ est une bijection de $G$ : $\prod x=\prod(ax)=a^{|G|}\prod x$. ¦ On simplifie.
+:prop Monogènes ¦ Infini : isomorphe à $\mathbb Z$. **Cyclique** d'ordre $n$ : isomorphe à $\mathbb Z/n\mathbb Z$, générateurs $\bar k$ avec $k\wedge n=1$.
+## Anneaux
+:def Idéal ¦ Sous-groupe additif $I$ avec $AI\subset I$. Ceux de $\mathbb Z$ : $n\mathbb Z$. Ceux de $\mathbb K[X]$ : $P\,\mathbb K[X]$.
+:prop $\mathbb Z/n\mathbb Z$ ¦ $\bar k$ inversible $\iff k\wedge n=1$. Corps $\iff n$ premier.
+:prop Chinois ¦ $m\wedge n=1$ : $\mathbb Z/mn\mathbb Z\simeq\mathbb Z/m\mathbb Z\times\mathbb Z/n\mathbb Z$.
+:prop Euler ¦ $\varphi(n)=\text{Card}(\mathbb Z/n\mathbb Z)^\times=n\prod_{p\mid n}\left(1-\frac1p\right)$, et $a\wedge n=1\Rightarrow a^{\varphi(n)}\equiv1\ [n]$.
+@app
+= $\varphi(36)$ ? ¦ 12 ¦ $36\times\frac12\times\frac23$ ¦ $12$
+= Ordre de $\bar2$ dans $(\mathbb Z/7\mathbb Z)^\times$ ? ¦ 3 ¦ $2^3=8$ ¦ $3$
+? Un groupe d'ordre 12 peut contenir un élément d'ordre… ¦ 4 ¦ 5 ¦ 8 ¦ 7 ¦ Diviseurs de 12. ¦ $\mathbb Z/12\mathbb Z$ en a.
+? $\mathbb Z/4\mathbb Z$ et $(\mathbb Z/2\mathbb Z)^2$ sont… ¦ non isomorphes ¦ isomorphes ¦ égaux ¦ infinis ¦ Élément d'ordre 4 ? ¦ 2 et 2 ne sont pas premiers entre eux.
+@pb Racines dans un corps fini ¦ $p$ premier impair, $G=(\mathbb Z/p\mathbb Z)^\times$.
+- Combien de solutions a $x^d=1$ dans $G$, au plus ? ¦ $d$ : polynôme de degré $d$ sur un corps. ¦ Racines.
+- Soit $\psi(d)$ le nombre d'éléments d'ordre $d$. Montre que $\psi(d)=0$ ou $\varphi(d)$. ¦ Si $a$ est d'ordre $d$, $\langle a\rangle$ contient les $d$ solutions de $x^d=1$ ; ses générateurs sont au nombre de $\varphi(d)$. ¦ Où sont les éléments d'ordre $d$ ?
+- On admet $\sum_{d\mid n}\varphi(d)=n$. Conclus. ¦ $\sum_{d\mid p-1}\psi(d)=p-1=\sum\varphi(d)$, donc $\psi=\varphi$ partout : $\psi(p-1)\geq1$, $G$ est cyclique. ¦ Compare les sommes.
+- Trouve un générateur pour $p=7$. ¦ $3$ : $3,2,6,4,5,1$. ¦ Essaie.
+@plus L'échange de clés ¦ Alice et Bob veulent un secret commun en parlant devant tout le monde. $p$ premier, $g$ générateur, publics. ¦ **Diffie et Hellman** (1976) : ton navigateur fait cela à chaque connexion.
+- Alice envoie $g^a$, Bob $g^b$. Quel secret commun ? ¦ $g^{ab}=(g^b)^a=(g^a)^b$. ¦ Puissances.
+- Que doit trouver l'espion ? ¦ $a$ à partir de $g^a$ : le logarithme discret, sans méthode rapide connue pour $p$ énorme. ¦ Inverser l'exponentielle.
+- $p=23,g=5,a=6,b=15$ : secret ? ¦ $5^6\equiv8$, $5^{15}\equiv19$, $19^6\equiv2$. ¦ Modulo 23.
+- Pourquoi choisir $\frac{p-1}2$ premier ? ¦ Sinon $G$ a beaucoup de petits sous-groupes, où l'on résout le problème morceau par morceau (théorème chinois). ¦ Ordres possibles.

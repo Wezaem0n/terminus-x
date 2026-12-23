@@ -1,0 +1,28 @@
+@intro
+L'arithmétique est la seule branche où une question de collégien peut rester ouverte trois siècles. Elle demande peu de cours et beaucoup d'astuce. Et c'est elle qui protège ta carte bleue.
+@cours
+## Diviser
+:prop Division euclidienne ¦ $a=bq+r$, $0\leq r<|b|$, unique ($b\neq0$).
+:prop Sous-groupes de $\mathbb Z$ ¦ Ce sont les $n\mathbb Z$. $a\mathbb Z+b\mathbb Z=(a\wedge b)\mathbb Z$ : d'où **Bézout**.
+:prop Gauss ¦ $a\mid bc$ et $a\wedge b=1\Rightarrow a\mid c$. Conséquence : $a\mid c$, $b\mid c$, $a\wedge b=1\Rightarrow ab\mid c$.
+:prop PPCM ¦ $(a\wedge b)(a\vee b)=|ab|$.
+## Nombres premiers
+:def Valuation ¦ $v_p(n)$ : exposant de $p$ dans $n$. $v_p(ab)=v_p(a)+v_p(b)$, $v_p(a+b)\geq\min$. $a\mid b\iff\forall p,v_p(a)\leq v_p(b)$. PGCD : minimum. PPCM : maximum.
+:prop Fermat ¦ $p$ premier : $a^p\equiv a\ [p]$.
+:demo Par le binôme ¦ $p\mid\binom pk$ pour $1\leq k\leq p-1$, car $k\binom pk=p\binom{p-1}{k-1}$ et $p\wedge k=1$. ¦ Donc $(a+1)^p\equiv a^p+1\ [p]$. ¦ Récurrence sur $a$.
+:meth Équation en congruence ¦ $ax\equiv b\ [n]$ : si $a\wedge n=1$, on multiplie par un inverse de $a$ modulo $n$ (Bézout).
+@app
+= $v_2(24!)$ ? ¦ 22 ¦ $12+6+3+1$ ¦ Legendre.
+= Inverse de 5 modulo 17 (entre 1 et 16) ? ¦ 7 ¦ $5\times7=35$ ¦ $35=2\times17+1$
+? $a\wedge b=1$ entraîne… ¦ $a\wedge b^2=1$ ¦ $a\wedge(a+b)=b$ ¦ $a\vee b=1$ ¦ $a$ ou $b$ est premier ¦ Diviseurs premiers. ¦ Aucun premier commun.
+= Nombre de zéros à la fin de 100! ? ¦ 24 ¦ $v_5$ ¦ $20+4$
+@pb Les nombres de Fermat ¦ $F_n=2^{2^n}+1$.
+- Montre que si $2^m+1$ est premier, $m$ est une puissance de $2$. ¦ $m=ab$ avec $a$ impair $>1$ : $2^b+1$ divise $(2^b)^a+1$. ¦ $x+1\mid x^a+1$
+- Montre que $\prod_{k=0}^{n-1}F_k=F_n-2$. ¦ $F_{n+1}-2=(2^{2^n}-1)(2^{2^n}+1)=(F_n-2)F_n$. ¦ Récurrence.
+- Déduis-en qu'ils sont premiers entre eux deux à deux. ¦ Un diviseur commun divise $2$, or ils sont impairs. ¦ $F_n-F_0\dots F_{n-1}=2$
+- Conclus sur les nombres premiers. ¦ Chacun a un facteur premier nouveau : il y en a une infinité. ¦ Autre preuve d'Euclide.
+@plus Wilson et les carrés ¦ $p$ premier impair. ¦ Un premier est somme de deux carrés si et seulement si il vaut $2$ ou est congru à $1$ modulo $4$ : le théorème des **deux carrés** de Fermat.
+- Montre que $(p-1)!\equiv-1\ [p]$. ¦ Chaque facteur se simplifie avec son inverse, sauf $1$ et $-1$, seuls égaux au leur ($x^2\equiv1$). ¦ Regroupe par paires.
+- Pour $p=4k+1$, montre que $\left((2k)!\right)^2\equiv-1$. ¦ $p-j\equiv-j$ : $(p-1)!\equiv(2k)!\times(-1)^{2k}(2k)!$. ¦ Coupe le produit en deux.
+- Pour $p=4k+3$, montre que $-1$ n'est pas un carré. ¦ Si $x^2\equiv-1$ : $x^{p-1}\equiv(-1)^{2k+1}=-1$, contraire à Fermat. ¦ Élève à la puissance $\frac{p-1}2$.
+- Déduis-en une infinité de premiers $4k+1$. ¦ Tout facteur premier impair $p$ de $(2\,n!)^2+1$ est $>n$ et $-1$ y est un carré. ¦ Imite Euclide.

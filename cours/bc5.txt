@@ -1,0 +1,30 @@
+@intro
+Une cellule de ton œil et une cellule de ton foie ont exactement le même ADN. Même livre, mais pas les mêmes pages ouvertes. En 2006, un chercheur japonais a trouvé comment refermer le livre et recommencer au début.
+@cours
+## Devenir spécialisé
+:def Différenciation ¦ Une cellule acquiert une forme et une fonction. Elle garde tous ses gènes, mais n'en **exprime** qu'une partie, choisie par des facteurs de transcription et par des marques sur l'ADN (**épigénétique**).
+:def Cellule souche ¦ Elle peut se **renouveler** et se **différencier**.
+:prop Du plus au moins de possibilités ¦ **Totipotente** (zygote : tout, placenta compris), **pluripotente** (embryon : tous les tissus), **multipotente** (moelle osseuse : cellules du sang), unipotente.
+## Soigner
+:prop Déjà en usage ¦ La greffe de moelle osseuse traite des leucémies depuis des décennies. La culture de peau aide les grands brûlés.
+:prop Cellules iPS ¦ Shinya Yamanaka (2006, Nobel 2012) reprogramme des cellules adultes avec quatre gènes. Avantages : pas d'embryon, peu de rejet si elles viennent du patient. Risque : des tumeurs.
+## Quand ça déraille
+:def Cancer ¦ Multiplication non contrôlée, après une **accumulation de mutations**. **Oncogènes** : accélérateur bloqué. **Gènes suppresseurs** (p53) : freins cassés.
+:prop Évolution de la tumeur ¦ Elle attire des vaisseaux, échappe au système immunitaire, puis se dissémine : **métastases**.
+:rem Réduire le risque ¦ Tabac, alcool, soleil, papillomavirus (vaccin) : environ $40\,\%$ des cancers seraient évitables.
+@app
+? Un neurone et une cellule de peau de la même personne ont… ¦ le même ADN, mais des gènes exprimés différents ¦ des ADN différents ¦ les mêmes protéines ¦ le même nombre de prolongements ¦ Même livre. ¦ Différenciation.
+? Les cellules souches de la moelle osseuse sont… ¦ multipotentes ¦ totipotentes ¦ des neurones ¦ des cellules cancéreuses ¦ Une seule famille de cellules. ¦ Le sang.
+? Les cellules iPS sont obtenues à partir… ¦ de cellules adultes reprogrammées ¦ d'embryons ¦ de bactéries ¦ de plantes ¦ Yamanaka. ¦ Quatre facteurs.
+? Le gène p53 agit comme… ¦ un frein ¦ un accélérateur ¦ une hormone ¦ un vaisseau ¦ Suppresseur de tumeur. ¦ Muté dans environ la moitié des cancers.
+? Le risque de cancer augmente avec l'âge surtout car… ¦ les mutations s'accumulent ¦ l'ADN disparaît ¦ les cellules grossissent ¦ on mange moins ¦ Plusieurs étapes nécessaires. ¦ Il faut du temps.
+@pb Un tapis roulant dans l'intestin ¦ La paroi de l'intestin se renouvelle en $5$ jours. Des cellules souches, au fond de cryptes, se divisent, et les cellules montent, travaillent puis meurent au sommet.
+- Une cellule souche se divise en deux. Que doivent devenir les filles pour garder la réserve ? ¦ En moyenne, l'une reste souche, l'autre se différencie. ¦ La réserve doit être stable.
+- Que se passe-t-il si les deux restent souches à chaque fois ? ¦ Leur nombre double : croissance exponentielle, une tumeur. ¦ $2^n$
+- La chimiothérapie tue les cellules qui se divisent. Explique trois effets secondaires. ¦ Troubles digestifs, chute des cheveux, baisse des globules : trois tissus à renouvellement rapide. ¦ Quels tissus se divisent beaucoup ?
+- Pourquoi les tumeurs du cœur sont-elles si rares ? ¦ Ses cellules ne se divisent presque plus. ¦ Moins de divisions, moins de mutations.
+@plus Le paradoxe de l'éléphant ¦ Un éléphant a cent fois plus de cellules que nous et vit longtemps. Il devrait avoir énormément de cancers. ¦ C'est le **paradoxe de Peto**. L'oncologie comparée cherche chez l'animal des défenses que nous n'avons pas.
+- Pourquoi cette attente ? ¦ Plus de cellules et de divisions : plus d'occasions de muter. ¦ Raisonne en probabilité.
+- Or moins de $5\,\%$ des éléphants en meurent, contre $20$ à $25\,\%$ des humains. Que suppose-t-on ? ¦ Ils ont de meilleures défenses. ¦ La sélection a agi.
+- On découvre une vingtaine de copies de p53 chez eux, contre une paire chez nous. Quel effet ? ¦ Leurs cellules abîmées se suicident plus vite, avant de devenir dangereuses. ¦ Rôle de p53.
+- Pourquoi la sélection a-t-elle favorisé cela ? ¦ Sans cette défense, un animal aussi grand mourrait avant d'avoir assez de petits. ¦ Qui se reproduit ?

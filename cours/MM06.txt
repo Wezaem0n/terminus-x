@@ -1,0 +1,28 @@
+@intro
+Sur un segment, une fonction continue atteint son maximum. En dimension $n$, qu'est-ce qui remplace le segment ? Les **compacts**. Et qu'est-ce qui remplace le TVI ? La **connexité**. Deux mots, et la moitié des preuves d'existence des maths.
+@cours
+## Continuité
+:prop Séquentielle ¦ $f$ continue en $a$ $\iff$ $x_n\to a\Rightarrow f(x_n)\to f(a)$. L'image **réciproque** d'un ouvert (fermé) par une fonction continue est un ouvert (fermé).
+:prop Applications linéaires ¦ $u$ continue $\iff\exists C,\|u(x)\|\leq C\|x\|$. Norme d'opérateur : $|||u|||=\sup_{\|x\|\leq1}\|u(x)\|$, et $|||uv|||\leq|||u|||\,|||v|||$. En dimension finie, toutes sont continues, comme les polynomiales ($\det$).
+## Compacité
+:def Définition ¦ De toute suite de $K$ on extrait une suite convergente dans $K$.
+:prop Résultat ¦ Compact $\Rightarrow$ fermé borné. **Dimension finie** : réciproque vraie. Un fermé dans un compact est compact.
+:prop Image ¦ $f$ continue, $K$ compact : $f(K)$ compact. Si $f$ est réelle, bornes atteintes. Heine : uniformément continue.
+:demo Image ¦ $y_n=f(x_n)$ avec $x_n\in K$. ¦ $x_{\varphi(n)}\to x\in K$. ¦ $y_{\varphi(n)}\to f(x)\in f(K)$.
+## Connexité par arcs
+:def Définition ¦ Deux points sont reliés par un chemin continu dans $A$. L'image continue est connexe par arcs ; dans $\mathbb R$ : intervalles.
+@app
+? $O_n(\mathbb R)$ est… ¦ compact ¦ ouvert ¦ non borné ¦ connexe ¦ $A^TA=I$ : fermé ; colonnes unitaires. ¦ $\det=\pm1$ : deux morceaux.
+? $GL_n(\mathbb R)$ est… ¦ ouvert ¦ fermé ¦ compact ¦ connexe ¦ $\det^{-1}(\mathbb R^*)$ ¦ Image réciproque d'un ouvert.
+? $GL_n(\mathbb R)$ n'est pas connexe par arcs car… ¦ $\det$ change de signe sans s'annuler ¦ il est ouvert ¦ il est infini ¦ il contient $I$ ¦ TVI sur $\det$. ¦ $\mathbb R^*$ n'est pas un intervalle.
+? La boule unité fermée de $C([0;1])$ pour $\|\cdot\|_\infty$ est… ¦ non compacte ¦ compacte ¦ non fermée ¦ non bornée ¦ Dimension infinie. ¦ Théorème de Riesz.
+@pb Distance à un ensemble ¦ $A\subset E$ non vide, $d(x,A)=\inf_{a\in A}\|x-a\|$.
+- Montre qu'elle est 1-lipschitzienne. ¦ $d(x,A)\leq\|x-y\|+\|y-a\|$, puis inf sur $a$. ¦ Triangle.
+- $d(x,A)=0\iff$ ? ¦ $x\in\bar A$. ¦ Suites.
+- $K$ compact, $F$ fermé disjoints. Montre que $d(K,F)>0$. ¦ $x\mapsto d(x,F)$ est continue, strictement positive, atteint son minimum sur $K$. ¦ Bornes.
+- Faux pour deux fermés ? ¦ $y=0$ et $y=\frac1x$ ($x>0$). ¦ Asymptote.
+@plus Un point fixe pour tout le monde ¦ $K$ compact convexe non vide, $f$ affine continue, $f(K)\subset K$. ¦ Version simple du théorème de **Markov-Kakutani**. En corollaire : toute chaîne de Markov finie a une distribution invariante.
+- Pose $x_n=\frac1n\sum_{k=0}^{n-1}f^k(a)$. Est-elle dans $K$ ? ¦ Oui : barycentre. ¦ Convexité.
+- Calcule $f(x_n)-x_n$. ¦ $\frac{f^n(a)-a}n\to0$ ($K$ borné). ¦ Affine : préserve les barycentres.
+- Conclus. ¦ $x_{\varphi(n)}\to x$, et $f(x)=x$ par continuité. ¦ Compacité.
+- Applique aux chaînes de Markov. ¦ $K$ : lignes de probabilités, $f(\pi)=\pi P$. ¦ Compact ? Convexe ?

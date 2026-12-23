@@ -1,0 +1,30 @@
+@intro
+Un steak, une feuille, un moustique et toi : mêmes briques. Quatre familles de molécules suffisent à construire tout le vivant connu. Apprends-les une fois, et la moitié de la biochimie de première année devient lisible.
+@cours
+## Glucides
+:def Sucres ¦ **Oses** : glucose, fructose ($\text C_6\text H_{12}\text O_6$), ribose. Deux oses : saccharose, lactose. Longues chaînes : **amidon** (réserve des plantes), **glycogène** (réserve animale), **cellulose** (paroi).
+:rem Même brique, autre liaison ¦ Amidon et cellulose sont faits de glucose. On digère l'un, pas l'autre : nos enzymes ne reconnaissent pas la seconde liaison.
+## Lipides
+:def Lipides ¦ Peu solubles dans l'eau. **Triglycérides** : glycérol et trois acides gras, réserve d'énergie ($9$ kcal/g contre $4$ pour les sucres). **Phospholipides** : tête aimant l'eau, deux queues qui la fuient. **Cholestérol**.
+:prop La membrane se forme seule ¦ Dans l'eau, les phospholipides s'assemblent en double couche, queues à l'intérieur. Aucune énergie à fournir.
+## Protéines
+:def Acides aminés ¦ $20$ sortes. Un carbone central porte $\text{NH}_2$, $\text{COOH}$, H et une chaîne variable. Ils s'enchaînent par des **liaisons peptidiques**, en perdant une molécule d'eau.
+:prop Quatre niveaux ¦ Primaire (la séquence), secondaire (hélices, feuillets), tertiaire (forme en 3D), quaternaire (plusieurs chaînes, comme l'hémoglobine). **La forme fait la fonction.** Chaleur ou acide : dénaturation.
+## Acides nucléiques
+:def ADN et ARN ¦ Chaînes de nucléotides : phosphate, sucre, base. ADN : A, T, G, C, double brin. ARN : U à la place de T, simple brin.
+@app
+? L'amidon et la cellulose sont tous deux faits de… ¦ glucose ¦ acides aminés ¦ acides gras ¦ nucléotides ¦ Glucides. ¦ Seule la liaison change.
+= Énergie de 10 g de lipides, en kcal ? ¦ 90 ¦ 9 kcal/g ¦ $10\times9$
+? Un œuf cuit ne redevient pas cru car ses protéines sont… ¦ dénaturées ¦ détruites en atomes ¦ transformées en lipides ¦ gelées ¦ La forme est perdue. ¦ La séquence, elle, est intacte.
+? Une protéine de 101 acides aminés compte combien de liaisons peptidiques ? ¦ 100 ¦ 101 ¦ 102 ¦ 50 ¦ Comme les wagons d'un train. ¦ Une de moins.
+? Les queues des phospholipides sont… ¦ hydrophobes ¦ hydrophiles ¦ chargées ¦ acides ¦ Elles fuient l'eau. ¦ D'où la double couche.
+@pb Un acide aminé change tout ¦ Dans la **drépanocytose**, le 6ᵉ acide aminé d'une chaîne de l'hémoglobine passe de l'acide glutamique (chargé, aime l'eau) à la valine (hydrophobe).
+- Quel niveau de structure est modifié directement ? ¦ Primaire. ¦ La séquence.
+- Pourquoi les molécules se collent-elles entre elles ? ¦ La valine hydrophobe, en surface, se cache de l'eau en se logeant dans une poche d'une molécule voisine. ¦ Que fuit une partie hydrophobe ?
+- Conséquence pour le globule rouge ? ¦ De longues fibres le déforment en faucille : il se bloque dans les petits vaisseaux et se détruit. ¦ Forme et circulation.
+- Les porteurs d'un seul allèle résistent mieux au paludisme. Conséquence évolutive ? ¦ L'allèle reste fréquent là où sévit le paludisme : avantage de l'hétérozygote. ¦ Sélection naturelle.
+@plus Le problème du repliement ¦ Une protéine de $100$ acides aminés, avec $3$ positions possibles par liaison, pourrait prendre $3^{100}$ formes. ¦ Le **paradoxe de Levinthal** (1969). En 2020, l'IA AlphaFold prédit la forme de presque toutes les protéines : Nobel de chimie 2024.
+- Combien cela fait-il ? ¦ Environ $5\times10^{47}$. ¦ $10^{100\log3}$
+- À $10^{13}$ essais par seconde, combien d'années ? ¦ $5\times10^{34}$ s, soit $10^{27}$ ans : bien plus que l'âge de l'Univers. ¦ $3\times10^7$ s par an.
+- Or elle se replie en une seconde ou moins. Qu'en déduire ? ¦ Elle n'essaie pas tout : elle descend une pente d'énergie, chaque bout bien placé guidant la suite. ¦ Comme une bille dans un entonnoir.
+- À quoi sert de connaître la forme ? ¦ À concevoir un médicament qui s'y emboîte. ¦ Clé et serrure.

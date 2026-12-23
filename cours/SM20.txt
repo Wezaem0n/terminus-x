@@ -1,0 +1,29 @@
+@intro
+Jusqu'ici, l'intégrale était « l'aire » et on calculait avec des primitives. Mais pourquoi l'aire existe-t-elle ? Et si on ne connaît pas de primitive ? On découpe en escaliers, et on passe à la limite. C'est aussi la méthode de l'ordinateur.
+@cours
+## Construire
+:def Continuité uniforme ¦ $\forall\varepsilon,\exists\eta,\forall x,y,|x-y|\leq\eta\Rightarrow|f(x)-f(y)|\leq\varepsilon$ : le même $\eta$ partout.
+:prop Heine ¦ Une fonction continue sur un **segment** y est uniformément continue.
+:demo Par l'absurde ¦ Sinon il existe $\varepsilon$ et $x_n-y_n\to0$ avec $|f(x_n)-f(y_n)|>\varepsilon$. ¦ Bolzano-Weierstrass : $x_{\varphi(n)}\to c$, et $y_{\varphi(n)}\to c$ aussi. ¦ Continuité en $c$ : la différence tend vers $0$. Contradiction.
+## Propriétés
+:prop Inégalité triangulaire ¦ $\left|\int_a^bf\right|\leq\int_a^b|f|$ ($a\leq b$). Cauchy-Schwarz : $\left(\int fg\right)^2\leq\int f^2\int g^2$.
+:prop Stricte positivité ¦ $f$ **continue**, $\geq0$ et $\int_a^bf=0$ ($a<b$) : $f=0$.
+:prop Sommes de Riemann ¦ $\frac{b-a}n\sum_{k=0}^{n-1}f\left(a+k\frac{b-a}n\right)\to\int_a^bf$.
+:fig integ
+:prop Taylor ¦ Reste intégral : $f(b)=\sum_{k=0}^n\frac{f^{(k)}(a)}{k!}(b-a)^k+\int_a^b\frac{(b-t)^n}{n!}f^{(n+1)}(t)dt$. Lagrange : reste $\leq M\frac{|b-a|^{n+1}}{(n+1)!}$.
+:rem Trois Taylor ¦ Young : local. Lagrange : majoration globale. Reste intégral : égalité exacte.
+@app
+? $\lim\frac1n\sum_{k=1}^n\cos\frac kn$ ? ¦ $\sin1$ ¦ $0$ ¦ $1$ ¦ $\cos1$ ¦ Riemann. ¦ $\int_0^1\cos$
+? $x\mapsto x^2$ sur $\mathbb R$ est… ¦ non uniformément continue ¦ uniformément continue ¦ non continue ¦ bornée ¦ $x_n=n$, $y_n=n+\frac1n$ ¦ L'écart reste $\geq2$.
+? $f$ continue, $\int_0^1f=0$. Alors $f$… ¦ s'annule au moins une fois ¦ est nulle ¦ est impaire ¦ est positive ¦ Signe constant ? ¦ Sinon l'intégrale serait non nulle.
+= $\lim\sum_{k=1}^n\frac n{n^2+k^2}$, divisée par $\pi$ ? ¦ 0.25 ¦ $\frac1n\sum\frac1{1+(k/n)^2}$ ¦ $\arctan1$
+@pb Riemann-Lebesgue ¦ $f$ de classe $C^1$ sur $[a;b]$, $I_n=\int_a^bf(t)\sin(nt)dt$.
+- Montre que $I_n\to0$. ¦ IPP : $\left|I_n\right|\leq\frac1n\left(|f(a)|+|f(b)|+\int|f'|\right)$. ¦ Dérive $f$.
+- Interprète. ¦ Une oscillation rapide compense les aires. ¦ Dessine.
+- Étends à $f$ en escalier. ¦ Sur chaque marche, l'intégrale est $O\left(\frac1n\right)$. ¦ Constante par morceaux.
+- Et à $f$ continue ? ¦ On l'approche à $\varepsilon$ près par un escalier (Heine) : $|I_n|\leq\varepsilon(b-a)+\varepsilon$ pour $n$ grand. ¦ Approximation.
+@plus $\pi$ est irrationnel ¦ On suppose $\pi=\frac ab$, et $P_n(x)=\frac{x^n(a-bx)^n}{n!}$, $I_n=\int_0^\pi P_n(x)\sin x\,dx$. ¦ La preuve d'**Ivan Niven** (1947) tient en une page. Celle de Lambert (1761) utilisait des fractions continues.
+- Montre que $0<I_n$ et $I_n\to0$. ¦ $0<P_n\leq\frac{(\pi a)^n}{n!}\to0$ sur $]0;\pi[$. ¦ Factorielle.
+- Montre que $P_n^{(k)}(0)$ est entier pour tout $k$. ¦ Nul pour $k<n$. Pour $k\geq n$, coefficient entier fois $\frac{k!}{n!}$. ¦ Développe.
+- Et en $\pi$ ? ¦ $P_n(\pi-x)=P_n(x)$ : pareil au signe près. ¦ Symétrie.
+- Conclus. ¦ IPP successives : $I_n=\sum(-1)^k\left[P_n^{(2k)}(0)+P_n^{(2k)}(\pi)\right]$, entier. Un entier strictement entre $0$ et $1$ : absurde. ¦ Primitives de $\sin$.

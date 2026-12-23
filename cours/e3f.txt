@@ -1,0 +1,30 @@
+@intro
+En 1950, cinq ans après la guerre, un ministre français propose de mettre en commun le charbon et l'acier, c'est-à-dire de quoi fabriquer des canons. L'idée de Schuman : rendre la guerre « non seulement impensable, mais matériellement impossible ». L'économie comme arme de paix.
+@cours
+## Une construction par étapes
+:prop Chronologie ¦ CECA (1951), CEE et Euratom (Rome, 1957), union douanière (1968), SME (1979), Acte unique (1986), **Maastricht** (1992), euro (1999), élargissement de 2004, Lisbonne (2007), Brexit (2020). $27$ membres.
+:prop Deux logiques ¦ **Fédérale** (Monnet, institutions communes) et **intergouvernementale** (de Gaulle, États souverains). Effet d'engrenage : *spillover*.
+## L'Union économique et monétaire
+:def Triangle d'incompatibilité (Mundell) ¦ On ne peut pas avoir à la fois changes fixes, libre circulation des capitaux et politique monétaire autonome. L'euro abandonne la troisième.
+:def Zone monétaire optimale ¦ Critères : mobilité du travail (Mundell), ouverture (McKinnon), diversification (Kenen), budget commun. La zone euro ne les remplit qu'en partie.
+:prop La crise de 2010–2012 ¦ Déficits cachés, bulles, écarts de taux, cercle vicieux entre banques et États. Réponses : MES, « quoi qu'il en coûte » de Draghi (2012), union bancaire.
+## Politiques communes
+:prop Budget ¦ Environ $1\,\%$ du revenu de l'Union : PAC et cohésion en tête. **Next Generation EU** : $750$ Md€ (prix de 2018), dette commune.
+:prop Concurrence, commerce, climat ¦ Compétences fortes de la Commission. Pacte vert, règlements numériques (RGPD, DMA).
+:rem Europe sociale ¦ Surtout nationale. Risque de **concurrence fiscale et sociale** ; avancées : travail détaché, directive sur les salaires minimums (2022).
+@app
+? Dans le triangle de Mundell, la zone euro a renoncé… ¦ à la politique monétaire nationale ¦ à la libre circulation des capitaux ¦ aux changes fixes ¦ au budget ¦ Monnaie unique. ¦ Change irrévocablement fixe et capitaux libres.
+? Le premier traité européen de 1951 porte sur… ¦ le charbon et l'acier ¦ l'agriculture ¦ la monnaie ¦ l'armée ¦ CECA. ¦ Industries de guerre.
+? Le budget de l'UE représente environ… ¦ 1 % de son revenu ¦ 10 % ¦ 25 % ¦ 50 % ¦ Très petit. ¦ Contre environ 20 % pour le budget fédéral américain.
+? « Whatever it takes » (2012) est une phrase de… ¦ Mario Draghi ¦ Jacques Delors ¦ Jean Monnet ¦ Angela Merkel ¦ Président de la BCE. ¦ Elle a suffi à faire baisser les taux.
+? Une fiscalité très basse pour attirer les entreprises des voisins est… ¦ de la concurrence fiscale ¦ du protectionnisme ¦ une dévaluation ¦ une aide sociale ¦ Impôt sur les sociétés. ¦ Taux minimum mondial de 15 % depuis 2024.
+@pb Dette et boule de neige ¦ Ratio de dette : $\Delta d=(r-g)d-s$, avec $r$ le taux d'intérêt, $g$ la croissance (nominaux), $s$ le solde primaire en part de PIB.
+- $d=120\,\%$, $r=6\,\%$, $g=1\,\%$, $s=0$. Évolution annuelle ? ¦ $+6$ points de PIB par an. ¦ $0{,}05\times120$
+- Quel excédent primaire stabilise la dette ? ¦ $6\,\%$ du PIB : politiquement très dur. ¦ $\Delta d=0$
+- La rigueur fait tomber $g$ à $-3\,\%$. Conséquence ? ¦ Il faut $0{,}09\times120=10{,}8\,\%$ : la dette grimpe malgré l'effort. C'est ce qu'a vécu la Grèce. ¦ Le dénominateur baisse.
+- $r$ tombe à $2\,\%$ grâce à la BCE, $g=2\,\%$. Et maintenant ? ¦ Dette stable sans excédent : crédibilité et croissance comptent autant que l'effort. ¦ $r=g$
+@plus Les anticipations autoréalisatrices ¦ Un pays peut rembourser si son taux est de $3\,\%$, pas s'il est de $9\,\%$. ¦ Le modèle à **équilibres multiples** (Maurice Obstfeld, Paul De Grauwe) explique la puissance d'une simple phrase.
+- Les investisseurs croient qu'il paiera. Quel taux demandent-ils ? ¦ $3\,\%$, et il paie : ils avaient raison. ¦ Boucle 1.
+- Ils prennent peur ? ¦ $9\,\%$, il fait défaut : ils avaient raison aussi. ¦ Boucle 2.
+- Pourquoi un pays avec sa propre monnaie est-il moins exposé ? ¦ Sa banque centrale peut toujours acheter sa dette : pas de panique sur le défaut. ¦ Prêteur en dernier ressort.
+- Pourquoi la phrase de Draghi a-t-elle suffi, presque sans dépenser ? ¦ Elle a fait disparaître le mauvais équilibre : plus personne n'avait intérêt à paniquer. ¦ Qui parierait contre une banque centrale ?

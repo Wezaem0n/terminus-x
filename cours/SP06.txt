@@ -1,0 +1,30 @@
+@intro
+Dans un stade, la ola fait le tour sans que personne ne quitte sa place. Une onde transporte un **signal**, pas de la matière. Et quand deux ondes se croisent, elles s'additionnent, parfois jusqu'au silence.
+@cours
+## Propagation
+:prop Onde progressive ¦ Sans déformation, vers $+x$ : $s(x,t)=f\left(t-\frac xc\right)$ ou $g(x-ct)$.
+:prop Sinusoïdale ¦ $A\cos(\omega t-kx+\varphi)$, $k=\frac{2\pi}\lambda$, $\lambda=cT$. Déphasage entre deux points : $\Delta\varphi=k\Delta x$.
+:fig onde
+:def Dispersif ¦ La vitesse de phase $v_\varphi=\frac\omega k$ dépend de la fréquence : un signal non sinusoïdal se déforme. Prisme, vagues au large.
+:rem Vitesses ¦ Son dans l'air $340$ m/s, dans l'eau $1\,500$, corde $\sqrt{\frac T\mu}$.
+## Interférences
+:prop Amplitude résultante ¦ Synchrones : $A^2=A_1^2+A_2^2+2A_1A_2\cos\Delta\varphi$. Lumière, intensités égales : $I=2I_0(1+\cos\Delta\varphi)$ (**Fresnel**).
+:prop Conditions ¦ $\delta=k\lambda$ : constructives. $\delta=\left(k+\frac12\right)\lambda$ : destructives.
+:prop Trous d'Young ¦ $\delta=\frac{nax}D$, interfrange $i=\frac{\lambda_0D}{na}$.
+:demo Démonstration ¦ $S_1M^2-S_2M^2=\left(x+\frac a2\right)^2-\left(x-\frac a2\right)^2=2ax$. ¦ $S_1M+S_2M\approx2D$, donc $S_1M-S_2M\approx\frac{ax}D$.
+@app
+= $f=170$ Hz dans l'air. $\lambda$, en m ? ¦ 2 ¦ $\frac cf$ ¦ $\frac{340}{170}$
+? Deux points distants de $\frac\lambda2$ vibrent… ¦ en opposition de phase ¦ en phase ¦ en quadrature ¦ indépendamment ¦ $\Delta\varphi=\pi$ ¦ L'un en haut, l'autre en bas.
+= Amplitudes 3 et 4 en quadrature. Résultante ? ¦ 5 ¦ $\cos\frac\pi2=0$ ¦ $5$
+? On plonge les trous d'Young dans l'eau. L'interfrange… ¦ diminue ¦ augmente ¦ ne change pas ¦ s'annule ¦ $\lambda$ plus petite. ¦ $\frac i{1{,}33}$
+@pb Deux haut-parleurs ¦ Distants de $a=2{,}0$ m, en phase, $f=850$ Hz, $c=340$ m/s. On marche sur une ligne parallèle, à $D=10$ m.
+- $\lambda$ ? ¦ $0{,}40$ m. ¦ $\frac cf$
+- Premier minimum sonore ? ¦ $\frac{ax}D=\frac\lambda2$ : $x=1{,}0$ m. ¦ Destructif.
+- Distance entre deux maximums ? ¦ $2{,}0$ m. ¦ $\frac{\lambda D}a$
+- On inverse les fils d'un haut-parleur. Effet ? ¦ Maximums et minimums s'échangent : silence au centre, basses très affaiblies. ¦ Déphasage $\pi$.
+- Pourquoi l'entend-on rarement dans un salon ? ¦ Les réflexions sur les murs brouillent, et la musique contient beaucoup de fréquences. ¦ Deux sources seulement ?
+@plus Voir l'invisible à $10^{-18}$ m près ¦ LIGO compare deux bras de $4$ km avec un laser ($\lambda=1\,064$ nm). Une onde gravitationnelle les allonge de $h L$, $h\sim10^{-21}$. ¦ Première détection le 14 septembre 2015, Nobel 2017 : deux trous noirs de $36$ et $29$ masses solaires.
+- Variation de longueur ? ¦ $4\times10^{-18}$ m : mille fois moins qu'un proton. ¦ Multiplie.
+- Les bras contiennent des cavités : environ $300$ allers-retours. Déphasage ? ¦ $\frac{2\pi}\lambda\times2\times300\times4\times10^{-18}\approx1{,}4\times10^{-8}$ rad. ¦ $k\delta$
+- Pourquoi deux détecteurs à $3\,000$ km ? ¦ Un camion n'en secoue qu'un. Le retard ($\leq10$ ms) donne la direction. ¦ Bruit local.
+- Fusion : $3$ masses solaires disparaissent. Énergie ? ¦ $3\times2\times10^{30}\times9\times10^{16}\approx5\times10^{47}$ J, en une fraction de seconde. ¦ $mc^2$

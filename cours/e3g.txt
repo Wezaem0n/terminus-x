@@ -1,0 +1,30 @@
+@intro
+En novembre 1923, un pain coûte $200$ milliards de marks à Berlin. Les gens se chauffent avec des billets : c'est moins cher que le bois. À l'opposé, au Japon, les prix ont stagné ou baissé pendant vingt ans, et ce n'était pas une bonne nouvelle.
+@cours
+## L'inflation
+:def Mesure ¦ Hausse générale et durable des prix, mesurée par l'indice des prix à la consommation. **Désinflation** : elle ralentit. **Déflation** : les prix baissent.
+:prop Causes ¦ **Demande** excessive, **coûts** (salaires, énergie), **monnaie** ($MV=PY$ : « l'inflation est partout et toujours un phénomène monétaire », Friedman), structures (marges, indexation).
+:prop Effets ¦ Elle allège les dettes à taux fixe, ampute l'épargne et les revenus fixes, brouille les prix. La **déflation** alourdit les dettes (Fisher) et fait repousser les achats.
+## La courbe de Phillips
+:prop 1958 ¦ Relation décroissante entre chômage et hausse des salaires. Samuelson et Solow y voient un **menu** pour l'État.
+:prop La critique de Friedman (1968) ¦ À long terme, les agents anticipent l'inflation : la courbe devient **verticale** au taux de **chômage naturel**. $\pi=\pi^e-\alpha(u-u_n)$.
+:prop Stagflation ¦ Années 1970 : inflation et chômage ensemble. Lucas : avec des **anticipations rationnelles**, seule la surprise agit. D'où l'importance de la **crédibilité** (Kydland et Prescott).
+## Expliquer le chômage
+:prop Salaires rigides ¦ Salaire d'efficience (Shapiro-Stiglitz), insiders-outsiders (Lindbeck-Snower), contrats implicites. **Appariement** : courbe de Beveridge (Mortensen, Pissarides). **Hystérèse** : le chômage durable en crée.
+@app
+? Passer de 8 % à 3 % d'inflation est une… ¦ désinflation ¦ déflation ¦ stagflation ¦ hyperinflation ¦ Les prix montent encore. ¦ Moins vite.
+? Une inflation imprévue avantage… ¦ les emprunteurs à taux fixe ¦ les prêteurs ¦ les retraités non indexés ¦ les détenteurs de billets ¦ La dette perd de sa valeur. ¦ Taux réel plus faible.
+= Taux nominal 5 %, inflation 3 %. Taux réel approché, en % ? ¦ 2 ¦ Fisher. ¦ $5-3$
+? Selon Friedman, à long terme la courbe de Phillips est… ¦ verticale ¦ horizontale ¦ décroissante ¦ croissante ¦ Pas d'arbitrage durable. ¦ Chômage naturel.
+? L'hystérèse signifie que… ¦ une récession peut augmenter durablement le chômage ¦ le chômage est cyclique ¦ les prix sont rigides ¦ l'inflation est nulle ¦ Les chômeurs perdent leurs compétences. ¦ L'effet survit à la cause.
+@pb Le piège de l'accélération ¦ $\pi=\pi^e-2(u-5)$, en %, et $\pi^e$ est l'inflation de l'année précédente. Au départ $\pi=2$, $u=5$.
+- Le gouvernement maintient $u=4$. Inflation les trois années suivantes ? ¦ $4$, $6$, $8\,\%$. ¦ $+2$ chaque année.
+- Que faut-il pour garder $u=4$ ? ¦ Une inflation toujours plus forte. ¦ Surprise permanente.
+- On veut revenir de $8$ à $2\,\%$. Combien d'années avec $u=6$ ? ¦ $3$ ans. ¦ $-2$ par an.
+- Calcule le « ratio de sacrifice ». ¦ $3$ points-années de chômage pour $6$ points d'inflation : $0{,}5$. ¦ Division.
+- Comment réduire ce coût ? ¦ Une banque centrale crédible : si $\pi^e$ tombe tout de suite à $2\,\%$, aucun chômage supplémentaire n'est nécessaire. ¦ Agis sur $\pi^e$.
+@plus Arrêter une hyperinflation en une nuit ¦ Le 15 novembre 1923, l'Allemagne échange $1\,000$ milliards de marks contre un *Rentenmark*. Les prix se stabilisent aussitôt. ¦ Thomas **Sargent** (Nobel 2011) y voit la preuve du rôle des anticipations et du budget de l'État.
+- Pourquoi changer le nom ne suffit-il pas ? ¦ Si l'État continue d'imprimer pour payer ses dépenses, tout recommence. ¦ Quelle est la source ?
+- Qu'a-t-on fait en plus ? ¦ Limité strictement l'émission, réduit les dépenses, renégocié les réparations. ¦ Budget.
+- Pourquoi l'effet a-t-il été immédiat ? ¦ Chacun a cru au changement de régime et a cessé de se débarrasser de ses billets. ¦ Vitesse de la monnaie.
+- Quelle différence avec la désinflation de Volcker (1979–1982), très coûteuse ? ¦ L'inflation y était plus modérée, inscrite dans des contrats longs, et la banque centrale devait encore prouver son sérieux. ¦ Contrats et crédibilité.

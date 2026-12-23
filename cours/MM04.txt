@@ -1,0 +1,29 @@
+@intro
+Toutes les matrices ne se diagonalisent pas. Mais **toutes** vérifient une équation polynomiale, et cette équation dit presque tout d'elles. Au lieu de chercher des vecteurs, on factorise un polynôme : bienvenue dans l'outil préféré des oraux de l'X.
+@cours
+## Polynômes d'endomorphismes
+:def Définition ¦ $P(f)=\sum a_kf^k$. $PQ(f)=P(f)\circ Q(f)$. **Polynôme minimal** $\pi_f$ : générateur unitaire de l'idéal annulateur. Ses racines sont exactement les valeurs propres.
+:prop Annulateur ¦ Si $P(f)=0$, toute valeur propre est racine de $P$. Réciproque fausse.
+:prop Lemme des noyaux ¦ $P=P_1\dots P_k$ deux à deux premiers entre eux : $\ker P(f)=\bigoplus\ker P_i(f)$.
+:demo Deux facteurs ¦ Bézout : $UP_1+VP_2=1$, donc $x=UP_1(f)(x)+VP_2(f)(x)$. ¦ Si $P(f)(x)=0$, le premier terme est dans $\ker P_2(f)$, le second dans $\ker P_1(f)$. ¦ Si $x$ est dans les deux noyaux, $x=0$.
+:prop Diagonalisabilité ¦ $f$ diagonalisable $\iff$ annulé par un polynôme **scindé à racines simples** $\iff\pi_f$ l'est. Conséquence : la restriction à un stable l'est aussi.
+:prop Cayley-Hamilton ¦ $\chi_f(f)=0$ : $\pi_f\mid\chi_f$.
+## Trigonaliser
+:prop Résultat ¦ Trigonalisable $\iff\chi$ scindé. Toujours sur $\mathbb C$.
+:prop Nilpotents ¦ $f^k=0$ ; indice $\leq n$ ; $\chi=X^n$ ; seule valeur propre $0$.
+:prop Sous-espaces caractéristiques ¦ $F_\lambda=\ker(f-\lambda\text{id})^{m_\lambda}$, $E=\bigoplus F_\lambda$, $\dim F_\lambda=m_\lambda$. Matrice semblable à des blocs $\lambda I+N$.
+@app
+? $A^2=I$, $A\in M_n(\mathbb R)$. Alors $A$ est… ¦ diagonalisable ¦ égale à $\pm I$ ¦ nilpotente ¦ non inversible ¦ $X^2-1$ ¦ Scindé à racines simples.
+? $A^2=-I$ dans $M_n(\mathbb R)$ entraîne… ¦ $n$ pair ¦ $A$ diagonalisable sur $\mathbb R$ ¦ $n$ impair ¦ $A=iI$ ¦ $\det(A)^2=(-1)^n$ ¦ Pas de valeur propre réelle.
+= $N$ nilpotente $5\times5$. $\det(I+N)$ ? ¦ 1 ¦ Trigonalise. ¦ $1^5$
+? $A$ diagonalisable et nilpotente : ¦ $A=0$ ¦ $A=I$ ¦ impossible ¦ $A$ inversible ¦ $D$ nulle. ¦ Valeurs propres nulles.
+@pb Racine carrée d'une matrice ¦ On cherche $X$ avec $X^2=A$.
+- $A=\text{diag}(1,4)$, combien de solutions ? ¦ $X$ commute avec $A$, donc diagonale : $4$. ¦ $XA=X^3=AX$
+- $A=\begin{pmatrix}0&1\\0&0\end{pmatrix}$ ? ¦ $X^4=0$ donc $X^2=0$ (indice $\leq2$) : aucune. ¦ Nilpotence.
+- $A=I_2$ dans $M_2(\mathbb R)$ ? ¦ Une infinité : toutes les symétries. ¦ $X^2-1$
+- $A=I+N$, $N$ nilpotente ? ¦ Le DL de $\sqrt{1+x}$ donne un polynôme $P$ tel que $P(N)^2=I+N$, les puissances s'arrêtant. ¦ Tronque.
+@plus Dunford et l'art de séparer ¦ $A\in M_n(\mathbb C)$. ¦ **Décomposition de Dunford** : $A=D+N$, $D$ diagonalisable, $N$ nilpotente, $DN=ND$, de façon unique. Elle rend l'exponentielle de matrice calculable.
+- Construis $D$. ¦ $\lambda\,\text{id}$ sur chaque $F_\lambda$. ¦ Sous-espaces caractéristiques.
+- Pourquoi $N=A-D$ est-elle nilpotente et commute-t-elle ? ¦ Sur $F_\lambda$, $N=A-\lambda I$ est nilpotente, et $D$ est une homothétie. ¦ Bloc par bloc.
+- $\begin{pmatrix}1&1\\0&2\end{pmatrix}$ : $D=\text{diag}(1,2)$ et $N=\begin{pmatrix}0&1\\0&0\end{pmatrix}$ ? ¦ Non : elles ne commutent pas. La matrice est diagonalisable, donc $D=A$, $N=0$. ¦ Piège classique.
+- Calcule $A^k$ en général. ¦ $\sum_{j<n}\binom kjD^{k-j}N^j$. ¦ Binôme.

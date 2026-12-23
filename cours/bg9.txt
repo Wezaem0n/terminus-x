@@ -1,0 +1,31 @@
+@intro
+Tu portes à peu près autant de bactéries que de cellules humaines. La plupart t'aident. Quelques-unes tuent, et certaines ont appris à résister à nos meilleures armes. Voici le match, et pourquoi on doit finir une ordonnance.
+@cours
+## Deux mondes
+:def Bactérie ¦ Cellule sans noyau (procaryote), de l'ordre de $1$ µm. Paroi, membrane, ADN circulaire, ribosomes, parfois un **plasmide** (petit ADN supplémentaire). Elle se divise seule, parfois en $20$ minutes.
+:def Virus ¦ Pas une cellule : du matériel génétique (ADN ou ARN) dans une coque de protéines, parfois avec une enveloppe. Environ $100$ nm. Il ne se multiplie qu'à l'intérieur d'une cellule.
+:rem Amies ou ennemies ¦ Le **microbiote** digère, fabrique des vitamines et occupe la place. Une bactérie qui provoque une maladie est dite pathogène.
+## Les antibiotiques
+:prop Cibler ce que l'humain n'a pas ¦ La pénicilline bloque la construction de la **paroi**. D'autres visent les ribosomes bactériens ou la copie de l'ADN.
+:rem Inutiles contre les virus ¦ Un virus n'a ni paroi ni ribosome. Contre la grippe : vaccin et antiviraux.
+## La résistance
+:prop Mutation puis sélection ¦ La mutation existe **avant** le traitement, au hasard. L'antibiotique tue les sensibles et laisse la place aux résistantes. Les plasmides font passer la résistance d'une bactérie à l'autre.
+:rem Que faire ¦ Pas d'antibiotique sans prescription, respecter la durée prescrite, hygiène, moins d'usage dans les élevages.
+## Épidémies
+:def $R_0$ ¦ Nombre moyen de personnes infectées par un malade dans une population non protégée. $R_0>1$ : l'épidémie grandit. Il faut protéger une part $1-\frac1{R_0}$ pour l'arrêter.
+@app
+? Un antibiotique est utile contre… ¦ une angine bactérienne ¦ la grippe ¦ un rhume ¦ la varicelle ¦ Bactérie ou virus ? ¦ Les trois autres sont des virus.
+? La pénicilline n'attaque pas nos cellules car elles n'ont pas de… ¦ paroi ¦ membrane ¦ ribosomes ¦ ADN ¦ Sa cible. ¦ Nos cellules n'ont qu'une membrane.
+? Les bactéries résistantes apparaissent parce que… ¦ des mutants existaient déjà et ont été sélectionnés ¦ l'antibiotique les a rendues fortes exprès ¦ elles se sont habituées ¦ le malade est devenu résistant ¦ Darwin. ¦ La mutation précède le tri.
+= Une bactérie se divise toutes les 20 min. Combien après 2 h ? ¦ 64 ¦ 6 divisions. ¦ $2^6$
+= $R_0=5$. Part à protéger, en % ? ¦ 80 ¦ $1-\frac15$ ¦ $80\,\%$
+@pb Un antibiogramme ¦ Sur une boîte de culture, quatre pastilles d'antibiotiques. Diamètres sans bactéries : A $30$ mm, B $0$, C $12$, D $22$. Seuil de sensibilité : $20$ mm pour tous (simplifié).
+- Que signifie un grand cercle vide ? ¦ L'antibiotique a diffusé et tué ou bloqué les bactéries. ¦ Pourquoi n'y a-t-il rien ?
+- À quels antibiotiques la souche est-elle sensible ? ¦ A et D. ¦ Compare au seuil.
+- Quelques colonies poussent dans le cercle de A. Interprète. ¦ Des mutants résistants à A. ¦ Qui survit ?
+- Un traitement combine parfois deux antibiotiques. Pourquoi ? ¦ Si une bactérie sur $10^8$ résiste à A et une sur $10^8$ à D, une sur $10^{16}$ résiste aux deux. ¦ Probabilités indépendantes.
+@plus Prouver que la mutation vient avant ¦ En 1943, Luria et Delbrück font pousser des bactéries dans des tubes séparés, puis les exposent à un virus tueur et comptent les survivantes. ¦ Le **test de fluctuation** (Nobel 1969) : une variance suffit à trancher une question sur l'évolution.
+- Si l'exposition **provoquait** la résistance, qu'attendrait-on d'un tube à l'autre ? ¦ Des nombres voisins, comme pour un tirage avec la même petite probabilité partout. ¦ Même traitement, même chance.
+- Si elle apparaît au hasard pendant la croissance ? ¦ Une mutation précoce donne une immense famille, une tardive presque rien : nombres très différents. ¦ Pense à un arbre généalogique.
+- Ils trouvent $1,0,3,0,107,0,5$… Conclus. ¦ Énorme dispersion : mutations antérieures à l'exposition. ¦ Compare aux deux prédictions.
+- Quelle leçon pour les hôpitaux ? ¦ On ne peut pas empêcher les mutations, seulement éviter de les sélectionner. ¦ Sur quoi peut-on agir ?

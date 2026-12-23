@@ -1,0 +1,29 @@
+@intro
+Tu as commencé avec un diamètre de $0{,}1$ mm, une seule cellule. Neuf mois plus tard, tu en avais plus de mille milliards, chacune à sa place. Aucun architecte sur le chantier : seulement des cellules qui se parlent.
+@cours
+## Avant la rencontre
+:prop Gamètes ¦ **Spermatozoïdes** : produits en continu à partir de la puberté, des millions par jour. **Ovocytes** : stock formé avant la naissance, un seul libéré par cycle en général. Chacun a $23$ chromosomes.
+:prop Le cycle ¦ Environ $28$ jours. **Phase folliculaire** : un follicule grandit et produit des œstrogènes. **Ovulation** : pic de **LH**. **Phase lutéale** : le corps jaune produit la progestérone, qui prépare l'utérus. Sans grossesse, elle chute : règles.
+:rem La pilule ¦ Œstrogènes et progestérone de synthèse freinent l'hypophyse : pas de pic de LH, pas d'ovulation.
+## De une à mille milliards
+:prop Fécondation ¦ Dans la trompe. Un seul spermatozoïde entre, $23+23=46$ chromosomes.
+:prop Étapes ¦ Zygote, morula, **blastocyste** qui s'implante vers le 7ᵉ jour. À la 3ᵉ semaine, trois feuillets : **ectoderme** (peau, système nerveux), **mésoderme** (muscles, os, sang), **endoderme** (tube digestif, poumons).
+:rem Organogenèse ¦ Le cœur bat dès la 4ᵉ semaine environ. Les organes se forment avant la fin du 2ᵉ mois : c'est la période la plus sensible à l'alcool, aux médicaments et aux infections.
+## Le placenta
+:prop Échanges sans mélange ¦ Les deux sangs se frôlent sans se mélanger. Passent : O₂, nutriments, anticorps, mais aussi alcool, nicotine et certains virus.
+@app
+? L'ovulation est déclenchée par un pic de… ¦ LH ¦ progestérone ¦ insuline ¦ testostérone ¦ Hormone de l'hypophyse. ¦ Vers le milieu du cycle.
+? Le système nerveux vient de… ¦ l'ectoderme ¦ l'endoderme ¦ le mésoderme ¦ le placenta ¦ Même origine que la peau. ¦ Surprenant mais vrai.
+? Le sexe chromosomique dépend… ¦ du spermatozoïde ¦ de l'ovocyte ¦ de la température ¦ de l'âge de la mère ¦ X ou Y. ¦ L'ovocyte apporte toujours un X.
+? Le placenta laisse passer… ¦ l'alcool ¦ les globules rouges de la mère ¦ tout ¦ rien ¦ Petite molécule. ¦ Aucune dose connue comme sûre pendant la grossesse.
+= Combien de cellules après 5 divisions du zygote ? ¦ 32 ¦ $2^5$ ¦ $32$
+@pb Le test de grossesse ¦ Dès l'implantation, l'embryon produit l'hormone **hCG**. Sa concentration double environ tous les $2$ jours au début. Un test détecte $25$ UI/L.
+- Le jour 10, elle vaut $5$ UI/L. Quand le test devient-il positif ? ¦ $5\to10\to20\to40$ : entre $4$ et $6$ jours plus tard ($2\log_25\approx4{,}6$). ¦ Doublements.
+- Pourquoi un test trop précoce est-il souvent faussement négatif ? ¦ L'hormone est là, mais sous le seuil. ¦ Seuil de détection.
+- La hCG maintient le corps jaune. Quel est l'intérêt ? ¦ La progestérone reste élevée, il n'y a pas de règles : l'embryon reste implanté. ¦ Que provoque la chute de progestérone ?
+- Comment le test fonctionne-t-il ? ¦ Des anticorps fixés sur la bandelette reconnaissent la hCG et entraînent un colorant. ¦ Chapitre immunité.
+@plus Pourquoi ton cœur est à gauche ¦ Au départ, l'embryon est symétrique. Comment choisit-il un côté ? ¦ La **brisure de symétrie** : une notion de physique au cœur du vivant. Alan Turing lui a consacré son dernier grand article, en 1952.
+- Dans l'embryon, de minuscules cils tournent tous dans le même sens. Quel effet ? ¦ Ils poussent le liquide vers la gauche. ¦ Comme des ventilateurs penchés.
+- Comment ce courant devient-il une information ? ¦ Il active des gènes d'un seul côté. ¦ Que ressentent les cellules ?
+- Que se passe-t-il si les cils ne bougent pas ? ¦ Le côté se décide au hasard : la moitié des personnes concernées ont les organes inversés. ¦ Pile ou face.
+- Pourquoi ces personnes ont-elles souvent des bronchites ? ¦ Leurs cils bronchiques ne bougent pas non plus : c'est le syndrome de Kartagener. ¦ Où trouve-t-on d'autres cils ?

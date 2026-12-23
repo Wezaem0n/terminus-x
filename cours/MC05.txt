@@ -1,0 +1,29 @@
+@intro
+La batterie de ton téléphone vieillit, chauffe, et tient moins bien par temps froid. Une voiture électrique récupère de l'énergie en descendant. Tout se lit sur deux courbes intensité-potentiel qu'on fait glisser l'une vers l'autre, ou qu'on écarte.
+@cours
+## Pile
+:prop Résultat ¦ Tension à vide $e=E_c-E_a$. En débit : $U=e-|\eta_a|-|\eta_c|-rI$. La réaction spontanée libère au plus $nFe$ par mole.
+:prop Capacité ¦ $Q=nF\xi_{max}$, en A·h ($1$ A·h $=3\,600$ C). Énergie massique : Pb $40$, Li-ion $250$ W·h/kg.
+## Électrolyse
+:prop Résultat ¦ On impose $U>E_a-E_c+\eta_a+|\eta_c|+rI$ : au-delà du **seuil**.
+:prop Qui réagit ? ¦ Anode : l'oxydation de plus **bas** potentiel (surpotentiel compris). Cathode : la réduction de plus **haut** potentiel. La cinétique peut inverser l'ordre thermodynamique : on fait du zinc dans l'eau grâce au surpotentiel de H₂.
+:def Rendement faradique ¦ Part du courant qui sert la réaction voulue : $m=\eta_F\frac{MIt}{nF}$.
+## Accumulateur
+:prop Résultat ¦ Recharge : on inverse le courant, l'anode devient cathode. Il faut des réactions renversables et des produits qui restent en place.
+:rem Li-ion ¦ Li⁺ fait la navette entre graphite et oxyde : « chaise à bascule ». Nobel 2019 (Goodenough, Whittingham, Yoshino).
+@app
+= Pile de 2 A·h, débit 0,5 A. Durée, en h ? ¦ 4 ¦ $\frac QI$ ¦ $4$
+? En charge, la tension aux bornes est… ¦ supérieure à la tension à vide ¦ inférieure ¦ égale ¦ nulle ¦ Surtensions et $rI$. ¦ D'où un rendement $<1$.
+? Au froid, une batterie donne moins car… ¦ les réactions et la diffusion ralentissent ¦ $e$ double ¦ les ions gèlent toujours ¦ la capacité disparaît ¦ Cinétique. ¦ Surtensions plus fortes.
+= Électrolyse : 193 000 C, $n=2$. Quantité produite (rendement 100 %), en mol ? ¦ 1 ¦ $\frac Q{nF}$ ¦ $1$
+@pb L'aluminium, électricité solide ¦ $\text{Al}_2\text O_3$ dissoute à $960$ °C, anode en carbone : $2\,\text{Al}_2\text O_3+3\,\text C\to4\,\text{Al}+3\,\text{CO}_2$. $I=350$ kA, $U=4{,}2$ V, rendement faradique $94\,\%$.
+- Électrons par aluminium ? ¦ $3$. ¦ $\text{Al}^{3+}$
+- Masse par jour et par cuve ? ¦ $0{,}94\times\frac{27\times10^{-3}\times3{,}5\times10^5\times86\,400}{3\times96\,500}\approx2{,}65$ t. ¦ Faraday.
+- Énergie par kg ? ¦ $\frac{4{,}2\times3{,}5\times10^5\times24}{2\,650}\approx13{,}3$ kW·h. ¦ $UIt$
+- Recycler demande $5\,\%$ de cette énergie. Pourquoi si peu ? ¦ Il suffit de fondre, pas de réduire l'oxyde. ¦ Chimie ou physique ?
+- Pourquoi ne pas électrolyser dans l'eau ? ¦ L'eau se réduirait bien avant $\text{Al}^{3+}$ ($-1{,}66$ V). ¦ Mur du solvant.
+@plus La voiture à hydrogène ou à batterie ? ¦ Pile à combustible : $\text H_2+\frac12\text O_2\to\text H_2\text O$, $\Delta_rG^0=-237$, $\Delta_rH^0=-286$ kJ/mol. ¦ Une pile n'est pas limitée par **Carnot** : elle convertit directement l'énergie chimique. Pourtant, la batterie gagne sur route.
+- Tension à vide ? ¦ $\frac{237\,000}{2\times96\,500}=1{,}23$ V. ¦ $-\frac{\Delta G}{nF}$
+- Rendement maximal ? ¦ $\frac{237}{286}=83\,\%$. ¦ Utile sur libérée.
+- En charge, $0{,}7$ V. Rendement réel ? ¦ $47\,\%$. ¦ $\frac{0{,}7}{1{,}48}$
+- Chaîne complète : électrolyse $70\,\%$, compression $90\,\%$, pile $50\,\%$. Compare à une batterie ($85\,\%$). ¦ $32\,\%$ : il faut presque trois fois plus d'électricité. L'hydrogène garde l'avantage pour les longues distances et l'industrie. ¦ Multiplie.

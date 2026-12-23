@@ -1,0 +1,30 @@
+@intro
+En 1995, on relâche des loups dans le parc de Yellowstone. Quelques années plus tard, on y voit repousser des saules et revenir des castors. Tire un fil dans la nature, et tout le tissu bouge. Encore faut-il prouver que c'est bien ce fil-là.
+@cours
+## Écosystème
+:def Écosystème ¦ Un milieu (**biotope**), les êtres qui y vivent (**biocénose**), et leurs relations.
+:prop Relations ¦ Prédation, parasitisme, compétition, **mutualisme** (les deux y gagnent), commensalisme.
+:def Niche écologique ¦ Le « métier » d'une espèce : où, quand, quoi. Deux espèces avec exactement la même niche ne coexistent pas durablement.
+## L'énergie circule
+:prop Réseau alimentaire ¦ **Producteurs** (plantes), consommateurs, **décomposeurs**. À chaque étage, environ $10\,\%$ de l'énergie passe au suivant : il y a donc peu de grands prédateurs.
+:prop La matière, elle, est recyclée ¦ Cycles du carbone, de l'azote, de l'eau.
+## Équilibres fragiles
+:def Espèce clé de voûte ¦ Son effet est bien plus grand que son abondance : la loutre de mer protège les forêts d'algues en mangeant les oursins.
+:def Résilience ¦ Capacité à revenir après une perturbation (feu, tempête). La biodiversité la renforce.
+:prop Services écosystémiques ¦ Pollinisation, eau propre, sols fertiles, climat, médicaments, bien-être.
+@app
+= 10 000 kJ dans l'herbe. Énergie chez les prédateurs d'herbivores, en kJ ? ¦ 100 ¦ Deux étages à 10 %. ¦ $10\,000\to1\,000\to100$
+? Le poisson-clown et l'anémone : c'est… ¦ un mutualisme ¦ un parasitisme ¦ une prédation ¦ une compétition ¦ Les deux y gagnent. ¦ Abri contre nettoyage et défense.
+? Sans loutres, les forêts d'algues… ¦ disparaissent, mangées par les oursins ¦ grandissent ¦ ne changent pas ¦ deviennent terrestres ¦ Qui mange qui ? ¦ Cascade trophique.
+? Les décomposeurs… ¦ rendent les minéraux au sol ¦ produisent de l'énergie solaire ¦ sont inutiles ¦ mangent seulement les vivants ¦ Champignons, bactéries. ¦ La matière est recyclée.
+? Manger directement des céréales plutôt que de la viande demande moins de terres car… ¦ on saute un étage de pertes ¦ les céréales sont plus légères ¦ les animaux dorment ¦ la viande est cuite ¦ Règle des 10 %. ¦ Moins d'énergie perdue.
+@pb Lynx et lièvres ¦ Les registres de fourrures du Canada montrent des cycles d'environ $10$ ans. Le pic des lynx suit celui des lièvres d'un ou deux ans.
+- Explique la montée des lynx. ¦ Beaucoup de lièvres, beaucoup de petits lynx survivent. ¦ Nourriture.
+- Pourquoi avec un retard ? ¦ Il faut le temps de se reproduire et de grandir. ¦ Pas instantané.
+- Explique la chute des deux. ¦ Trop de prédateurs : les lièvres s'effondrent, puis les lynx ont faim. ¦ Continue le raisonnement.
+- Que risque-t-on en chassant tous les lynx ? ¦ Les lièvres se multiplient, abîment la végétation, puis s'effondrent par famine et maladie. ¦ Qui limite les lièvres ?
+@plus Le chaos dans un étang ¦ Modèle d'une population (en fraction du maximum) : $x_{n+1}=rx_n(1-x_n)$. ¦ Le biologiste **Robert May** montre en 1976 qu'une équation de lycée peut produire du chaos : imprévisible à long terme, sans aucun hasard.
+- $r=2$, $x_0=0{,}1$. Calcule trois termes. Où va la suite ? ¦ $0{,}18$ ; $0{,}295$ ; $0{,}416$, vers $0{,}5$. ¦ Remplace.
+- Trouve le point fixe non nul. ¦ $x=1-\frac1r$. ¦ $x=rx(1-x)$
+- $r=3{,}2$ : les valeurs finissent par alterner entre $0{,}51$ et $0{,}80$. Interprète. ¦ Une bonne année, une mauvaise année : un cycle de deux ans. ¦ Surpopulation puis chute.
+- $r=4$, on part de $0{,}300$ et de $0{,}301$. Après une dizaine d'années ? ¦ Les deux n'ont plus rien à voir : l'écart double à peu près à chaque étape. Mesurer mieux ne repousse la prévision que de quelques années. ¦ Calcule quelques termes.

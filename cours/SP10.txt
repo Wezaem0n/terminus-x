@@ -1,0 +1,29 @@
+@intro
+Le même principe fait tourner les protons au CERN, dessinait les images des vieilles télés et sépare les isotopes de l'uranium. Un champ électrique accélère, un champ magnétique courbe. Jamais l'inverse.
+@cours
+## Force de Lorentz
+:prop Résultat ¦ $\vec F=q(\vec E+\vec v\wedge\vec B)$. Poids négligeable : pour un électron dans $1$ V/m, rapport $\sim10^{10}$.
+:prop Puissance ¦ $\mathcal P=q\vec E\cdot\vec v$. La partie magnétique **ne travaille pas**.
+## Champ électrique uniforme
+:prop Résultat ¦ $\vec a=\frac{q\vec E}m$ : parabole. Accélération sous $U$ : $\frac12mv^2=|q|U$.
+:rem Relativiste ? ¦ Si $|q|U$ n'est plus petit devant $mc^2$ ($511$ keV pour l'électron), il faut la relativité.
+## Champ magnétique uniforme
+:prop Trajectoire circulaire ¦ $\vec v_0\perp\vec B$ : cercle parcouru à vitesse constante, $R=\frac{mv_0}{|q|B}$, $\omega_c=\frac{|q|B}m$.
+:demo Rayon ¦ Force perpendiculaire à $\vec v$ : $v$ constante. ¦ On suppose le mouvement circulaire : $m\frac{v^2}R=|q|vB$.
+:rem Cyclotron ¦ $\omega_c$ ne dépend pas de la vitesse : on accélère toujours au même rythme.
+:fig cyclo
+@app
+? Un champ $\vec B$ seul peut… ¦ dévier une particule sans changer sa vitesse ¦ l'accélérer ¦ la freiner ¦ l'arrêter ¦ $\mathcal P=0$ ¦ Force perpendiculaire.
+= On double la vitesse : par combien le rayon ? ¦ 2 ¦ $R=\frac{mv}{qB}$ ¦ $2$
+? Une particule immobile dans $\vec B$ subit… ¦ aucune force ¦ une force selon $\vec B$ ¦ une force radiale ¦ son poids en double ¦ $\vec v=\vec0$ ¦ $\vec v\wedge\vec B=\vec0$
+= Énergie d'un proton accéléré sous 5 kV, en keV ? ¦ 5 ¦ $qU$ ¦ $5$
+@pb Spectromètre de masse ¦ Des ions ${}^{235}\text U^+$ et ${}^{238}\text U^+$ sont accélérés sous $U=10$ kV puis entrent dans $B=0{,}20$ T. $u=1{,}66\times10^{-27}$ kg.
+- Exprime $R$ avec $m,U,B$. ¦ $R=\frac1B\sqrt{\frac{2mU}e}$. ¦ Élimine $v$.
+- Calcule pour $238$. ¦ $\frac1{0{,}2}\sqrt{\frac{2\times3{,}95\times10^{-25}\times10^4}{1{,}6\times10^{-19}}}\approx1{,}11$ m. ¦ SI.
+- Écart entre les impacts après un demi-tour ? ¦ $2\Delta R=2R\times\frac12\frac{\Delta m}m=1{,}11\times\frac3{238}\approx1{,}4$ cm. ¦ $R\propto\sqrt m$
+- Pourquoi l'enrichissement est-il si long ainsi ? ¦ Courant minuscule : $1$ mA donne $0{,}2$ g par jour, tous isotopes confondus. ¦ $\frac{It}eM$
+@plus L'effet Hall ¦ Un ruban de largeur $\ell$ et d'épaisseur $e$, parcouru par $I$, est plongé dans $B$ perpendiculaire. ¦ Le capteur de champ de ton téléphone. Sa version **quantique** définit aujourd'hui l'ohm (von Klitzing, Nobel 1985).
+- Que font les porteurs ? ¦ Ils sont déviés et s'accumulent sur un bord : un champ électrique transverse apparaît. ¦ Lorentz.
+- Champ à l'équilibre ? ¦ $E_H=vB$. ¦ Force totale transverse nulle.
+- Tension ? ¦ $U_H=vB\ell=\frac{IB}{n q e}$. ¦ $I=nqv\ell e$
+- Le signe de $U_H$ dans certains matériaux indique des charges **positives** mobiles. Interprète. ¦ Des « trous » : absences d'électrons dans un semi-conducteur. ¦ Qui bouge ?

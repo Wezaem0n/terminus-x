@@ -1,0 +1,30 @@
+@intro
+Multiplier par $2\text e^{i\pi/3}$, c'est agrandir deux fois et tourner de $60°$. Une fois qu'on **voit** cela, les complexes cessent d'être un calcul et deviennent un outil de géométrie, d'électricité et d'ondes.
+@cours
+## Module et argument
+:prop Module ¦ $|z|^2=z\bar z$, $|zz'|=|z||z'|$, $|z+z'|\leq|z|+|z'|$ avec égalité si et seulement si $z'=0$ ou $\frac z{z'}\in\mathbb R_+$.
+:prop Angle moitié ¦ $\text e^{ia}+\text e^{ib}=2\cos\frac{a-b}2\,\text e^{i\frac{a+b}2}$ et $\text e^{ia}-\text e^{ib}=2i\sin\frac{a-b}2\,\text e^{i\frac{a+b}2}$.
+:meth Linéariser, délinéariser ¦ Puissances → sommes : Euler. $\cos n\theta$ → polynôme en $\cos\theta$ : Moivre.
+## Équations
+:prop Racines carrées ¦ Tout complexe non nul en a deux, opposées. On cherche $x+iy$ avec $x^2-y^2=a$, $2xy=b$, $x^2+y^2=|z|$.
+:prop Second degré ¦ $az^2+bz+c=0$ avec $a,b,c\in\mathbb C$ : $z=\frac{-b\pm\delta}{2a}$ où $\delta^2=\Delta$.
+:prop Racines $n$-ièmes ¦ De $1$ : $\omega^k$, $\omega=\text e^{2i\pi/n}$, de somme nulle pour $n\geq2$. De $a=r\text e^{i\theta}$ : $\sqrt[n]r\,\text e^{i(\theta+2k\pi)/n}$.
+:fig racines
+## Exponentielle et similitudes
+:def $\text e^z$ ¦ $\text e^{x+iy}=\text e^x\text e^{iy}$. $\text e^z=\text e^{z'}\iff z-z'\in2i\pi\mathbb Z$.
+:prop $z\mapsto az+b$ ¦ $a=1$ : translation. Sinon, un centre $\frac b{1-a}$, rapport $|a|$, angle $\arg a$.
+@app
+= $|\text e^{3+4i}|$ : exposant de $\text e$ ? ¦ 3 ¦ $|\text e^{iy}|=1$ ¦ $\text e^3$
+? $1+\text e^{2i\pi/3}$ est égal à… ¦ $\text e^{i\pi/3}$ ¦ $2\text e^{i\pi/3}$ ¦ $\text e^{2i\pi/3}$ ¦ $1$ ¦ Angle moitié. ¦ $2\cos\frac\pi3=1$
+= Nombre de solutions de $z^4=-16$ ? ¦ 4 ¦ Racines quatrièmes. ¦ $2\text e^{i(\pi+2k\pi)/4}$
+? $z\mapsto2iz+1$ est… ¦ une similitude de rapport 2 et d'angle $\frac\pi2$ ¦ une rotation ¦ une homothétie ¦ une translation ¦ $|a|$, $\arg a$ ¦ $a=2i$
+@pb Un produit de sinus ¦ $n\geq2$, $\omega=\text e^{2i\pi/n}$.
+- Montre que $\prod_{k=1}^{n-1}(X-\omega^k)=1+X+\dots+X^{n-1}$. ¦ $X^n-1=(X-1)\prod(X-\omega^k)$. ¦ Divise par $X-1$.
+- Valeur en $X=1$ ? ¦ $\prod(1-\omega^k)=n$. ¦ Remplace.
+- Calcule $|1-\omega^k|$. ¦ $2\sin\frac{k\pi}n$. ¦ Angle moitié.
+- Conclus. ¦ $\prod_{k=1}^{n-1}\sin\frac{k\pi}n=\frac n{2^{n-1}}$. ¦ Modules.
+@plus L'inégalité de Ptolémée ¦ Quatre points $A,B,C,D$ : $AC\cdot BD\leq AB\cdot CD+BC\cdot AD$. ¦ Une identité algébrique d'une ligne et une inégalité triangulaire suffisent. Avec égalité, on obtient le théorème de **Ptolémée** pour les quadrilatères inscrits, à la base de ses tables astronomiques.
+- Vérifie $(a-c)(b-d)=(a-b)(c-d)+(b-c)(a-d)$. ¦ Développe les deux membres : $ab-ad-cb+cd$. ¦ Calcul direct.
+- Conclus. ¦ Modules et inégalité triangulaire. ¦ $|a-c|=AC$
+- Quand y a-t-il égalité ? ¦ Quand $\frac{(a-b)(c-d)}{(b-c)(a-d)}$ est un réel positif. Ses arguments sont des angles : c'est le cas pour des points sur un cercle (ou une droite), dans cet ordre. ¦ Cas d'égalité.
+- Applique à un pentagone régulier de côté $1$, diagonale $\varphi$. ¦ $\varphi^2=\varphi+1$ : le nombre d'or. ¦ Quatre sommets sur cinq.

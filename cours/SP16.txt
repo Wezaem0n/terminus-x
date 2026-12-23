@@ -1,0 +1,27 @@
+@intro
+Un café, un glaçon : quelle température à la fin ? Une bombe calorifique, une centrale, ton corps au repos : même comptabilité. L'énergie est la seule monnaie jamais dévaluée. Encore faut-il choisir le bon carnet de comptes : $U$ ou $H$.
+@cours
+## Premier principe
+:prop Résultat ¦ Système fermé : $\Delta U+\Delta E_{c,macro}=W+Q$. $U$ est une fonction d'**état** : $\Delta U$ ne dépend pas du chemin.
+## Enthalpie
+:def Définition ¦ $H=U+PV$.
+:prop Monobare ¦ Équilibre aux extrémités : $\Delta H=Q+W_{autre}$. C'est le cas courant : à l'air libre.
+:demo Démonstration ¦ $\Delta U=-P_0\Delta V+Q$. ¦ $P_i=P_f=P_0$ : $\Delta H=\Delta U+P_0\Delta V=Q$.
+:prop Capacités ¦ $\Delta U=C_V\Delta T$, $\Delta H=C_P\Delta T$. Gaz parfait, **Mayer** : $C_P-C_V=nR$, $\gamma=\frac{C_P}{C_V}$. $C_V=\frac{nR}{\gamma-1}$. Phase condensée : $C_P\approx C_V$.
+:prop Changement d'état ¦ $\Delta H=m\ell$. Eau : fusion $334$ kJ/kg, vaporisation $2\,260$ kJ/kg.
+:meth Calorimétrie ¦ Isolé et monobare : $\sum\Delta H=0$. On découpe en étapes : chauffer, fondre, chauffer. Toujours **vérifier l'hypothèse** sur l'état final.
+@app
+= Gaz parfait diatomique, $\gamma$ ? ¦ 1.4 ¦ $\frac72\div\frac52$ ¦ $\frac75$
+= 1 kg d'eau à 80 °C + 1 kg à 20 °C, isolés. Température finale, en °C ? ¦ 50 ¦ $\sum\Delta H=0$ ¦ $50$
+? Pour un gaz chauffé, il faut plus de chaleur… ¦ à pression constante ¦ à volume constant ¦ pareil ¦ à température constante ¦ Il pousse l'atmosphère. ¦ $C_P>C_V$
+= Énergie pour fondre 2 kg de glace à 0 °C, en kJ ? ¦ 668 ¦ $m\ell$ ¦ $2\times334$
+@pb Le glaçon ¦ $200$ g d'eau à $25$ °C, glaçon de $50$ g à $-18$ °C. $c_e=4{,}18$, $c_g=2{,}1$ kJ/(kg·K).
+- Énergie pour fondre tout le glaçon et l'amener à $0$ °C ? ¦ $0{,}05(2{,}1\times18+334)=18{,}6$ kJ. ¦ Deux étapes.
+- L'eau peut-elle la fournir ? ¦ De $25$ à $0$ °C : $20{,}9$ kJ. Oui. ¦ Compare.
+- Température finale ? ¦ $\frac{20{,}9-18{,}6}{0{,}25\times4{,}18}\approx2{,}2$ °C. ¦ Le surplus réchauffe $250$ g.
+- Et avec deux glaçons ? ¦ $37{,}2>20{,}9$ : il reste de la glace, $0$ °C. Masse fondue : $\frac{20{,}9-3{,}8}{334}=51$ g. ¦ Change d'hypothèse.
+@plus Pourquoi un ballon perd son air si froid ¦ Une bouteille calorifugée se vide lentement dans l'atmosphère, ou se remplit brutalement. ¦ Le remplissage d'une **citerne vide** donne $\gamma T_0$ : un résultat très surprenant, classique d'oral.
+- On ouvre une bouteille vide et isolée dans l'air ($P_0,T_0$). Système : l'air qui va entrer. Travail reçu ? ¦ $P_0V_0$, où $V_0$ est son volume initial dehors. ¦ L'atmosphère le pousse.
+- Premier principe ? ¦ $\Delta U=P_0V_0=nRT_0$. ¦ Adiabatique, rapide.
+- Température finale ? ¦ $\frac{nR}{\gamma-1}(T-T_0)=nRT_0$ : $T=\gamma T_0\approx410$ K. ¦ $C_V$
+- L'observe-t-on ? ¦ Brièvement : les parois refroidissent vite l'air, mais l'échauffement est réel. ¦ Hypothèse adiabatique.

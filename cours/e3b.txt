@@ -1,0 +1,31 @@
+@intro
+Le suicide semble l'acte le plus personnel qui soit. En 1897, Durkheim montre pourtant que son taux varie régulièrement selon la religion, la famille et la conjoncture. La sociologie est née de cette idée : le social laisse des traces jusque dans ce qu'on croit intime.
+@cours
+## Les fondateurs
+:prop Durkheim : le holisme ¦ Le **fait social** est extérieur à l'individu et s'impose à lui. « Traiter les faits sociaux comme des choses. » Notions : intégration, régulation, **anomie** (règles affaiblies).
+:prop Weber : la compréhension ¦ Partir du **sens** que les gens donnent à leurs actes. Quatre types d'action : rationnelle en finalité, en valeur, affective, traditionnelle. **Idéal-type** : modèle volontairement épuré. Dans *L'Éthique protestante*, il lie une morale du travail à l'essor du capitalisme, par **affinité** et non par cause unique.
+:prop Marx et Simmel ¦ Marx : les rapports de production et le conflit de classes. Simmel : les formes d'interaction (mode, argent, étranger).
+## Les héritiers français
+:prop Bourdieu ¦ **Habitus** (dispositions acquises qui orientent goûts et pratiques), **capitaux**, **champs** (espaces de lutte avec leurs règles). La domination passe par la culture : **violence symbolique**.
+:prop Boudon : l'individualisme méthodologique ¦ Partir des individus et de leurs bonnes raisons. Leurs choix s'agrègent en **effets émergents** parfois non voulus.
+:prop Autres ¦ Goffman (la vie comme une scène), Becker (étiquetage), Crozier (stratégies dans l'organisation).
+## Enquêter
+:prop Méthodes ¦ **Quantitatives** : questionnaires, statistiques, régressions. **Qualitatives** : entretiens, observation. Elles se complètent : l'une mesure, l'autre explique le sens.
+:rem Neutralité ¦ Weber distingue le **rapport aux valeurs** (choisir son sujet) et la **neutralité axiologique** (ne pas juger dans l'analyse).
+@app
+? « Les goûts musicaux reflètent la position sociale. » On pense à… ¦ Bourdieu ¦ Boudon ¦ Smith ¦ Simmel ¦ *La Distinction*, 1979. ¦ Habitus.
+? Un idéal-type est… ¦ un modèle simplifié pour penser le réel ¦ une société parfaite ¦ une moyenne ¦ un objectif moral ¦ Weber. ¦ « Idéal » au sens d'idée.
+? L'anomie désigne… ¦ l'affaiblissement des règles ¦ l'excès de règles ¦ le progrès ¦ l'anonymat ¦ Durkheim. ¦ Crises, mais aussi booms.
+? Des embouteillages créés par des gens partis tôt pour les éviter : c'est… ¦ un effet émergent ¦ un habitus ¦ une violence symbolique ¦ un idéal-type ¦ Boudon. ¦ Personne ne l'a voulu.
+? Pour comprendre pourquoi des patients arrêtent un traitement, on choisit d'abord… ¦ des entretiens ¦ un recensement ¦ un indice de prix ¦ une régression sans enquête ¦ On cherche des raisons. ¦ Puis un questionnaire pour mesurer.
+@pb Dissertation : « Sommes-nous libres de nos goûts ? » ¦ Construis une problématique et un plan.
+- Définis les termes. ¦ Goûts : préférences culturelles et de consommation. Libres : sans contrainte extérieure… même non perçue. ¦ Chaque mot compte.
+- Thèse ? ¦ Les goûts sont socialement construits : habitus, distinction, socialisation (Bourdieu, Veblen). ¦ Qui parle le plus et de quoi ?
+- Antithèse ? ¦ L'individu combine des influences : éclectisme, omnivores (Peterson), dissonances (Lahire), choix raisonnés. ¦ Contre-exemples.
+- Dépassement ? ¦ Connaître ses déterminations donne une marge de liberté ; et les algorithmes créent de nouvelles contraintes. ¦ Que change le fait de savoir ?
+- Trouve une accroche. ¦ Une plateforme qui « te connaît mieux que toi-même », ou l'histoire d'un plat populaire devenu chic, comme le homard ou les sushis. ¦ Concret et daté.
+@plus Lire un tableau comme Durkheim ¦ Vers 1880, dans des régions allemandes, le taux de suicide des protestants dépasse nettement celui des catholiques. ¦ L'**erreur écologique** : un piège découvert au XXᵉ siècle, qui guette encore chaque carte électorale.
+- Quelle est son explication ? ¦ L'intégration : la communauté catholique encadre davantage, le protestantisme laisse plus l'individu seul. ¦ Pas la doctrine : elle condamne le suicide des deux côtés.
+- Ses données portent sur des **régions**. Quel problème ? ¦ Dans une région protestante, ce sont peut-être les minorités qui se suicident. ¦ Groupe ou individu ?
+- Quelle autre explication envisager ? ¦ Les registres : une famille catholique pouvait cacher un suicide. ¦ Qui déclare ?
+- Son œuvre est-elle à jeter ? ¦ Non : la méthode (comparer, éliminer les explications concurrentes) reste fondatrice, et l'effet protecteur des liens sociaux est confirmé. Si le sujet te touche de près, parles-en : le 3114 répond jour et nuit en France. ¦ Résultat ou méthode ?

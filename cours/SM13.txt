@@ -1,0 +1,29 @@
+@intro
+Les polynômes ressemblent aux entiers : on les divise, on cherche leur PGCD, ils ont leurs « nombres premiers ». Mais on peut aussi les dériver et regarder leurs racines. Deux mondes en un : c'est le terrain de jeu favori des oraux.
+@cours
+## $\mathbb K[X]$
+:prop Degré ¦ $\deg(PQ)=\deg P+\deg Q$ ; $\deg(P+Q)\leq\max$. Anneau intègre.
+:prop Division euclidienne ¦ $A=BQ+R$, $\deg R<\deg B$, unique.
+:meth Trouver un reste ¦ On évalue en les racines de $B$ (et on dérive si elles sont multiples).
+## Racines
+:prop Facteur ¦ $P(a)=0\iff X-a\mid P$. Un polynôme non nul de degré $n$ a au plus $n$ racines, comptées avec multiplicité.
+:prop Taylor ¦ $P=\sum\frac{P^{(k)}(a)}{k!}(X-a)^k$. $a$ est de multiplicité $m\iff P(a)=\dots=P^{(m-1)}(a)=0\neq P^{(m)}(a)$.
+:prop Viète ¦ $P=a_n\prod(X-x_i)$ : $\sum x_i=-\frac{a_{n-1}}{a_n}$, $\prod x_i=(-1)^n\frac{a_0}{a_n}$.
+## Factoriser
+:prop D'Alembert-Gauss ¦ Tout polynôme non constant de $\mathbb C[X]$ a une racine (admis). Irréductibles de $\mathbb C[X]$ : degré $1$. De $\mathbb R[X]$ : degré $1$, et degré $2$ avec $\Delta<0$.
+:prop Lagrange ¦ $a_0,\dots,a_n$ distincts, $b_i$ donnés : un unique $P$ de degré $\leq n$ avec $P(a_i)=b_i$ : $P=\sum b_iL_i$, $L_i=\prod_{j\neq i}\frac{X-a_j}{a_i-a_j}$.
+@app
+? Reste de $X^{100}$ par $X^2-1$ ? ¦ $1$ ¦ $X$ ¦ $X+1$ ¦ $0$ ¦ Évalue en $\pm1$. ¦ $aX+b$ avec $a+b=1$, $-a+b=1$.
+= Multiplicité de 1 dans $X^3-3X+2$ ? ¦ 2 ¦ $P(1)$, $P'(1)$, $P''(1)$ ¦ $0,0,6$
+= Racines $a,b,c$ de $X^3-6X^2+11X-6$. $a+b+c$ ? ¦ 6 ¦ Viète. ¦ $1+2+3$
+? $X^4+1$ dans $\mathbb R[X]$ est… ¦ réductible ¦ irréductible ¦ de degré 2 ¦ scindé ¦ $(X^2+1)^2-2X^2$ ¦ Produit de deux trinômes.
+@pb Les polynômes de Tchebychev ¦ $T_0=1$, $T_1=X$, $T_{n+2}=2XT_{n+1}-T_n$.
+- Montre que $T_n(\cos\theta)=\cos n\theta$. ¦ Récurrence : $\cos(n+2)\theta+\cos n\theta=2\cos\theta\cos(n+1)\theta$. ¦ Formule de somme.
+- Degré, coefficient dominant ? ¦ $n$, et $2^{n-1}$ pour $n\geq1$. ¦ Récurrence.
+- Racines ? ¦ $\cos\frac{(2k+1)\pi}{2n}$, $0\leq k\leq n-1$ : $n$ racines distinctes, toutes trouvées. ¦ $\cos n\theta=0$
+- Déduis-en $\cos\frac\pi8$. ¦ $T_4=8X^4-8X^2+1$ : $X^2=\frac{2+\sqrt2}4$, $\cos\frac\pi8=\frac{\sqrt{2+\sqrt2}}2$. ¦ $n=4$
+@plus Le partage de secret ¦ Un coffre doit s'ouvrir si $3$ associés sur $5$ sont présents, et ne rien révéler à $2$. ¦ Le schéma d'**Adi Shamir** (1979), utilisé pour protéger des clés maîtresses et des portefeuilles numériques.
+- Le secret est $s=P(0)$ avec $P$ de degré $2$ choisi au hasard. Que donner à chacun ? ¦ Un point : $(i,P(i))$. ¦ Valeurs du polynôme.
+- Pourquoi trois suffisent-ils ? ¦ Lagrange : un seul polynôme de degré $\leq2$ passe par trois points. ¦ Interpolation.
+- Pourquoi deux n'apprennent-ils rien ? ¦ Pour chaque valeur possible de $s$, il existe un polynôme passant par leurs deux points et $(0,s)$. ¦ Ajoute un troisième point imaginaire.
+- Parts : $(1;6)$, $(2;11)$, $(3;18)$. Secret ? ¦ $s=3P(1)-3P(2)+P(3)=18-33+18=3$ ($P=X^2+2X+3$). ¦ $L_i(0)$

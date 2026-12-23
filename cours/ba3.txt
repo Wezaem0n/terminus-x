@@ -1,0 +1,31 @@
+@intro
+Il y a $66$ millions d'années, un caillou de dix kilomètres frappe le Mexique. Les dinosaures dominaient depuis plus de cent millions d'années. Presque tous disparaissent. Presque : regarde par la fenêtre, certains sont en train de chanter.
+@cours
+## L'échelle du temps
+:prop Trois ères visibles ¦ **Paléozoïque** ($-539$ à $-252$ Ma) : poissons, sortie de l'eau, forêts. **Mésozoïque** ($-252$ à $-66$) : Trias, Jurassique, Crétacé, l'ère des dinosaures. **Cénozoïque** : mammifères.
+:rem Ordres de grandeur ¦ Le stégosaure (vers $-150$ Ma) est plus éloigné du tyrannosaure ($-68$ Ma) que le tyrannosaure ne l'est de toi.
+:prop Dater ¦ Un fossile est encadré par des couches volcaniques datées par radioactivité.
+## Dinosaures
+:def Dinosaure ¦ Un groupe précis de reptiles aux pattes **dressées sous le corps**. Les ptérosaures (volants) et les reptiles marins n'en font pas partie.
+:prop Les oiseaux en sont ¦ Plumes, clavicules soudées, poumons : ils descendent de petits théropodes. On a trouvé des dizaines de dinosaures à plumes, surtout en Chine.
+## Les grandes extinctions
+:prop Les cinq ¦ Ordovicien ($-445$), Dévonien ($-372$), **Permien** ($-252$, la pire : environ $90\,\%$ des espèces marines), Trias ($-201$), Crétacé ($-66$).
+:prop Crétacé ¦ Impact de Chicxulub : couche d'**iridium** partout dans le monde, cratère de $180$ km, hiver d'impact. De grandes éruptions en Inde ont pu fragiliser le monde avant.
+:rem Aujourd'hui ¦ Les espèces disparaissent bien plus vite que le rythme naturel : destruction des habitats, surexploitation, climat, pollution, espèces invasives.
+@app
+? Lequel est un dinosaure ? ¦ Le poulet ¦ Le ptéranodon ¦ L'ichtyosaure ¦ Le crocodile ¦ Descendant des théropodes. ¦ Les oiseaux sont des dinosaures.
+? La plus grave extinction est celle… ¦ du Permien ¦ du Crétacé ¦ du Dévonien ¦ du Trias ¦ $-252$ Ma. ¦ Liée à d'énormes éruptions en Sibérie.
+? Une couche riche en iridium indique… ¦ un impact d'astéroïde ¦ une forêt ¦ un glacier ¦ un océan ¦ Rare sur Terre. ¦ Fréquent dans les astéroïdes.
+? Un humain et un tyrannosaure se sont-ils croisés ? ¦ Non, 66 millions d'années les séparent ¦ Oui ¦ Oui, en Afrique ¦ On ne sait pas ¦ Dates. ¦ Notre espèce a environ 300 000 ans.
+= Une année représente 4,6 milliards d'années. Combien de millions d'années dure un jour (arrondi) ? ¦ 13 ¦ $\frac{4600}{365}$ ¦ $12{,}6$
+@pb L'énergie de l'impact ¦ Astéroïde sphérique de $10$ km de diamètre, masse volumique $3\,000$ kg/m³, vitesse $20$ km/s.
+- Masse ? ¦ $\frac43\pi(5\,000)^3\times3\,000\approx1{,}6\times10^{15}$ kg. ¦ Volume d'une boule.
+- Énergie cinétique ? ¦ $\frac12\times1{,}6\times10^{15}\times(2\times10^4)^2\approx3\times10^{23}$ J. ¦ $\frac12mv^2$
+- La bombe d'Hiroshima : $6\times10^{13}$ J. Combien de fois plus ? ¦ $5\times10^9$ : cinq milliards. ¦ Rapport.
+- Pourquoi des animaux loin du choc sont-ils morts ? ¦ Poussières et suie cachent le Soleil : la photosynthèse s'arrête, toute la chaîne alimentaire s'effondre. ¦ Qui dépend des plantes ?
+- Qui a mieux survécu ? ¦ Les petits, les charognards, les mangeurs de graines, ceux qui se cachent sous terre ou dans l'eau. ¦ De quoi vivre sans plantes fraîches ?
+@plus Combien pesait-il ? ¦ On ne peut pas mettre un tyrannosaure sur une balance. Chez les animaux actuels, la masse est liée à la circonférence de l'os de la cuisse. ¦ Les **lois d'échelle** permettent de faire parler les os : masse, vitesse, et même température du corps.
+- Sur un graphique en échelles logarithmiques, les points sont alignés. Quelle relation cela traduit-il ? ¦ $\log M=a\log C+b$, donc $M=kC^a$ : une loi de puissance. ¦ Propriétés du log.
+- On trouve $a\approx2{,}7$. La circonférence double : la masse ? ¦ Multipliée par $2^{2{,}7}\approx6{,}5$. ¦ Remplace.
+- Une erreur de $5\,\%$ sur $C$ donne quelle erreur sur $M$ ? ¦ Environ $13{,}5\,\%$. ¦ Multiplie par l'exposant.
+- Quelle hypothèse cachée fait-on ? ¦ Que la relation reste vraie pour des animaux bien plus gros que ceux mesurés : c'est une extrapolation. ¦ Sort-on de la gamme ?

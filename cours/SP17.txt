@@ -1,0 +1,27 @@
+@intro
+Un verre se casse, jamais l'inverse. Le lait se mélange au café et ne ressort pas. Pourtant, l'énergie serait la même dans les deux sens. Quelque chose d'autre donne une direction au temps : l'**entropie**.
+@cours
+## Énoncé
+:prop Deuxième principe ¦ $\Delta S=S_e+S_c$ (échangée et créée), $S_e=\sum\frac{Q_i}{T_i}$ ($T_i$ : température des thermostats), $S_c\geq0$, nulle si **réversible**.
+:rem Sens ¦ Isolé : $S$ ne peut qu'augmenter. $S=k_B\ln\Omega$ (Boltzmann) : on va vers le plus probable.
+:def Irréversibilité ¦ Causes : écarts de température, de pression, de concentration, frottements.
+## Calculer
+:prop Gaz parfait ¦ $\Delta S=C_V\ln\frac{T_f}{T_i}+nR\ln\frac{V_f}{V_i}$. Phase condensée : $C\ln\frac{T_f}{T_i}$. Changement d'état à $T_0$ : $\frac{m\ell}{T_0}$.
+:prop Laplace ¦ Gaz parfait, adiabatique **réversible** : $PV^\gamma=$ cste, $TV^{\gamma-1}=$ cste.
+:meth Démarche ¦ $\Delta S$ par la formule d'état (chemin quelconque), $S_e$ par les échanges réels, puis $S_c$ par différence.
+@app
+? L'entropie d'un système peut-elle diminuer ? ¦ Oui, s'il cède de la chaleur ¦ Non, jamais ¦ Seulement si elle est nulle ¦ Oui, s'il est isolé ¦ Congélateur. ¦ Celle de l'extérieur augmente davantage.
+= 1 200 J reçus d'un thermostat à 300 K. $S$ échangée, en J/K ? ¦ 4 ¦ $\frac QT$ ¦ $4$
+? Détente adiabatique brutale dans le vide : Laplace s'applique ? ¦ Non, elle est irréversible ¦ Oui ¦ Oui si diatomique ¦ Non, elle est isochore ¦ Réversible ? ¦ $T$ reste constante.
+? $S_c<0$ dans un calcul signifie… ¦ une erreur ou une transformation impossible ¦ une transformation réversible ¦ un refroidissement ¦ un isolant ¦ Deuxième principe. ¦ Vérifie les signes.
+@pb Chauffer de l'eau ¦ $1{,}0$ kg d'eau à $T_1=293$ K mis en contact avec un thermostat à $T_2=373$ K.
+- $\Delta S$ de l'eau ? ¦ $4\,180\ln\frac{373}{293}=1\,009$ J/K. ¦ Phase condensée.
+- $S_e$ ? ¦ $\frac{4\,180\times80}{373}=897$ J/K. ¦ $T$ du thermostat.
+- $S_c$ ? ¦ $112$ J/K $>0$. ¦ Différence.
+- On passe par un thermostat à $333$ K. ¦ $S_e=\frac{4180\times40}{333}+\frac{4180\times40}{373}=950$ : $S_c=59$. ¦ Deux étapes.
+- Et avec une infinité ? ¦ $S_c\to0$ : réversible, mais infiniment long. ¦ $\int\frac{CdT}T$
+@plus Le démon de Maxwell ¦ Un petit être ouvre une porte entre deux gaz et ne laisse passer que les rapides vers la droite. Il crée un écart de température gratuitement. ¦ L'**information est physique** : principe de Landauer (1961), vérifié à Lyon en 2012. Effacer un bit coûte au moins $k_BT\ln2$.
+- Quel principe viole-t-il ? ¦ Le deuxième : l'entropie du gaz diminue sans contrepartie. ¦ Système isolé.
+- Que doit-il faire pour chaque molécule ? ¦ Mesurer et **mémoriser**. ¦ Il doit décider.
+- Sa mémoire est finie. Conséquence ? ¦ Il doit l'effacer, ce qui dissipe au moins $k_BT\ln2$ par bit et sauve le deuxième principe. ¦ Landauer.
+- Valeur à $300$ K ? Compare à un ordinateur. ¦ $2{,}9\times10^{-21}$ J ; un transistor en dissipe au moins mille fois plus. ¦ $k_B=1{,}38\times10^{-23}$

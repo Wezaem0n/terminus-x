@@ -1,0 +1,30 @@
+@intro
+Un skieur descend une piste compliquée. Trouver sa vitesse en bas avec Newton : cauchemar. Avec l'énergie : une ligne. L'énergie oublie les détails du chemin, et c'est exactement pour cela qu'elle est puissante.
+@cours
+## Travail et énergie cinétique
+:def Définition ¦ $\mathcal P=\vec F\cdot\vec v$, $\delta W=\vec F\cdot d\overrightarrow{OM}$.
+:prop Théorèmes ¦ $\Delta E_c=\sum W$, $\frac{dE_c}{dt}=\sum\mathcal P$. Le second redonne l'équation du mouvement quand il n'y a qu'un degré de liberté.
+## Énergie potentielle
+:def Force conservative ¦ $\delta W=-dE_p$, $\vec F=-\overrightarrow{\text{grad}}E_p$. Pesanteur $mgz$, ressort $\frac12k(\ell-\ell_0)^2$, gravitation $-\frac{GMm}r$, électrostatique $qV$.
+:prop Énergie mécanique ¦ $\Delta E_m=W_{nc}$. Constante si seules des forces conservatives travaillent.
+## Lire un puits
+:prop Mouvement à une dimension ¦ Possible là où $E_p(x)\leq E_m$. **État lié** : enfermé. **Diffusion** : part à l'infini.
+:fig puits
+:prop Équilibre ¦ $E_p'(x_0)=0$. **Stable** : minimum, $E_p''>0$.
+:prop Petites oscillations ¦ Près d'un minimum : $\omega_0=\sqrt{\frac{E_p''(x_0)}m}$.
+:demo Démonstration ¦ Taylor : $E_p\approx E_p(x_0)+\frac12E_p''(x_0)(x-x_0)^2$. ¦ C'est un ressort de raideur $k=E_p''(x_0)$.
+@app
+= Chute libre sans frottement de 5 m, $g=10$. Vitesse, en m/s ? ¦ 10 ¦ $\sqrt{2gh}$ ¦ $10$
+? La réaction normale d'un support fixe travaille… ¦ jamais ¦ toujours ¦ en montée ¦ en descente ¦ $\perp$ au déplacement. ¦ $W=0$
+? Un équilibre stable correspond à… ¦ un minimum de $E_p$ ¦ un maximum de $E_p$ ¦ un minimum de $E_c$ ¦ $E_m=0$ ¦ Fond du puits. ¦ La force ramène.
+= $E_p=8x^2$ (J, m), $m=1$ kg. $\omega_0$, en rad/s ? ¦ 4 ¦ $\sqrt{\frac{16}1}$ ¦ $E_p''=16$
+@pb Anneau sur un cercle tournant ¦ Un anneau glisse sans frottement sur un cerceau vertical de rayon $R$ qui tourne à $\omega$ autour de son diamètre vertical. On admet $E_p(\theta)=-mgR\cos\theta-\frac12mR^2\omega^2\sin^2\theta$ ($\theta=0$ en bas).
+- Équilibres ? ¦ $\sin\theta(g-R\omega^2\cos\theta)=0$ : $0$, $\pi$, et $\cos\theta_0=\frac g{R\omega^2}$ si $\omega>\omega_c=\sqrt{\frac gR}$. ¦ Dérive.
+- Stabilité de $\theta=0$ ? ¦ $E_p''(0)=mR(g-R\omega^2)$ : stable si $\omega<\omega_c$. ¦ Dérivée seconde.
+- Que se passe-t-il quand $\omega$ dépasse $\omega_c$ ? ¦ Le bas devient instable, deux positions stables $\pm\theta_0$ apparaissent. ¦ Bifurcation.
+- L'anneau doit choisir un côté. Quelle idée générale ? ¦ Brisure spontanée de symétrie : les équations sont symétriques, la solution ne l'est pas. ¦ Aimants, boson de Higgs…
+@plus Vibrations d'une molécule ¦ Potentiel de Lennard-Jones : $E_p=4\varepsilon\left[\left(\frac\sigma r\right)^{12}-\left(\frac\sigma r\right)^6\right]$. ¦ C'est ainsi que l'on relie l'**infrarouge** aux liaisons, et les propriétés d'un matériau à celles d'une paire d'atomes.
+- Distance d'équilibre ? ¦ $r_0=2^{1/6}\sigma$, $E_p=-\varepsilon$. ¦ Pose $u=\left(\frac\sigma r\right)^6$.
+- Énergie pour séparer les atomes ? ¦ $\varepsilon$. ¦ Du fond à l'infini.
+- Raideur ? ¦ $E_p''(r_0)=\frac{72\varepsilon}{r_0^2}$. ¦ $E_p=\varepsilon\left[\left(\frac{r_0}r\right)^{12}-2\left(\frac{r_0}r\right)^6\right]$
+- Pourquoi un solide se dilate-t-il quand on le chauffe ? ¦ Le puits est asymétrique : plus raide à courte distance. Avec plus d'énergie, la distance moyenne augmente. ¦ Regarde la forme du puits.

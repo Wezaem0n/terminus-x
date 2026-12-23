@@ -1,0 +1,30 @@
+@intro
+Envoie des électrons **un par un** vers deux fentes. Chacun fait un seul point sur l'écran. Au bout de milliers, les points dessinent… des franges. Chaque électron a-t-il interféré avec lui-même ? « Personne ne comprend la mécanique quantique », disait Feynman. On peut quand même calculer.
+@cours
+## Dualité
+:prop Relations ¦ Photon : $E=h\nu$, $p=\frac h\lambda$. Matière (**de Broglie**, 1924) : $\lambda=\frac hp$.
+:rem Quand est-ce quantique ? ¦ Quand $\lambda$ est comparable à la taille du système. Électron de $100$ eV : $0{,}12$ nm, l'échelle des atomes. Balle de tennis : $10^{-34}$ m.
+## Probabilités
+:def Fonction d'onde ¦ $|\psi|^2$ : densité de probabilité de présence. Les **amplitudes** s'ajoutent, pas les probabilités : d'où les interférences.
+:prop Heisenberg ¦ $\Delta x\,\Delta p_x\geq\frac\hbar2$, $\hbar=\frac h{2\pi}$. Ce n'est pas un défaut de l'appareil.
+## Quantification
+:prop Confinement ¦ Puits infini de largeur $L$ : $L=n\frac\lambda2$, donc $E_n=\frac{n^2h^2}{8mL^2}$.
+:demo Démonstration ¦ Onde stationnaire nulle aux bords, comme une corde : $\lambda_n=\frac{2L}n$. ¦ $p_n=\frac h{\lambda_n}$, $E_n=\frac{p_n^2}{2m}$.
+:prop Bohr ¦ On impose $mvr=n\hbar$ : $r_n=n^2a_0$ ($a_0=53$ pm), $E_n=-\frac{13{,}6}{n^2}$ eV.
+:fig niveaux
+@app
+? On observe par quelle fente passe chaque électron. Les franges… ¦ disparaissent ¦ se renforcent ¦ ne changent pas ¦ changent de couleur ¦ L'information détruit l'interférence. ¦ Probabilités ordinaires.
+= Puits infini, $E_1=2$ eV. $E_3$, en eV ? ¦ 18 ¦ $n^2$ ¦ $2\times9$
+? Diviser la taille du puits par 2 multiplie les énergies par… ¦ 4 ¦ 2 ¦ $\frac12$ ¦ 1 ¦ $\frac1{L^2}$ ¦ Confiner coûte cher.
+? Heisenberg interdit de connaître exactement… ¦ position et quantité de mouvement en même temps ¦ la position ¦ la masse ¦ la charge ¦ Deux grandeurs conjuguées. ¦ L'une ou l'autre, oui.
+@pb L'atome de Bohr ¦ Électron en orbite circulaire autour d'un proton, avec $mvr=n\hbar$.
+- Écris la deuxième loi. ¦ $\frac{mv^2}r=\frac{e^2}{4\pi\varepsilon_0r^2}$. ¦ Coulomb.
+- Trouve $r_n$. ¦ $r_n=n^2\frac{4\pi\varepsilon_0\hbar^2}{me^2}$. ¦ $v=\frac{n\hbar}{mr}$
+- Énergie ? ¦ $E_n=-\frac{e^2}{8\pi\varepsilon_0r_n}=-\frac{13{,}6}{n^2}$ eV. ¦ $E_c=-\frac12E_p$
+- Longueur d'onde pour $3\to2$ ? ¦ $1{,}89$ eV, $656$ nm : la raie rouge des nébuleuses. ¦ $\frac{1240}E$
+- Que garde-t-on aujourd'hui du modèle ? ¦ Les énergies et la taille, pas les orbites : on parle de probabilités de présence. ¦ Heisenberg.
+@plus Pourquoi la matière ne s'effondre pas ¦ Rien, en physique classique, n'empêche l'électron de tomber sur le proton. ¦ La **stabilité de la matière** est un phénomène quantique. Le même argument, avec la gravitation, donne la taille des naines blanches.
+- Électron confiné dans $r$ : quantité de mouvement minimale ? ¦ $p\sim\frac\hbar r$. ¦ Heisenberg.
+- Énergie totale ? ¦ $E(r)=\frac{\hbar^2}{2mr^2}-\frac{e^2}{4\pi\varepsilon_0r}$. ¦ Cinétique et potentielle.
+- Minimise. ¦ $r=\frac{4\pi\varepsilon_0\hbar^2}{me^2}=a_0$, $E=-13{,}6$ eV. ¦ $E'(r)=0$
+- Conclus. ¦ Se rapprocher ferait exploser l'énergie cinétique : l'atome a une taille minimale. ¦ $\frac1{r^2}$ gagne sur $\frac1r$

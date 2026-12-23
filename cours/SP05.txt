@@ -1,0 +1,29 @@
+@intro
+Baisse les basses, monte les aigus, enlève le bourdonnement à $50$ Hz : tu filtres. Tout signal périodique est une somme de sinus, et un filtre décide du sort de chacun. Savoir lire un diagramme de Bode, c'est entendre avec les yeux.
+@cours
+## Signaux
+:prop Fourier ¦ Périodique de fréquence $f$ : $s=S_0+\sum_{n\geq1}S_n\cos(2\pi nft+\varphi_n)$. $S_0$ : valeur moyenne.
+:def Valeur efficace ¦ $S_{eff}=\sqrt{\langle s^2\rangle}$. Sinus : $\frac{S_m}{\sqrt2}$. Parseval : $S_{eff}^2=S_0^2+\sum\frac{S_n^2}2$.
+:fig timbre
+## Fonction de transfert
+:def Définition ¦ $\underline H(j\omega)=\frac{\underline s}{\underline e}$. **Gain** $G_{dB}=20\log|\underline H|$, phase $\arg\underline H$. Coupure : $\frac{H_{max}}{\sqrt2}$, soit $-3$ dB.
+:prop Ordre 1 ¦ Passe-bas $\frac{H_0}{1+jx}$ : $-20$ dB/décade au-delà de $\omega_c$. Passe-haut $\frac{H_0jx}{1+jx}$. RC : $\omega_c=\frac1{RC}$.
+:prop Ordre 2 ¦ Passe-bas $\frac{H_0}{1-x^2+jx/Q}$ : $-40$ dB/décade. Passe-bande $\frac{H_0}{1+jQ\left(x-\frac1x\right)}$.
+:meth Prévoir le type ¦ Basse fréquence : $C$ ouvert, $L$ fil. Haute fréquence : l'inverse.
+:prop Comportements ¦ Passe-bas ordre 1 pour $x\gg1$ : **intégrateur**. Passe-haut pour $x\ll1$ : **dérivateur**. $f_c\ll f$ : moyenneur.
+:rem Non-linéarité ¦ Des fréquences nouvelles en sortie : le système n'est pas linéaire.
+@app
+= Gain de $-40$ dB : par combien l'amplitude est-elle divisée ? ¦ 100 ¦ $10^{-40/20}$ ¦ $100$
+? Un filtre linéaire peut… ¦ changer amplitudes et phases ¦ créer des harmoniques ¦ changer la fréquence ¦ tout faire ¦ Chaque sinus reste un sinus. ¦ Même fréquence.
+= $R=1$ kΩ, $C=1$ µF. $\omega_c$, en rad/s ? ¦ 1000 ¦ $\frac1{RC}$ ¦ $10^3$
+? Un créneau traversant un intégrateur donne… ¦ un triangle ¦ un sinus pur ¦ des pics ¦ un créneau ¦ Primitive d'une constante. ¦ Pentes alternées.
+@pb Extraire une fréquence ¦ Un créneau ($\pm1$ V, $f=1{,}0$ kHz) a pour harmoniques impaires $\frac4{\pi n}$. Passe-bande $H_0=1$, $f_0=3{,}0$ kHz, $Q=20$.
+- Amplitudes d'entrée à $1$, $3$, $5$ kHz ? ¦ $1{,}27$ ; $0{,}424$ ; $0{,}255$ V. ¦ $\frac4{\pi n}$
+- Gain à $1$ kHz ? ¦ $x=\frac13$ : $\frac1{\sqrt{1+400\left(\frac13-3\right)^2}}\approx0{,}019$. ¦ Module.
+- Sortie ? ¦ $0{,}424$ V à $3$ kHz, $0{,}024$ V à $1$ kHz, environ $0{,}012$ V à $5$ kHz : presque un sinus pur. ¦ Multiplie.
+- À quoi cela sert-il ? ¦ Multiplier une fréquence, ou sélectionner une station radio. ¦ $1\to3$ kHz
+@plus Le casque à réduction de bruit ¦ Un micro capte le bruit, le haut-parleur émet l'opposé. ¦ L'**antibruit actif** : pourquoi il efface le moteur d'avion, mais pas la voix de ton voisin.
+- Un retard $\tau$ entre les deux sons laisse quelle amplitude résiduelle à la fréquence $f$ ? ¦ $|1-\text e^{-2i\pi f\tau}|=2|\sin\pi f\tau|$. ¦ Angle moitié.
+- Pour réduire d'au moins $10$ fois à $200$ Hz, quel retard ? ¦ $\pi f\tau\leq0{,}05$ : $\tau\leq80$ µs. ¦ Petits angles.
+- Le même casque à $2$ kHz ? ¦ $2\sin(0{,}5)\approx0{,}96$ : aucun effet. ¦ Remplace.
+- À quoi sert la mousse, alors ? ¦ Elle absorbe les aigus : les deux filtres se complètent. ¦ Passe-bas passif.

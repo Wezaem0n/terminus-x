@@ -1,0 +1,28 @@
+@intro
+Deux radars à $10$ km l'un de l'autre. Tu passes devant chacun à $80$ km/h, mais quatre minutes après. Amende. Pourquoi ? Parce qu'à un instant au moins, tu roulais à $150$. C'est le théorème des **accroissements finis**, version gendarmerie.
+@cours
+## Dérivée
+:prop Extremum local ¦ Si $f$ est dérivable en $a$ **intérieur** et y a un extremum local, $f'(a)=0$.
+:prop Rolle ¦ $f$ continue sur $[a;b]$, dérivable sur $]a;b[$, $f(a)=f(b)$ : il existe $c\in]a;b[$ avec $f'(c)=0$.
+:demo Rolle ¦ $f$ atteint son maximum et son minimum sur $[a;b]$. ¦ Si les deux sont aux bords, $f$ est constante. ¦ Sinon, l'un est atteint à l'intérieur : dérivée nulle.
+:prop Accroissements finis ¦ Il existe $c\in]a;b[$ avec $f(b)-f(a)=f'(c)(b-a)$.
+:demo Démonstration ¦ On applique Rolle à $g(x)=f(x)-\frac{f(b)-f(a)}{b-a}(x-a)$. ¦ $g(a)=g(b)$, et $g'(c)=0$ donne le résultat.
+:prop Inégalité ¦ $|f'|\leq k$ sur $I$ : $f$ est $k$-lipschitzienne. Valable aussi pour $f$ à valeurs complexes (Rolle, non).
+:prop Limite de la dérivée ¦ $f$ continue sur $I$, dérivable sauf en $a$, et $f'\to\ell$ en $a$ : $\frac{f(x)-f(a)}{x-a}\to\ell$.
+## Classe $C^k$
+:prop Leibniz ¦ $(fg)^{(n)}=\sum_{k=0}^n\binom nkf^{(k)}g^{(n-k)}$.
+@app
+? $f(x)=|x|$ sur $[-1;1]$ : Rolle s'applique ? ¦ Non, elle n'est pas dérivable en 0 ¦ Oui ¦ Non, elle n'est pas continue ¦ Non, $f(-1)\neq f(1)$ ¦ Hypothèses. ¦ Et aucun $c$ ne convient.
+? $\text e^{ix}$ sur $[0;2\pi]$ : $f(0)=f(2\pi)$, mais $f'$ ne s'annule jamais. Donc… ¦ Rolle est faux dans $\mathbb C$ ¦ l'exponentielle n'est pas dérivable ¦ il y a une erreur ¦ Rolle est faux ¦ $|f'|=1$ ¦ Seule l'inégalité survit.
+= $f(x)=x^2\text e^x$. $f^{(10)}(0)$ ? ¦ 90 ¦ Leibniz. ¦ $\binom{10}2\times2$
+? $f$ dérivable sur $\mathbb R$ avec $f'$ bornée est… ¦ lipschitzienne ¦ bornée ¦ périodique ¦ constante ¦ IAF ¦ $k=\sup|f'|$
+@pb Comparer avec les accroissements finis ¦ $0<a<b$.
+- Montre que $\frac{b-a}b\leq\ln\frac ba\leq\frac{b-a}a$. ¦ $\ln b-\ln a=\frac{b-a}c$ avec $a<c<b$. ¦ TAF sur $\ln$.
+- Déduis-en $\frac1{n+1}\leq\ln\frac{n+1}n\leq\frac1n$. ¦ $a=n$, $b=n+1$. ¦ Spécialise.
+- Encadre $H_n=\sum_{k=1}^n\frac1k$. ¦ $\ln(n+1)\leq H_n\leq1+\ln n$. ¦ Somme.
+- Équivalent de $H_n$ ? ¦ $\ln n$. ¦ Divise.
+@plus Le théorème de Darboux ¦ Une dérivée n'est pas toujours continue. Pourtant, elle ne peut pas sauter. ¦ Toute dérivée vérifie la propriété des **valeurs intermédiaires** : la fonction échelon n'est donc la dérivée de personne.
+- Donne une dérivée non continue. ¦ $f(x)=x^2\sin\frac1x$, $f(0)=0$ : $f'(0)=0$ mais $f'(x)=2x\sin\frac1x-\cos\frac1x$ n'a pas de limite. ¦ Il faut osciller.
+- $f'(a)<\lambda<f'(b)$. Pose $g(x)=f(x)-\lambda x$. Signe de $g'(a)$, $g'(b)$ ? ¦ $g'(a)<0<g'(b)$. ¦ Dérive.
+- Où est le minimum de $g$ sur $[a;b]$ ? ¦ Ni en $a$ (elle y décroît), ni en $b$ : à l'intérieur. ¦ Exclus les bords.
+- Conclus. ¦ $g'(c)=0$ : $f'(c)=\lambda$. ¦ Extremum intérieur.

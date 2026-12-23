@@ -1,0 +1,28 @@
+@intro
+Vecteurs du plan, polynômes, fonctions, suites, solutions d'une équation différentielle : ajoute-les, multiplie-les par un nombre, tu restes chez toi. Ce sont tous des **espaces vectoriels**. Une seule théorie, et une idée géniale : la dimension.
+@cours
+## Espaces
+:def Sous-espace ¦ Contient $0$ et stable par combinaison linéaire. Une intersection en est un, une **réunion** en général non.
+:def Libre, génératrice, base ¦ Libre : $\sum\lambda_ix_i=0\Rightarrow$ tous nuls. Génératrice : tout vecteur en est combinaison. Base : les deux, coordonnées uniques.
+:def Somme directe ¦ $F\oplus G$ : écriture unique $\iff F\cap G=\{0\}$. **Supplémentaires** si de plus $F+G=E$.
+## Dimension finie
+:prop Théorème de la dimension ¦ Toutes les bases ont le même nombre d'éléments. Dans $E$ de dimension $n$, une famille libre a au plus $n$ vecteurs, et une famille libre de $n$ vecteurs est une base.
+:prop Base incomplète ¦ Toute famille libre se complète en une base. Donc tout sous-espace a un supplémentaire.
+:prop Sous-espace ¦ $F\subset E$ : $\dim F\leq\dim E$, égalité si et seulement si $F=E$.
+:prop Grassmann ¦ $\dim(F+G)=\dim F+\dim G-\dim(F\cap G)$.
+:demo Démonstration ¦ Base de $F\cap G$ ($r$ vecteurs), complétée en bases de $F$ ($r+p$) et de $G$ ($r+q$). ¦ La réunion ($r+p+q$) engendre $F+G$. ¦ Elle est libre : une relation place un vecteur dans $F\cap G$, d'où tous les coefficients nuls.
+@app
+= $\dim\mathbb R_4[X]$ ? ¦ 5 ¦ $1,X,\dots,X^4$ ¦ $5$
+? Deux plans vectoriels de $\mathbb R^3$ distincts se coupent en… ¦ une droite ¦ un point ¦ un plan ¦ rien ¦ Grassmann. ¦ $2+2-3$
+? $(\cos,\sin,x\mapsto\cos(x+1))$ est… ¦ liée ¦ libre ¦ une base ¦ génératrice ¦ Formule d'addition. ¦ $\cos1\cos x-\sin1\sin x$
+= Dimension des matrices symétriques $3\times3$ ? ¦ 6 ¦ $\frac{n(n+1)}2$ ¦ $3+3$
+@pb Une décomposition ¦ $E=\mathbb R_3[X]$, $F=\{P,P(1)=P'(1)=0\}$, $G=\mathbb R_1[X]$.
+- Montre que $F$ est un sous-espace et donne une base. ¦ $F=(X-1)^2\mathbb R_1[X]$ : $(X-1)^2,X(X-1)^2$. ¦ Racine double.
+- $F$ et $G$ sont-ils supplémentaires ? ¦ $F\cap G=\{0\}$ (degré) et $2+2=4$. Oui. ¦ Dimensions.
+- Décompose $X^3$. ¦ Reste par $(X-1)^2$ : $3X-2$. $X^3=(X-1)^2(X+2)+3X-2$. ¦ Division euclidienne.
+- Interprète la partie dans $G$. ¦ C'est la tangente en $1$. ¦ $P(1)+P'(1)(X-1)$
+@plus Une famille infinie et libre ¦ $a_1<a_2<\dots<a_n$ réels et $f_k(x)=\text e^{a_kx}$. ¦ L'espace des fonctions a une dimension **infinie** : c'est l'entrée de l'analyse fonctionnelle.
+- $\sum\lambda_kf_k=0$. Divise par $\text e^{a_nx}$ et fais $x\to+\infty$. ¦ $\lambda_n=0$. ¦ Le plus rapide gagne.
+- Conclus. ¦ Récurrence : tous nuls, la famille est libre. ¦ Recommence.
+- Montre de même que les $x\mapsto|x-a_k|$ sont libres. ¦ Si $\lambda_k\neq0$, la somme n'est pas dérivable en $a_k$. ¦ Cherche une singularité.
+- Et $1,\sqrt2,\sqrt3$ sur $\mathbb Q$ ? ¦ $a+b\sqrt2=-c\sqrt3$ : au carré, $2ab\sqrt2\in\mathbb Q$, donc $ab=0$, puis tout est nul. ¦ Change de corps.

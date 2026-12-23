@@ -1,0 +1,30 @@
+@intro
+Trois animaux sur quatre sont des insectes. Certains cultivent des champignons, élèvent du bétail, font la guerre et construisent des villes climatisées. Personne ne dirige. Et pourtant tout marche.
+@cours
+## Le plan insecte
+:def Insecte ¦ Arthropode à **six pattes**, trois parties (tête, thorax, abdomen), un squelette externe. Araignées ($8$ pattes) et mille-pattes n'en sont pas.
+:prop Grandir en armure ¦ Il faut **muer**. **Métamorphose complète** : œuf, larve, nymphe, adulte (papillon, abeille). Incomplète : les jeunes ressemblent aux adultes (criquet).
+:rem Pourquoi c'est malin ¦ La chenille et le papillon ne mangent pas la même chose : pas de concurrence entre enfants et parents.
+## Sociétés
+:prop Fourmis ¦ Reine (pond), ouvrières (femelles stériles), mâles (brève vie). Elles déposent des **phéromones** : une piste courte est renforcée plus vite, tout le monde finit par la suivre.
+:prop Abeilles ¦ La **danse en huit** (Karl von Frisch, Nobel 1973) indique la direction par rapport au Soleil et la distance par la durée du frétillement.
+:def Intelligence collective ¦ Des règles simples et locales produisent un comportement global efficace.
+## Esprits animaux
+:prop Des preuves ¦ Outils (corbeaux de Nouvelle-Calédonie, chimpanzés), reconnaissance de soi dans un miroir (éléphants, dauphins, pies), cultures transmises (chants, techniques de chasse).
+:rem Prudence ¦ Le cheval Hans « savait compter ». En fait, il lisait l'attitude de son maître. Toujours tester en double aveugle.
+@app
+? Lequel est un insecte ? ¦ La coccinelle ¦ L'araignée ¦ Le scorpion ¦ Le cloporte ¦ Compte les pattes. ¦ Six.
+? La danse de l'abeille indique… ¦ la direction et la distance de la nourriture ¦ sa faim ¦ l'heure ¦ le danger ¦ Von Frisch. ¦ Par rapport au Soleil.
+? Les ouvrières d'une fourmilière sont… ¦ des femelles ¦ des mâles ¦ des larves ¦ des reines ¦ Les mâles ne vivent que pour l'accouplement. ¦ Femelles stériles.
+? Une métamorphose complète passe par… ¦ une nymphe ¦ un bourgeon ¦ une spore ¦ rien ¦ Chrysalide. ¦ Œuf, larve, nymphe, adulte.
+? L'histoire du cheval Hans montre qu'il faut… ¦ éliminer les indices involontaires ¦ mieux nourrir les chevaux ¦ croire les propriétaires ¦ éviter les maths ¦ Double aveugle. ¦ Il échouait si personne ne savait la réponse.
+@pb Deux chemins vers le sucre ¦ Un pont court ($10$ cm) et un pont long ($20$ cm) relient le nid à la nourriture. Les fourmis avancent à $1$ cm/s et déposent une dose de phéromone par passage.
+- Au début, elles se répartissent au hasard. Combien d'allers-retours par minute sur chaque pont pour une fourmi ? ¦ $3$ sur le court ($20$ s), $1{,}5$ sur le long ($40$ s). ¦ Durée d'un aller-retour.
+- Où la phéromone s'accumule-t-elle ? ¦ Deux fois plus vite sur le court. ¦ Compte les passages.
+- Que se passe-t-il ensuite ? ¦ Les suivantes choisissent le chemin le plus marqué, qui l'est de plus en plus : rétroaction positive. ¦ Boule de neige.
+- Pourquoi est-il utile que la phéromone s'évapore ? ¦ Pour oublier les anciennes pistes quand la nourriture est épuisée ou qu'un meilleur chemin s'ouvre. ¦ Et si tout restait marqué ?
+@plus Pourquoi se sacrifier ? ¦ Une abeille meurt en te piquant. Comment la sélection naturelle peut-elle favoriser cela ? ¦ La **sélection de parentèle** (William Hamilton, 1964). Haldane aurait plaisanté qu'il donnerait sa vie pour deux frères ou huit cousins.
+- Un gène qui pousse à aider ses frères et sœurs peut-il se répandre ? ¦ Oui : ils ont une chance sur deux de porter le même gène. ¦ Où sont les copies ?
+- Règle de Hamilton : $rB>C$ ($r$ parenté, $B$ bénéfice, $C$ coût). Aider un cousin ($r=\frac18$) qui gagne $6$ petits pour un coût de $1$ ? ¦ $0{,}75<1$ : non. ¦ Remplace.
+- Chez les abeilles, le père n'a qu'un jeu de chromosomes. Parenté entre sœurs (même père) ? ¦ $\frac12\times1+\frac12\times\frac12=\frac34$ : plus qu'avec leurs propres filles ($\frac12$). ¦ Part du père, part de la mère.
+- Est-ce suffisant pour tout expliquer ? ¦ Non : la reine a souvent plusieurs mâles, et les termites, sans ce système, sont aussi sociaux. Le nid à défendre compte beaucoup. ¦ Cherche un contre-exemple.

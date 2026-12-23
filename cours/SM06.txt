@@ -1,0 +1,31 @@
+@intro
+Entre deux rationnels, il y en a toujours un troisième. Pourtant, la droite des rationnels est pleine de trous : $\sqrt2$ manque. $\mathbb R$ les bouche tous, grâce à une seule propriété : la **borne supérieure**. Toute l'analyse en découle.
+@cours
+## Borne supérieure
+:prop Axiome ¦ Toute partie non vide et majorée de $\mathbb R$ a un plus petit majorant, $\sup A$.
+:prop Caractérisation ¦ $s=\sup A$ si $s$ majore $A$ et si, pour tout $\varepsilon>0$, il existe $a\in A$ avec $a>s-\varepsilon$.
+## Suites
+:def Limite ¦ $\forall\varepsilon>0,\exists N,\forall n\geq N,|u_n-\ell|\leq\varepsilon$.
+:prop Limite monotone ¦ Croissante majorée : converge vers $\sup u_n$.
+:demo Démonstration ¦ Soit $s=\sup u_n$ et $\varepsilon>0$. Il existe $N$ avec $u_N>s-\varepsilon$. ¦ Pour $n\geq N$ : $s-\varepsilon<u_N\leq u_n\leq s$.
+:prop Suites adjacentes ¦ $u$ croissante, $v$ décroissante, $v-u\to0$ : elles convergent vers la même limite.
+:prop Bolzano-Weierstrass ¦ Toute suite bornée a une sous-suite convergente.
+:demo Dichotomie ¦ La suite est dans $[a_0;b_0]$. On coupe en deux : une moitié contient une infinité de termes, on la garde. ¦ $(a_n)$ et $(b_n)$ sont adjacentes. ¦ On choisit $\varphi(n)$ strictement croissante avec $u_{\varphi(n)}\in[a_n;b_n]$ : gendarmes.
+## Récurrences
+:prop Ordre 2 ¦ $u_{n+2}=au_{n+1}+bu_n$ : racines de $r^2=ar+b$. Distinctes : $\lambda r_1^n+\mu r_2^n$. Double : $(\lambda n+\mu)r^n$.
+:meth $u_{n+1}=f(u_n)$ ¦ Intervalle stable, signe de $f(x)-x$, monotonie de $f$, points fixes. Si $|f'|\leq k<1$ : $|u_n-\ell|\leq k^n|u_0-\ell|$.
+@app
+? $\sup\left\{1-\frac1n,n\geq1\right\}$ ? ¦ 1 ¦ 0 ¦ il n'existe pas ¦ $\frac12$ ¦ Plus petit majorant. ¦ Il n'est pas atteint.
+? Une suite qui a deux sous-suites de limites différentes… ¦ diverge ¦ converge ¦ est bornée ¦ est monotone ¦ $(-1)^n$ ¦ Toute sous-suite aurait la même limite.
+= $u_{n+2}=5u_{n+1}-6u_n$, $u_0=0$, $u_1=1$. $u_4$ ? ¦ 65 ¦ $3^n-2^n$ ¦ $81-16$
+? Une suite bornée est toujours… ¦ pourvue d'une sous-suite convergente ¦ convergente ¦ monotone ¦ adjacente ¦ Bolzano-Weierstrass. ¦ Pas plus.
+@pb La moyenne de Cesàro ¦ $u_n\to\ell$ et $c_n=\frac{u_1+\dots+u_n}n$.
+- Ramène-toi à $\ell=0$. ¦ On remplace $u_n$ par $u_n-\ell$. ¦ Translate.
+- Montre que $c_n\to0$. ¦ $|u_k|\leq\varepsilon$ pour $k>N$ : $|c_n|\leq\frac{|u_1+\dots+u_N|}n+\varepsilon\leq2\varepsilon$ pour $n$ grand. ¦ Coupe la somme en $N$.
+- La réciproque est-elle vraie ? ¦ Non : $(-1)^n$. ¦ Contre-exemple.
+- Si $u_{n+1}-u_n\to a$, que dire de $\frac{u_n}n$ ? ¦ Elle tend vers $a$. ¦ Applique à la différence.
+@plus $\mathbb R$ n'est pas dénombrable ¦ On suppose que $x_1,x_2,x_3,\dots$ énumère tous les réels de $[0;1]$. ¦ Première preuve de **Cantor** (1874), avant la célèbre diagonale. Elle n'utilise que les suites adjacentes.
+- Coupe $[0;1]$ en trois segments. Montre que l'un ne contient pas $x_1$. ¦ $x_1$ est dans deux au plus. ¦ Tiroirs.
+- Itère. ¦ Segments emboîtés $I_n$ de longueur $3^{-n}$ avec $x_n\notin I_n$. ¦ Coupe $I_1$ en trois.
+- Conclus. ¦ Les bornes sont adjacentes : un réel $x$ est dans tous les $I_n$, donc différent de tous les $x_n$. Contradiction. ¦ Limite commune.
+- Conséquence sur les nombres ? ¦ Les algébriques sont dénombrables, donc presque tous les réels sont transcendants, sans en avoir montré un seul. ¦ Qui reste-t-il ?

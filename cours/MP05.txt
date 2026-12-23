@@ -1,0 +1,31 @@
+@intro
+L'électrostatique avait une boule, un fil, un plan. Le magnétisme a un fil et un solénoïde, et ses lignes de champ tournent en rond au lieu de fuir. Un théorème, celui d'**Ampère**, fait tout le travail, si on lit bien les symétries.
+@cours
+## Courants
+:def Définition ¦ $\vec j=\rho\vec v$ (A/m²), $I=\iint\vec j\cdot d\vec S$.
+## Champ
+:prop Symétries ¦ $\vec B$ est **perpendiculaire** aux plans de symétrie des courants, contenu dans les plans d'antisymétrie. L'inverse de $\vec E$.
+:prop Ampère ¦ $\oint\vec B\cdot d\vec\ell=\mu_0I_{enl}$ (courant enlacé). Flux conservatif : $\oint\!\!\!\oint\vec B\cdot d\vec S=0$.
+:prop Fil infini ¦ $B=\frac{\mu_0I}{2\pi r}$, orthoradial.
+:prop Solénoïde infini ¦ $\vec B=\mu_0nI\vec u_z$ dedans, nul dehors (admis nul à l'infini).
+:demo Solénoïde ¦ Symétrie : $\vec B$ selon $z$, ne dépend que de $r$. ¦ Contour rectangulaire intérieur : $B$ uniforme dedans. Extérieur : uniforme, donc nul. ¦ À cheval : $B\ell=\mu_0n\ell I$.
+:prop Lignes ¦ Fermées, sans début ni fin : pas de charge magnétique.
+## Dipôle
+:prop Résultat ¦ $\vec{\mathcal M}=I\vec S$ ; champ lointain en $\frac1{r^3}$, comme le dipôle électrique. $\vec\Gamma=\vec{\mathcal M}\wedge\vec B$, $\vec F=\overrightarrow{\text{grad}}(\vec{\mathcal M}\cdot\vec B)$.
+:rem Atome ¦ $\mathcal M\sim\mu_B=\frac{e\hbar}{2m}=9{,}27\times10^{-24}$ A·m².
+@app
+= Fil de 10 A, à 2 cm. $B$, en µT ? ¦ 100 ¦ $\frac{2\times10^{-7}I}r$ ¦ $10^{-4}$ T
+? Deux fils parallèles de courants de même sens… ¦ s'attirent ¦ se repoussent ¦ s'ignorent ¦ tournent ¦ Laplace. ¦ L'inverse des charges.
+? Le plan contenant un fil rectiligne est, pour le courant, un plan… ¦ de symétrie ¦ d'antisymétrie ¦ quelconque ¦ équipotentiel ¦ $\vec B$ lui est perpendiculaire. ¦ Orthoradial.
+? On coupe un aimant en deux. On obtient… ¦ deux aimants ¦ un pôle nord et un pôle sud ¦ rien ¦ un monopole ¦ $\text{div}\vec B=0$ ¦ Toujours deux pôles.
+@pb Câble coaxial ¦ Âme de rayon $a$ parcourue par $I$ (uniforme), gaine mince de rayon $b$ parcourue par $-I$.
+- $B$ pour $r<a$ ? ¦ $\frac{\mu_0Ir}{2\pi a^2}$. ¦ $I_{enl}=I\frac{r^2}{a^2}$
+- Pour $a<r<b$, puis $r>b$ ? ¦ $\frac{\mu_0I}{2\pi r}$, puis $0$. ¦ Courant total nul.
+- Intérêt ? ¦ Il ne rayonne pas et n'est pas perturbé : antenne, Internet. ¦ Dehors.
+- Énergie par mètre entre $a$ et $b$ ? ¦ $\int\frac{B^2}{2\mu_0}2\pi rdr=\frac{\mu_0I^2}{4\pi}\ln\frac ba$. ¦ Densité $\frac{B^2}{2\mu_0}$.
+- Inductance linéique ? ¦ $\frac{\mu_0}{2\pi}\ln\frac ba$ (sans l'âme). ¦ $\frac12LI^2$
+@plus Stern et Gerlach ¦ 1922 : un jet d'atomes d'argent traverse un champ magnétique non uniforme. ¦ La découverte du **spin**, et l'ancêtre de l'IRM. L'expérience a d'abord raté : c'est le soufre des cigares bon marché de Stern qui a noirci et révélé l'argent.
+- Force sur un atome ? ¦ $\mathcal M_z\frac{\partial B}{\partial z}$. ¦ Gradient.
+- Que prévoit la physique classique sur l'écran ? ¦ Une tache étalée : $\mathcal M_z$ prend toutes les valeurs. ¦ Orientation au hasard.
+- On voit deux taches. Conclus. ¦ $\mathcal M_z$ ne prend que deux valeurs : quantification. ¦ Combien d'états ?
+- $\frac{\partial B}{\partial z}=10^3$ T/m, longueur $3{,}5$ cm, $v=550$ m/s, $m=1{,}8\times10^{-25}$ kg. Déviation à la sortie ? ¦ $\frac12\frac{9{,}3\times10^{-21}}{1{,}8\times10^{-25}}\left(\frac{0{,}035}{550}\right)^2\approx0{,}1$ mm. ¦ Accélération constante.

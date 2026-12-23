@@ -1,0 +1,30 @@
+@intro
+Pourquoi le sel se dissout-il alors que cela refroidit l'eau ? Pourquoi la rouille est-elle inévitable ? Une réaction arbitre entre deux envies : perdre de l'énergie et gagner du désordre. La température tient la balance. L'arbitre s'appelle $G$.
+@cours
+## Enthalpie libre
+:def Définition ¦ $G=H-TS$, $dG=-SdT+VdP+\sum\mu_idn_i$. **Potentiel chimique** $\mu_i=\mu_i^0(T)+RT\ln a_i$. $G=\sum n_i\mu_i$.
+:prop Évolution ¦ À $T$ et $P$ fixées, $G$ ne peut que **diminuer** : $\Delta_rG\,d\xi\leq0$. Équilibre : $\Delta_rG=0$.
+## Réaction
+:prop Résultat ¦ $\Delta_rG=\sum\nu_i\mu_i=\Delta_rG^0+RT\ln Q_r=RT\ln\frac{Q_r}{K^0}$.
+:prop Résultat ¦ $\Delta_rG^0=\Delta_rH^0-T\Delta_rS^0=-RT\ln K^0$. $\Delta_rS^0$ : signe de la variation du nombre de moles de **gaz**.
+:prop Van 't Hoff ¦ $\frac{d\ln K^0}{dT}=\frac{\Delta_rH^0}{RT^2}$ : chauffer favorise le sens **endothermique**.
+:rem Température d'inversion ¦ $T_i=\frac{\Delta_rH^0}{\Delta_rS^0}$ : $K^0=1$.
+## Optimiser
+:prop Résultat ¦ Pression : favorise le sens qui diminue le nombre de moles de gaz. Excès d'un réactif, retrait d'un produit : sens direct.
+:meth Méthode ¦ Température : compromis entre rendement (thermodynamique) et vitesse (cinétique), d'où le catalyseur.
+@app
+? $\Delta_rG<0$ signifie que la réaction… ¦ évolue dans le sens direct ¦ est rapide ¦ est totale ¦ est exothermique ¦ Rien sur la vitesse. ¦ $Q_r<K^0$
+= $\Delta_rH^0=100$ kJ/mol, $\Delta_rS^0=200$ J/K/mol. Température d'inversion, en K ? ¦ 500 ¦ $\frac{\Delta H}{\Delta S}$ ¦ $500$
+? $\text N_2+3\,\text H_2\to2\,\text{NH}_3$ : $\Delta_rS^0$ est… ¦ négatif ¦ positif ¦ nul ¦ infini ¦ $4\to2$ moles de gaz. ¦ Moins de désordre.
+? Une réaction exothermique avec $\Delta_rS^0>0$ a $K^0>1$… ¦ à toute température ¦ à froid seulement ¦ à chaud seulement ¦ jamais ¦ Deux termes négatifs. ¦ Combustions, explosions.
+@pb Fabriquer de la chaux ¦ $\text{CaCO}_3\rightleftharpoons\text{CaO}+\text{CO}_2$. $\Delta_rH^0=178$ kJ/mol, $\Delta_rS^0=161$ J/K/mol.
+- Signes : interprète. ¦ Endothermique, et un gaz apparaît. ¦ Bris de liaisons.
+- $K^0$ à $298$ K ? ¦ $\Delta_rG^0=130$ kJ : $K^0=1{,}6\times10^{-23}$. ¦ $\text e^{-\Delta G/RT}$
+- Température pour $P_{\text{CO}_2}=1$ bar ? ¦ $1\,106$ K, $833$ °C. ¦ $K^0=1$
+- Et à l'air libre ($4\times10^{-4}$ bar) ? ¦ $\Delta_rH^0-T\Delta_rS^0=-RT\ln(4\times10^{-4})$ : $T=\frac{178\,000}{161+65}=788$ K. ¦ Rupture d'équilibre.
+- Pourquoi le ciment émet-il tant de CO₂ ? ¦ La réaction elle-même en libère, même avec un four électrique : environ $7\,\%$ des émissions mondiales pour tout le secteur. ¦ Regarde les produits.
+@plus La vie contre l'entropie ¦ Assembler une protéine crée de l'ordre. L'hydrolyse de l'ATP a $\Delta_rG^{0\prime}=-30{,}5$ kJ/mol. ¦ Les **réactions couplées** : Schrödinger se demandait en 1944 comment la vie « se nourrit d'entropie négative ».
+- Une réaction a $\Delta_rG=+20$ kJ/mol. Comment la cellule la réalise-t-elle ? ¦ En la couplant à l'ATP par une enzyme : $-10{,}5$ au total. ¦ Additionne.
+- Dans la cellule, $[\text{ATP}]$ est très supérieur à l'équilibre : $\Delta_rG\approx-50$. Pourquoi ? ¦ $RT\ln Q_r$ est très négatif : la cellule maintient $Q_r$ loin de $K$. ¦ $\Delta_rG$ n'est pas $\Delta_rG^0$.
+- Un corps à l'équilibre chimique est… ¦ mort. ¦ $\Delta_rG=0$ partout.
+- Le deuxième principe est-il violé ? ¦ Non : nous cédons de la chaleur, l'entropie de l'Univers augmente. ¦ Système ouvert.

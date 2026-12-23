@@ -1,0 +1,31 @@
+@intro
+Dans un verre d'eau, il y a environ mille fois plus de molécules que d'étoiles dans tout l'Univers observable. Impossible de les suivre. Et inutile : trois nombres suffisent, $P$, $V$ et $T$. La thermodynamique est l'art de ne pas tout savoir.
+@cours
+## Trois échelles
+:def Définition ¦ **Microscopique** : molécules. **Mésoscopique** : petit volume contenant beaucoup de molécules. **Macroscopique**.
+:prop Température cinétique ¦ Gaz parfait monoatomique : $\frac12m^*u^2=\frac32k_BT$, $u=\sqrt{\frac{3RT}M}$ (N₂ à $300$ K : $\approx500$ m/s).
+:prop Équation d'état ¦ $PV=nRT$. **Extensives** ($V,n,U$) et **intensives** ($P,T$).
+:fig gaz
+## Énergie interne
+:prop Résultat ¦ Gaz parfait : $U$ ne dépend que de $T$. Monoatomique : $\frac32nRT$, diatomique (température ambiante) : $\frac52nRT$. $C_V=\left(\frac{\partial U}{\partial T}\right)_V$. Phase condensée : $dU=CdT$, $V$ presque constant.
+## Changements d'état
+:prop Diagramme $(P,T)$ ¦ Trois courbes, un **point triple**, un **point critique**. Équilibre liquide-vapeur : $P=P_{sat}(T)$.
+:prop Diagramme $(P,v)$ ¦ Courbe de saturation en cloche, isotherme plate en dessous.
+:prop Théorème des moments ¦ Titre en vapeur $x=\frac{v-v_\ell}{v_v-v_\ell}$.
+:rem Évaporation ou ébullition ¦ Dans l'air, l'eau s'évapore tant que $P_{vapeur}<P_{sat}$. L'ébullition a lieu quand $P_{sat}(T)=P_{ext}$.
+@app
+? Dans une cocotte-minute, l'eau bout plus tard parce que… ¦ la pression est plus grande ¦ elle est plus chaude dès le départ ¦ l'air manque ¦ le métal isole ¦ $P_{sat}(T)=P$ ¦ $120$ °C à $2$ bar.
+= $T$ (en K) multipliée par 4. Vitesse quadratique multipliée par ? ¦ 2 ¦ $\sqrt T$ ¦ $2$
+? Détente d'un gaz parfait dans le vide, sans échange. $T$… ¦ ne change pas ¦ baisse ¦ monte ¦ double ¦ $\Delta U=0$ ¦ $U(T)$
+= $v_\ell=0{,}001$, $v_v=0{,}201$, $v=0{,}101$ m³/kg. Titre en vapeur ? ¦ 0.5 ¦ Moments. ¦ $\frac{0{,}1}{0{,}2}$
+@pb La bouteille de butane ¦ $13$ kg dans $30$ L à $20$ °C. $P_{sat}=2{,}1$ bar, $v_\ell=1{,}73\times10^{-3}$, $v_v=0{,}18$ m³/kg.
+- État ? ¦ $v=2{,}3\times10^{-3}$ : entre les deux, équilibre liquide-vapeur. ¦ Compare.
+- Titre en vapeur ? ¦ $\frac{0{,}58\times10^{-3}}{0{,}178}\approx0{,}3\,\%$. ¦ Moments.
+- Pression ? ¦ $2{,}1$ bar, et elle le reste tant qu'il y a du liquide. ¦ Palier.
+- Peut-on suivre le remplissage avec un manomètre ? ¦ Non : il faut la peser. ¦ Conséquence.
+- Que risque-t-on à $100$ °C si elle est trop pleine ? ¦ Le liquide se dilate jusqu'à tout remplir : la pression grimpe énormément. D'où l'espace libre et la soupape. ¦ Que devient $v_\ell$ ?
+@plus Pourquoi la Lune n'a pas d'air ¦ Une planète perd un gaz si $u$ dépasse environ $\frac16$ de la vitesse de libération. ¦ La **fuite atmosphérique** : elle explique Mars, et guide la recherche de mondes habitables.
+- Terre ($11{,}2$ km/s), H₂ à $1\,000$ K (haute atmosphère) : $u$ ? ¦ $\sqrt{\frac{3\times8{,}31\times1000}{0{,}002}}\approx3{,}5$ km/s : il s'échappe. ¦ Calcule.
+- N₂ ? ¦ $0{,}94$ km/s $<1{,}87$ : il reste. ¦ $M=28$
+- Lune ($2{,}4$ km/s), N₂ à $390$ K ? ¦ $u=0{,}59$ km/s $>0{,}40$ : il s'enfuit. ¦ Compare.
+- Pourquoi un facteur $6$ et pas $1$ ? ¦ La queue de la distribution : une petite fraction très rapide suffit, sur des milliards d'années. ¦ $u$ est une moyenne.

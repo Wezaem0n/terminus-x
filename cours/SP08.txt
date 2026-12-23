@@ -1,0 +1,29 @@
+@intro
+Trois phrases écrites en 1687 envoient encore des sondes vers Jupiter. La recette ne change jamais : un système, un référentiel, des forces, $\vec F=m\vec a$. Ce qui change, c'est ton habileté à **projeter** et à négliger.
+@cours
+## Les lois
+:def Quantité de mouvement ¦ $\vec p=m\vec v$, pour un système $\vec p=M\vec v_G$.
+:prop Newton ¦ **1.** Il existe des référentiels galiléens. **2.** $\frac{d\vec p}{dt}=\sum\vec F_{ext}$. **3.** $\vec F_{1\to2}=-\vec F_{2\to1}$. Système isolé : $\vec p$ constante.
+## Avec frottement fluide
+:prop Linéaire ¦ $\vec f=-\alpha\vec v$ : $\tau=\frac m\alpha$, $v_{lim}=\frac{mg}\alpha$.
+:prop Quadratique ¦ $f=kv^2$ : $v_{lim}=\sqrt{\frac{mg}k}$. Par **séparation des variables** : $v=v_{lim}\,\text{th}\frac{gt}{v_{lim}}$.
+:meth Adimensionner ¦ On pose $u=\frac v{v_{lim}}$ et $s=\frac t\tau$ : une seule équation pour tous les cas.
+## Pendule
+:prop Équation ¦ $\ddot\theta+\frac g\ell\sin\theta=0$. Petits angles : $T_0=2\pi\sqrt{\frac\ell g}$.
+:demo Démonstration ¦ Cylindriques : $\vec a=-\ell\dot\theta^2\vec u_r+\ell\ddot\theta\vec u_\theta$. ¦ Sur $\vec u_\theta$, la tension disparaît : $m\ell\ddot\theta=-mg\sin\theta$.
+:meth Trouver une force de liaison ¦ Projeter sur sa direction. Fil tendu : $T>0$. Contact : $N>0$.
+@app
+= Parachutiste 80 kg, $\alpha=160$ kg/s, $g=10$. $v_{lim}$, en m/s ? ¦ 5 ¦ $\frac{mg}\alpha$ ¦ $\frac{800}{160}$
+? Sur la Lune, la période d'un pendule est… ¦ plus grande ¦ plus petite ¦ identique ¦ nulle ¦ $g$ plus faible. ¦ $\times\sqrt6$ environ.
+= Patineurs immobiles de 60 et 40 kg qui se repoussent. Le premier part à 2 m/s. Le second, en m/s ? ¦ 3 ¦ $\vec p$ totale nulle. ¦ $\frac{120}{40}$
+? Pour une goutte et une boule de plomb de même taille, laquelle atteint sa vitesse limite plus tard ? ¦ Le plomb ¦ La goutte ¦ En même temps ¦ Aucune ¦ $\tau=\frac m\alpha$ ¦ Plus lourd.
+@pb La bille dans le bol ¦ Une bille ponctuelle glisse sans frottement au sommet extérieur d'une sphère de rayon $R$, vitesse initiale négligeable. $\theta$ est mesuré depuis la verticale.
+- Projette sur $\vec u_r$. ¦ $-mR\dot\theta^2=N-mg\cos\theta$. ¦ Cylindriques.
+- Trouve $\dot\theta^2$. ¦ Sur $\vec u_\theta$ : $R\ddot\theta=g\sin\theta$. On multiplie par $\dot\theta$ et on intègre : $R\dot\theta^2=2g(1-\cos\theta)$. ¦ Intégrale première.
+- Quand décolle-t-elle ? ¦ $N=mg(3\cos\theta-2)=0$ : $\cos\theta=\frac23$, $48°$. ¦ Contact rompu.
+- Dépend-il de $g$ ou de $R$ ? ¦ Non : même angle sur la Lune. ¦ Analyse dimensionnelle.
+@plus La fusée ¦ Elle éjecte des gaz à la vitesse $u$ (par rapport à elle). Masse $m(t)$. ¦ L'équation de **Tsiolkovski** (1903) : elle explique les étages, et pourquoi $90\,\%$ d'une fusée est du carburant.
+- Bilan de quantité de mouvement pendant $dt$, sans force ? ¦ $m\,dv=-u\,dm$. ¦ Système fermé : fusée + gaz éjectés.
+- Intègre. ¦ $\Delta v=u\ln\frac{m_i}{m_f}$. ¦ Séparation.
+- $u=3$ km/s, on veut $9$ km/s. Rapport de masses ? ¦ $\text e^3\approx20$. ¦ Exponentielle.
+- Que gagne-t-on avec des étages ? ¦ On jette les réservoirs vides : les $\Delta v$ s'ajoutent, avec un meilleur rapport à chaque fois. ¦ Que transporte-t-on pour rien ?

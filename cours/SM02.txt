@@ -1,0 +1,32 @@
+@intro
+Les étudiants qui réussissent en prépa ne sont pas forcément les plus brillants : ce sont ceux qui calculent sans trembler. Sommes, binômes, trigo : à la fin de ce chapitre, tes mains doivent savoir avant ta tête.
+@cours
+## Sommes et produits
+:prop À connaître ¦ $\sum_{k=1}^nk=\frac{n(n+1)}2$, $\sum k^2=\frac{n(n+1)(2n+1)}6$, $\sum k^3=\left(\frac{n(n+1)}2\right)^2$, $\sum_{k=0}^nq^k=\frac{1-q^{n+1}}{1-q}$ ($q\neq1$).
+:meth Télescopage ¦ $\sum_{k=0}^{n}(a_{k+1}-a_k)=a_{n+1}-a_0$. Exemple : $\sum_{k=1}^n\frac1{k(k+1)}=\sum\left(\frac1k-\frac1{k+1}\right)=1-\frac1{n+1}$.
+:prop Sommes doubles ¦ $\sum_{1\leq i\leq j\leq n}a_{ij}=\sum_{j=1}^n\sum_{i=1}^ja_{ij}=\sum_{i=1}^n\sum_{j=i}^na_{ij}$.
+:prop Deux formules ¦ Binôme : $(a+b)^n=\sum\binom nka^kb^{n-k}$. $a^n-b^n=(a-b)\sum_{k=0}^{n-1}a^kb^{n-1-k}$.
+## Inégalités
+:prop Valeur absolue ¦ $\big||x|-|y|\big|\leq|x+y|\leq|x|+|y|$.
+:def Partie entière ¦ $\lfloor x\rfloor\leq x<\lfloor x\rfloor+1$.
+:meth Majorer un quotient ¦ On majore le numérateur et on **minore** le dénominateur.
+## Trigonométrie
+:prop Formules ¦ $\cos(a+b)$, $\sin(a+b)$, $\tan(a+b)=\frac{\tan a+\tan b}{1-\tan a\tan b}$. Avec $t=\tan\frac x2$ : $\cos x=\frac{1-t^2}{1+t^2}$, $\sin x=\frac{2t}{1+t^2}$.
+:meth $a\cos x+b\sin x$ ¦ On met $\sqrt{a^2+b^2}$ en facteur : $\sqrt{a^2+b^2}\cos(x-\varphi)$.
+:meth Pivot ¦ On élimine une inconnue après l'autre par opérations $L_i\leftarrow L_i+\lambda L_j$, puis on remonte.
+@app
+= $\sum_{k=1}^{10}k^2$ ? ¦ 385 ¦ $\frac{10\times11\times21}6$ ¦ $385$
+? $\sum_{k=0}^n\binom nk2^k$ vaut… ¦ $3^n$ ¦ $2^n$ ¦ $4^n$ ¦ $n2^n$ ¦ Binôme avec 2 et 1. ¦ $(2+1)^n$
+= $\lfloor-2{,}3\rfloor$ ? ¦ -3 ¦ Entier inférieur. ¦ $-3\leq-2{,}3$
+= Maximum de $3\cos x+4\sin x$ ? ¦ 5 ¦ $\sqrt{9+16}$ ¦ $5$
+? $\sum_{k=1}^nk\,k!$ vaut… ¦ $(n+1)!-1$ ¦ $n!$ ¦ $(n+1)!$ ¦ $n\,n!$ ¦ $k=(k+1)-1$ ¦ Télescopage.
+@pb Une somme par deux chemins ¦ $S_n=\sum_{k=0}^nk\binom nk$.
+- Montre que $k\binom nk=n\binom{n-1}{k-1}$ pour $k\geq1$. ¦ $\frac{k\,n!}{k!(n-k)!}=\frac{n(n-1)!}{(k-1)!(n-k)!}$. ¦ Factorielles.
+- Déduis-en $S_n$. ¦ $n2^{n-1}$. ¦ Binôme.
+- Retrouve-le en dérivant $(1+x)^n$. ¦ $n(1+x)^{n-1}=\sum k\binom nkx^{k-1}$, puis $x=1$. ¦ Dérive des deux côtés.
+- Calcule $\sum k^2\binom nk$. ¦ $k^2=k(k-1)+k$ : $n(n-1)2^{n-2}+n2^{n-1}=n(n+1)2^{n-2}$. ¦ Écris $k^2$ autrement.
+@plus Cauchy-Schwarz à la main ¦ Pour des réels, $\left(\sum a_kb_k\right)^2\leq\sum a_k^2\sum b_k^2$. ¦ Une des inégalités les plus utiles des maths, que tu reverras en géométrie, en probabilités et en physique quantique (**Heisenberg**).
+- Pose $f(t)=\sum(a_kt+b_k)^2$. Quel est son signe ? Sa forme ? ¦ $f\geq0$, trinôme $At^2+2Bt+C$. ¦ Développe.
+- Conclus. ¦ Discriminant négatif ou nul : $B^2\leq AC$. ¦ Un trinôme positif a…
+- Montre que pour $x_k>0$ : $\sum x_k\sum\frac1{x_k}\geq n^2$. ¦ $a_k=\sqrt{x_k}$, $b_k=\frac1{\sqrt{x_k}}$. ¦ Choisis bien.
+- Cas d'égalité ? ¦ Les suites sont proportionnelles : ici, tous les $x_k$ sont égaux. ¦ Discriminant nul.

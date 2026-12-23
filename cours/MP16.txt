@@ -1,0 +1,29 @@
+@intro
+Lance une balle contre un mur : elle rebondit. Lance un milliard de milliards d'électrons : quelques-uns se retrouvent **de l'autre côté**, sans avoir cassé le mur. Grâce à cela, le Soleil brille, et les clés USB gardent tes photos.
+@cours
+## Marche de potentiel
+:prop Raccords ¦ $\varphi$ et $\varphi'$ sont continues (si $V$ est fini). Mur infini : $\varphi=0$.
+:prop $E>V_0$ ¦ $k_1=\frac{\sqrt{2mE}}\hbar$, $k_2=\frac{\sqrt{2m(E-V_0)}}\hbar$. $R=\left(\frac{k_1-k_2}{k_1+k_2}\right)^2$, $T=1-R$. Réflexion partielle, même en **descendant** : purement ondulatoire.
+:prop $E<V_0$ ¦ $R=1$, mais onde **évanescente** $\text e^{-x/\delta}$ derrière, $\delta=\frac\hbar{\sqrt{2m(V_0-E)}}$. Électron, $1$ eV : $0{,}2$ nm.
+## Effet tunnel
+:prop Résultat ¦ Barrière épaisse $a\gg\delta$ : $T\approx T_0\text e^{-2a/\delta}$.
+:fig tunnel
+## Puits infini
+:prop Résultat ¦ $\varphi_n=\sqrt{\frac2L}\sin\frac{n\pi x}L$, $E_n=n^2\frac{\pi^2\hbar^2}{2mL^2}$. $E_1>0$ : **énergie de confinement**. $n-1$ nœuds.
+:demo Démonstration ¦ $\varphi=A\sin kx+B\cos kx$, $\varphi(0)=0$ : $B=0$. ¦ $\varphi(L)=0$ : $kL=n\pi$. Normalisation : $A=\sqrt{\frac2L}$.
+:rem Puits fini ¦ Niveaux plus bas, en nombre fini, toujours au moins un. L'onde déborde.
+@app
+? On double l'épaisseur d'une barrière où $T=10^{-3}$. Nouvel ordre de grandeur ? ¦ $10^{-6}$ ¦ $5\times10^{-4}$ ¦ $10^{-3}$ ¦ $10^{-4}$ ¦ Exponentielle. ¦ Au carré.
+= $R$ pour $k_1=3k_2$ ? ¦ 0.25 ¦ $\left(\frac{3-1}{3+1}\right)^2$ ¦ $\frac14$
+? Un puits plus étroit donne des niveaux… ¦ plus élevés et plus écartés ¦ plus bas ¦ inchangés ¦ plus serrés ¦ $\frac1{L^2}$ ¦ Confinement.
+= Nombre de nœuds intérieurs de $\varphi_4$ ? ¦ 3 ¦ $n-1$ ¦ $3$
+@pb Les points quantiques ¦ Une bille de semi-conducteur de taille $L$ émet un photon d'énergie $E_g+\frac{h^2}{8\mu L^2}$ (modèle 1D). $E_g=1{,}74$ eV, $\mu=0{,}1\,m_e$.
+- Calcule le terme de confinement pour $L=4$ nm. ¦ $\frac{0{,}376}{0{,}1\times16}=0{,}235$ eV ($\frac{h^2}{8m_e}=0{,}376$ eV·nm²). ¦ Unités.
+- Couleur ? ¦ $1{,}98$ eV, $628$ nm : rouge. ¦ $\frac{1240}E$
+- Et $L=2{,}2$ nm ? ¦ $0{,}78$ eV : $2{,}52$ eV, $493$ nm : bleu-vert. ¦ Même calcul.
+- Intérêt ? ¦ Un seul matériau, toutes les couleurs selon la taille : écrans QLED, marqueurs médicaux. Nobel de chimie 2023. ¦ $\frac1{L^2}$
+@plus Pourquoi le Soleil brille ¦ Au centre, $T=1{,}5\times10^7$ K. Pour fusionner, deux protons doivent s'approcher à $1$ fm. ¦ L'idée de **Gamow** (1928) explique aussi pourquoi une demi-vie $\alpha$ va de la microseconde au milliard d'années pour des énergies à peine différentes.
+- Barrière ? ¦ $\frac{e^2}{4\pi\varepsilon_0r}=1{,}4$ MeV. ¦ $1{,}44$ MeV·fm
+- Énergie thermique ? ¦ $k_BT=1{,}3$ keV : mille fois trop peu. ¦ $8{,}6\times10^{-5}$ eV/K
+- Comment est-ce possible ? ¦ Effet tunnel, avec une probabilité minuscule, mais tant de protons ! ¦ Barrière finie.
+- Pourquoi est-ce une chance ? ¦ La fusion est lente : le Soleil dure $10$ milliards d'années au lieu d'exploser. ¦ Et si $T$ valait $1$ ?

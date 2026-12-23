@@ -1,0 +1,31 @@
+@intro
+On a marché sur la Lune douze fois. Au point le plus profond de l'océan, on ne compte que quelques dizaines de personnes. À onze kilomètres sous la surface, dans le noir total et sous mille fois la pression de l'air, quelque chose nage.
+@cours
+## Un monde en étages
+:prop Zones ¦ **Éclairée** ($0$–$200$ m) : photosynthèse, l'essentiel de la vie. **Crépusculaire** ($200$–$1\,000$ m). **Noire** (au-delà). **Fosses** (jusqu'à $10\,900$ m, la fosse des Mariannes).
+:prop Pression ¦ $+1$ bar tous les $10$ m. Les animaux n'ont pas de poche d'air à écraser, et leurs protéines sont adaptées.
+:prop Le plancton ¦ Le **phytoplancton** produit environ la moitié de l'oxygène fabriqué chaque année sur Terre et nourrit toute la chaîne.
+## Les récifs
+:def Corail ¦ Animal (cousin des méduses) qui bâtit un squelette calcaire et héberge des algues. **Symbiose** : abri contre sucres.
+:rem Blanchissement ¦ Eau trop chaude de $1$ à $2$ °C pendant quelques semaines : le corail expulse ses algues et peut mourir. Les récifs couvrent moins de $1\,\%$ des fonds et abritent environ un quart des espèces marines.
+## Les abysses
+:prop Vivre sans soleil ¦ On mange la **neige marine** (débris qui tombent), des carcasses de baleine, ou on dépend des **sources hydrothermales** : des bactéries y font de la **chimiosynthèse** avec le sulfure d'hydrogène.
+:prop Fabriquer sa lumière ¦ Bioluminescence : attirer une proie, trouver un partenaire, se camoufler par en dessous.
+## Voyager
+:prop Migrations ¦ Baleines, thons, tortues, anguilles (jusqu'à la mer des Sargasses). Chaque nuit, des milliards de tonnes d'animaux montent se nourrir : la plus grande migration du monde.
+@app
+= Pression totale à 1 000 m, en bar (environ) ? ¦ 101 ¦ $1+\frac{1000}{10}$ ¦ Avec l'atmosphère.
+? Un corail est… ¦ un animal ¦ une plante ¦ une roche ¦ une algue ¦ Cousin des méduses. ¦ Les algues vivent dans ses tissus.
+? Autour des sources hydrothermales, la base de la chaîne est… ¦ la chimiosynthèse ¦ la photosynthèse ¦ la neige marine ¦ le plancton végétal ¦ Pas de lumière. ¦ Découverte en 1977.
+? Une baudroie agite un leurre lumineux pour… ¦ attirer ses proies ¦ voir son chemin ¦ se réchauffer ¦ respirer ¦ Une canne à pêche. ¦ Lumière produite par des bactéries.
+? Le blanchissement du corail est surtout dû… ¦ au réchauffement de l'eau ¦ aux requins ¦ au sel ¦ aux marées ¦ Il perd ses algues. ¦ Le stress thermique.
+@pb Le souffle du cachalot ¦ Il plonge à $1\,000$ m pendant une heure. Il stocke environ $80$ mL d'O₂ par kg (nous : $20$), dont la moitié dans les muscles, liée à la **myoglobine**.
+- Réserve d'un cachalot de $40$ t ? ¦ $80\times40\,000=3{,}2\times10^6$ mL, soit $3\,200$ L. ¦ Multiplie.
+- Il consomme $50$ L/min. Durée possible ? ¦ $64$ min. ¦ Division.
+- Il expire avant de plonger et ses poumons s'écrasent. Quel avantage ? ¦ L'azote ne passe pas dans le sang : pas d'accident de décompression. ¦ Problème des plongeurs.
+- Son cœur ralentit fortement. Pourquoi ? ¦ Il réserve l'oxygène au cerveau et au cœur, et consomme moins. ¦ Où envoyer le sang ?
+@plus Le chant à 52 hertz ¦ Une baleine chante à $52$ Hz, bien plus aigu que les baleines bleues ($15$ à $20$ Hz). On l'a surnommée la plus seule du monde. ¦ L'**acoustique sous-marine** : on écoute aussi séismes, glaciers et sous-marins avec les mêmes micros.
+- Dans l'eau, le son va à $1\,500$ m/s. Longueur d'onde à $20$ Hz ? ¦ $75$ m. ¦ $\frac cf$
+- Vers $1\,000$ m, le son va moins vite qu'au-dessus et au-dessous. Que font les rayons ? ¦ Ils se courbent vers cette couche et y restent piégés, comme dans une fibre optique. ¦ Réfraction.
+- Conséquence ? ¦ Un chant grave porte sur des centaines, parfois des milliers de kilomètres. ¦ L'énergie s'étale moins.
+- Pourquoi les bateaux gênent-ils les baleines ? ¦ Leurs moteurs émettent dans les mêmes fréquences : la distance de communication chute. ¦ Chuchoter dans une boîte de nuit.

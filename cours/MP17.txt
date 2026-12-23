@@ -1,0 +1,30 @@
+@intro
+L'air se raréfie en montagne, une réaction s'accélère à chaud, un aimant se démagnétise, une protéine se déplie. Une seule formule derrière tout cela : la probabilité d'un état d'énergie $E$ est proportionnelle à $\text e^{-E/k_BT}$. C'est peut-être la ligne la plus utile de toute la physique.
+@cours
+## Facteur de Boltzmann
+:prop Atmosphère isotherme ¦ $dP=-\rho gdz$, $PM=\rho RT$ : $P=P_0\text e^{-Mgz/RT}=P_0\text e^{-m^*gz/k_BT}$. Échelle : $H=\frac{RT}{Mg}\approx8$ km.
+:prop Boltzmann ¦ Système en contact avec un thermostat : $p_i=\frac1Z\text e^{-\beta E_i}$, $\beta=\frac1{k_BT}$, $Z=\sum\text e^{-\beta E_i}$. À $300$ K : $k_BT\approx\frac1{40}$ eV.
+:fig boltz
+:meth Comparer ¦ $\Delta E\gg k_BT$ : l'état du haut est vide, degré **gelé**. $\Delta E\ll k_BT$ : états équiprobables.
+## Moyennes
+:prop Résultat ¦ $\langle E\rangle=-\frac{d\ln Z}{d\beta}$, $\Delta E^2=-\frac{d\langle E\rangle}{d\beta}=k_BT^2C$. $N$ particules indépendantes : fluctuations relatives en $\frac1{\sqrt N}$.
+:prop Deux niveaux ¦ $\pm\varepsilon$ : $\langle E\rangle=-\varepsilon\,\text{th}\frac\varepsilon{k_BT}$, $C$ avec un maximum (Schottky).
+## Équipartition
+:prop Résultat ¦ Chaque terme **quadratique** de l'énergie vaut $\frac12k_BT$ (cas classique). Gaz monoatomique $\frac32$, diatomique $\frac52$, solide $3k_BT$ par atome : **Dulong et Petit**, $C_m=3R=25$ J/K/mol.
+:rem Ses limites ¦ À basse température, les vibrations gèlent : $C\to0$. Seule la mécanique quantique l'explique.
+@app
+= Degrés quadratiques d'un atome dans un solide (3 cinétiques + 3 potentiels) ? ¦ 6 ¦ $6\times\frac12k_BT$ ¦ $3k_BT$
+? À 300 K, un niveau à 1 eV au-dessus du fondamental est… ¦ pratiquement vide ¦ à moitié plein ¦ plein ¦ plus peuplé ¦ $\text e^{-40}$ ¦ $4\times10^{-18}$
+? À température infinie, un système à deux niveaux a… ¦ des populations égales ¦ tout en haut ¦ tout en bas ¦ une population nulle ¦ $\text e^0$ ¦ $\frac12$ chacun.
+? Fluctuations relatives pour $N=10^{22}$ : ¦ $10^{-11}$ ¦ $10^{-22}$ ¦ $10^{-2}$ ¦ $1$ ¦ $\frac1{\sqrt N}$ ¦ D'où la thermodynamique.
+@pb L'IRM, un effet minuscule ¦ Proton dans $B=1{,}5$ T : deux niveaux séparés de $\Delta E=2\mu B$, $\mu=1{,}41\times10^{-26}$ J/T. $T=310$ K.
+- $\Delta E$ ? Comparé à $k_BT$ ? ¦ $4{,}2\times10^{-26}$ J contre $4{,}3\times10^{-21}$ : rapport $10^{-5}$. ¦ Calcule.
+- Excès relatif de protons en bas ? ¦ $\text{th}\frac{\mu B}{k_BT}\approx5\times10^{-6}$. ¦ Petit argument.
+- Combien par mm³ d'eau ($6{,}7\times10^{19}$ protons) ? ¦ $3\times10^{14}$ : largement assez. ¦ Multiplie.
+- Fréquence à utiliser ? ¦ $\frac{\Delta E}h=64$ MHz. ¦ $h\nu$
+- Pourquoi construit-on des aimants de $11{,}7$ T ? ¦ Signal proportionnel à $B$ : images plus fines (Saclay, 2024). ¦ Excès $\propto B$.
+@plus Un élastique qui chauffe quand on tire ¦ Une chaîne de $N$ maillons de longueur $a$, chacun orienté $+$ ou $-$ au hasard. ¦ Une force **entropique** : personne ne tire, sauf le désordre. Même origine pour l'élasticité de l'ADN.
+- Longueur $L$ : nombre de configurations ? ¦ $\Omega=\binom N{N_+}$, $N_+=\frac12\left(N+\frac La\right)$. ¦ Dénombre.
+- Entropie pour $L\ll Na$ ? ¦ $S\approx S_0-\frac{k_BL^2}{2Na^2}$. ¦ Stirling.
+- Force ? (énergie constante) ¦ $f=-T\frac{dS}{dL}=\frac{k_BT}{Na^2}L$ : un ressort de raideur proportionnelle à $T$. ¦ $dU=TdS+fdL=0$
+- Conséquence quand on chauffe un élastique tendu ? ¦ Il se **rétracte**, à l'inverse d'un métal. Essaie avec un sèche-cheveux. ¦ $k\propto T$

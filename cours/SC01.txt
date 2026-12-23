@@ -1,0 +1,28 @@
+@intro
+Une réaction s'arrête-t-elle quand un réactif est épuisé ? Pas toujours. Souvent, elle s'arrête à mi-chemin, à un point que l'on peut calculer d'avance avec un seul nombre, $K$. Ce chapitre est la machine à prévoir l'état final.
+@cours
+## Composition
+:def Définition ¦ Concentration $c_i=\frac{n_i}V$, fraction molaire $x_i=\frac{n_i}{n_{tot}}$, **pression partielle** $P_i=x_iP=\frac{n_iRT}V$.
+:def Activité ¦ Soluté $\frac{c_i}{c^0}$, gaz $\frac{P_i}{P^0}$ ($P^0=1$ bar), solvant et phase condensée pure : $1$.
+## Équilibre
+:prop Loi d'action de masse ¦ $Q_r=\prod a_i^{\nu_i}$ ; à l'équilibre $Q_r=K^0(T)$.
+:prop Évolution ¦ $Q_r<K^0$ : sens direct. $Q_r>K^0$ : inverse.
+:prop Combiner ¦ Additionner deux réactions multiplie les $K$. Inverser : $\frac1K$.
+:fig equil
+:meth État final ¦ **1.** Tableau d'avancement. **2.** $K\gg1$ : on suppose $\xi_f\approx\xi_{max}$, puis on calcule la trace restante. $K\ll1$ : $\xi$ négligeable devant les concentrations. **3.** On vérifie.
+:rem Équilibre ou rupture ¦ Avec un solide, la réaction peut s'arrêter faute de solide : $Q_r\neq K$. Toujours vérifier qu'il en reste.
+@app
+? Pour $\text{CaCO}_{3(s)}\rightleftharpoons\text{CaO}_{(s)}+\text{CO}_{2(g)}$, $K^0$ vaut… ¦ $\frac{P_{\text{CO}_2}}{P^0}$ ¦ $\frac{P_{\text{CO}_2}[\text{CaO}]}{[\text{CaCO}_3]}$ ¦ $1$ ¦ $\frac1{P_{\text{CO}_2}}$ ¦ Solides : activité 1. ¦ La pression d'équilibre est fixée.
+= $K_1=10^5$ et $K_2=10^{-2}$. Constante de la somme des réactions ? ¦ 1000 ¦ Produit. ¦ $10^3$
+= 1 mol de N₂ et 3 mol de H₂ sous 4 bar. $P_{\text N_2}$, en bar ? ¦ 1 ¦ $x_iP$ ¦ $\frac14\times4$
+? $K=10^8$ et réactifs stœchiométriques. L'état final… ¦ contient presque uniquement des produits ¦ contient moitié-moitié ¦ est l'état initial ¦ dépend du catalyseur ¦ $K\gg1$ ¦ Quasi totale.
+@pb La synthèse de l'ammoniac ¦ $\text N_2+3\,\text H_2\rightleftharpoons2\,\text{NH}_3$. Mélange initial $1$ et $3$ mol, pression $P$ (en bar), avancement $\xi$.
+- Quantité totale ? ¦ $4-2\xi$. ¦ Tableau.
+- Exprime $K^0$. ¦ $\frac{(2\xi)^2(4-2\xi)^2}{(1-\xi)(3-3\xi)^3P^2}$. ¦ Pressions partielles.
+- À $450$ °C, $K^0\approx5\times10^{-5}$. Montre qu'à $P=1$, $\xi$ est petit. ¦ $\frac{64\xi^2}{27}\approx5\times10^{-5}$ : $\xi\approx0{,}5\,\%$. ¦ Approximation.
+- Et à $300$ bar ? ¦ $\frac{4\xi^2(4-2\xi)^2}{27(1-\xi)^4}=4{,}5$ : $\frac{\xi(2-\xi)}{(1-\xi)^2}=2{,}76$, $\xi\approx0{,}48$. ¦ Prends la racine.
+@plus L'oxygène de ton sang ¦ L'hémoglobine fixe $4$ O₂ : $\text{Hb}+n\text O_2\rightleftharpoons\text{Hb(O}_2)_n$, loi de Hill : $Y=\frac{P^n}{P_{50}^n+P^n}$, $n=2{,}8$, $P_{50}=27$ mmHg. ¦ La **coopérativité** : une courbe en S vaut mieux qu'une hyperbole. Et le CO la bloque, $200$ fois plus avide que l'oxygène.
+- $Y$ dans les poumons ($100$ mmHg) ? ¦ $97\,\%$. ¦ Remplace.
+- Dans un muscle au travail ($20$ mmHg) ? ¦ $30\,\%$ : $67\,\%$ libérés. ¦ Différence.
+- Même calcul avec $n=1$. ¦ $79\,\%$ et $43\,\%$ : $36\,\%$ seulement. ¦ Hyperbole.
+- Que devrait faire l'effort (chaleur, acidité) à $P_{50}$ ? ¦ L'augmenter : la courbe se décale à droite, l'oxygène est mieux libéré là où il faut. C'est l'effet Bohr. ¦ Où veut-on libérer ?

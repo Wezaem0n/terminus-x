@@ -1,0 +1,30 @@
+@intro
+Pourquoi es-tu en sécurité dans une voiture frappée par la foudre ? Pourquoi un ballon frotté colle-t-il au plafond ? Les charges immobiles créent un champ, et une seule idée permet de le calculer presque sans intégrale : la **symétrie**.
+@cours
+## Champ et potentiel
+:prop Charge ponctuelle ¦ $\vec E=\frac q{4\pi\varepsilon_0r^2}\vec u_r$, $V=\frac q{4\pi\varepsilon_0r}$. Superposition. $\vec E=-\overrightarrow{\text{grad}}V$, $E_p=qV$.
+:prop Symétries ¦ $\vec E$ est **dans** les plans de symétrie des charges, perpendiculaire aux plans d'antisymétrie. Une invariance supprime une variable.
+## Gauss
+:prop Résultat ¦ $\oint\!\!\!\oint\vec E\cdot d\vec S=\frac{Q_{int}}{\varepsilon_0}$, soit $\text{div}\vec E=\frac\rho{\varepsilon_0}$.
+:meth Méthode ¦ Symétries, invariances, surface de Gauss, flux, charge intérieure.
+:prop À connaître ¦ Boule : voir banque de cas. Fil infini : $\frac\lambda{2\pi\varepsilon_0r}$. Plan : $\frac\sigma{2\varepsilon_0}$. Condensateur plan : $E=\frac\sigma{\varepsilon_0}$, $C=\frac{\varepsilon_0S}e$, densité d'énergie $\frac12\varepsilon_0E^2$.
+:prop Lignes de champ ¦ Orthogonales aux équipotentielles, vont vers les potentiels décroissants, jamais fermées.
+## Dipôle
+:prop Résultat ¦ $\vec p=q\overrightarrow{NP}$. $V=\frac{p\cos\theta}{4\pi\varepsilon_0r^2}$, $E\propto\frac1{r^3}$. Dans un champ uniforme : $\vec\Gamma=\vec p\wedge\vec E$, $E_p=-\vec p\cdot\vec E$.
+:fig dipole
+:rem Gravitation ¦ $\frac1{4\pi\varepsilon_0}\to-G$, $q\to m$ : $\oint\!\!\!\oint\vec g\cdot d\vec S=-4\pi GM_{int}$.
+@app
+? On s'éloigne deux fois plus d'un fil infini chargé. $E$ est divisé par… ¦ 2 ¦ 4 ¦ 8 ¦ 1 ¦ $\frac1r$ ¦ $2$
+? Le champ d'un dipôle à grande distance varie comme… ¦ $\frac1{r^3}$ ¦ $\frac1{r^2}$ ¦ $\frac1r$ ¦ $\frac1{r^4}$ ¦ Deux charges presque annulées. ¦ Un ordre de plus.
+? On écarte les armatures d'un condensateur isolé et chargé. Son énergie… ¦ augmente ¦ diminue ¦ est constante ¦ s'annule ¦ $\frac{Q^2}{2C}$ ¦ Travail de l'opérateur.
+= $\vec E$ est nul en un point où $V$ a pour gradient… (valeur) ¦ 0 ¦ $\vec E=-\text{grad}V$ ¦ $0$, mais $V$ peut être non nul.
+@pb Le noyau atomique ¦ Boule de rayon $R$ de charge $Q=Ze$ uniforme.
+- Champ dedans et dehors ? ¦ $\frac{Qr}{4\pi\varepsilon_0R^3}$, $\frac Q{4\pi\varepsilon_0r^2}$. ¦ Gauss.
+- Énergie pour l'assembler couche par couche ? ¦ $W=\int_0^R\frac{q(r)}{4\pi\varepsilon_0r}dq=\frac35\frac{Q^2}{4\pi\varepsilon_0R}$. ¦ $q=Q\frac{r^3}{R^3}$
+- Uranium : $Z=92$, $R=7{,}4$ fm ? ¦ $\frac35\times\frac{92^2\times1{,}44}{7{,}4}\approx990$ MeV. ¦ $\frac{e^2}{4\pi\varepsilon_0}=1{,}44$ MeV·fm
+- Il se coupe en deux moitiés égales. Énergie électrostatique libérée ? ¦ $W\left(1-2\times\frac14\times2^{1/3}\right)=0{,}37W\approx366$ MeV, dont la tension de surface reprend près de la moitié : il reste environ $200$ MeV. ¦ $R\propto A^{1/3}$
+@plus La foudre et la cage ¦ Un conducteur à l'équilibre : les charges ne bougent plus. ¦ La **cage de Faraday** protège avions, câbles et salles d'IRM. Et le pouvoir des pointes a donné le paratonnerre.
+- Champ à l'intérieur du métal ? ¦ Nul : sinon les charges bougeraient. ¦ Équilibre.
+- Où sont les charges ? ¦ En surface. ¦ Gauss dans le métal.
+- Dans une cavité vide ? ¦ $V$ constant sur la paroi, sans extremum possible dans le vide ($\Delta V=0$) : $V$ constant, $\vec E=\vec0$. ¦ Laplace.
+- Deux sphères reliées par un fil, $R_1\gg R_2$ : où le champ est-il le plus fort ? ¦ Même $V$, $E=\frac VR$ : sur la petite. Une pointe ionise l'air. ¦ $V=\frac Q{4\pi\varepsilon_0R}$

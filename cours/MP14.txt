@@ -1,0 +1,28 @@
+@intro
+Combien de temps pour cuire un œuf d'autruche ? Pourquoi une cave garde-t-elle la même température toute l'année, avec six mois de retard ? La chaleur ne court pas : elle **diffuse**, comme une rumeur, d'autant plus lentement qu'elle va loin.
+@cours
+## Lois
+:prop Fourier ¦ $\vec j_Q=-\lambda\,\overrightarrow{\text{grad}}T$ (W/m²). Cuivre $400$, verre $1$, bois $0{,}15$, air $0{,}026$ W·m⁻¹·K⁻¹.
+:prop Équation de la diffusion ¦ $\rho c\frac{\partial T}{\partial t}=\lambda\Delta T+p_v$, soit $\frac{\partial T}{\partial t}=D\Delta T$, $D=\frac\lambda{\rho c}$.
+:demo 1D ¦ Tranche $dx$ : $\rho cSdx\frac{\partial T}{\partial t}=S[j(x)-j(x+dx)]$. ¦ $\rho c\frac{\partial T}{\partial t}=-\frac{\partial j}{\partial x}=\lambda\frac{\partial^2T}{\partial x^2}$.
+:prop Ordre de grandeur ¦ $L\sim\sqrt{D\tau}$ : deux fois plus loin, **quatre** fois plus long. Irréversible : l'équation change si $t\to-t$.
+## Régime stationnaire
+:prop Résultat ¦ $T$ affine dans un mur, $R_{th}=\frac L{\lambda S}$, analogue à $R=\frac\ell{\gamma S}$. Cylindre : $\frac{\ln(r_2/r_1)}{2\pi\lambda\ell}$.
+:fig mur
+:prop Newton ¦ Surface-fluide : $j=h(T_s-T_f)$, $R_c=\frac1{hS}$.
+@app
+? Pour isoler deux fois mieux un mur, il faut une épaisseur… ¦ double ¦ quadruple ¦ $\sqrt2$ fois ¦ triple ¦ $R=\frac L{\lambda S}$ ¦ Régime stationnaire.
+= Un objet cuit en 10 min. Taille double, en min ? ¦ 40 ¦ $\tau\propto L^2$ ¦ $40$
+? Le double vitrage isole surtout grâce… ¦ à l'air immobile ¦ au verre ¦ à la réflexion ¦ au poids ¦ $\lambda$ faible. ¦ Trop épais, la convection reprend.
+? Remplacer $t$ par $-t$ dans l'équation de diffusion… ¦ la change ¦ ne change rien ¦ l'annule ¦ la double ¦ Dérivée première. ¦ Irréversibilité.
+@pb La cave ¦ Sol : $D=6\times10^{-7}$ m²/s. Surface : $T_0+\theta_0\cos\omega t$. On cherche $\theta(x,t)$ en $\text e^{j(\omega t-kx)}$.
+- Relation de dispersion ? ¦ $j\omega=-Dk^2$, $k=\pm\frac{1-j}\delta$, $\delta=\sqrt{\frac{2D}\omega}$. ¦ Remplace.
+- Solution ? ¦ $\theta_0\text e^{-x/\delta}\cos\left(\omega t-\frac x\delta\right)$. ¦ Bornée.
+- $\delta$ pour un an ? Pour un jour ? ¦ $2{,}5$ m, $13$ cm. ¦ $\omega=\frac{2\pi}T$
+- À quelle profondeur est-ce l'hiver en été ? Amplitude ? ¦ $\frac x\delta=\pi$ : $7{,}7$ m, $\text e^{-\pi}=4\,\%$. ¦ Opposition de phase.
+- Où as-tu vu la même structure ? ¦ L'effet de peau dans un métal. ¦ $k\propto1-j$
+@plus Kelvin contre Darwin ¦ 1862 : Kelvin suppose la Terre d'abord fondue ($T_0=3\,900$ K au-dessus de la surface) et refroidie par diffusion. ¦ Un raisonnement impeccable, une hypothèse fausse : l'histoire la plus instructive sur la **modélisation**.
+- On admet que le gradient en surface vaut $\frac{T_0}{\sqrt{\pi Dt}}$. Vérifie l'homogénéité. ¦ $\sqrt{Dt}$ est une longueur. ¦ $L\sim\sqrt{D\tau}$
+- On mesure $\frac1{27}$ K/m, $D=1{,}2\times10^{-6}$. Âge ? ¦ $t=\frac{(3\,900\times27)^2}{\pi D}=2{,}9\times10^{15}$ s : $93$ millions d'années. ¦ Isole.
+- Pourquoi Darwin en était-il malade ? ¦ Trop court pour l'évolution. ¦ Il lui fallait des centaines de millions d'années.
+- Où est l'erreur ? ¦ Le manteau n'est pas immobile : il **convecte** et réalimente la surface en chaleur. La radioactivité, souvent citée, ne corrige qu'une petite partie. ¦ Quelle hypothèse ?

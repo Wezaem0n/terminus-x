@@ -1,0 +1,29 @@
+@intro
+Une même transformation peut s'écrire avec mille matrices : tout dépend de la base choisie. Le bon choix peut transformer un calcul de deux heures en une ligne. Tout l'art de l'algèbre linéaire est là.
+@cours
+## Représenter
+:def Matrice ¦ La colonne $j$ de $\text{Mat}(f)$ contient les coordonnées de $f(e_j)$. $Y=AX$. Composer, c'est multiplier.
+:prop Rang ¦ $\text{rg}A=\text{rg}$ des colonnes $=\text{rg}$ des lignes $=\text{rg}A^T$. Les opérations élémentaires le conservent.
+## Changer de base
+:def Passage ¦ $P$ : colonnes = nouvelle base dans l'ancienne. $X=PX'$ et $A'=P^{-1}AP$.
+:rem Ancien = $P\times$ nouveau ¦ C'est l'erreur classique. Retiens $X_{ancien}=PX_{nouveau}$.
+:def Semblables, équivalentes ¦ Semblables : $B=P^{-1}AP$. Équivalentes : $B=QAP$, ce qui équivaut à « même taille, même rang » : $A\sim J_r$.
+## Trace
+:prop Trace ¦ $\text{tr}(AB)=\text{tr}(BA)$, donc deux matrices semblables ont la même trace. Pour un projecteur : trace $=$ rang.
+:demo $\text{tr}(AB)=\text{tr}(BA)$ ¦ $\text{tr}(AB)=\sum_i\sum_ja_{ij}b_{ji}$. ¦ On échange les sommes : $\sum_j\sum_ib_{ji}a_{ij}=\text{tr}(BA)$.
+:rem Attention ¦ $\text{tr}(ABC)=\text{tr}(BCA)$ mais $\neq\text{tr}(ACB)$ en général.
+@app
+= Trace d'un projecteur de rang 4 ? ¦ 4 ¦ Base adaptée. ¦ $4$
+? Deux matrices de même trace sont semblables. ¦ Faux ¦ Vrai ¦ Vrai en dimension 2 ¦ Vrai si inversibles ¦ $0$ et $\begin{pmatrix}0&1\\0&0\end{pmatrix}$ ¦ Condition nécessaire seulement.
+? Peut-on avoir $AB-BA=I_n$ ? ¦ Jamais ¦ Toujours ¦ Si $n$ est pair ¦ Si $A$ est inversible ¦ Trace. ¦ $0\neq n$
+= Rang de $\begin{pmatrix}1&2&3\\2&4&6\\1&1&1\end{pmatrix}$ ? ¦ 2 ¦ $L_2=2L_1$ ¦ $2$
+@pb Choisir la bonne base ¦ $A=\begin{pmatrix}4&-2\\1&1\end{pmatrix}$, canoniquement associée à $f$.
+- Trouve $u\neq0$ avec $f(u)=2u$ et $v\neq0$ avec $f(v)=3v$. ¦ $u=(1;1)$, $v=(2;1)$. ¦ Résous $(A-2I)X=0$.
+- Matrice de $f$ dans $(u,v)$ ? ¦ $D=\text{diag}(2,3)$. ¦ Colonnes.
+- Écris $A=PDP^{-1}$ et calcule $A^n$. ¦ $P=\begin{pmatrix}1&2\\1&1\end{pmatrix}$, $P^{-1}=\begin{pmatrix}-1&2\\1&-1\end{pmatrix}$, $A^n=\begin{pmatrix}2\cdot3^n-2^n&2\cdot2^n-2\cdot3^n\\3^n-2^n&2\cdot2^n-3^n\end{pmatrix}$. ¦ $PD^nP^{-1}$
+- Vérifie pour $n=1$. ¦ $6-2=4$ ; $4-6=-2$ ; $1$ ; $4-3=1$. ¦ Toujours vérifier.
+@plus Une matrice de trace nulle ¦ $A\in M_n(\mathbb R)$, $\text{tr}A=0$. ¦ On montre même que toute matrice de trace nulle est un **commutateur** $XY-YX$ : la réciproque de l'application du cours.
+- Si $A$ n'est pas une homothétie, montre qu'il existe $x$ avec $(x,Ax)$ libre. ¦ Sinon $Ax=\lambda_xx$ pour tout $x$, et $A$ serait une homothétie. ¦ Banque de cas, algèbre.
+- Dans une base commençant par $x,Ax$, que vaut le premier coefficient ? ¦ $0$. ¦ Coordonnées de $f(x)$.
+- Conclus : $A$ est semblable à une matrice de diagonale nulle. ¦ Récurrence sur le bloc restant, encore de trace nulle. ¦ Trace invariante.
+- Écris une telle matrice comme $DY-YD$ avec $D=\text{diag}(1,\dots,n)$. ¦ $(DY-YD)_{ij}=(i-j)y_{ij}$ : on prend $y_{ij}=\frac{a_{ij}}{i-j}$ pour $i\neq j$. ¦ Calcule un coefficient.

@@ -1,0 +1,29 @@
+@intro
+Une matrice symétrique, c'est un étirement dans des directions **perpendiculaires**. Rien d'autre. Ce théorème, dit spectral, explique les axes d'une ellipse, les modes propres d'un pont, la compression d'images et les mesures quantiques.
+@cours
+## Adjoint
+:def Définition ¦ $(u(x)|y)=(x|u^*(y))$. Base orthonormée : matrice transposée. $(uv)^*=v^*u^*$. $F$ stable par $u\iff F^\perp$ stable par $u^*$.
+## Isométries
+:prop Résultat ¦ $\|u(x)\|=\|x\|\iff u^*=u^{-1}\iff$ une base orthonormée va sur une base orthonormée. $O(n)$ : $A^TA=I$, $\det=\pm1$. $SO(n)$ : $\det=1$.
+:prop Plan ¦ $SO(2)$ : rotations. $\det=-1$ : réflexions.
+:prop Réduction ¦ Dans une base orthonormée : blocs $1$, $-1$ et rotations $R_\theta$. En dimension $3$, $SO(3)$ : un axe et un angle, $\text{tr}=1+2\cos\theta$.
+## Théorème spectral
+:prop Résultat ¦ $u$ autoadjoint : diagonalisable en **base orthonormée**. $A$ symétrique réelle : $A=PDP^T$, $P\in O(n)$.
+:demo Étapes ¦ Valeurs propres réelles : $\bar X^TAX=\lambda\|X\|^2$ est réel. ¦ Il existe donc une valeur propre réelle et $x$ propre. ¦ $x^\perp$ est stable : récurrence sur la dimension.
+:prop Positifs ¦ $\forall x,(u(x)|x)\geq0\iff\text{Sp}\subset\mathbb R_+$. Encadrement : $\lambda_{min}\|x\|^2\leq(u(x)|x)\leq\lambda_{max}\|x\|^2$.
+:rem Attention ¦ Symétrique **réelle**. $\begin{pmatrix}1&i\\i&-1\end{pmatrix}$ est symétrique et nilpotente.
+@app
+? $A\in O(n)$ : ses valeurs propres réelles sont… ¦ $\pm1$ ¦ positives ¦ nulles ¦ quelconques ¦ $\|Ax\|=\|x\|$ ¦ $|\lambda|=1$
+= $R\in SO(3)$ de trace 0. Angle en degrés (entre 0 et 180) ? ¦ 120 ¦ $1+2\cos\theta=0$ ¦ $120$
+? $A^TA$ est toujours… ¦ symétrique positive ¦ inversible ¦ orthogonale ¦ diagonale ¦ $X^TA^TAX=\|AX\|^2$ ¦ $\geq0$
+? $A$ symétrique et nilpotente réelle : ¦ $A=0$ ¦ $A=I$ ¦ impossible ¦ $\det A=1$ ¦ Diagonalisable. ¦ Spectre nul.
+@pb Décomposition polaire ¦ $A\in GL_n(\mathbb R)$.
+- Montre que $A^TA$ a une unique racine carrée symétrique définie positive $S$. ¦ $A^TA=PDP^T$, $S=P\sqrt DP^T$. Unicité : $S$ commute avec $S^2$, donc respecte ses sous-espaces propres. ¦ Spectral.
+- Pose $O=AS^{-1}$. Nature ? ¦ $O^TO=S^{-1}A^TAS^{-1}=I$. ¦ Calcule.
+- Interprète. ¦ Toute transformation inversible = un étirement selon des axes orthogonaux, puis une isométrie. ¦ $A=OS$
+- Image du cercle unité dans le plan ? ¦ Une ellipse, de demi-axes les valeurs propres de $S$. ¦ $O$ ne change pas la forme.
+@plus Reconnaître un visage avec des matrices ¦ $m$ photos de $n$ pixels, centrées : colonnes de $X$. On cherche la direction unitaire $u$ qui maximise $\|X^Tu\|^2$. ¦ L'**analyse en composantes principales**, base du traitement de données, et ses « visages propres » des années 1990.
+- Réécris la quantité. ¦ $u^T(XX^T)u$. ¦ Norme au carré.
+- Maximum ? ¦ La plus grande valeur propre de $XX^T$, atteinte en son vecteur propre. ¦ Encadrement spectral.
+- La direction suivante, orthogonale ? ¦ Le deuxième vecteur propre. ¦ Restreins à $u^\perp$.
+- Pourquoi cela compresse-t-il ? ¦ Quelques dizaines de directions contiennent presque toute la variance : une photo devient une courte liste de nombres. ¦ $\sum\lambda_i$

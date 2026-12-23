@@ -1,0 +1,28 @@
+@intro
+Les stalactites, les calculs rénaux, le tartre de la bouilloire, les coraux : un même équilibre entre un solide et ses ions. Ajoute l'acidité au tableau, et tu comprends pourquoi l'océan qui s'acidifie menace les coquillages.
+@cours
+## Acides et bases
+:prop Résultat ¦ $K_a=\frac{[\text A^-]h}{[\text{AH}]}$, $\text{pH}=\text pK_a+\log\frac{[\text A^-]}{[\text{AH}]}$. À connaître : acides sulfurique, nitrique, chlorhydrique (forts), phosphorique, éthanoïque ; soude, ammoniac, hydrogénocarbonate.
+:fig predom
+:meth Réaction prépondérante ¦ L'acide le plus fort réagit avec la base la plus forte, $K=10^{\Delta\text pK_a}$. On calcule la composition, puis on recommence jusqu'à $K$ petit.
+:prop pH simples ¦ Acide faible peu dissocié : $\frac12(\text pK_a+\text pc)$. Ampholyte : $\frac12(\text pK_{a1}+\text pK_{a2})$.
+## Précipitation
+:def Produit de solubilité ¦ $\text A_x\text B_{y(s)}\rightleftharpoons x\text A+y\text B$ : $K_s=[\text A]^x[\text B]^y$ **si le solide est présent**.
+:prop Condition ¦ Précipité si $Q>K_s$. Solution saturée : $Q=K_s$.
+:prop Solubilité ¦ Dans l'eau pure, AB : $s=\sqrt{K_s}$ ; AB₂ : $s=\sqrt[3]{\frac{K_s}4}$.
+:prop Ce qui la change ¦ Température, **ion commun** (la diminue), pH (si l'anion est une base, l'acide l'augmente).
+@app
+= AB avec $K_s=10^{-8}$. $-\log s$ ? ¦ 4 ¦ $\sqrt{K_s}$ ¦ $s=10^{-4}$
+? Ajouter NaCl à une solution saturée d'AgCl… ¦ fait précipiter AgCl ¦ le dissout ¦ ne change rien ¦ change $K_s$ ¦ Ion commun. ¦ $Q>K_s$
+? Le vinaigre dissout le calcaire car… ¦ $\text{CO}_3^{2-}$ est une base ¦ le calcium est acide ¦ il est chaud ¦ $K_s$ augmente ¦ L'ion est consommé. ¦ $Q<K_s$
+= Ampholyte avec p$K_a$ 6,4 et 10,3. pH approché (au dixième) ? ¦ 8.4 ¦ Moyenne. ¦ $8{,}35$
+@pb Séparer deux métaux ¦ $\text{Fe}^{3+}$ et $\text{Cu}^{2+}$, chacun à $0{,}010$ mol/L. $\text pK_s(\text{Fe(OH)}_3)=38$, $\text pK_s(\text{Cu(OH)}_2)=20$.
+- pH de début de précipitation du fer ? ¦ $[\text{HO}^-]^3=10^{-36}$ : $10^{-12}$, pH $2$. ¦ $Q=K_s$
+- Et du cuivre ? ¦ $10^{-9}$, pH $5$. ¦ Même calcul.
+- Fer restant à pH $4{,}5$ ? ¦ $\frac{10^{-38}}{10^{-28{,}5}}=10^{-9{,}5}$ mol/L : presque rien. ¦ $[\text{HO}^-]=10^{-9{,}5}$
+- Protocole ? ¦ Amener à pH $4$ environ, filtrer l'hydroxyde de fer, garder le cuivre en solution. ¦ Entre 2 et 5.
+@plus L'océan qui s'acidifie ¦ L'océan absorbe environ un quart de notre CO₂. Son pH est passé de $8{,}2$ à $8{,}1$. ¦ L'**autre problème du CO₂** : même sans réchauffement, il attaque coraux, huîtres et plancton.
+- De combien $[\text H_3\text O^+]$ a-t-elle augmenté ? ¦ $10^{0{,}1}=1{,}26$ : $+26\,\%$. ¦ Logarithme.
+- Que fait le CO₂ aux ions carbonate ? ¦ $\text{CO}_2+\text{CO}_3^{2-}+\text H_2\text O\to2\,\text{HCO}_3^-$ : il les consomme. ¦ Prédominance.
+- Conséquence pour $\text{CaCO}_3$ ? ¦ $Q$ diminue et se rapproche de $K_s$ : les coquilles coûtent plus cher, puis se dissolvent. ¦ $Q$ et $K_s$
+- Pourquoi les pôles sont-ils touchés d'abord ? ¦ L'eau froide dissout plus de CO₂. ¦ Solubilité des gaz.

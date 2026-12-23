@@ -1,0 +1,28 @@
+@intro
+$x'=ax$ donne $\text e^{at}$. Et si $x$ est un vecteur, et $a$ une matrice ? La réponse est… la même : $\text e^{tA}$. Encore faut-il donner un sens à l'exponentielle d'une matrice. C'est l'un des plus beaux mariages du programme.
+@cours
+## Existence
+:prop Cauchy linéaire ¦ $x'=a(t)x+b(t)$, $a,b$ continues sur $I$, $x(t_0)=x_0$ : une **unique** solution, sur $I$ entier. Les solutions homogènes forment un espace de dimension $n$.
+:prop Ordre $n$ ¦ On pose $X=(x,x',\dots,x^{(n-1)})$ : système d'ordre 1.
+## Exponentielle
+:def Définition ¦ $\text e^A=\sum\frac{A^k}{k!}$. $AB=BA\Rightarrow\text e^{A+B}=\text e^A\text e^B$. Inversible, $\det\text e^A=\text e^{\text{tr}A}$, $(\text e^{tA})'=A\text e^{tA}$.
+:prop Solution ¦ $x'=Ax$ : $x(t)=\text e^{(t-t_0)A}x_0$.
+:meth Calculer ¦ Diagonalisable : $x=\sum c_i\text e^{\lambda_it}v_i$. Sinon $\lambda I+N$, ou trigonaliser et résoudre de bas en haut. Polynôme annulateur : division de $X^k$.
+## Second ordre
+:prop Wronskien ¦ $x''+ax'+bx=0$ : $w=x_1x_2'-x_1'x_2$, $w'=-aw$. $(x_1,x_2)$ base $\iff w\neq0$ en un point.
+:meth Variation des constantes ¦ $x=\lambda x_1+\mu x_2$ avec $\lambda'x_1+\mu'x_2=0$ et $\lambda'x_1'+\mu'x_2'=c$. Si une solution $x_1$ ne s'annule pas : poser $x=x_1y$.
+@app
+? $\text e^{A+B}=\text e^A\text e^B$ est vrai si… ¦ $AB=BA$ ¦ toujours ¦ $A=0$ seulement ¦ $\det A\neq0$ ¦ Binôme. ¦ Commutation.
+= $\det\text e^A$ pour $\text{tr}A=0$ ? ¦ 1 ¦ $\text e^0$ ¦ $1$
+? Toutes les solutions de $x'=Ax$ tendent vers 0 si et seulement si… ¦ les valeurs propres ont une partie réelle $<0$ ¦ $\det A<0$ ¦ $\text{tr}A<0$ ¦ $A$ est symétrique ¦ $\text e^{\lambda t}$ ¦ Stabilité.
+? Deux solutions de $x''+x=0$ de même valeur et même dérivée en 0… ¦ sont égales ¦ sont opposées ¦ peuvent différer ¦ sont nulles ¦ Unicité. ¦ Cauchy.
+@pb Exponentielle d'une rotation infinitésimale ¦ $J=\begin{pmatrix}0&-1\\1&0\end{pmatrix}$.
+- $J^2$ ? ¦ $-I$. ¦ Calcule.
+- $\text e^{\theta J}$ ? ¦ $\cos\theta\,I+\sin\theta\,J$ : la rotation d'angle $\theta$. ¦ Pairs et impairs.
+- $A$ antisymétrique réelle : nature de $\text e^A$ ? ¦ $(\text e^A)^T=\text e^{-A}$ : orthogonale, de déterminant $1$. ¦ Transpose.
+- Résous $x'=-y$, $y'=x$. ¦ Cercles parcourus à vitesse angulaire $1$. ¦ $X'=JX$
+@plus Le pendule inversé ¦ Un pendule tient debout si on fait vibrer sa base très vite de haut en bas. ¦ Le **pendule de Kapitza** (1951) ; le même principe piège des ions pour les ordinateurs quantiques (Wolfgang Paul, Nobel 1989).
+- Équation $x''=a(t)x$, $a$ de période $T$. Pourquoi $x(t+T)$ est-il encore solution ? ¦ L'équation est inchangée. ¦ Translate.
+- Donc $X(T)=MX(0)$ avec $M\in M_2(\mathbb R)$. Que vaut $\det M$ ? ¦ $1$ : wronskien constant. ¦ Pas de terme en $x'$.
+- Après $n$ périodes : $M^n$. Condition de stabilité ? ¦ $|\text{tr}M|<2$ : valeurs propres conjuguées de module $1$. ¦ $X^2-\text{tr}(M)X+1$
+- Interprète. ¦ Une force moyenne nulle, mais bien rythmée, peut stabiliser un équilibre instable. ¦ Physique.

@@ -1,0 +1,28 @@
+@intro
+Un appareil conçu en 1881 pour détecter l'éther a donné… rien. Ce « rien » est l'un des résultats les plus importants de la physique. Aujourd'hui, le même appareil, agrandi à quatre kilomètres, écoute les trous noirs. Deux miroirs, une lame, c'est tout.
+@cours
+## L'appareil
+:prop Résultat ¦ Une **séparatrice** divise la lumière vers deux miroirs. Équivalent à une lame d'air entre un miroir et l'image de l'autre. Une compensatrice égalise les trajets dans le verre.
+:rem Source étendue ¦ Avec un diviseur d'amplitude, on peut élargir la source sans brouiller, **à condition** de regarder au bon endroit : franges **localisées**.
+## Lame d'air (miroirs perpendiculaires)
+:prop Résultat ¦ $\delta=2e\cos i$. Anneaux d'**égale inclinaison**, localisés à **l'infini** (foyer d'une lentille). $r_k=f'i_k$.
+:demo Démonstration ¦ $\delta=2ne\cos i$ avec $n=1$ : deux rayons parallèles issus du même. ¦ $AB+BC-AH=\frac{2e}{\cos i}-2e\tan i\sin i=2e\cos i$.
+:meth Méthode ¦ On rapproche ($e\to0$) : les anneaux **rentrent** au centre et grossissent, jusqu'à la teinte plate (contact optique).
+:fig anneaux
+## Coin d'air (petit angle $\alpha$)
+:prop Résultat ¦ $\delta\approx2e(x)=2\alpha x$. Franges d'**égale épaisseur**, rectilignes, localisées **sur les miroirs**. $i=\frac\lambda{2\alpha}$.
+@app
+? En lame d'air, on observe les anneaux… ¦ à l'infini ¦ sur les miroirs ¦ dans la séparatrice ¦ n'importe où ¦ Rayons parallèles. ¦ Lentille de grande focale.
+= On déplace un miroir de 0,30 mm : 1000 anneaux défilent. $\lambda$, en nm ? ¦ 600 ¦ $2\Delta e=N\lambda$ ¦ $600$
+? Au contact optique, on voit… ¦ un éclairement uniforme ¦ des anneaux serrés ¦ des franges droites ¦ du noir toujours ¦ $\delta=0$ partout. ¦ Teinte plate.
+? Coin d'air en lumière blanche : les franges sont… ¦ irisées autour d'une frange centrale ¦ invisibles partout ¦ toutes blanches ¦ des anneaux ¦ $e\approx0$ ¦ Teintes de Newton.
+@pb Le doublet du sodium ¦ $\lambda_1=589{,}0$ nm et $\lambda_2=589{,}6$ nm, intensités égales, lame d'air, on regarde le centre.
+- $I(e)$ ? ¦ $2I_0\left[2+\cos\frac{4\pi e}{\lambda_1}+\cos\frac{4\pi e}{\lambda_2}\right]=4I_0\left[1+\cos\frac{2\pi e\Delta\lambda}{\lambda^2}\cos\frac{4\pi e}\lambda\right]$. ¦ Somme de cosinus.
+- Contraste ? ¦ $\left|\cos\frac{2\pi e\Delta\lambda}{\lambda^2}\right|$ : des battements. ¦ Enveloppe.
+- Distance entre deux brouillages ? ¦ $\Delta e=\frac{\lambda^2}{2\Delta\lambda}=0{,}29$ mm. ¦ $\pi$
+- Comment mesurer $\Delta\lambda$ précisément ? ¦ On mesure le chariot sur $10$ brouillages. ¦ Comme $10$ périodes d'un pendule.
+@plus Le vent d'éther ¦ Si la lumière avançait dans un milieu fixe, la Terre ($v=30$ km/s) y ferait du vent. ¦ L'expérience de **Michelson et Morley** (1887) : zéro décalage, à toute heure et en toute saison.
+- Durée de l'aller-retour le long du vent, bras $L$ ? ¦ $\frac L{c-v}+\frac L{c+v}=\frac{2L}c\frac1{1-v^2/c^2}$. ¦ Comme un nageur.
+- En travers ? ¦ $\frac{2L}c\frac1{\sqrt{1-v^2/c^2}}$. ¦ Pythagore.
+- Décalage attendu en tournant de $90°$, $L=11$ m, $\lambda=550$ nm ? ¦ $\frac{2Lv^2}{\lambda c^2}=0{,}4$ frange. ¦ $\frac{v^2}{c^2}=10^{-8}$
+- Ils voient moins de $0{,}02$. Conclus. ¦ Pas d'éther mesurable : $c$ est la même dans toutes les directions, pour tous. ¦ Relativité.

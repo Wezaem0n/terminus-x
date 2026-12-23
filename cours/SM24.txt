@@ -1,0 +1,30 @@
+@intro
+Peut-on mesurer l'**angle** entre deux fonctions ? La distance d'une courbe à l'ensemble des droites ? Oui : il suffit d'un produit scalaire. Alors Pythagore marche avec des fonctions, et la droite de tendance devient une simple projection.
+@cours
+## Produit scalaire
+:def Définition ¦ Forme bilinéaire, symétrique, définie positive. Exemples : $\sum x_iy_i$ ; $\int_a^bfg$ sur les fonctions continues ; $\text{tr}(A^TB)$.
+:prop Cauchy-Schwarz ¦ $|(x|y)|\leq\|x\|\|y\|$, égalité si et seulement si colinéaires.
+:prop Identités ¦ $\|x+y\|^2=\|x\|^2+2(x|y)+\|y\|^2$. Parallélogramme : $\|x+y\|^2+\|x-y\|^2=2\|x\|^2+2\|y\|^2$.
+## Orthogonalité
+:prop Famille orthogonale ¦ De vecteurs non nuls : libre. Pythagore : $\left\|\sum x_i\right\|^2=\sum\|x_i\|^2$.
+:prop Base orthonormée ¦ $x=\sum(x|e_i)e_i$, $\|x\|^2=\sum(x|e_i)^2$.
+:meth Gram-Schmidt ¦ On retire à $x_k$ ses projections sur $e_1,\dots,e_{k-1}$, puis on divise par la norme.
+## Projection
+:prop Projeté ¦ $F$ de dimension finie : $E=F\oplus F^\perp$, $p_F(x)=\sum(x|e_i)e_i$.
+:prop Distance ¦ $d(x,F)=\|x-p_F(x)\|$, atteinte seulement en $p_F(x)$. $d^2=\|x\|^2-\|p_F(x)\|^2$.
+:demo Démonstration ¦ Pour $y\in F$ : $\|x-y\|^2=\|x-p_F(x)\|^2+\|p_F(x)-y\|^2$ (Pythagore). ¦ Minimum quand le second terme est nul.
+@app
+= Dans $\mathbb R^3$, distance de $(1;2;2)$ à l'hyperplan $x+2y+2z=0$ ? ¦ 3 ¦ $\frac{|(x|n)|}{\|n\|}$ ¦ $\frac93$
+? $\int_{-1}^1x\cdot x^2dx=0$ signifie que $x$ et $x^2$ sont… ¦ orthogonaux ¦ égaux ¦ colinéaires ¦ nuls ¦ Produit scalaire. ¦ Pour cette intégrale.
+? $F^\perp$ pour $F$ de dimension 2 dans $\mathbb R^5$ : dimension ? ¦ 3 ¦ 2 ¦ 5 ¦ 1 ¦ Supplémentaire. ¦ $5-2$
+? Sur les fonctions continues, $\int_0^1f^2=0$ entraîne $f=0$ grâce à… ¦ la continuité ¦ la dérivabilité ¦ la parité ¦ rien ¦ Défini positif. ¦ Faux pour continue par morceaux.
+@pb Une minimisation ¦ $m=\inf_{a,b}\int_0^1(x^2-ax-b)^2dx$.
+- Traduis géométriquement. ¦ Carré de la distance de $X^2$ à $\mathbb R_1[X]$ pour $(P|Q)=\int_0^1PQ$. ¦ Norme.
+- Écris les conditions d'orthogonalité. ¦ $\frac13=\frac a2+b$ et $\frac14=\frac a3+\frac b2$. ¦ $x^2-ax-b\perp1,x$
+- Résous. ¦ $a=1$, $b=-\frac16$. ¦ Système.
+- Calcule $m$. ¦ $(X^2-X+\frac16|X^2)=\frac15-\frac14+\frac1{18}=\frac1{180}$. ¦ $d^2=(x-p(x)|x)$
+@plus La droite des moindres carrés ¦ $n$ points $(x_i,y_i)$. On cherche $a,b$ minimisant $\sum(y_i-ax_i-b)^2$. ¦ **Gauss** retrouve ainsi l'astéroïde Cérès perdu, en 1801. La même projection, en grand, entraîne une partie des modèles d'apprentissage.
+- Quel espace, quel sous-espace ? ¦ $\mathbb R^n$ ; $F=\text{Vect}(x,u)$ avec $u=(1,\dots,1)$. ¦ Vecteurs.
+- Orthogonalité à $u$ : que dit-elle ? ¦ $\bar y=a\bar x+b$ : la droite passe par le point moyen. ¦ Somme des erreurs nulle.
+- Trouve $a$. ¦ $a=\frac{\text{Cov}(x,y)}{V(x)}$. ¦ Orthogonalité à $x-\bar xu$.
+- Que mesure $\frac{\text{Cov}^2}{V(x)V(y)}$ ? ¦ $\cos^2$ de l'angle entre les données centrées : le $r^2$, compris entre $0$ et $1$ par Cauchy-Schwarz. ¦ Angle.

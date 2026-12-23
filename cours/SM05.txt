@@ -1,0 +1,29 @@
+@intro
+Primitives : là, il faut du flair. Équations différentielles linéaires : là, il suffit d'une méthode. Ce chapitre est l'outil quotidien de la physique, alors autant le rendre automatique dès octobre.
+@cours
+## Primitives
+:prop Intégration par parties ¦ $\int_a^bu'v=[uv]_a^b-\int_a^buv'$. On dérive de préférence $\ln$, $\arctan$, puis les polynômes.
+:prop Changement de variable ¦ $\int_a^bf(\varphi(t))\varphi'(t)dt=\int_{\varphi(a)}^{\varphi(b)}f(x)dx$, $\varphi$ de classe $C^1$, $f$ continue.
+:meth $\int\frac{dx}{ax^2+bx+c}$ ¦ $\Delta>0$ : éléments simples. $\Delta=0$ : $\frac1{(x-r)^2}$. $\Delta<0$ : forme canonique et $\int\frac{dx}{x^2+\alpha^2}=\frac1\alpha\arctan\frac x\alpha$.
+## Premier ordre
+:prop $y'+a(x)y=0$ ¦ Solutions $\lambda\text e^{-A(x)}$, avec $A$ primitive de $a$ sur un intervalle.
+:meth Avec second membre ¦ Solution générale = homogène + **une** particulière. Pour la trouver : solution évidente, ou **variation de la constante** : $y=\lambda(x)\text e^{-A(x)}$, d'où $\lambda'=b\,\text e^{A}$.
+:ex $y'+y=\text e^{-x}$ ? ¦ $\lambda'=1$ : $y=(x+C)\text e^{-x}$.
+## Second ordre, coefficients constants
+:prop $ay''+by'+cy=0$ ¦ Équation caractéristique $ar^2+br+c=0$. Deux racines : $\lambda\text e^{r_1x}+\mu\text e^{r_2x}$. Double : $(\lambda x+\mu)\text e^{rx}$. Complexes $\alpha\pm i\omega$ : $\text e^{\alpha x}(\lambda\cos\omega x+\mu\sin\omega x)$.
+:meth Second membre $P\text e^{mx}$ ¦ On cherche $x^kQ\text e^{mx}$, où $k$ est la multiplicité de $m$ comme racine caractéristique et $\deg Q=\deg P$. Pour un cosinus, passer par $\text e^{i\omega x}$.
+@app
+? Une primitive de $\ln x$ est… ¦ $x\ln x-x$ ¦ $\frac1x$ ¦ $\frac{(\ln x)^2}2$ ¦ $x\ln x$ ¦ IPP avec $u'=1$. ¦ Dérive pour vérifier.
+= $\int_0^1\frac{4\,dx}{1+x^2}$ divisé par $\pi$ ? ¦ 1 ¦ $\arctan1$ ¦ $4\times\frac\pi4$
+? Solutions de $y''+4y=0$ : ¦ $\lambda\cos2x+\mu\sin2x$ ¦ $\lambda\text e^{2x}+\mu\text e^{-2x}$ ¦ $\lambda\cos4x+\mu\sin4x$ ¦ $(\lambda x+\mu)\text e^{2x}$ ¦ $r=\pm2i$ ¦ Oscillations.
+? Pour $y''-y=\text e^x$, on cherche une particulière de la forme… ¦ $ax\text e^x$ ¦ $a\text e^x$ ¦ $ax^2\text e^x$ ¦ $a$ ¦ $1$ est racine simple. ¦ $k=1$
+@pb Résonance ¦ $y''+\omega_0^2y=\cos(\omega t)$, $y(0)=y'(0)=0$.
+- Solution si $\omega\neq\omega_0$ ? ¦ Particulière $\frac{\cos\omega t}{\omega_0^2-\omega^2}$, puis $y=\frac{\cos\omega t-\cos\omega_0t}{\omega_0^2-\omega^2}$. ¦ Essaie $A\cos\omega t$.
+- Transforme en produit. ¦ $\frac2{\omega_0^2-\omega^2}\sin\frac{(\omega_0-\omega)t}2\sin\frac{(\omega_0+\omega)t}2$ : des battements. ¦ $\cos p-\cos q$
+- Et si $\omega=\omega_0$ ? ¦ $\frac t{2\omega_0}\sin\omega_0t$. ¦ $k=1$
+- Interprète. ¦ L'amplitude croît sans limite : résonance. En réalité, l'amortissement (ou la casse) l'arrête. ¦ Compare les deux cas.
+@plus La courbe du chien ¦ Un lapin court tout droit, un chien court toujours vers lui. ¦ La **courbe de poursuite**, étudiée par Pierre Bouguer en 1732, sert aux missiles autoguidés.
+- Le lapin part de $(1;0)$ vers le haut à la vitesse $v$, le chien de $(0;0)$ à la vitesse $kv$. On obtient $(1-x)y''=\frac1k\sqrt{1+y'^2}$. Pose $p=y'$ et résous. ¦ $\frac{p'}{\sqrt{1+p^2}}=\frac1{k(1-x)}$ : $\text{argsh}\,p=-\frac1k\ln(1-x)$. ¦ Variables séparées.
+- Exprime $p$. ¦ $p=\frac12\left[(1-x)^{-1/k}-(1-x)^{1/k}\right]$. ¦ $\text{sh}$ d'un logarithme.
+- Pour $k=2$, à quelle hauteur le chien attrape-t-il le lapin ? ¦ $y(1)=\frac12\int_0^1\left(u^{-1/2}-u^{1/2}\right)du=\frac12\left(2-\frac23\right)=\frac23$. ¦ Intègre avec $u=1-x$.
+- Et si $k=1$ ? ¦ L'intégrale de $\frac1u$ diverge : il ne l'attrape jamais. ¦ Que devient $u^{-1/k}$ ?

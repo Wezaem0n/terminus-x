@@ -1,0 +1,30 @@
+@intro
+Un polynôme de degré infini : voilà une série entière. Elle se dérive et s'intègre comme un polynôme, tant qu'on reste dans son disque. Elle résout des équations différentielles, compte des arbres, et cache des suites entières dans une fonction.
+@cours
+## Rayon
+:prop Abel ¦ Si $(a_nz_0^n)$ est bornée, $\sum a_nz^n$ converge absolument pour $|z|<|z_0|$.
+:demo Démonstration ¦ $|a_nz^n|\leq M\left|\frac z{z_0}\right|^n$ : géométrique.
+:def Rayon ¦ $R=\sup\{r\geq0,(a_nr^n)\text{ bornée}\}$. $|z|<R$ : converge absolument. $|z|>R$ : diverge grossièrement. $|z|=R$ : à étudier.
+:meth Le trouver ¦ D'Alembert sur $|a_nz^n|$, ou comparaison : $a_n\sim b_n\Rightarrow$ même rayon. $na_n$ et $a_n$ : même rayon.
+## Régularité
+:prop Résultat ¦ Convergence normale sur tout compact du disque ouvert. Sur $]-R;R[$ : $C^\infty$, dérivation et intégration terme à terme, $a_n=\frac{f^{(n)}(0)}{n!}$ : **unicité**.
+:prop Abel radial ¦ Si $\sum a_nR^n$ converge, la somme est continue en $R$ : $\ln2=\sum\frac{(-1)^{n+1}}n$.
+## Développer
+:prop Usuels ¦ $\text e^x,\cos,\sin,\text{ch},\text{sh}$ ($R=+\infty$) ; $\frac1{1-x},\ln(1+x),\arctan x,(1+x)^a$ ($R=1$).
+:meth Méthode ¦ Opérations sur les usuels, dériver ou intégrer, ou **équation différentielle** : on cherche une série solution, on calcule $R$, on conclut par unicité de Cauchy.
+@app
+? Rayon de $\sum n!\,z^n$ ? ¦ 0 ¦ 1 ¦ $+\infty$ ¦ $\text e$ ¦ D'Alembert. ¦ Diverge dès $z\neq0$.
+= Rayon de $\sum\frac{z^n}{3^n}$ ? ¦ 3 ¦ $\left|\frac z3\right|<1$ ¦ $3$
+= $f(x)=\frac1{1-x^2}$. $f^{(6)}(0)$ ? ¦ 720 ¦ $a_6=1$ ¦ $6!$
+? $\sum_{n\geq1}\frac{x^n}n$ vaut… ¦ $-\ln(1-x)$ ¦ $\ln(1-x)$ ¦ $\frac1{1-x}$ ¦ $\text e^x$ ¦ Intègre. ¦ $|x|<1$
+@pb Les nombres de Catalan ¦ $C_0=1$, $C_{n+1}=\sum_{k=0}^nC_kC_{n-k}$ (parenthésages, chemins, arbres…). $S(x)=\sum C_nx^n$.
+- On admet $R>0$. Équation vérifiée par $S$ ? ¦ $S=1+xS^2$. ¦ Produit de Cauchy.
+- Résous. ¦ $S=\frac{1-\sqrt{1-4x}}{2x}$ (signe imposé par la limite en $0$). ¦ Second degré.
+- Développe. ¦ $C_n=\frac1{n+1}\binom{2n}n$. ¦ $(1+u)^{1/2}$, $u=-4x$.
+- Rayon ? Équivalent de $C_n$ ? ¦ $\frac14$ ; $\frac{4^n}{n^{3/2}\sqrt\pi}$. ¦ Stirling.
+- Avait-on le droit de supposer $R>0$ ? ¦ On vérifie à la fin : la formule trouvée satisfait la récurrence, par unicité. Raisonnement par analyse-synthèse. ¦ Rigueur.
+@plus Résoudre l'insoluble ¦ $xy''+y'+xy=0$ : vibrations d'un tambour, diffraction d'un trou. ¦ La fonction de **Bessel** $J_0$ : elle donne les modes d'une peau de tambour et la tache d'Airy des télescopes.
+- Cherche $y=\sum a_nx^n$, $a_0=1$. ¦ $a_1=0$ et $n^2a_n=-a_{n-2}$. ¦ Identifie.
+- Trouve $a_{2p}$. ¦ $\frac{(-1)^p}{4^p(p!)^2}$. ¦ Itère.
+- Rayon ? ¦ $+\infty$. ¦ D'Alembert.
+- Montre que $J_0(x)=\frac1\pi\int_0^\pi\cos(x\sin t)dt$. ¦ On développe le cosinus (convergence normale) et $\int_0^\pi\sin^{2p}t\,dt=\pi\frac{(2p)!}{4^p(p!)^2}$ (Wallis). ¦ Terme à terme.

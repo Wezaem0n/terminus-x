@@ -1,0 +1,27 @@
+@intro
+Une mouche vole dans une pièce : sa position est une fonction du temps à valeurs dans l'espace. On dérive, on intègre coordonnée par coordonnée. Presque tout passe de $\mathbb R$ à $\mathbb R^n$. Presque : le théorème de Rolle, lui, reste à la porte.
+@cours
+## Dériver
+:prop Résultat ¦ $f:I\to E$ dérivable $\iff$ ses coordonnées le sont. $L$ linéaire : $(L\circ f)'=L\circ f'$. $B$ bilinéaire : $B(f,g)'=B(f',g)+B(f,g')$.
+:ex Dérive $\|f\|^2$ (euclidien). ¦ $2(f|f')$. Donc si $\|f\|$ est constante, $f'\perp f$.
+:rem Plus de Rolle ¦ $t\mapsto\text e^{it}$ revient à son point de départ sans que sa dérivée s'annule.
+## Intégrer
+:prop Résultat ¦ $L\left(\int_a^bf\right)=\int_a^bL\circ f$. $\left\|\int_a^bf\right\|\leq\int_a^b\|f\|$ ($a\leq b$).
+:prop Primitive ¦ $f$ continue : $\frac d{dx}\int_a^xf=f(x)$.
+:prop Accroissements finis ¦ $\|f'\|\leq k$ : $\|f(b)-f(a)\|\leq k|b-a|$.
+:prop Taylor ¦ Reste intégral, inégalité de Taylor-Lagrange, Taylor-Young : mêmes énoncés, avec des normes.
+@app
+? $A(t)$ dérivable dans $M_n$. $(A^2)'$ ? ¦ $A'A+AA'$ ¦ $2AA'$ ¦ $2A'A$ ¦ $A'^2$ ¦ Produit non commutatif. ¦ Bilinéaire.
+? $\|f(t)\|=1$ pour tout $t$ entraîne… ¦ $f'\perp f$ ¦ $f'=0$ ¦ $f'\parallel f$ ¦ $\|f'\|=1$ ¦ Dérive $(f|f)$. ¦ Mouvement sur une sphère.
+? $(A^{-1})'$ ? ¦ $-A^{-1}A'A^{-1}$ ¦ $-A^{-2}A'$ ¦ $A'^{-1}$ ¦ $-A'A^{-2}$ ¦ Dérive $AA^{-1}=I$. ¦ Ordre important.
+? $\int_0^{2\pi}\text e^{it}dt=0$ : sa norme et $\int\|\cdot\|$ valent… ¦ $0$ et $2\pi$ ¦ $2\pi$ et $2\pi$ ¦ $0$ et $0$ ¦ $1$ et $2\pi$ ¦ Compensation. ¦ Inégalité stricte.
+@pb Dériver un déterminant ¦ $A(t)=(a_{ij}(t))$ de classe $C^1$.
+- Dérive $\det(C_1,\dots,C_n)$. ¦ $\sum_j\det(C_1,\dots,C_j',\dots,C_n)$. ¦ Multilinéaire.
+- Si $A(0)=I$, valeur en $0$ ? ¦ $\text{tr}(A'(0))$. ¦ Un seul terme par colonne.
+- Déduis-en $\frac d{dt}\det(I+tH)$ en $0$. ¦ $\text{tr}H$. ¦ $A'=H$
+- Si $A'=MA$, montre que $w=\det A$ vérifie $w'=\text{tr}(M)w$. ¦ $A(t+h)\approx(I+hM)A(t)$, puis multiplicativité. ¦ Se ramener à $I$.
+@plus Le mouvement d'une toupie ¦ $R(t)\in SO_3(\mathbb R)$ de classe $C^1$. ¦ Voilà d'où sort le **vecteur rotation** de la mécanique : l'algèbre linéaire le fabrique toute seule.
+- Dérive $R^TR=I$. ¦ $R'^TR+R^TR'=0$ : $\Omega=R'R^T$ est antisymétrique. ¦ Même calcul avec $RR^T$.
+- Une matrice antisymétrique $3\times3$ a combien de paramètres ? ¦ $3$ : on lui associe $\vec\omega$ avec $\Omega x=\vec\omega\wedge x$. ¦ Compte.
+- $x(t)=R(t)x_0$. Vitesse ? ¦ $R'x_0=\Omega x=\vec\omega\wedge\overrightarrow{OM}$. ¦ $x_0=R^Tx$
+- En dimension $2$ ? Et $4$ ? ¦ $1$ paramètre (un angle) ; $6$ : plus de « vecteur » rotation. La dimension $3$ est un hasard heureux. ¦ $\frac{n(n-1)}2$

@@ -1,0 +1,30 @@
+@intro
+Déplié, l'intérieur de ton intestin couvrirait le sol d'un petit appartement. Tes reins filtrent tout ton sang une trentaine de fois par jour… et récupèrent presque tout. Ce chapitre suit une bouchée, puis une goutte.
+@cours
+## Digérer
+:def Digestion ¦ Découpage des grosses molécules en petites, par des **enzymes**. Amidon → glucose, protéines → acides aminés, lipides → acides gras.
+:prop Le trajet ¦ Bouche (amylase), estomac (acide, protéines), **intestin grêle** (enzymes du pancréas, bile) : l'essentiel de la digestion et de l'absorption s'y fait. Côlon : eau et microbiote.
+:prop Une surface immense ¦ Plis, villosités, microvillosités : environ $30$ m² ou plus. Paroi fine et très irriguée. Même logique que les alvéoles des poumons.
+## Le foie
+:prop Le carrefour ¦ Le sang de l'intestin passe d'abord par lui (**veine porte**). Il stocke le glucose en glycogène, fabrique des protéines et la bile, transforme l'alcool et les médicaments, et l'ammoniac en **urée**.
+## Le rein
+:def Néphron ¦ Unité du rein, environ un million par rein. **Filtration** dans le glomérule (tout ce qui est petit passe), **réabsorption** (glucose, eau, sels), **sécrétion**, puis urine.
+:prop Chiffres ¦ Environ $180$ L filtrés par jour pour $1{,}5$ L d'urine : $99\,\%$ de l'eau est récupérée.
+:prop Équilibre de l'eau ¦ Sang trop concentré : l'hypothalamus fait libérer l'**ADH**, le rein récupère plus d'eau, l'urine est foncée et la soif apparaît. Un rétrocontrôle négatif.
+@app
+? L'absorption des nutriments a surtout lieu dans… ¦ l'intestin grêle ¦ l'estomac ¦ le côlon ¦ la bouche ¦ La plus grande surface. ¦ Villosités.
+? La bile est fabriquée par… ¦ le foie ¦ la vésicule biliaire ¦ le pancréas ¦ l'estomac ¦ Fabriquée ou stockée ? ¦ La vésicule la stocke.
+? Du glucose dans l'urine suggère… ¦ un excès de glucose dans le sang ¦ une bonne santé ¦ un manque d'eau ¦ un excès de protéines ¦ Le rein ne peut plus tout récupérer. ¦ Signe possible de diabète, à vérifier par un médecin.
+? Après un gros effort sans boire, le corps libère… ¦ plus d'ADH ¦ moins d'ADH ¦ plus de bile ¦ moins d'insuline seulement ¦ Garder l'eau. ¦ Urine rare et foncée.
+= 180 L filtrés, 1,8 L d'urine. Part réabsorbée, en % ? ¦ 99 ¦ $1-\frac{1{,}8}{180}$ ¦ $99\,\%$
+@pb Mesurer un rein ¦ La **clairance** d'une substance est le volume de sang (plasma) entièrement nettoyé par minute : $C=\frac{U\times V}P$, avec $U$ et $P$ les concentrations dans l'urine et le plasma, $V$ le débit d'urine.
+- Créatinine : $U=10$ mmol/L, $P=0{,}08$ mmol/L, $V=1{,}0$ mL/min. $C$ ? ¦ $125$ mL/min. ¦ Remplace.
+- La créatinine est filtrée et presque pas réabsorbée. Que mesure alors $C$ ? ¦ Le débit de filtration des reins. ¦ Tout ce qui est filtré sort.
+- Combien de litres par jour ? ¦ $125\times1440=180$ L. ¦ 1440 minutes.
+- Pour le glucose, $C=0$. Pourquoi ? ¦ Il n'y en a pas dans l'urine : tout est réabsorbé. ¦ $U=0$
+- $P$ double chez un patient à production constante. Qu'en déduit-on ? ¦ La filtration a diminué d'environ moitié : signe d'insuffisance rénale, à confirmer par un médecin. ¦ $UV$ est constant.
+@plus Le rein artificiel ¦ En dialyse, le sang circule le long d'une membrane, de l'autre côté un liquide propre. ¦ Le **contre-courant** : une idée de physique utilisée par les branchies des poissons, les échangeurs industriels et l'anse de Henle dans ton propre rein.
+- Pourquoi l'urée passe-t-elle d'elle-même ? ¦ Elle diffuse du plus concentré vers le moins concentré. ¦ Gradient.
+- Les deux liquides vont dans le même sens. Que devient l'écart ? ¦ Il s'annule en route : au mieux, on élimine la moitié. ¦ Ils s'équilibrent.
+- Et en sens inverse ? ¦ Le sang presque propre rencontre le liquide neuf : l'écart reste présent sur toute la longueur, on élimine beaucoup plus. ¦ Qui rencontre qui à la sortie ?
+- Pourquoi met-on du glucose et des sels dans le liquide ? ¦ Pour que le sang n'en perde pas : sans écart, pas de diffusion. ¦ Que veut-on garder ?
