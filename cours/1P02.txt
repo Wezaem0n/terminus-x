@@ -21,12 +21,9 @@ fig coul
 :prop Loi de Newton ¦ $$F=G\frac{m_A\,m_B}{d^2}\qquad G=6{,}67\times10^{-11}\ \text{N\,m}^2\,\text{kg}^{-2}$$ Toujours attractive.
 :ex On double la distance entre deux corps. Que devient la force ? ¦ Elle est divisée par $2^2=4$, pour la gravitation comme pour l'électricité.
 ## Champs
-:def Champ de gravitation, champ électrique ¦ $\vec g=\dfrac{\vec F}{m}$ (en N/kg) et $\vec E=\dfrac{\vec F}{q}$ (en N/C). Autour d'un astre de masse $M$ : $g=\dfrac{GM}{d^2}$. Autour d'une charge $Q$ : $E=k\dfrac{|Q|}{d^2}$.
+:def Champ de gravitation, champ électrique ¦ $\vec g=\dfrac{\vec F}{m}$ (en N/kg) et $\vec E=\dfrac{\vec F}{q}$ (en N/C ou V/m). Autour d'un astre de masse $M$ : $g=\dfrac{GM}{d^2}$. Autour d'une charge $Q$ : $E=k\dfrac{|Q|}{d^2}$.
 :rem Lignes de champ ¦ Elles sont tangentes au champ en chaque point et orientées comme lui. $\vec E$ s'éloigne des charges positives et va vers les négatives. Entre deux plaques parallèles chargées, le champ est **uniforme** : lignes parallèles.
-:meth Sens de la force ¦ $\vec F=q\vec E$ : même sens que $\vec E$ si $q>0$, sens opposé si $q<0$.
-## Champ électrostatique
-:def Champ électrostatique ¦ Une charge $Q$ modifie l'espace autour d'elle. Une charge $q$ placée là subit $\vec F=q\vec E$. $E$ s'exprime en N/C (ou V/m). Autour de $Q$ : $E=k\dfrac{|Q|}{d^2}$, vers l'extérieur si $Q>0$, vers la charge si $Q<0$.
-:rem L'analogie ¦ $\vec F=m\vec g$ et $\vec F=q\vec E$ : même forme. La différence : une masse est toujours positive, une charge peut être négative, et alors $\vec F$ et $\vec E$ sont opposés.
+:meth Sens de la force ¦ $\vec F=q\vec E$ : même sens que $\vec E$ si $q>0$, sens opposé si $q<0$. Pour une masse, la question ne se pose pas : elle est toujours positive, $\vec F=m\vec g$ suit toujours $\vec g$.
 @app
 ? Une règle perd des électrons. Sa charge devient… ¦ positive ¦ négative ¦ nulle ¦ double ¦ L'électron est négatif. ¦ Il manque des charges négatives.
 = Deux charges exercent l'une sur l'autre une force de 36 N. On triple leur distance. Force, en N ? ¦ 4 ¦ Divise par $3^2$. ¦ $36/9=4$ N.

@@ -29,4 +29,4 @@ Tout s'explique par trois différences avec une cellule animale : une **paroi**,
 - Quelle différence de pression faut-il pour soulever une colonne d'eau de $115$ m ? ¦ $\rho gh=1000\times9{,}8\times115\approx1{,}1\times10^6$ Pa, soit 11 bars. ¦ Statique des fluides.
 - La remontée par capillarité vaut $h=\frac{1{,}5\times10^{-5}}r$ (en mètres). Suffit-elle dans un vaisseau de rayon $r=25$ µm ? ¦ $h=0{,}6$ m : non. ¦ Remplace $r$.
 - Et dans les pores de la paroi des feuilles, où $r\approx5$ nm ? ¦ $h=3000$ m : les minuscules ménisques peuvent retenir une colonne immense. ¦ Même formule.
-- L'eau s'évapore des feuilles. Explique alors la montée. ¦ L'évaporation tire sur l'eau. Les molécules se tiennent par ponts hydrogène : toute la colonne monte d'un bloc, comme une corde. L'énergie vient du Soleil. ¦ Qu'est-ce qui relie les molécules d'eau ?
+- L'eau s'évapore des feuilles. Explique alors la montée. ¦ L'évaporation tire sur l'eau. Les molécules se tiennent par liaisons hydrogène : toute la colonne monte d'un bloc, comme une corde. L'énergie vient du Soleil. ¦ Qu'est-ce qui relie les molécules d'eau ?

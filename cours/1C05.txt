@@ -13,8 +13,8 @@ Le sel disparaît dans l'eau, l'huile refuse de s'y mélanger, et le savon réco
 @cours
 ## Ce qui tient les solides
 :def Solide ionique ¦ Empilement régulier de cations et d'anions, maintenu par l'attraction électrique. Il est globalement neutre : $\text{NaCl}$, $\text{CaCl}_2$.
-:def Solide moléculaire ¦ Molécules maintenues par des interactions plus faibles : **van der Waals** (toujours présentes, plus fortes pour les grosses molécules) et **ponts hydrogène**.
-:prop Pont hydrogène ¦ Un H lié à un atome très électronégatif (N, O, F) est attiré par un doublet non liant d'un autre N, O ou F. Plus fort que van der Waals, bien plus faible qu'une liaison covalente.
+:def Solide moléculaire ¦ Molécules maintenues par des interactions plus faibles : **van der Waals** (toujours présentes, plus fortes pour les grosses molécules) et **liaisons hydrogène**.
+:prop Liaison hydrogène (ou pont hydrogène) ¦ Un H lié à un atome très électronégatif (N, O, F) est attiré par un doublet non liant d'un autre N, O ou F. Plus forte que van der Waals, bien plus faible qu'une liaison covalente.
 :rem Conséquence ¦ Plus les interactions sont fortes, plus les températures de fusion et d'ébullition sont élevées.
 ## Dissoudre
 :prop Dissolution d'un solide ionique ¦ Trois étapes : dissociation du cristal, **solvatation** (les molécules d'eau entourent les ions), dispersion. Exemple : $\text{CaCl}_2(s)\to\text{Ca}^{2+}(aq)+2\,\text{Cl}^-(aq)$.
@@ -26,7 +26,7 @@ Le sel disparaît dans l'eau, l'huile refuse de s'y mélanger, et le savon réco
 @app
 = On dissout 0,050 mol/L de $\text{Na}_2\text{SO}_4$. Concentration en $\text{Na}^+$, en mol/L ? ¦ 0.1 ¦ Deux Na⁺ par formule. ¦ $2\times0{,}050$.
 ? Le diiode I₂ est plus soluble dans… ¦ le cyclohexane ¦ l'eau ¦ l'eau salée ¦ aucun solvant ¦ Molécule apolaire. ¦ Les deux sont apolaires.
-? L'éthanol bout à 78 °C, l'éthane à −89 °C. La cause principale : ¦ les ponts hydrogène ¦ les liaisons covalentes ¦ la charge électrique ¦ la couleur ¦ Regarde le groupe O–H. ¦ L'éthane n'en forme pas.
+? L'éthanol bout à 78 °C, l'éthane à −89 °C. La cause principale : ¦ les liaisons hydrogène ¦ les liaisons covalentes ¦ la charge électrique ¦ la couleur ¦ Regarde le groupe O–H. ¦ L'éthane n'en forme pas.
 ? Dans une ampoule à décanter, la phase du dessus est… ¦ la moins dense ¦ toujours l'eau ¦ toujours la phase organique ¦ la plus colorée ¦ Comme l'huile sur l'eau. ¦ Cela dépend de la densité.
 ? La partie lipophile du savon est… ¦ la longue chaîne carbonée ¦ la tête chargée ¦ l'ion sodium ¦ l'eau ¦ Qui aime les graisses ? ¦ Elle est apolaire.
 @pb Extraire le diiode ¦ Une solution aqueuse brune contient du diiode. On dispose de cyclohexane (densité 0,78, non miscible à l'eau) et d'éthanol (miscible à l'eau). Le diiode est 80 fois plus soluble dans le cyclohexane que dans l'eau.

@@ -30,7 +30,6 @@ fig arbre
 :prop Épreuves indépendantes ¦ Quand on répète des épreuves indépendantes, la probabilité d'une suite de résultats est le produit des probabilités.
 :meth Au moins un ¦ Pour « au moins un succès », passe par le contraire : $1-P(\text{aucun succès})$.
 :ex On lance 4 fois un dé. Probabilité d'avoir au moins un six ? ¦ $1-\left(\frac56\right)^4=1-\frac{625}{1296}=\frac{671}{1296}\approx0{,}52$. Un peu plus d'une chance sur deux.
-:rem Méthode de Monte-Carlo ¦ On tire des points au hasard dans un carré de côté $1$. La proportion de points tombés sous une courbe approche l'aire sous cette courbe. Avec un quart de disque de rayon $1$, on approche $\frac\pi4$.
 ## Méthode de Monte-Carlo
 :meth Estimer une aire au hasard ¦ On tire des points au hasard dans un carré d'aire connue. La fréquence des points tombés dans la figure approche le rapport des aires. Avec un quart de disque dans un carré de côté $1$ :
 ```
