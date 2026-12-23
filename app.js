@@ -152,5 +152,8 @@ $$("nav button").forEach(b=>b.onclick=()=>{if(sp.on){sp.on=false;$("#v-sprint").
 document.addEventListener("gesturestart",e=>e.preventDefault());
 addEventListener("resize",()=>montre(vue));
 route();requestAnimationFrame(boucle);
-if("serviceWorker"in navigator&&/github\.io$|^localhost$/.test(location.hostname))navigator.serviceWorker.register("sw.js").catch(()=>{});
+if("serviceWorker"in navigator&&/github\.io$|^localhost$/.test(location.hostname)){const W=navigator.serviceWorker,avant=!!W.controller,t0=Date.now();
+W.register("sw.js",{updateViaCache:"none"}).then(r=>{const m=()=>r.update().catch(()=>{});m();document.addEventListener("visibilitychange",()=>document.hidden||m())}).catch(()=>{});
+/* nouvelle version : on ne recharge que depuis l'accueil et juste après l'ouverture, jamais pendant un exercice */
+W.addEventListener("controllerchange",()=>{if(avant&&vue=="ciel"&&Date.now()-t0<2e4)location.reload()})}
 }
