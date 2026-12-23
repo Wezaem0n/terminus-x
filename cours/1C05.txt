@@ -16,6 +16,40 @@ Le sel disparaît dans l'eau, l'huile refuse de s'y mélanger, et le savon réco
 = Dissolution d'un solide ionique ¦ L'eau détache les ions un par un, les entoure et les emmène. ¦ (s) :: solide ¦ (aq) :: « aqueux », entouré d'eau ¦ solvatation :: les molécules d'eau forment une bulle autour de l'ion ¦ ex: $\text{CaCl}_2(s)\to\text{Ca}^{2+}(aq)+2\,\text{Cl}^-(aq)$ : 1 mol de solide donne 1 mol de calcium et **2** mol de chlorure. ¦ !: Le petit 2 de la formule devient le grand 2 devant l'ion.
 = Extraction liquide-liquide ¦ On fait déménager une espèce vers un liquide où elle se plaît mieux. ¦ solvant :: le liquide qui dissout ¦ miscible :: qui se mélange ; **non** miscible : deux étages ¦ moins dense :: plus léger à volume égal, il flotte ¦ ex: Du café agité avec un solvant organique : la caféine passe dans ce solvant, et on sépare les deux étages.
 = Savon ¦ Une molécule à deux personnalités : un bout aime l'eau, l'autre aime la graisse. ¦ hydrophile :: qui aime l'eau ¦ lipophile :: qui aime la graisse ¦ amphiphile :: les deux à la fois ¦ micelle :: une petite boule de molécules de savon, queues à l'intérieur ¦ ex: La graisse se retrouve enfermée au centre de la boule, et l'eau emporte la boule.
+~ Solide ionique ¦ cristal
+| 0,0 ¦ Un grain de sel, vu de très près. Des ions positifs et négatifs, rangés en damier.
+| 0,0 ¦ Chaque $+$ est entouré de $-$. Que font-ils ? ¦ ? Ils s'attirent / Ils se repoussent ¦ C'est cette attraction qui tient le cristal. Elle est forte : le sel fond à 800 °C.
+| 0,0 ¦ Autant de charges $+$ que de $-$ : le solide est **neutre**. Avec des ions $\text{Ca}^{2+}$ et $\text{Cl}^-$, il faut… ¦ ? 2 Cl⁻ pour 1 Ca²⁺ / 1 Cl⁻ pour 1 Ca²⁺ / 1 Cl⁻ pour 2 Ca²⁺ ¦ D'où la formule $\text{CaCl}_2$.
+~ Solide moléculaire ¦ fusion
+| -80,0.2 ¦ Ici, ce ne sont plus des ions mais des molécules, comme dans la glace ou le sucre. Des liens faibles, en orange, les tiennent ensemble.
+| -80,0.2 ¦ Chauffe jusqu'à ce que les liens lâchent. ¦ ! 0,Température (°C),-90,120,5,>,-40 ¦ Les molécules s'agitent, les liens cèdent : le solide fond. Les molécules, elles, restent entières.
+| -80,0.7 ¦ Des liens plus forts, en traits plus épais. Pour les casser, il faudra… ¦ ? Chauffer plus / Chauffer moins ¦ Liens plus forts, température de fusion plus haute.
+| -80,0.2 ¦ Le lien qui existe toujours s'appelle **van der Waals**. Plus la molécule est grosse, plus il est fort. L'autre, plus costaud, est la **liaison hydrogène**.
+~ Liaison hydrogène (ou pont hydrogène) ¦ ponts
+| 0 ¦ Une molécule d'eau. L'oxygène est un peu négatif, les hydrogènes un peu positifs.
+| 1 ¦ Une autre approche. Le H de l'une attire l'O de l'autre. Ce lien en pointillés, c'est la **liaison hydrogène**.
+| 4 ¦ Chaque molécule d'eau peut en faire 4. C'est pour ça que l'eau bout à 100 °C. Sans ces liens, elle bouillirait… ¦ ? Bien en dessous de 0 °C / À 200 °C ¦ Vers $-80$ °C : il n'y aurait pas d'eau liquide sur Terre.
+| 4 ¦ Il faut un H accroché à un atome très gourmand : N, O ou F. Le méthane CH₄ peut-il en faire ? ¦ ? Non / Oui ¦ Ses H sont accrochés à du carbone, pas assez gourmand.
+~ Dissolution d'un solide ionique ¦ cristal
+| 0,1 ¦ On met le grain de sel dans l'eau.
+| 0,1 ¦ Laisse l'eau agir jusqu'au bout. ¦ ! 0,Dissolution,0,1,0.05,>,1 ¦ Trois étapes : le cristal se défait, l'eau entoure les ions, tout se disperse.
+| 1,1 ¦ Chaque ion est entouré de molécules d'eau. Autour d'un ion $+$, l'eau présente son côté… ¦ ? Négatif, l'oxygène / Positif, les hydrogènes ¦ C'est la **solvatation**. Ça marche parce que l'eau est polaire.
+| 1,1 ¦ Un calcul : on dissout 0,10 mol/L de $\text{CaCl}_2$. Chaque unité libère 1 $\text{Ca}^{2+}$ et 2 $\text{Cl}^-$. La concentration en $\text{Cl}^-$ ? ¦ ? 0,20 mol/L / 0,10 mol/L / 0,05 mol/L ¦ Deux fois plus de $\text{Cl}^-$.
+~ Qui se ressemble s'assemble ¦ tube
+| 0 ¦ Du sel dans l'eau : ça se mélange. Le sel a des charges, l'eau est polaire.
+| 1 ¦ De l'huile dans l'eau. ¦ ? Ça ne se mélange pas / Ça se mélange ¦ L'huile est apolaire : l'eau n'a rien à attirer. Pense à une vinaigrette.
+| 2 ¦ De l'huile dans du cyclohexane, un liquide apolaire comme elle. ¦ ? Ça se mélange / Ça ne se mélange pas ¦ Apolaire avec apolaire, ça marche.
+| 3 ¦ Et du sel dans le cyclohexane ? Il reste au fond. La règle : **qui se ressemble s'assemble**.
+~ Extraction liquide-liquide ¦ ampoule
+| 0,0 ¦ Du diiode, en violet, est dissous dans l'eau. Au-dessus, du cyclohexane. Les deux liquides ne se mélangent pas.
+| 0,0 ¦ Pourquoi le cyclohexane est-il en haut ? ¦ ? Il est moins dense / Il est plus lourd / On l'a versé en dernier ¦ Comme l'huile flotte sur l'eau.
+| 0,0 ¦ Le diiode préfère le cyclohexane. Agite l'ampoule pour en faire passer au moins 90 %. ¦ ! 0,Agitation,0,0.95,0.05,>,0.9 ¦ C'est ça, **extraire** : faire changer de liquide.
+| 0.95,1 ¦ On ouvre le robinet : l'eau s'écoule par le bas. Il reste le cyclohexane avec le diiode. Séparés !
+~ Savon ¦ micelle
+| 0 ¦ Une tache de graisse dans l'eau. L'eau seule ne peut rien : elle n'aime pas le gras.
+| 0 ¦ Un ion de savon a une tête ronde qui aime l'eau et une queue qui aime le gras. On dit qu'il est… ¦ ? Amphiphile / Ionique / Miscible ¦ « Amphi » veut dire « des deux côtés ».
+| 0 ¦ Laisse le savon faire son travail. ¦ ! 0,Progression,0,1,0.05,>,1 ¦ Les queues se plantent dans la graisse, les têtes restent dans l'eau. Cette boule est une **micelle**.
+| 1 ¦ Vue de l'eau, la boule ne montre que des têtes qui aiment l'eau. On rince, et… ¦ ? La graisse part avec l'eau / La graisse reste ¦ Le savon ne détruit pas la graisse, il l'emballe.
 @cours
 ## Ce qui tient les solides
 :def Solide ionique ¦ Empilement régulier de cations et d'anions, maintenu par l'attraction électrique. Il est globalement neutre : $\text{NaCl}$, $\text{CaCl}_2$.

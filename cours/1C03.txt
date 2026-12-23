@@ -14,6 +14,26 @@ fig titrage
 = Équivalence ¦ L'instant où les deux réactifs disparaissent ensemble, sans reste. ¦ proportions stœchiométriques :: exactement les proportions de la recette ¦ changement de couleur :: le signal que le titrant n'est plus consommé ¦ ex: Recette « 1 pour 2 » : si le bécher contient 3 mmol, l'équivalence arrive quand on a versé 6 mmol. ¦ !: Une goutte de trop et c'est dépassé : on verse goutte à goutte vers la fin.
 = Relation à l'équivalence ¦ On compte le nombre de « recettes » faites avec A, puis avec B. À l'équivalence, c'est le même nombre. ¦ $\frac{n_A}a$ :: quantité de A divisée par **son** coefficient ¦ $C_AV_A$ :: une façon de calculer $n_A$ ¦ $V_E$ :: le volume versé à l'équivalence ¦ ex: $\text A+2\text B\to\dots$ On verse 6 mmol de B. $\frac{n_A}1=\frac62$, donc $n_A=3$ mmol. Dans 20 mL : $\frac{3}{20}=0{,}15$ mol/L. ¦ !: mmol divisés par mL donnent directement des mol/L.
 * Pourquoi ces fractions ? ¦ On regarde ce qui reste de chaque réactif à l'équivalence : rien. Cela donne deux façons de calculer le même avancement. ¦ C'est la ligne « état final » du tableau d'avancement, avec zéro partout chez les réactifs. ¦ On isole $x_E$ dans chaque égalité. C'est le même nombre des deux côtés, donc les deux fractions sont égales.
+~ Titrer ¦ burette
+| 0,0 ¦ Combien d'ions fer dans ce récipient ? On ne les voit pas. On va les compter en les faisant réagir, goutte après goutte.
+| 4,0 ¦ On verse une solution violette dont on connaît la concentration. Chaque goutte détruit un peu de fer, et le violet disparaît.
+| 4,0 ¦ Verse jusqu'à ce que la couleur reste. ¦ ! 0,Volume versé (mL),0,14,0.2,>,10.2 ¦ Plus de fer pour détruire le violet. En lisant le volume versé, on saura combien il y avait de fer.
+| 11,0 ¦ C'est ça, **titrer** : compter ce qu'on ne connaît pas avec ce qu'on connaît. Il faut une réaction… ¦ ? Totale et rapide / Lente / Qui s'arrête à moitié ¦ Sinon, le compte serait faux.
+~ Montage ¦ burette
+| 0,1 ¦ En haut, un long tube gradué : la **burette**. Elle contient la solution qu'on connaît.
+| 0,1 ¦ En bas, l'**erlenmeyer**, avec la solution à titrer. On y met… ¦ ? Un volume bien précis / N'importe quel volume ¦ On le prélève à la pipette jaugée. Si ce volume est faux, tout est faux.
+| 6,1 ¦ On verse lentement en agitant. À l'approche du changement de couleur, on y va goutte à goutte.
+~ Équivalence ¦ burette
+| 3,2 ¦ À droite, ce qui reste. Pour l'instant, il y a encore du fer, et aucun violet en trop.
+| 3,2 ¦ Verse jusqu'à ce que les deux barres soient vides. ¦ ! 0,Volume versé (mL),0,10,0.2,>,10 ¦ Voilà l'**équivalence** : les deux réactifs ont été entièrement consommés.
+| 10,2 ¦ Juste après, une goutte de plus. Que voit-on ? ¦ ? Le violet reste / Rien / Ça redevient incolore ¦ Il n'y a plus rien pour le détruire. C'est ce changement qui nous prévient.
+| 13,2 ¦ Si on verse trop, c'est raté : on ne sait plus où était le point exact. On recommence.
+~ Relation à l'équivalence ¦ burette
+| 10,2 ¦ À l'équivalence, on a mis juste ce qu'il fallait, comme dans une recette sans restes.
+| 10,2 ¦ La recette : 1 permanganate pour 5 fers. Si on a versé 2 millimoles de violet, il y avait… ¦ ? 10 millimoles de fer / 2 millimoles de fer / 0,4 millimole de fer ¦ 5 fois plus de fer que de violet.
+| 10,2 ¦ En formule : $\frac{n(\text{Fe})}5=\frac{n(\text{MnO}_4)}1$. On divise chacun par **son** nombre dans l'équation.
+| 10,2 ¦ On remplace $n$ par $C\times V$. Violet à 0,020 mol/L, 10 mL versés : ça fait 0,20 mmol. Le fer ? ¦ ? 1,0 mmol / 0,20 mmol / 0,04 mmol ¦ $5\times0{,}20=1{,}0$.
+| 10,2 ¦ Ce fer était dans 20 mL. Sa concentration : $\frac{1{,}0}{20}$ mmol par mL, donc… ¦ ? 0,050 mol/L / 0,020 mol/L / 20 mol/L ¦ Des mmol divisées par des mL, ça donne directement des mol/L. Pratique.
 @cours
 ## Principe
 :def Titrer ¦ Déterminer une quantité de matière en utilisant une réaction chimique avec une solution **titrante** de concentration connue. Cette réaction doit être totale, rapide et unique.

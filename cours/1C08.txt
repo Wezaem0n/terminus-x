@@ -14,6 +14,28 @@ fig liaisons
 = Combustion ¦ Une réaction avec l'oxygène de l'air, qui chauffe beaucoup. ¦ combustible :: ce qui brûle ¦ comburant :: ce qui fait brûler, presque toujours $\text O_2$ ¦ complète :: assez d'oxygène : seulement $\text{CO}_2$ et $\text H_2\text O$ ¦ ex: Méthane : $\text{CH}_4+2\,\text O_2\to\text{CO}_2+2\,\text H_2\text O$. ¦ !: Sans assez d'air, il se forme du CO, un gaz mortel.
 = Énergie molaire de réaction ¦ Casser des liaisons coûte, en former rapporte. On fait le bilan. ¦ $E_r$ :: l'énergie de la réaction pour une mole ¦ $\sum E(\text{rompues})$ :: total payé pour casser ¦ $\sum E(\text{formées})$ :: total récupéré en formant ¦ exothermique :: qui donne de la chaleur ¦ ex: On paie $2\,000$, on récupère $2\,800$ : $E_r=2000-2800=-800$ kJ/mol. Le système a **perdu** 800, donc nous les recevons. ¦ !: Négatif = ça chauffe. Et compte bien **toutes** les liaisons : dans $2\,\text H_2\text O$, il y en a 4.
 = Pouvoir calorifique ¦ L'énergie donnée par **un kilogramme** de combustible. ¦ $|E_r|$ :: l'énergie d'une mole, sans signe ¦ $M$ :: la masse d'une mole ¦ ex: Méthane : $812$ kJ pour 16 g $=0{,}016$ kg. $\frac{812}{0{,}016}\approx50\,000$ kJ/kg, soit 50 MJ/kg. ¦ !: Convertis $M$ en kg/mol pour obtenir des kJ/kg.
+~ Combustion ¦ flamme
+| 1 ¦ Une flamme de gaz, bien bleue. Le gaz est le **combustible**, le dioxygène de l'air est le **comburant**.
+| 1 ¦ Avec assez d'air, elle ne fabrique que deux choses : du CO₂ et… ¦ ? De l'eau / De la suie / Du sucre ¦ En vapeur, donc on ne la voit pas. Mais elle embue la vitre de la cuisine.
+| 1 ¦ Ferme peu à peu l'arrivée d'air. ¦ ! 0,Air disponible,0.4,1,0.05,<,0.6 ¦ La flamme jaunit. Il se forme de la suie et du **monoxyde de carbone** CO.
+| 0.5 ¦ Le CO est très dangereux, car il est… ¦ ? Invisible et sans odeur / Rouge / Très odorant ¦ Il tue chaque année. On aère, et on fait entretenir son chauffage.
+| 1 ¦ C'est une réaction d'oxydoréduction : le carbone donne des électrons, le dioxygène les prend.
+~ Équilibrer ¦ equi
+| 1,1,1 ¦ Le propane brûle. À gauche et à droite, il faut autant de chaque atome. Pour l'instant, rien ne va.
+| 1,3,1 ¦ **Les C d'abord.** Il y en a 3 à gauche, donc on met 3 CO₂.
+| 1,3,1 ¦ **Puis les H.** Il y en a 8 à gauche. Combien de H₂O, sachant que chacune en porte 2 ? ¦ ? 4 / 8 / 2 ¦ $8\div2=4$.
+| 1,3,4 ¦ **Les O en dernier.** À droite : $3\times2+4=10$. Ajuste le nombre de O₂. ¦ ! 0,Nombre de O₂,1,5,1,>,5 ¦ $10\div2=5$. On finit par O₂ parce qu'il ne contient que des O : le changer ne casse rien d'autre.
+~ Énergie molaire de réaction ¦ casse
+| 0,0 ¦ D'où vient la chaleur d'une flamme ? Des liaisons entre les atomes. On brûle une mole de méthane.
+| 2648,0 ¦ D'abord il faut **casser** les liaisons du méthane et du dioxygène. Ça coûte de l'énergie : c'est l'étincelle qui lance le début.
+| 2648,3460 ¦ Ensuite les atomes se rassemblent autrement. **Former** des liaisons rend de l'énergie, et ici, plus qu'on n'en a dépensé.
+| 2648,3460 ¦ Le bilan : cassées moins formées. $2\,648-3\,460=-812$. Le signe moins veut dire… ¦ ? La réaction donne de l'énergie / Elle en réclame ¦ On dit qu'elle est **exothermique**.
+| 2648,3460 ¦ Pour calculer : on compte les liaisons. Le méthane a 4 liaisons C–H à 413 kJ/mol. Ça fait… ¦ ? 1 652 kJ / 413 kJ / 826 kJ ¦ $4\times413=1\,652$. On fait pareil pour les autres.
+~ Pouvoir calorifique ¦ carbur
+| 1 ¦ Un kilo de bois bien sec donne environ 17 millions de joules en brûlant. De quoi faire bouillir une cinquantaine de litres d'eau.
+| 3 ¦ L'essence et le méthane font presque trois fois mieux. Ce nombre, par kilo, est le **pouvoir calorifique**.
+| 4 ¦ Le dihydrogène bat tout le monde, et il ne rejette que de l'eau. Son problème ? ¦ ? Il faut d'abord le fabriquer / Il ne brûle pas ¦ Il n'y en a presque pas à l'état naturel. Il faut de l'énergie pour le produire.
+| 4 ¦ Le calcul : une mole de méthane libère 812 kJ et pèse 0,016 kg. Par kilo : ¦ ? Environ 50 000 kJ / Environ 13 kJ / 812 kJ ¦ $\frac{812}{0{,}016}\approx50\,000$ kJ, soit 50 MJ.
 @cours
 ## Écrire une combustion
 :def Combustion ¦ Réaction d'oxydo-réduction entre un combustible et un comburant (souvent O₂), qui libère de l'énergie. Complète, elle ne donne que CO₂ et H₂O.

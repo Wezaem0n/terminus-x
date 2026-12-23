@@ -16,6 +16,45 @@ fig reflux
 = 3. Purification ¦ Enlever les dernières impuretés. ¦ distillation :: chauffer pour séparer les liquides : celui qui bout le premier part d'abord ¦ recristallisation :: dissoudre à chaud, laisser refroidir : le produit reforme des cristaux propres ¦ ex: Alcool à 78 °C, eau à 100 °C : en chauffant doucement, l'alcool s'évapore d'abord. ¦ !: Liquide : distillation. Solide : recristallisation.
 = 4. Analyse ¦ Vérifier que c'est le bon produit, et qu'il est pur. ¦ CCM :: chromatographie : chaque espèce monte plus ou moins haut sur une plaque ¦ température de fusion :: un solide pur fond à une valeur précise, connue ¦ ex: Une seule tache, à la hauteur de la référence : c'est lui, et il est probablement pur.
 = Rendement d'une synthèse ¦ Ce que j'ai obtenu, divisé par ce que j'aurais pu obtenir au mieux. ¦ $\eta$ (« êta ») :: le rendement ¦ $n_{\text{max}}$ :: la quantité si tout avait marché ; elle se **calcule** avec le réactif limitant ¦ $m_{\text{obtenue}}$ :: ce qu'affiche la balance ¦ ex: $n_{\text{max}}=0{,}1$ mol d'un produit à 180 g/mol : $m_{\text{max}}=18$ g. Je pèse 13,5 g : $\eta=\frac{13{,}5}{18}=75\,\%$. ¦ !: Ne divise pas par la masse des réactifs : il faut passer par les moles.
+~ 1. Transformation ¦ duree
+| 20,0 ¦ On mélange les réactifs à 20 °C. Ça marche, mais il faut 16 heures. C'est long.
+| 60,0 ¦ On chauffe. À peu près, 10 °C de plus, c'est deux fois plus vite. À 60 °C ? 1 heure.
+| 20,0 ¦ Chauffe jusqu'à ce que 30 minutes suffisent. ¦ ! 0,Température (°C),20,100,5,>,70 ¦ Plus c'est chaud, plus les molécules se cognent vite et fort.
+| 60,1 ¦ On ajoute un **catalyseur**. À la même température… ¦ ? C'est plus rapide / C'est plus lent / On obtient plus de produit ¦ Il accélère sans être consommé. Il ne change pas la quantité finale. Les durées ici sont un exemple.
+~ Montage à reflux ¦ colonne
+| 0,0.35 ¦ On chauffe longtemps. Problème : le liquide bout et s'en va en vapeur.
+| 1,0.7 ¦ Solution : un tube refroidi par de l'eau, au-dessus du ballon. La vapeur touche la paroi froide et… ¦ ? Redevient liquide et retombe / Reste en vapeur ¦ C'est le **reflux** : on chauffe fort, et rien ne se perd.
+| 1,0.7 ¦ Faut-il boucher le haut du tube ? ¦ ? Surtout pas / Oui, pour ne rien perdre ¦ La pression monterait et le montage pourrait exploser. Le haut reste ouvert.
+~ 2. Isolement ¦ isole
+| 0,0 ¦ Le produit est là, mais mélangé à d'autres choses. On commence par le séparer.
+| 0,1 ¦ **Produit solide :** on filtre. Le Büchner est un entonnoir où l'on aspire par-dessous. Le solide… ¦ ? Reste sur le filtre / Passe avec le liquide ¦ Et en aspirant, il sèche plus vite.
+| 1,0 ¦ **Produit liquide**, qui ne se mélange pas à l'eau : l'ampoule à décanter.
+| 1,1 ¦ On laisse reposer, puis on vide le liquide du bas. Lequel est en bas ? ¦ ? Le plus dense / Le moins dense ¦ Toujours vérifier les densités dans l'énoncé.
+~ 3. Purification ¦ distil
+| 20,0 ¦ Le produit est séparé, mais pas encore pur. Ici, deux liquides mélangés : le bleu bout à 78 °C, l'orange à 118 °C.
+| 20,0 ¦ Chauffe pour récupérer tout le bleu, et seulement lui. ¦ ! 0,Température (°C),20,115,1,>,95 ¦ Entre 78 et 118 °C, un seul des deux s'évapore. C'est la **distillation**.
+| 130,0 ¦ Si on chauffe trop… ¦ ? L'orange passe aussi / Rien ne change ¦ On surveille le thermomètre pour changer de récipient à temps.
+| 95,0 ¦ Et pour un **solide** impur : on le dissout à chaud, puis on refroidit. Le produit cristallise, les impuretés restent dissoutes. C'est la **recristallisation**.
+~ 4. Analyse ¦ ccm
+| 0,0 ¦ A-t-on bien fabriqué A ? Est-il pur ? On dépose une goutte de A, une de notre produit (?), une de B.
+| 1,0 ¦ Un liquide monte et entraîne les taches. Notre produit est monté… ¦ ? Comme A / Comme B ¦ Même hauteur que A : c'est bien A.
+| 1,1 ¦ Autre essai. Cette fois il y a **deux** taches. ¦ ? Le produit est impur / Le produit est pur ¦ Il contient du A et du B. Il faut recommencer la purification.
+| 1,0 ¦ On vérifie aussi avec la température de fusion ou un spectre infrarouge. Plusieurs preuves valent mieux qu'une.
+~ Rendement d'une synthèse ¦ recolte
+| 6,10 ¦ Sur le papier, on aurait dû obtenir 10 g. Dans le flacon, il y en a 6. Le **rendement** est de 60 %.
+| 6,10 ¦ Où sont passés les 4 g ? ¦ ? Restés sur le filtre ou jamais formés / Ils ont disparu de l'univers ¦ Réaction incomplète, réactions parasites, pertes à chaque transfert.
+| 6,10 ¦ Améliore la synthèse jusqu'à 85 %. ¦ ! 0,Masse obtenue (g),0,10,0.1,>,8.5 ¦ $\eta=\frac{8{,}5}{10}=0{,}85$.
+| 9,10 ¦ Peut-on dépasser 100 % ? ¦ ? Non / Oui ¦ Si le calcul donne 110 %, c'est que le produit est encore mouillé ou impur !
+~ Calculer un rendement ¦ recolte
+| 0,12 ¦ La méthode en quatre temps. **1.** Combien de moles de chaque réactif au départ ? $n=\frac mM$.
+| 0,12 ¦ **2.** Lequel manque en premier ? On divise par les nombres de l'équation et on garde le plus petit : $x_{max}$.
+| 0,12 ¦ **3.** Le maximum de produit : $x_{max}=0{,}10$ mol, une mole pèse 120 g. Donc au mieux… ¦ ? 12 g / 1 200 g / 1,2 g ¦ $0{,}10\times120=12$ g.
+| 9,12 ¦ **4.** On pèse : 9 g. Le rendement ? ¦ ? 75 % / 133 % / 90 % ¦ $\frac9{12}=0{,}75$. Toujours obtenu sur maximum, jamais l'inverse.
+~ Le principe ¦ ccm
+| 0,1 ¦ Une plaque avec une poudre collée. On dépose les gouttes **au-dessus** du liquide : sinon elles se dissoudraient dedans.
+| 0,1 ¦ Laisse monter le liquide, l'**éluant**. ¦ ! 0,Montée de l'éluant,0,1,0.05,>,1 ¦ Chaque espèce monte à sa vitesse : elle hésite entre le liquide, qui l'entraîne, et la plaque, qui la retient.
+| 1,1 ¦ Le produit du milieu contient… ¦ ? A et B / Seulement A / Ni A ni B ¦ Une tache à la hauteur de A, une à la hauteur de B.
+| 1,0 ¦ Le $R_f$ est un simple rapport : hauteur de la tache sur hauteur du liquide. Tache à 3,5 cm, liquide à 5 cm : ¦ ? 0,7 / 1,4 / 1,5 ¦ $\frac{3{,}5}5=0{,}7$. Toujours entre 0 et 1.
 @cours
 ## Les étapes
 :def 1. Transformation ¦ On mélange les réactifs, souvent avec un catalyseur, et on chauffe pour accélérer.

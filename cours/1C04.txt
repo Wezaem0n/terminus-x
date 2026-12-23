@@ -15,6 +15,39 @@ fig molec
 = Répulsion des doublets ¦ Des paquets d'électrons, tous négatifs, se repoussent et s'écartent au maximum. ¦ direction :: un endroit où pointe une liaison ou un doublet non liant ¦ liaison double :: deux traits, mais une seule direction ¦ ex: 2 directions : ligne droite. 3 : triangle plat. 4 : tétraèdre. ¦ !: On **compte** les doublets non liants, mais on ne les **voit** pas dans la forme de la molécule.
 = Électronégativité ¦ À quel point un atome tire à lui les électrons qu'il partage. ¦ vers la droite et le haut :: les plus gourmands : fluor, oxygène ¦ F > O > N ≈ Cl > C > H :: le classement à connaître ¦ ex: Dans O–H, l'oxygène tire plus fort : il devient un peu négatif, H un peu positif.
 = Molécule polaire ¦ Une molécule qui a un côté un peu positif et un côté un peu négatif, comme un petit aimant. ¦ charge partielle :: un petit bout de charge, noté $\delta+$ ou $\delta-$ ¦ centres confondus :: les effets se compensent ¦ ex: Eau, en V : les deux H d'un côté, polaire. CO₂, en ligne : les deux O tirent en sens opposés, apolaire. ¦ !: Il faut regarder deux choses : les liaisons **et** la forme.
+~ Doublets ¦ lewis
+| 0,1 ¦ Deux atomes d'hydrogène. Ils mettent chacun un électron en commun. Ces 2 électrons partagés forment une liaison : un trait.
+| 1,0 ¦ Voici l'eau. Deux traits : deux **doublets liants**. Mais l'oxygène a d'autres électrons.
+| 1,1 ¦ Ils restent sur lui, par paires. Les barres orange sont des doublets… ¦ ? Non liants / Liants ¦ Ils ne servent pas à tenir un autre atome.
+| 1,1 ¦ Compte les électrons autour de l'oxygène : 4 doublets de 2. ¦ ? 8 / 4 / 6 ¦ 8 électrons : c'est le nombre magique qui rend un atome stable.
+~ Nombre de liaisons ¦ lewis
+| 3,1 ¦ Le carbone a 4 électrons à partager. Il lui en manque 4 pour arriver à 8. Il fait donc 4 liaisons.
+| 2,1 ¦ L'azote en a 5, il lui en manque 3. Il fait… ¦ ? 3 liaisons / 5 liaisons / 4 liaisons ¦ Et il garde un doublet pour lui, en orange.
+| 1,1 ¦ L'oxygène en a 6. Il fait… ¦ ? 2 liaisons / 6 liaisons / 1 liaison ¦ Et il garde 2 doublets.
+| 4,1 ¦ Les liaisons peuvent être doubles : dans le CO₂, le carbone a toujours ses 4 liaisons, 2 de chaque côté.
+| 0,1 ¦ L'hydrogène fait toujours 1 liaison. À retenir : **H 1, O 2, N 3, C 4**.
+~ Lacune électronique ¦ lewis
+| 5,0 ¦ Le bore est spécial. Dans BF₃, il fait 3 liaisons. Combien d'électrons autour de lui ? ¦ ? 6 / 8 / 3 ¦ 3 doublets de 2. Il lui en manque 2 pour arriver à 8.
+| 5,1 ¦ Cette place vide s'appelle une **lacune**. On la dessine avec un petit rectangle vide.
+| 5,1 ¦ À quoi ça sert ? Un atome avec une lacune attire… ¦ ? Un doublet venu d'ailleurs / Un proton ¦ Il cherche à remplir sa place vide.
+| 6,1 ¦ L'ion $\text{H}^+$ aussi a une lacune. Un doublet de l'eau vient la remplir, et ça donne $\text{H}_3\text{O}^+$.
+~ Répulsion des doublets ¦ direc
+| 2,0 ¦ Les doublets sont des électrons, donc négatifs : ils se repoussent. Avec deux directions, le plus loin possible, c'est… ¦ ? Face à face / Côte à côte ¦ 180°. C'est la forme du CO₂ : une double liaison compte pour **une** direction.
+| 3,0 ¦ Trois directions : un triangle à plat, 120° chacune.
+| 4,0 ¦ Quatre directions : en utilisant l'espace, elles s'écartent encore plus. C'est un **tétraèdre**, la forme du méthane CH₄.
+| 4,1 ¦ On remplace un H par un doublet non liant, en orange. Il pousse aussi ! C'est l'ammoniac NH₃. On regarde les atomes seuls : une pyramide.
+| 4,2 ¦ Deux doublets non liants : c'est l'eau. Avec seulement trois atomes, sa forme est… ¦ ? Coudée / Droite / Carrée ¦ Les deux doublets orange poussent les H vers le bas. Angle : 105°.
+~ Électronégativité ¦ tire
+| 0 ¦ Deux atomes se partagent deux électrons. Entre deux H, le partage est équitable.
+| 4 ¦ Le fluor, lui, est très gourmand. Où vont les électrons ? ¦ ? Vers le fluor / Vers l'hydrogène / Au milieu ¦ Cette gourmandise s'appelle l'**électronégativité**.
+| 0 ¦ Remplace le partenaire de H par un atome plus gourmand, jusqu'à l'oxygène. ¦ ! 0,Partenaire (H C N O F),0,4,1,>,3 ¦ Plus la différence est grande, plus le nuage se déplace.
+| 3 ¦ L'atome gourmand devient un peu négatif, $\delta^-$, l'autre un peu positif, $\delta^+$. On dit que la liaison est… ¦ ? Polarisée / Cassée / Neutre ¦ Retiens l'ordre : F, puis O, puis N, puis C et H presque à égalité.
+~ Molécule polaire ¦ polar
+| 105 ¦ La molécule d'eau. L'oxygène tire les électrons de chaque côté : deux tirages, vers lui.
+| 105 ¦ Les deux tirages sont un peu vers le haut. Ensemble, ils donnent… ¦ ? Un tirage vers le haut / Rien ¦ Un côté négatif, un côté positif : la molécule est **polaire**.
+| 105 ¦ Imagine qu'on l'ouvre. Écarte les deux liaisons à fond. ¦ ! 0,Angle en degrés,60,180,5,>,180 ¦ Les deux tirages sont opposés : ils se compensent.
+| 180 ¦ Le CO₂ est tout droit, lui aussi. Chez lui, ce sont les O des deux bouts qui tirent. Ses liaisons sont polarisées, mais la molécule est… ¦ ? Apolaire / Polaire ¦ Tout se compense par symétrie.
+| 105 ¦ La méthode : **1.** les liaisons sont-elles polarisées ? **2.** La forme fait-elle tout s'annuler ?
 @cours
 ## Schéma de Lewis
 :def Doublets ¦ Les électrons de valence se regroupent en doublets **liants** (une liaison entre deux atomes) ou **non liants** (portés par un seul atome).

@@ -13,6 +13,35 @@ fig ir
 = Trois formules ¦ Trois façons d'écrire une molécule, de la moins précise à la plus précise. ¦ brute :: seulement le compte des atomes ¦ semi-développée :: on montre les liaisons entre carbones, on regroupe les H ¦ développée :: tous les traits ¦ isomères :: même compte, montage différent ¦ ex: $\text C_2\text H_6\text O$ peut être $\text{CH}_3-\text{CH}_2-\text{OH}$ (l'alcool des boissons) ou $\text{CH}_3-\text O-\text{CH}_3$ (un gaz). ¦ !: Vérifie que chaque carbone a bien **4** liaisons.
 = Quatre familles à connaître ¦ On cherche dans la molécule un petit groupe d'atomes : il donne la famille et la fin du nom. ¦ $-\text{OH}$ :: alcool, nom en **-ol** ¦ $-\text{CHO}$ :: aldéhyde, en **-al** : un C=O avec un H, au bout ¦ $\text C=\text O$ entre deux C :: cétone, en **-one** ¦ $-\text{COOH}$ :: acide carboxylique : C=O **et** OH sur le même carbone ¦ ex: $\text{CH}_3-\text{CH}_2-\text{COOH}$ : 3 carbones (en comptant celui de COOH), acide **propanoïque**. ¦ !: Un OH à côté d'un C=O n'est pas un alcool : c'est un acide.
 = Lire un spectre IR ¦ Chaque type de liaison laisse un creux à sa place. On cherche seulement deux ou trois creux connus. ¦ nombre d'onde (cm⁻¹) :: la graduation de l'axe horizontal, qui va souvent de droite à gauche ¦ bande large :: un creux étalé ¦ bande fine :: un creux pointu ¦ ex: Creux fin à $1\,710$ et creux très large de $2\,500$ à $3\,200$ : C=O **et** O–H d'acide, donc un acide carboxylique. ¦ !: Vers 3 000 il y a presque toujours des C–H : cela n'apprend rien.
+~ Trois formules ¦ isomere
+| 0 ¦ Une molécule d'alcool : 2 carbones, 6 hydrogènes, 1 oxygène. La formule **brute** compte les atomes, rien de plus.
+| 1 ¦ La formule **semi-développée** montre qui est attaché à qui, sans dessiner les liaisons des H.
+| 2 ¦ La formule **développée** montre toutes les liaisons. Combien le carbone en fait-il ? ¦ ? 4 / 3 / 2 ¦ Toujours 4. Vérifie sur le dessin.
+| 3 ¦ Même compte d'atomes, mais l'oxygène est au milieu. Est-ce la même molécule ? ¦ ? Non / Oui ¦ Ce sont des **isomères** : même formule brute, molécules différentes. La première est l'alcool du vin, celle-ci est un gaz.
+~ Le squelette ¦ squel
+| 4,0,1,0,1 ¦ Pour nommer une molécule, on compte les carbones de la chaîne la plus longue. 4 carbones : **but-**.
+| 3,0,1,0,0 ¦ Et avec 3 ? ¦ ? prop- / éth- / pent- ¦ La liste : 1 méth-, 2 éth-, 3 prop-, 4 but-, 5 pent-, 6 hex-.
+| 3,0,1,0,1 ¦ Allonge la chaîne jusqu'à l'hexane. ¦ ! 0,Nombre de carbones,1,6,1,>,6 ¦ **Hex** comme hexagone, 6. **Pent** comme pentagone, 5.
+| 5,0,2,1,1 ¦ Une branche CH₃ sur le carbone 2 : on l'annonce devant, avec son numéro.
+| 5,0,4,1,0 ¦ Ici, la branche est à droite. On numérote depuis le bout le plus **proche** de la branche. C'est… ¦ ? 2-méthylpentane / 4-méthylpentane ¦ C'est la même molécule que juste avant, retournée !
+~ Quatre familles à connaître ¦ squel
+| 3,0,1,0,1 ¦ Une chaîne toute simple. En y accrochant un groupe d'atomes, on change sa famille, et la fin de son nom.
+| 3,1,2,0,1 ¦ **OH** sur un carbone : un **alcool**. Fin en **-ol**. Le 2 dit où il est accroché.
+| 4,2,1,0,1 ¦ **C=O au bout** de la chaîne : un **aldéhyde**. Fin en **-al**.
+| 4,3,2,0,0 ¦ **C=O au milieu**, entre deux carbones : une **cétone**. Fin en **-one**. Avec 4 carbones… ¦ ? Butanone / Butanal / Propanone ¦ but- pour 4, -one pour la cétone.
+| 3,4,1,0,0 ¦ **C=O et OH sur le même carbone** : un **acide carboxylique**. Avec 3 carbones… ¦ ? Acide propanoïque / Propanol / Propanal ¦ Avec 2 carbones, c'est l'acide éthanoïque : le vinaigre.
+| 5,1,2,0,0 ¦ À toi. 5 carbones, OH sur le deuxième. ¦ ? Pentan-2-ol / Butan-2-ol / Pentan-2-one ¦ pent- pour 5, -ol pour OH.
+~ Lire un spectre IR ¦ spir
+| 0,0,0 ¦ On envoie de l'infrarouge sur un produit. Chaque liaison absorbe **sa** fréquence : la courbe plonge.
+| 0,4,0 ¦ Vers 2 900, les liaisons C–H. Presque toutes les molécules organiques en ont : ça ne nous apprend rien.
+| 0,1,0 ¦ Large creux vers 3 300 : une liaison O–H d'… ¦ ? Alcool / Cétone ¦ Large et arrondi : c'est la signature du OH.
+| 1,2,0 ¦ Autre produit. Un creux **fin et profond** vers 1 700. C'est la liaison… ¦ ? C=O / O–H / C–H ¦ La plus facile à repérer.
+| 1,2,0 ¦ Attention au sens de lecture : les nombres diminuent de gauche à droite, et les creux pointent vers le bas.
+~ Identifier ¦ spir
+| 0,0,0 ¦ Deux questions suffisent. Y a-t-il un creux fin vers 1 700 ? Un creux large à gauche ? Ici… ¦ ? Large seulement : alcool / Fin seulement : cétone ¦ Pas de C=O, mais un OH.
+| 1,0,0 ¦ Et ici ? ¦ ? Cétone ou aldéhyde / Alcool / Acide ¦ C=O, mais pas de OH.
+| 2,0,0 ¦ Et ici, un creux fin **et** un creux très large qui descend jusqu'à 2 500 ? ¦ ? Acide carboxylique / Alcool / Cétone ¦ C=O et OH ensemble : COOH.
+| 2,3,1 ¦ Le OH d'un acide est plus large et plus à droite que celui d'un alcool. Il avale même les C–H.
 @cours
 ## Écrire une molécule
 :def Trois formules ¦ **Brute** : $\text{C}_2\text{H}_6\text{O}$. **Semi-développée** : $\text{CH}_3-\text{CH}_2-\text{OH}$. **Développée** : toutes les liaisons. Deux molécules de même formule brute et de formules développées différentes sont **isomères**.

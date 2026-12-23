@@ -14,6 +14,39 @@ fig redox
 = Équation de la réaction ¦ On met ensemble un donneur et un preneur, en s'arrangeant pour que tous les électrons donnés soient pris. ¦ « multiplier les demi-équations » :: tout multiplier, y compris les électrons ¦ « additionner » :: les électrons apparaissent des deux côtés et disparaissent ¦ ex: Al donne 3, $\text{Cu}^{2+}$ prend 2. On vise 6 : $2\,\text{Al}+3\,\text{Cu}^{2+}\to2\,\text{Al}^{3+}+3\,\text{Cu}$. ¦ !: Vérifie à la fin : pas d'électron dans l'équation, et même charge totale des deux côtés ($+6$ ici).
 = Avancement ¦ $x$ compte combien de fois la recette a été faite. À chaque fois, on retire des réactifs et on ajoute des produits. ¦ $a,b,c$ :: les nombres de la recette (les coefficients) ¦ $n_A^0$ :: la quantité de A au **départ** (le 0 est une étiquette, pas une puissance) ¦ $n_A^0-ax$ :: ce qui reste de A ¦ $cx$ :: ce qui est fabriqué de C ¦ ex: $2\text A+\text B\to3\text C$, avec 10 mol de A et 4 de B. Pour $x=1$ : il reste 8 de A et 3 de B, et on a 3 de C. ¦ !: On retire $ax$, pas $x$ : si la recette demande 2 A, on en perd 2 à chaque fois.
 = Réactif limitant ¦ Celui qui manque le premier arrête tout, comme le pain pour les sandwichs. ¦ $\frac{n_A^0}a$ :: combien de recettes on peut faire avec A tout seul ¦ $x_{max}$ :: le plus petit de ces nombres ¦ stœchiométrique :: tout s'épuise en même temps, aucun reste ¦ ex: Avec 10 A et 4 B ci-dessus : $\frac{10}2=5$ et $\frac41=4$. B manque d'abord : $x_{max}=4$. Il reste $10-8=2$ mol de A. ¦ !: Le limitant n'est pas forcément celui dont on a le **moins** : il faut diviser par le coefficient.
+~ Oxydant, réducteur ¦ troc
+| 0 ¦ On trempe du zinc dans une solution d'ions cuivre. Les deux vont échanger des électrons.
+| 0 ¦ Fais passer les électrons du zinc vers le cuivre. ¦ ! 0,Trajet des électrons,0,1,0.05,>,1 ¦ Le zinc devient un ion $\text{Zn}^{2+}$, l'ion cuivre devient du cuivre métal.
+| 1 ¦ Celui qui **donne** des électrons s'appelle le **réducteur**. Ici c'est… ¦ ? Le zinc / L'ion cuivre ¦ Et celui qui les prend, l'ion cuivre, est l'**oxydant**.
+| 1 ¦ Un truc : **O**xydant comme **O**gre. Il avale les électrons.
+| 1 ¦ Après l'échange, le cuivre métal pourrait redonner ses électrons. $\text{Cu}^{2+}$ et $\text{Cu}$ forment donc un **couple** : $\text{Cu}^{2+}+2e^-=\text{Cu}$.
+~ Équilibrer une demi-équation ¦ demi
+| 0 ¦ Il faut autant de chaque atome, et autant de charge, à gauche et à droite. Le manganèse est bon. Le reste, non.
+| 1 ¦ **Les O.** Il y en a 4 à gauche. On en met 4 à droite, avec 4 molécules d'… ¦ ? Eau / Dioxygène ¦ Toujours de l'eau : la réaction se passe dedans.
+| 2 ¦ **Les H.** L'eau en a apporté 8 à droite. On ajoute à gauche… ¦ ? 8 H⁺ / 4 H₂ / 8 H₂O ¦ Les ions $\text{H}^+$ sont là pour ça.
+| 3 ¦ **La charge.** À gauche $+7$, à droite $+2$. Un électron vaut $-1$. Combien en faut-il à gauche ? ¦ ? 5 / 7 / 2 ¦ $7-5=2$. Tout est égal, c'est fini.
+| 3 ¦ Toujours le même ordre : l'élément, **O** avec l'eau, **H** avec $\text{H}^+$, charges avec $e^-$.
+~ Équation de la réaction ¦ compte
+| 1,1 ¦ Le cuivre donne 2 électrons. L'ion argent n'en prend qu'un. Il en reste un tout seul : impossible.
+| 1,1 ¦ Ajoute des ions argent jusqu'à ce que tous les électrons soient pris. ¦ ! 1,Nombre d'ions argent,1,3,1,>,2 ¦ 2 donnés, 2 pris.
+| 1,2 ¦ On additionne les deux lignes. Les électrons apparaissent-ils dans l'équation finale ? ¦ ? Non, ils s'annulent / Oui, deux ¦ Il y en a autant de chaque côté.
+| 1,2 ¦ Si l'un donne 2 électrons et l'autre en prend 3, il faut trouver un nombre commun. ¦ ? 6 électrons / 5 électrons / 1 électron ¦ 3 fois le premier, 2 fois le second. Comme pour additionner des fractions.
+~ Avancement ¦ recette
+| 0,4,3 ¦ Une recette : $2\,\text{H}_2+\text{O}_2\to2\,\text{H}_2\text{O}$. Deux H₂ et un O₂ donnent deux H₂O. Au départ, 4 et 3 moles.
+| 1,4,3 ¦ On fait la recette une fois. On a utilisé 2 H₂ et 1 O₂, et fabriqué 2 H₂O. On dit que l'**avancement** vaut $x=1$ mol.
+| 1,4,3 ¦ Si on la fait $x$ fois, combien reste-t-il de H₂ ? ¦ ? 4 − 2x / 4 − x / 2x ¦ Chaque fois on en utilise 2.
+| 0.5,4,3 ¦ On peut s'arrêter à $x=0{,}5$ : ce sont des moles, pas des molécules seules. Il reste 3 mol de H₂.
+~ Réactif limitant ¦ recette
+| 0,4,3 ¦ Même recette, 4 mol de H₂ et 3 mol de O₂. Fais avancer jusqu'à ce que ça s'arrête. ¦ ! 0,Avancement x (mol),0,2,0.1,>,2 ¦ Il n'y a plus de H₂. Il reste du O₂, mais il ne sert plus à rien.
+| 2,4,3 ¦ Celui qui manque en premier est le **réactif limitant**. Ici ? ¦ ? H₂ / O₂ / H₂O ¦ Comme des sandwichs : plus de pain, plus de sandwich, même s'il reste du fromage.
+| 0,4,3 ¦ Par le calcul, on divise chaque quantité par son nombre dans la recette : $\frac42=2$ et $\frac31=3$. Le plus **petit** gagne : $x_{max}=2$.
+| 0,6,2 ¦ Avec 6 mol de H₂ et 2 mol de O₂ ? ¦ ? O₂ est limitant / H₂ est limitant ¦ $\frac62=3$ et $\frac21=2$ : c'est O₂. Il faut toujours diviser avant de comparer.
+| 2,4,2 ¦ Et si les deux finissent en même temps, le mélange est **stœchiométrique**. Rien n'est gaspillé.
+~ Le remplir ¦ recette
+| 0,4,3 ¦ Le tableau d'avancement raconte cette histoire en trois lignes. **Première ligne**, le départ : $4\ ;\ 3\ ;\ 0$.
+| 1,4,3 ¦ **Deuxième ligne**, en cours de route : $4-2x\ ;\ 3-x\ ;\ 2x$. On met un moins aux réactifs, un plus aux produits.
+| 2,4,3 ¦ **Troisième ligne**, la fin. H₂ est épuisé quand $4-2x=0$, donc pour $x$ égal à… ¦ ? 2 / 4 / 3 ¦ Et O₂ le serait à $x=3$. Le premier arrivé arrête tout : $x_{max}=2$.
+| 2,4,3 ¦ On remplace $x$ par 2 : il reste 0 mol de H₂, 1 mol de O₂ et on a formé… ¦ ? 4 mol d'eau / 2 mol d'eau / 7 mol d'eau ¦ $2x=2\times2=4$.
 @cours
 ## Échanger des électrons
 :def Oxydant, réducteur ¦ Un **oxydant** capte des électrons, un **réducteur** en cède. Ils forment un couple Ox/Red lié par une demi-équation : $\text{Ox}+n\,e^-=\text{Red}$.
