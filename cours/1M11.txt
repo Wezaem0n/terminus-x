@@ -20,6 +20,43 @@ fig expo
 * Elle ne s'annule jamais ¦ On montre qu'un certain produit vaut toujours 1. S'il vaut 1, aucun des deux nombres n'est nul. ¦ On étudie ce produit comme une fonction de $x$. Le signe moins vient de la dérivée de $-x$. ¦ On dérive un produit. Les deux morceaux s'annulent : la pente est toujours 0, donc la fonction est plate. ¦ Une fonction plate garde partout sa valeur de départ. On la calcule en 0.
 * $e^{x+y}=e^xe^y$ ¦ On se sert du mot « unique » : si une fonction a les deux propriétés de $\exp$, alors **c'est** $\exp$. ¦ On fixe $y$ : c'est un nombre ordinaire. Le bas de la fraction est donc constant (et non nul, on vient de le prouver). ¦ On vérifie les deux propriétés : pente égale à la hauteur, et départ en 1. ¦ Donc $h(x)=\exp(x)$. On multiplie par $\exp(y)$ pour finir.
 * Signe et variations ¦ Un carré n'est jamais négatif. On écrit donc $e^x$ comme un carré. ¦ $\frac x2+\frac x2=x$, donc $e^{x/2}\times e^{x/2}=e^x$. Et il ne peut pas être nul. ¦ La pente est $e^x$ elle-même, donc toujours positive : la courbe monte.
+~ Fonction exponentielle ¦ expon
+| -2,1 ¦ Une population de bactéries. Plus il y en a, plus elle grandit vite. Sa vitesse dépend de sa taille.
+| 0,1 ¦ On cherche une courbe où la **pente** est toujours égale à la **hauteur**. En $x=0$, la hauteur est 1 et la pente aussi.
+| 0,1 ¦ Avance jusqu'à 1,5 et compare hauteur et pente. ¦ ! 0,Valeur de x,-2,2,0.1,>,1.5 ¦ Toujours égales. Plus on est haut, plus ça monte vite, et ça s'emballe.
+| 1,1 ¦ Si la hauteur est 5, quelle est la pente à cet endroit ? ¦ ? 5 / 1 / 25 ¦ C'est la règle de cette courbe : pente = hauteur.
+| 1,1 ¦ La pente, c'est la dérivée. « Pente = hauteur » s'écrit $f'=f$. Et on fixe le départ : $f(0)=1$.
+| 1,1 ¦ Une seule fonction fait les deux. On l'appelle l'**exponentielle**, notée $\exp$. En 1, elle vaut environ 2,718 : c'est le nombre $e$.
+~ Elle ne s'annule jamais ¦ inverse
+| 0 ¦ Un rectangle. Sa largeur est $\exp(x)$, sa hauteur est $\exp(-x)$. En $x=0$, c'est un carré de côté 1.
+| 0 ¦ Augmente $x$ et surveille l'aire. ¦ ! 0,Valeur de x,-1.2,1.2,0.1,>,1 ¦ Il s'allonge et s'aplatit, mais l'aire reste égale à 1.
+| 1 ¦ Donc $\exp(x)\times\exp(-x)=1$, toujours. Est-ce que $\exp(x)$ peut valoir 0 ? ¦ ? Non / Oui, pour x très petit ¦ Zéro fois n'importe quoi fait 0, jamais 1.
+| -1 ¦ Bonus : $\exp(-x)=\dfrac1{\exp(x)}$. Un signe moins dans l'exposant, c'est « **un sur** ».
+~ Transformer les sommes en produits ¦ paliers
+| 1,1.5,0 ¦ On part de la hauteur 1, à l'instant 0.
+| 1,1.5,1 ¦ On attend 1 heure : la hauteur est **multipliée** par $e^1\approx2{,}72$.
+| 1,1.5,2 ¦ On attend encore 1,5 heure : elle est multipliée par $e^{1{,}5}\approx4{,}48$.
+| 1,1.5,2 ¦ En tout, on a attendu $1+1{,}5=2{,}5$ heures. Donc $e^{2{,}5}$, c'est… ¦ ? $e^1\times e^{1{,}5}$ / $e^1+e^{1{,}5}$ ¦ On **ajoute** les temps, on **multiplie** les hauteurs.
+| 1,1.5,2 ¦ C'est la même règle que $10^2\times10^3=10^5$. À toi : $e^3\times e^4$ ? ¦ ? $e^7$ / $e^{12}$ / $2e^7$ ¦ On additionne les exposants : $3+4=7$.
+| 1,1.5,2 ¦ Pour diviser, on soustrait : $\dfrac{e^5}{e^2}$ ? ¦ ? $e^3$ / $e^{2{,}5}$ / $e^{10}$ ¦ $5-2=3$.
+| 1,1.5,2 ¦ Et $(e^2)^3=e^2\times e^2\times e^2$ ? ¦ ? $e^6$ / $e^5$ / $e^8$ ¦ $2+2+2=2\times3=6$. Attention, $e^x+e^y$, lui, ne se simplifie pas.
+~ Signe et variations ¦ expon
+| -2.5,0 ¦ Tout à gauche, la courbe est presque collée à l'axe. Le touche-t-elle ? ¦ ? Non, jamais / Oui, en −3 ¦ On l'a vu : l'exponentielle ne vaut jamais 0. Elle reste au-dessus.
+| -2.5,1 ¦ Elle est donc **toujours positive**, même quand $x$ est négatif : $e^{-2}\approx0{,}14$.
+| -1,1 ¦ Sa pente est égale à sa hauteur. La hauteur est positive, donc la pente aussi. Conclusion ? ¦ ? Elle monte toujours / Elle descend puis monte / Elle est plate ¦ Pente toujours positive : elle est **strictement croissante**.
+| 1,1 ¦ Piège : $x$ peut être négatif, **$e^x$ jamais**. Une équation comme $e^x=-3$ n'a donc aucune solution.
+~ Résoudre ¦ expon
+| 1,2 ¦ La courbe monte toujours, sans jamais redescendre. Une hauteur donnée n'est donc atteinte qu'**une seule fois**.
+| 1,2 ¦ Si $e^a=e^b$, que peut-on dire de $a$ et $b$ ? ¦ ? $a=b$ / Rien / $a=-b$ ¦ Même hauteur, donc même endroit.
+| 1,2 ¦ Pour résoudre, on enlève les $e$ : $e^{2x}=e^6$ devient $2x=6$. Donc $x$ vaut ? ¦ ? 3 / 6 / 12 ¦ $x=\frac62=3$.
+| 0,2 ¦ Et si tu vois un 1 tout seul ? Par quoi le remplacer ? ¦ ? $e^0$ / $e^1$ / $e$ ¦ $e^0=1$. C'est l'astuce qui débloque beaucoup d'équations.
+| 0,2 ¦ Pour une inégalité, c'est pareil : la fonction monte, donc l'ordre est gardé. $e^{x}<e^{4}$ devient $x<4$.
+~ Dérivée ¦ rythme
+| 1 ¦ En gris, $e^x$. Sa pente en 0 vaut 1.
+| 1 ¦ On accélère le temps : $e^{2x}$ va deux fois plus vite. Monte $k$ jusqu'à 2. ¦ ! 0,Valeur de k,-1.5,2,0.1,>,2 ¦ La pente en 0 est devenue 2. Le nombre $k$ devient la pente.
+| 2 ¦ Quand on dérive $e^{2x}$, l'exponentielle reste et **le 2 descend devant** : $2e^{2x}$. Et pour $e^{5x+1}$ ? ¦ ? $5e^{5x+1}$ / $e^{5x+1}$ / $(5x+1)e^{5x}$ ¦ On garde tout l'exposant, et on multiplie par le nombre devant $x$.
+| -1 ¦ Avec $k$ négatif, la courbe descend. C'est le café qui refroidit, un médicament qui s'élimine…
+| -1 ¦ La dérivée de $e^{-3x}$ ? ¦ ? $-3e^{-3x}$ / $3e^{-3x}$ / $e^{-3x}$ ¦ Le nombre devant $x$ est $-3$, avec son signe. Négative partout : la fonction décroît.
 @cours
 ## Définition
 :def Fonction exponentielle ¦ Il existe une unique fonction $f$ dérivable sur $\mathbb R$ telle que $f'=f$ et $f(0)=1$. On la note $\exp$. (Existence et unicité sont admises.)

@@ -21,6 +21,69 @@ fig cercleq
 = Parité et périodicité ¦ Les courbes de $\cos$ et $\sin$ sont des vagues qui se répètent. ¦ période $2\pi$ :: la longueur du motif qui se répète ¦ paire :: symétrique par rapport à l'axe vertical (cosinus) ¦ impaire :: se retrouve par un demi-tour (sinus) ¦ ex: $\cos(100\pi)$ : 50 tours complets, donc $\cos0=1$. ¦ !: Si tu connais la vague sur une période, tu la connais partout.
 * Valeurs en $\frac\pi4$ (à connaître) ¦ À $45°$, le point est exactement au milieu entre « tout à droite » et « tout en haut » : il est autant à droite qu'en haut. ¦ Même distance horizontale et verticale : cosinus et sinus sont égaux. ¦ On remplace le sinus par le cosinus dans $\cos^2+\sin^2=1$. ¦ On prend la racine. $\frac1{\sqrt2}$ et $\frac{\sqrt2}2$ sont le même nombre : on a multiplié en haut et en bas par $\sqrt2$.
 * Valeurs en $\frac\pi3$ (à connaître) ¦ À $60°$, un triangle équilatéral apparaît dans le cercle. ¦ Deux côtés sont des rayons, donc égaux, avec un angle de $60°$ : les trois côtés sont égaux. ¦ Dans un triangle équilatéral, la hauteur coupe la base en deux. Le rayon vaut 1, donc sa moitié est $\frac12$. ¦ On trouve le sinus avec Pythagore. Le point est en haut, donc on garde la racine positive.
+~ Cercle trigonométrique ¦ roue
+| 0,0 ¦ Une piste ronde. Son rayon vaut 1, et son centre s'appelle $O$. Tu pars du point $I$, à droite.
+| 0.25,0 ¦ On tourne **dans le sens inverse des aiguilles d'une montre**. C'est le sens « positif », ou sens direct.
+| 0.5,0 ¦ Après un quart de tour, où es-tu ? ¦ ? Tout en haut / Tout en bas / À gauche ¦ On part de la droite et on monte.
+| 0.5,0 ¦ Pourquoi un rayon de 1 ? Pour que tout soit simple : les longueurs du cercle donneront directement les angles, le cosinus et le sinus.
+~ Radian ¦ roue
+| 0.1,0 ¦ Les degrés découpent le tour en 360, un choix d'il y a très longtemps. Il y a plus naturel : mesurer **le chemin parcouru** sur la piste.
+| 0.1,0 ¦ Avance jusqu'à avoir marché une longueur de 1 ou plus. ¦ ! 0,Position (multiple de π),0,1,0.02,>,0.32 ¦ Le chemin mesure 1, comme le rayon : cet angle vaut **1 radian**, environ 57°.
+| 1,0 ¦ La piste entière mesure $2\pi\times1=2\pi$. Et un demi-tour ? ¦ ? $\pi$ / $2\pi$ / $\frac\pi2$ ¦ La moitié de $2\pi$. Donc $180°=\pi$ radians, soit environ 3,14.
+| 0.5,1 ¦ Un quart de tour, 90°, c'est donc… ¦ ? $\frac\pi2$ / $\frac\pi4$ / $\pi$ ¦ La moitié de $\pi$.
+| 0.5,1 ¦ Retiens une seule chose : **180° = π**. Tout le reste s'en déduit.
+~ Enrouler la droite des réels ¦ roue
+| 0,0 ¦ Prends une ficelle graduée, très longue, et enroule-la autour de la piste. Chaque nombre tombe sur un point.
+| 1.5,0 ¦ Après $\frac{3\pi}2$, on est tout en bas.
+| 2.25,0 ¦ On peut continuer après un tour complet. Où tombe $2\pi+\frac\pi4$ ? ¦ ? Au même endroit que π/4 / En haut / À gauche ¦ Un tour complet ramène au départ. Seul le reste compte.
+| -0.5,0 ¦ Avec un nombre négatif, on part dans l'autre sens. $-\frac\pi2$ est tout en bas.
+| 1.5,0 ¦ $-\frac\pi2$ et $\frac{3\pi}2$ donnent le même point. Leur écart ? ¦ ? $2\pi$ / $\pi$ / $\frac\pi2$ ¦ $\frac{3\pi}2+\frac\pi2=\frac{4\pi}2=2\pi$. Même point : l'écart est un nombre entier de tours.
+~ Convertir ¦ roue
+| 1,1 ¦ Tout part de là : 180° et π, c'est le même angle.
+| 0.3333333,1 ¦ 60°, c'est 180° divisé par 3. En radians ? ¦ ? $\frac\pi3$ / $3\pi$ / $\frac\pi6$ ¦ On divise aussi π par 3.
+| 0.75,1 ¦ Dans l'autre sens, on remplace π par 180 : $\frac{3\pi}4$ devient $\frac{3\times180}4$. ¦ ? 135° / 240° / 45° ¦ $540\div4=135$.
+| 0.75,1 ¦ Si l'angle ne tombe pas juste : on multiplie les degrés par $\frac\pi{180}$. Et vérifie que ta calculatrice est dans le bon mode.
+~ Cosinus et sinus ¦ roue
+| 0.2,2 ¦ Tu es en M, sur la piste. Pour dire où tu es, il suffit de deux nombres : l'horizontale et la hauteur.
+| 0.2,2 ¦ L'horizontale, en bleu, s'appelle le **cosinus**. La hauteur, en orange, le **sinus**. C'est tout.
+| 0.2,2 ¦ Monte jusqu'en haut de la piste. ¦ ! 0,Position (multiple de π),0,0.5,0.02,>,0.5 ¦ En haut : horizontale 0, hauteur 1. Donc $\cos\frac\pi2=0$ et $\sin\frac\pi2=1$.
+| 0.8,2 ¦ Ici, on est à gauche. Le signe du cosinus ? ¦ ? Négatif / Positif ¦ À gauche du centre, l'abscisse est négative. La hauteur, elle, reste positive.
+| 1,2 ¦ Tout à gauche, en π : $\cos\pi$ vaut… ¦ ? −1 / 1 / 0 ¦ Le point est $(-1\,;0)$.
+| 0.2,2 ¦ Et avec le triangle rectangle du collège ? C'est pareil : le rayon est l'hypoténuse, et elle vaut 1.
+~ Conséquences immédiates ¦ roue
+| 0.2,2 ¦ La piste a un rayon de 1. Peut-on avoir une hauteur de 1,5 ? ¦ ? Non / Oui ¦ On ne sort jamais du cercle. Le sinus et le cosinus restent entre $-1$ et $1$.
+| 0.2,2 ¦ Regarde le triangle rectangle : côtés cos et sin, grand côté 1. Que dit Pythagore ? ¦ ? $\cos^2x+\sin^2x=1$ / $\cos x+\sin x=1$ / $\cos x\times\sin x=1$ ¦ $1^2=1$, bien sûr. $\cos^2x$ veut dire $(\cos x)^2$.
+| 0.2951672,2 ¦ À quoi ça sert ? Si $\cos x=0{,}6$, alors $\sin^2x=1-0{,}36=0{,}64$. Donc $\sin x$ vaut 0,8 ou $-0{,}8$, selon qu'on est en haut ou en bas.
+| 2.2,2 ¦ Un tour de plus et on revient au même point. Donc $\cos(x+2\pi)=\cos x$ et $\sin(x+2\pi)=\sin x$.
+~ Valeurs à connaître ¦ roue
+| 0.25,2 ¦ Trois nombres seulement à retenir : $\frac12$, $\frac{\sqrt2}2\approx0{,}71$ et $\frac{\sqrt3}2\approx0{,}87$. Reste à savoir où les mettre.
+| 0.25,2 ¦ En $\frac\pi4$, on est pile sur la diagonale. Horizontale et hauteur sont… ¦ ? Égales / Opposées / 0 et 1 ¦ Les deux valent $\frac{\sqrt2}2$.
+| 0.3333333,2 ¦ En $\frac\pi3$, on est plus haut. La hauteur est donc la grande valeur, $\frac{\sqrt3}2$. Le cosinus vaut… ¦ ? $\frac12$ / $\frac{\sqrt3}2$ / $\frac{\sqrt2}2$ ¦ L'horizontale est courte : $\frac12$.
+| 0.1666667,2 ¦ En $\frac\pi6$, c'est l'inverse : on est bas. $\sin\frac\pi6=\frac12$ et $\cos\frac\pi6=\frac{\sqrt3}2$.
+| 0.1666667,2 ¦ Le truc : fais un petit dessin et demande-toi « bas ou haut ? ». La petite valeur va avec le petit côté.
+~ Symétries du cercle ¦ reflet
+| 0.15,0 ¦ Le point blanc est en $x$. Le point orange est en $-x$ : même chemin, mais dans l'autre sens.
+| 0.15,0 ¦ Compare les deux. Qu'est-ce qui change ? ¦ ? La hauteur change de signe / L'horizontale change de signe / Les deux ¦ Donc $\cos(-x)=\cos x$ et $\sin(-x)=-\sin x$.
+| 0.15,1 ¦ Voici $\pi-x$ : on va jusqu'à gauche, puis on recule de $x$. Même hauteur, horizontale opposée.
+| 0.15,1 ¦ Donc $\sin(\pi-x)$ vaut… ¦ ? $\sin x$ / $-\sin x$ / $\cos x$ ¦ Même hauteur, même sinus. Et $\cos(\pi-x)=-\cos x$.
+| 0.15,2 ¦ Voici $\pi+x$ : un demi-tour en plus. On est exactement en face. ¦ ? Les deux signes changent / Aucun ne change / Seul le sinus change ¦ $\cos(\pi+x)=-\cos x$ et $\sin(\pi+x)=-\sin x$.
+| 0.15,3 ¦ Dernier : $\frac\pi2-x$. C'est le reflet par rapport à la diagonale. Horizontale et hauteur sont **échangées** : $\cos\left(\frac\pi2-x\right)=\sin x$.
+~ Ne les apprends pas par cœur ¦ reflet
+| 0.12,1 ¦ Pas besoin de réciter huit formules. Un dessin de cinq secondes les redonne toutes.
+| 0.12,1 ¦ Dessine le cercle. Place $x$ **petit**, juste au-dessus de $I$. Place l'autre point. Compare les signes.
+| 0.1666667,1 ¦ Essaie avec $\frac{5\pi}6=\pi-\frac\pi6$. Où est ce point ? ¦ ? En haut à gauche / En bas à gauche / En haut à droite ¦ Presque un demi-tour, donc à gauche et un peu au-dessus.
+| 0.1666667,1 ¦ Son cosinus est donc l'opposé de $\cos\frac\pi6$. ¦ ? $-\frac{\sqrt3}2$ / $\frac{\sqrt3}2$ / $-\frac12$ ¦ $\cos\frac\pi6=\frac{\sqrt3}2$, et à gauche il est négatif.
+~ Parité et périodicité ¦ vague
+| 0,0 ¦ Déroule le cercle : on note la hauteur (sinus) et l'horizontale (cosinus) au fil du chemin. On obtient deux vagues.
+| 0,0 ¦ Au bout de combien la vague recommence-t-elle à l'identique ? ¦ ? $2\pi$ / $\pi$ / $\frac\pi2$ ¦ Un tour complet. C'est la **période**.
+| 0.75,1 ¦ Le cosinus seul. À droite et à gauche, à la même distance de 0, les deux points sont… ¦ ? À la même hauteur / À des hauteurs opposées ¦ $\cos(-x)=\cos x$ : la fonction cosinus est **paire**.
+| 0.75,2 ¦ Le sinus seul. Quand l'un est en haut, l'autre est en bas. ¦ ? Il est impair / Il est pair ¦ $\sin(-x)=-\sin x$ : la fonction sinus est **impaire**.
+| 0.5,0 ¦ Les deux vagues ont la même forme. L'une est l'autre, décalée de $\frac\pi2$, un quart de tour.
+~ Des polygones de plus en plus fins ¦ poly
+| 6 ¦ Comment trouver $\pi$ sans calculatrice ? Archimède, il y a plus de 2 200 ans, dessine un hexagone dans un cercle de rayon 1.
+| 6 ¦ Chaque côté mesure 1. Le demi-tour de l'hexagone vaut donc 3. Le demi-tour du **cercle** vaut… ¦ ? π, un peu plus que 3 / Exactement 3 / Un peu moins que 3 ¦ Le cercle est autour du polygone, donc son tour est un peu plus long.
+| 6 ¦ Ajoute des côtés jusqu'à ne plus voir la différence. ¦ ! 0,Nombre de côtés,6,96,6,>,96 ¦ Avec 96 côtés : 3,141. C'est là qu'Archimède s'est arrêté, à la main !
+| 96 ¦ Le programme fait la même chose : à chaque tour, il **double** le nombre de côtés et calcule le nouveau côté.
 @cours
 ## Radian et enroulement
 :def Cercle trigonométrique ¦ C'est le cercle de centre $O$ et de rayon $1$, parcouru dans le sens inverse des aiguilles d'une montre (sens direct).

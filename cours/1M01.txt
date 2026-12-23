@@ -18,6 +18,69 @@ Ce chapitre est ta boîte à outils : les mots de la logique, les ensembles et l
 = Quantificateurs ¦ Certaines phrases parlent de **tous** les cas, d'autres disent seulement qu'il y en a **un**. On ne les prouve pas et on ne les contredit pas de la même façon. ¦ pour tout :: sans aucune exception ¦ il existe :: au moins un, peut-être plus ¦ ex: Le contraire de « tous les élèves sont présents » n'est pas « tous sont absents ». C'est « il y a **au moins un** absent ». ¦ !: Un seul contre-exemple détruit un « pour tout ». Mais mille exemples ne le prouvent pas.
 * Si $n^2$ est pair, alors $n$ est pair ¦ Partir de « $n^2$ est pair » est difficile. On prend donc la contraposée : si $n$ est **im**pair, alors $n^2$ est impair. ¦ Un nombre impair, c'est un nombre pair plus 1. Un pair s'écrit $2k$ (deux fois un entier), donc un impair s'écrit $2k+1$. ¦ On développe avec $(a+b)^2$, puis on met 2 en facteur. On retrouve « deux fois un entier, plus 1 » : c'est impair.
 * $\sqrt2$ est irrationnel (par l'absurde) ¦ On fait semblant que $\sqrt2$ est une fraction, et on suit cette idée jusqu'à une situation impossible. Donc c'était faux. ¦ « Irréductible » veut dire qu'on l'a simplifiée au maximum : $p$ et $q$ ne peuvent pas être pairs tous les deux. Garde cela en tête. ¦ On met au carré et on multiplie par $q^2$. $p^2$ est « 2 fois quelque chose », donc pair, et on vient de montrer qu'alors $p$ est pair. ¦ On remplace $p$ par $2k$ et on divise par 2. Le même raisonnement s'applique maintenant à $q$. ¦ On avait dit que c'était impossible : l'hypothèse de départ est donc fausse.
+~ Vocabulaire ¦ ens
+| 0 ¦ Deux groupes d'élèves. A : ceux qui font du foot. B : ceux qui font de la musique. Certains font les deux.
+| 1 ¦ Léa fait du foot. On écrit $\text{Léa}\in A$ : « Léa **appartient à** A ».
+| 2 ¦ Cette zone, au milieu : ceux qui font du foot… ¦ ? Et de la musique / Ou de la musique / Mais pas de musique ¦ On écrit $A\cap B$, « A **inter** B ». Il faut être dans les deux.
+| 3 ¦ Maintenant, tous ceux qui font **au moins une** des deux activités : $A\cup B$, « A **union** B ».
+| 3 ¦ Quelqu'un qui fait les deux est-il dans $A\cup B$ ? ¦ ? Oui / Non ¦ En maths, « ou » accepte aussi « les deux ».
+| 3 ¦ 10 au foot, 8 en musique, 3 qui font les deux. Combien dans $A\cup B$ ? ¦ ? 15 / 18 / 21 ¦ $10+8=18$, mais les 3 du milieu sont comptés deux fois. $18-3=15$.
+| 4 ¦ Tout ce qui n'est **pas** dans A : le complémentaire, noté $\overline A$.
+| 5 ¦ Et ici, tout A est à l'intérieur de B : $A\subset B$, « A est **inclus dans** B ». $\in$ sert pour un élément, $\subset$ pour un groupe entier.
+~ Couple ¦ couples
+| 3,2,0 ¦ À la bataille navale, on donne deux nombres : d'abord la colonne, puis la ligne. Ici, $(3\,;2)$.
+| 2,3,0 ¦ Et $(2\,;3)$, est-ce la même case ? ¦ ? Non / Oui ¦ Dans un **couple**, l'ordre compte.
+| 2,3,0 ¦ Avec des accolades, $\{2\,;3\}$ est un simple sac : pas d'ordre. $\{2\,;3\}$ et $\{3\,;2\}$, c'est pareil.
+| 2,3,1 ¦ Toutes les cases possibles, avec 4 colonnes et 3 lignes : c'est $A\times B$. Combien y en a-t-il ? ¦ ? 12 / 7 / 4 ¦ $4\times3=12$. C'est pour ça qu'on écrit le signe « fois ».
+~ Ensembles de nombres ¦ sacs
+| 0 ¦ Des sacs les uns dans les autres. Le plus petit, $\mathbb N$ : les nombres pour compter. 0, 1, 2, 3…
+| 1 ¦ $\mathbb Z$ ajoute les négatifs : $-1$, $-2$… Et les nombres de $\mathbb N$ y sont toujours.
+| 2 ¦ $\mathbb D$ : les nombres à virgule qui **s'arrêtent**, comme 0,25 ou $-3{,}7$.
+| 3 ¦ $\mathbb Q$ : toutes les fractions. $\frac13=0{,}333…$ ne s'arrête jamais. Est-il dans $\mathbb D$ ? ¦ ? Non / Oui ¦ Il est dans $\mathbb Q$ sans être dans $\mathbb D$.
+| 4 ¦ $\mathbb R$ : tous les nombres, même ceux qu'aucune fraction ne donne, comme $\sqrt2$ ou $\pi$.
+| 4 ¦ Quel est le plus petit sac qui contient $\frac{12}4$ ? ¦ ? $\mathbb N$ / $\mathbb Q$ / $\mathbb D$ ¦ $\frac{12}4=3$. Calcule toujours avant de répondre.
+~ Implication ¦ dans
+| 0 ¦ Q : « né en France ». P : « né à Lyon ». Le petit rond est **dans** le grand.
+| 0 ¦ Si on est né à Lyon, alors on est né en France. Dès que P est vraie, Q l'est. On écrit $P\Rightarrow Q$.
+| 0 ¦ Être né à Lyon **suffit** pour être né en France : condition suffisante. Est-ce **nécessaire** ? ¦ ? Non, on peut être né à Lille / Oui ¦ Suffisant, mais pas obligatoire.
+| 2 ¦ Dans l'autre sens : pour être né à Lyon, il **faut** être né en France. « Né en France » est donc, pour « né à Lyon », une condition… ¦ ? Nécessaire / Suffisante ¦ Sans elle, impossible d'être né à Lyon.
+| 0 ¦ Le dessin à retenir : la flèche $P\Rightarrow Q$ va du **petit** rond vers le **grand**.
+~ Réciproque, équivalence ¦ dans
+| 0 ¦ « Si né à Lyon, alors né en France. » Vrai. On retourne la phrase : « Si né en France, alors né à Lyon. »
+| 1 ¦ Est-ce vrai ? Regarde le point. ¦ ? Non / Oui ¦ Il est né en France, mais pas à Lyon. La phrase retournée s'appelle la **réciproque**, et ici elle est fausse.
+| 1 ¦ En maths : « si $x=2$ alors $x^2=4$ » est vraie. Sa réciproque, « si $x^2=4$ alors $x=2$ » ? ¦ ? Fausse, à cause de −2 / Vraie ¦ $(-2)^2=4$ aussi.
+| 0 ¦ Quand la phrase **et** sa réciproque sont vraies, on écrit $P\iff Q$ : c'est une **équivalence**. Les deux ronds sont alors les mêmes.
+| 0 ¦ L'erreur la plus fréquente du lycée : démontrer un sens et croire qu'on a démontré l'autre.
+~ Quantificateurs ¦ cases
+| 0 ¦ Quelqu'un affirme : « **Tous** les nombres impairs à partir de 3 sont premiers. » (Premier : divisible seulement par 1 et par lui-même.)
+| 3 ¦ 3 oui, 5 oui, 7 oui. Est-ce prouvé ? ¦ ? Non / Oui ¦ Trois exemples ne prouvent rien. Il y en a une infinité à vérifier.
+| 3 ¦ Continue à vérifier. ¦ ! 0,Nombres vérifiés,0,6,1,>,4 ¦ $9=3\times3$ n'est pas premier. La phrase est fausse. C'est un **contre-exemple**.
+| 4 ¦ Un « pour tout » se casse avec **un seul** contre-exemple. Mais mille exemples ne suffisent pas à le prouver.
+| 4 ¦ Quel est le contraire de « tous les élèves ont réussi » ? ¦ ? Au moins un élève a raté / Aucun élève n'a réussi / Tous ont raté ¦ Un seul échec suffit. Le contraire de « **pour tout** » est « **il existe** … qui ne marche pas ».
+~ Disjonction des cas ¦ paires
+| 4 ¦ On veut prouver que $n(n+1)$ est **toujours** pair. Ici $4\times5$ points : ils se rangent bien deux par deux.
+| 5 ¦ On ne peut pas tester tous les nombres. Mais il n'y a que deux sortes d'entiers. Lesquelles ? ¦ ? Les pairs et les impairs / Les grands et les petits / Les positifs et les nuls ¦ Tout entier est l'un ou l'autre. On traite les deux cas, et c'est fini.
+| 4 ¦ **Cas 1 : $n$ est pair.** Alors les lignes vont par deux. Le produit est pair.
+| 5 ¦ **Cas 2 : $n$ est impair.** Alors $n+1$ est… ¦ ? Pair / Impair ¦ Le suivant d'un impair est pair. Les colonnes vont par deux, le produit est encore pair.
+| 5 ¦ Les deux cas couvrent **tout**, donc c'est prouvé pour tous les entiers. Vérifie toujours que tu n'as oublié aucun cas.
+~ Contraposée ¦ dans
+| 0 ¦ « S'il pleut, alors le sol est mouillé. » P : il pleut. Q : le sol est mouillé.
+| 2 ¦ Tu regardes dehors : le sol est **sec**. Que peux-tu dire ? ¦ ? Il ne pleut pas / Il pleut / On ne sait pas ¦ Hors du grand rond, on est forcément hors du petit.
+| 2 ¦ « Si Q est fausse, alors P est fausse » : c'est la **contraposée**. Elle dit exactement la même chose que la phrase de départ.
+| 1 ¦ Attention, le sol est mouillé. Pleut-il forcément ? ¦ ? Non / Oui ¦ Quelqu'un a pu arroser. Ça, c'était la réciproque, pas la contraposée.
+| 2 ¦ À quoi ça sert ? Parfois, la contraposée est plus facile à prouver. « Si $n^2$ est pair alors $n$ est pair » devient « si $n$ est impair alors $n^2$ est impair ».
+~ Créer et modifier ¦ liste
+| -1,3,0 ¦ Une liste Python, c'est une rangée de cases : `L = [3, 1, 4]`.
+| 0,3,0 ¦ Chaque case a un numéro, son **indice**, qui commence à 0. La première case est `L[0]`.
+| 0,3,0 ¦ Que vaut `L[2]` ? ¦ ? 4 / 1 / 3 ¦ Indice 0 : 3. Indice 1 : 1. Indice 2 : 4.
+| -1,4,0 ¦ `L.append(1)` ajoute une case à la fin. La liste a maintenant 4 éléments. Quel est le dernier indice ? ¦ ? 3 / 4 / 1 ¦ On compte 0, 1, 2, 3. Avec 4 cases, `L[4]` donne une erreur.
+| -1,4,0 ¦ On peut aussi décrire une liste : `[k * k for k in range(4)]` se lit « les $k\times k$, pour $k$ de 0 à 3 ». Résultat ? ¦ ? [0, 1, 4, 9] / [1, 4, 9, 16] / [0, 1, 2, 3] ¦ `range(4)` donne 0, 1, 2, 3 : il s'arrête avant 4.
+~ Parcourir ¦ liste
+| 0,5,1 ¦ On cherche le plus grand nombre d'une liste. L'ordinateur ne voit qu'**une case à la fois**.
+| 0,5,1 ¦ Sa stratégie : retenir dans `m` le plus grand vu jusqu'ici. Au départ, `m` est la première case, 3.
+| 1,5,1 ¦ Case suivante : 1. Est-ce plus grand que 3 ? ¦ ? Non, m reste à 3 / Oui, m devient 1 ¦ On ne change `m` que si on trouve mieux.
+| 1,5,1 ¦ Avance jusqu'au bout de la liste. ¦ ! 0,Case lue,1,4,1,>,4 ¦ `m` est passé à 4, puis à 5. C'est le maximum.
+| 4,5,1 ¦ `for x in L` donne les valeurs une par une. Si tu as besoin de savoir **où** elles sont, utilise les indices : `for i in range(len(L))`.
 @cours
 ## Ensembles
 :def Vocabulaire ¦ $x\in A$ : $x$ appartient à $A$. $A\subset B$ : tout élément de $A$ est dans $B$. $A\cap B$ : dans les deux. $A\cup B$ : dans au moins un des deux. $\overline A$ : tout ce qui n'est pas dans $A$. Le **cardinal** est le nombre d'éléments.

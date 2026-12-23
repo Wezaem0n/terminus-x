@@ -19,6 +19,67 @@ fig arbre
 = Épreuves indépendantes ¦ Quand on recommence une expérience sans que le passé compte, on multiplie les probabilités, une par épreuve. ¦ épreuve :: une expérience au hasard : un lancer, un tirage ¦ ex: Pile, puis pile, puis face : $\frac12\times\frac12\times\frac12=\frac18$. ¦ !: Tirer une carte **sans la remettre** change le paquet : là, ce n'est plus indépendant.
 * Probabilités totales ¦ On coupe $B$ en deux morceaux : la partie dans $A$ et la partie hors de $A$. ¦ Il n'y a pas d'autre possibilité : soit $A$ arrive, soit non. ¦ Les morceaux ne se chevauchent pas, donc on a le droit d'additionner. ¦ C'est la règle « le long d'un chemin, on multiplie ».
 * Avec le contraire ¦ On part de tout $B$, et on retire la partie qui est dans $A$. ¦ Ce qui reste de $B$ est hors de $A$. Puis on utilise l'indépendance pour remplacer $P(A\cap B)$ par un produit. ¦ $P(B)$ est en facteur, et $1-P(A)$ est la probabilité du contraire.
+~ Sachant que ¦ foule
+| 0 ¦ Un lycée de 100 élèves. Un point, c'est un élève. On en choisit un au hasard.
+| 1 ¦ 40 élèves sont internes, en bleu. La probabilité de tomber sur un interne est donc $\frac{40}{100}=0{,}4$.
+| 2 ¦ Un point orange veut dire « fait du sport ». Il y en a 26 en tout.
+| 3 ¦ Maintenant, on te dit : « l'élève choisi est **interne** ». Tous les autres disparaissent. Parmi combien d'élèves cherches-tu ? ¦ ? 40 / 100 / 26 ¦ On sait déjà qu'il est interne. Les 60 autres ne comptent plus.
+| 3 ¦ Parmi ces 40, il y a 20 sportifs. Quelle est la chance qu'il fasse du sport ? ¦ ? 20 sur 40 / 20 sur 100 / 26 sur 100 ¦ $\frac{20}{40}=0{,}5$.
+| 3 ¦ C'est ça, « **sachant que** » : on réduit le monde à une partie. On écrit $P_A(B)$ : la probabilité de $B$, sachant $A$.
+| 5 ¦ Attention au sens. Parmi les 26 sportifs, combien sont internes ? 20 sur 26, environ 0,77. Est-ce la même question ? ¦ ? Non, on a changé de groupe / Oui, c'est pareil ¦ « Sportif sachant interne » et « interne sachant sportif » sont deux nombres différents.
+| 3 ¦ La formule dit la même chose : $P_A(B)=\dfrac{P(A\cap B)}{P(A)}$. Ici $\dfrac{0{,}2}{0{,}4}=0{,}5$. En haut, ceux qui sont les deux. En bas, le groupe qu'on garde.
+~ Probabilité d'une intersection ¦ foule
+| 1 ¦ On cherche la chance de tomber sur un élève interne **et** sportif.
+| 3 ¦ On connaît deux choses : 40 % sont internes, et la moitié des internes fait du sport.
+| 4 ¦ La moitié de 40 %, ça fait combien ? ¦ ? 20 % / 90 % / 10 % ¦ $0{,}4\times0{,}5=0{,}2$. On prend une part **d'une part** : on multiplie.
+| 4 ¦ D'où $P(A\cap B)=P(A)\times P_A(B)$. Le signe $\cap$ veut dire « et ».
+| 4 ¦ À toi : 60 % des clients prennent un plat, et 30 % **d'entre eux** un dessert. Quelle part prend les deux ? ¦ ? 18 % / 90 % / 30 % ¦ $0{,}6\times0{,}3=0{,}18$. « D'entre eux » annonce un « sachant que ».
+~ Règles de l'arbre ¦ arbre2
+| 0,0.4,0.5,0.1 ¦ Le même lycée, dessiné en arbre. D'abord : interne (A) ou pas. Ensuite : sportif (B) ou pas.
+| 0,0.4,0.5,0.1 ¦ Regarde les deux premières branches. Pourquoi 0,4 et 0,6 ? ¦ ? Leur somme doit faire 1 / C'est un hasard / Leur produit fait 1 ¦ On est forcément dans l'un des deux cas. Autour d'un nœud, le total vaut toujours 1.
+| 1,0.4,0.5,0.1 ¦ **Suivre un chemin : on multiplie.** Être interne puis sportif : $0{,}4\times0{,}5=0{,}2$.
+| 2,0.4,0.5,0.1 ¦ **Plusieurs chemins : on ajoute.** Pour être sportif, combien de chemins ? ¦ ? 2 / 1 / 4 ¦ Interne et sportif, ou non-interne et sportif. $0{,}2+0{,}06=0{,}26$.
+| 2,0.4,0.5,0.1 ¦ Les branches de droite sont des « sachant que » : 0,5 est la chance d'être sportif **quand on est déjà** interne.
+~ Partition ¦ pave
+| 0.4,0.5,0.1,0 ¦ Ce carré représente tout ce qui peut arriver. On le coupe en deux morceaux.
+| 0.4,0.5,0.1,0 ¦ Pour que ce soit une **partition**, il faut deux choses : rien n'est oublié, et rien n'est compté deux fois. Comme les parts d'un gâteau.
+| 0.4,0.5,0.1,0 ¦ On classe les élèves en « fait du foot » et « fait de la natation ». Partition ? ¦ ? Non / Oui ¦ Certains font les deux, d'autres aucun des deux.
+| 0.4,0.5,0.1,0 ¦ Le cas le plus simple marche toujours : $A$ et son contraire $\overline A$. On est dans l'un ou dans l'autre, jamais dans les deux.
+~ Formule des probabilités totales ¦ pave
+| 0.4,0.5,0.1,0 ¦ À gauche, les internes : 40 % de la largeur. À droite, les autres : 60 %.
+| 0.4,0.5,0.1,1 ¦ En orange, les sportifs : 50 % de la première colonne, 10 % de la seconde. On cherche **toute** la surface orange.
+| 0.4,0.5,0.1,1 ¦ Rectangle orange de gauche : largeur 0,4, hauteur 0,5. Son aire ? ¦ ? 0,2 / 0,9 / 0,5 ¦ $0{,}4\times0{,}5=0{,}2$.
+| 0.4,0.5,0.1,1 ¦ Celui de droite : $0{,}6\times0{,}1=0{,}06$. Total : $0{,}2+0{,}06=0{,}26$.
+| 0.4,0.5,0.1,1 ¦ Pourquoi pas la moyenne $\frac{0{,}5+0{,}1}2=0{,}3$ ? ¦ ? Les colonnes n'ont pas la même largeur / C'est aussi juste / Il manque un chemin ¦ La colonne de droite est plus large, donc elle pèse plus.
+| 0.4,0.5,0.1,1 ¦ La formule : $P(B)=P(A)P_A(B)+P(\overline A)P_{\overline A}(B)$. C'est juste **une aire plus une aire**.
+~ Événements indépendants ¦ pave
+| 0.4,0.5,0.1,1 ¦ Ici, être interne change tout : 50 % de sportifs d'un côté, 10 % de l'autre. Les deux informations sont **liées**.
+| 0.4,0.5,0.1,1 ¦ Monte la colonne de droite jusqu'à la même hauteur que celle de gauche. ¦ ! 2,Part de B chez les non A,0.1,0.5,0.05,>,0.5 ¦ Une seule ligne droite. Interne ou pas, la chance d'être sportif est la même.
+| 0.4,0.5,0.5,1 ¦ Dans ce cas, savoir $A$ ne t'apprend rien sur $B$. On dit que $A$ et $B$ sont **indépendants**.
+| 0.4,0.5,0.5,1 ¦ Alors $P(A\cap B)=P(A)\times P(B)$. Vérifie : la partie orange de gauche vaut… ¦ ? 0,4 × 0,5 = 0,2 / 0,4 + 0,5 = 0,9 / 0,5 ¦ Et $P(A)\times P(B)=0{,}4\times0{,}5$ : pareil.
+| 0.4,0.5,0.5,1 ¦ Piège : « indépendants » ne veut pas dire « incompatibles ». Si $A$ empêche $B$, savoir $A$ t'apprend **beaucoup** sur $B$.
+~ Avec le contraire ¦ pave
+| 0.4,0.5,0.5,1 ¦ $A$ et $B$ sont indépendants : même hauteur d'orange des deux côtés.
+| 0.4,0.5,0.5,1 ¦ Regarde seulement la colonne « non A ». La part de $B$ y est-elle la même que dans tout le carré ? ¦ ? Oui, 0,5 / Non, plus petite / Non, plus grande ¦ C'est la même ligne horizontale partout.
+| 0.4,0.5,0.5,1 ¦ Donc $\overline A$ et $B$ sont indépendants aussi. Si savoir « il pleut » ne t'apprend rien, savoir « il ne pleut pas » non plus.
+~ Épreuves indépendantes ¦ essais
+| 1,0 ¦ Tu lances un dé. La chance de **ne pas** faire 6 est de $\frac56$, soit environ 0,83.
+| 1,0 ¦ Tu relances. Le dé se souvient-il du premier lancer ? ¦ ? Non / Oui ¦ Les deux lancers sont indépendants. Au deuxième, la chance est encore $\frac56$.
+| 2,0 ¦ Deux lancers sans 6 : $\frac56\times\frac56$. C'est comme un chemin dans un arbre : on multiplie.
+| 2,0 ¦ Continue jusqu'à 4 lancers. ¦ ! 0,Nombre de lancers,1,12,1,>,4 ¦ À 4 lancers, il reste 0,48. Chaque lancer enlève un sixième de ce qui restait.
+| 3,0 ¦ Une pièce lancée 3 fois : quelle est la chance de faire pile, pile, pile ? ¦ ? $\frac18$ / $\frac16$ / $\frac32$ ¦ $\frac12\times\frac12\times\frac12=\frac18$.
+~ Au moins un ¦ essais
+| 4,1 ¦ Quatre lancers de dé. Quelle est la chance d'avoir **au moins un** 6 ?
+| 4,1 ¦ « Au moins un », c'est un 6, ou deux, ou trois, ou quatre. Beaucoup de cas. Quel est le contraire ? ¦ ? Aucun 6 / Un seul 6 / Que des 6 ¦ Un seul cas à calculer, au lieu de quatre.
+| 4,1 ¦ Aucun 6 : $\left(\frac56\right)^4\approx0{,}48$. Tout le reste, en bleu, c'est « au moins un » : $1-0{,}48=0{,}52$.
+| 4,1 ¦ Combien de lancers pour dépasser 80 % de chances ? Cherche. ¦ ! 0,Nombre de lancers,4,15,1,>,9 ¦ À 9 lancers, on est à 0,81.
+| 9,1 ¦ Réflexe : dès que tu lis « **au moins un** », écris $1-P(\text{aucun})$.
+~ Estimer une aire au hasard ¦ pluie
+| 20 ¦ Il pleut sur un carré, au hasard. Certaines gouttes tombent dans le quart de disque, en bleu. Les autres, en orange.
+| 20 ¦ Plus une zone est grande, plus elle reçoit de gouttes. La part de gouttes bleues approche donc… ¦ ? La part de surface du quart de disque / Toujours la moitié / Le nombre de gouttes ¦ C'est toute l'idée de la méthode de Monte-Carlo.
+| 20 ¦ Avec 20 gouttes, c'est très approximatif. Fais pleuvoir plus. ¦ ! 0,Nombre de gouttes,20,1000,20,>,800 ¦ Le nombre se calme et reste proche de 3,14.
+| 1000 ¦ Le quart de disque a pour aire $\frac\pi4$. En multipliant la part de gouttes bleues par 4, on approche donc $\pi$. Avec du hasard !
+| 1000 ¦ Dans le programme, `x * x + y * y <= 1` teste si la goutte est dans le disque : c'est la distance au coin, avec Pythagore.
 @cours
 ## Probabilité conditionnelle
 :def Sachant que ¦ Si $P(A)\neq0$, la probabilité de $B$ sachant $A$ est $$P_A(B)=\frac{P(A\cap B)}{P(A)}.$$ On se restreint aux cas où $A$ est réalisé.

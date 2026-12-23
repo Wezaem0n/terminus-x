@@ -20,6 +20,61 @@ fig loi
 = Effet d'une transformation ¦ Ajouter la même chose à tout le monde décale, mais n'étale pas. Multiplier, si. ¦ $+b$ :: disparaît : les écarts ne changent pas ¦ $a^2V(X)$ :: les écarts sont multipliés par $a$, donc leurs carrés par $a^2$ ¦ $|a|$ :: $a$ sans son signe, car un écart type est positif ¦ ex: Si $\sigma(X)=2$, alors $\sigma(X+100)=2$ et $\sigma(-3X)=6$. ¦ !: Pour la variance, c'est $a$ **au carré**.
 * $E(aX+b)=aE(X)+b$ ¦ On écrit la définition de l'espérance avec les nouveaux gains, puis on range. ¦ Chaque gain $x_i$ est devenu $ax_i+b$, avec la même probabilité. On développe et on sort $a$ et $b$, qui sont les mêmes partout. ¦ La première somme est l'espérance. La seconde est le total des probabilités, donc 1.
 * Formule de König-Huygens ¦ On développe le carré $(X-m)^2$, puis on prend la moyenne de chaque morceau. ¦ $m$ est un simple nombre, la moyenne. On utilise $(a-b)^2=a^2-2ab+b^2$. ¦ La moyenne d'une somme est la somme des moyennes. La moyenne du nombre fixe $m^2$ est $m^2$. ¦ $E(X)$, c'est $m$. Donc $-2m\times m+m^2=-m^2$.
+~ Variable aléatoire ¦ pieces
+| -1,0 ¦ Tu lances deux pièces. Il y a quatre résultats possibles : PP, PF, FP, FF.
+| -1,0 ¦ Imagine un jeu : tu gagnes 1 € par pile. Ce n'est plus « PF » qui t'intéresse, mais **le nombre** de piles.
+| -1,1 ¦ On relie chaque résultat à un nombre. Cette machine qui transforme un résultat en nombre s'appelle une **variable aléatoire**, notée $X$.
+| -1,1 ¦ Si le résultat est PP, combien vaut $X$ ? ¦ ? 2 / 1 / PP ¦ Deux piles, donc $X=2$. $X$ est toujours un nombre.
+| 1,1 ¦ $\{X=1\}$ veut dire « $X$ vaut 1 ». Quels résultats y mènent ? ¦ ? PF et FP / PF seulement / PP et FF ¦ Un pile exactement, peu importe sur quelle pièce.
+| 1,1 ¦ $\{X\leq1\}$ veut dire « $X$ vaut 1 ou moins », donc 0 ou 1. Ici : PF, FP et FF.
+~ Loi de probabilité ¦ pieces
+| -1,1 ¦ Combien de chances pour chaque valeur de $X$ ? Les quatre résultats ont chacun une chance sur quatre.
+| 2,1 ¦ $X=2$ : un seul résultat sur quatre. $P(X=2)=\frac14$.
+| 1,1 ¦ Et $P(X=1)$ ? ¦ ? $\frac12$ / $\frac13$ / $\frac14$ ¦ Deux résultats sur quatre. Le piège serait de dire $\frac13$ parce qu'il y a trois valeurs.
+| 0,1 ¦ $P(X=0)=\frac14$. La **loi** de $X$, c'est ce petit tableau : les valeurs 0, 1, 2 et leurs chances $\frac14$, $\frac12$, $\frac14$.
+| -1,1 ¦ Comment vérifier un tableau de loi ? ¦ ? La somme fait 1 / La somme fait 100 / Tout est égal ¦ $\frac14+\frac12+\frac14=1$. Il se passe forcément quelque chose.
+~ Espérance ¦ regle
+| 0,2,10,0.5,0.3,0 ¦ Un jeu. Tu gagnes 0 € une fois sur deux, 2 € avec probabilité 0,3, et 10 € avec probabilité 0,2. Chaque barre pèse sa probabilité.
+| 0,2,10,0.5,0.3,0 ¦ Si tu joues **énormément** de fois, combien gagnes-tu en moyenne par partie ?
+| 0,2,10,0.5,0.3,0 ¦ Imagine 10 parties typiques : 5 fois 0 €, 3 fois 2 €, 2 fois 10 €. Total ? ¦ ? 26 € / 12 € / 20 € ¦ $0+6+20=26$ € pour 10 parties, soit 2,60 € par partie.
+| 0,2,10,0.5,0.3,1 ¦ Sans imaginer les parties : $0\times0{,}5+2\times0{,}3+10\times0{,}2=2{,}6$. Chaque valeur **fois sa chance**, puis on ajoute. C'est l'**espérance**.
+| 0,2,10,0.5,0.3,1 ¦ Sur le dessin, c'est le **point d'équilibre** de la règle, le triangle orange.
+| 0,2,10,0.5,0.3,1 ¦ Fais baisser le gros lot et regarde l'équilibre. ¦ ! 2,Gros lot,4,10,1,<,5 ¦ Il se déplace vers la gauche : le gros lot tire moins fort.
+| 0,2,10,0.5,0.3,1 ¦ Gagneras-tu 2,60 € un jour précis ? ¦ ? Non, jamais / Oui, souvent ¦ On gagne 0, 2 ou 10. L'espérance est une moyenne sur le long terme, pas une prévision.
+~ Linéarité ¦ regle
+| 0,2,4,0.3,0.4,1 ¦ Un jeu avec une espérance de 2.
+| 3,5,7,0.3,0.4,1 ¦ On ajoute 3 € à **tous** les gains. La règle entière glisse. La nouvelle espérance ? ¦ ? 5 / 6 / 2 ¦ Tout s'est déplacé de 3, l'équilibre aussi : $2+3=5$.
+| 0,4,8,0.3,0.4,1 ¦ On reprend au début, et on **double** tous les gains. L'espérance ? ¦ ? 4 / 2 / 8 ¦ Elle double aussi : $2\times2=4$.
+| 0,4,8,0.3,0.4,1 ¦ D'où $E(aX+b)=aE(X)+b$ : on fait à l'espérance exactement ce qu'on fait aux gains. Et pour deux jeux, on ajoute : $E(X+Y)=E(X)+E(Y)$.
+~ Jeu équitable ¦ regle
+| 0,2,10,0.5,0.3,1 ¦ Ce jeu rapporte 2,60 € en moyenne. Mais il faut payer pour jouer.
+| -2,0,8,0.5,0.3,1 ¦ Si la partie coûte 2 €, on enlève 2 à chaque gain. L'espérance devient 0,60 €. Le jeu est… ¦ ? Favorable au joueur / Favorable au vendeur / Équitable ¦ En moyenne, le joueur gagne 60 centimes par partie.
+| -2,0,8,0.5,0.3,1 ¦ Quel prix rendrait le jeu **équitable** ? ¦ ? 2,60 € / 2 € / 5 € ¦ L'espérance du gain net serait alors 0 : à la longue, personne n'est avantagé.
+| -2,0,8,0.5,0.3,1 ¦ Loto, casino, tombola : l'espérance du gain net y est négative. C'est comme ça que l'organisateur gagne sa vie.
+~ Variance, écart type ¦ regle
+| 3,4,5,0.3,0.4,2 ¦ Deux jeux ont la même moyenne, 4 €. Le premier donne 3, 4 ou 5 € : pas de surprise.
+| 0,4,8,0.3,0.4,2 ¦ Le second donne 0, 4 ou 8 €. Même moyenne, mais bien plus de risque. Il nous faut un nombre pour dire ça.
+| 0,4,8,0.3,0.4,2 ¦ On regarde l'écart à la moyenne : $-4$, $0$, $+4$. Si on fait la moyenne de ces écarts, on trouve… ¦ ? 0, ça ne sert à rien / 4 / 8 ¦ Les moins et les plus s'annulent. Alors on met les écarts **au carré**.
+| 0,4,8,0.3,0.4,2 ¦ Carrés : 16, 0, 16. Leur moyenne : $16\times0{,}3+0+16\times0{,}3=9{,}6$. C'est la **variance**.
+| 0,4,8,0.3,0.4,2 ¦ 9,6 quoi ? Des « euros au carré ». Pour revenir à des euros, on fait… ¦ ? La racine carrée / Une division par 2 / Le carré ¦ $\sqrt{9{,}6}\approx3{,}1$ €. C'est l'**écart type**, noté $\sigma$, le trait orange.
+| 0,4,8,0.3,0.4,2 ¦ Tu as tout. Écart type petit : les valeurs sont serrées autour de la moyenne. Grand : elles sont dispersées.
+~ Formule de König-Huygens ¦ regle
+| 0,0,4,0.5,0,2 ¦ $X$ vaut 0 ou 4, une chance sur deux chacun. Sa moyenne est 2.
+| 0,0,4,0.5,0,2 ¦ Avec la définition, il faut calculer chaque écart, puis son carré. Quand la moyenne n'est pas ronde, c'est pénible.
+| 0,0,4,0.5,0,2 ¦ Le raccourci : **moyenne des carrés, moins carré de la moyenne**. Les carrés sont 0 et 16. Leur moyenne ? ¦ ? 8 / 16 / 4 ¦ $\frac{0+16}2=8$.
+| 0,0,4,0.5,0,2 ¦ On enlève le carré de la moyenne, $2^2=4$. La variance ? ¦ ? 4 / 6 / 12 ¦ $8-4=4$. Et avec la définition : les écarts sont $-2$ et $2$, leurs carrés 4 et 4. Même résultat.
+| 0,0,4,0.5,0,2 ¦ Vérification utile : une variance n'est jamais négative. Si tu trouves moins de 0, tu as inversé les deux morceaux.
+~ Effet d'une transformation ¦ regle
+| 0,2,4,0.3,0.4,2 ¦ Le trait orange montre l'écart type de ce jeu : environ 1,55.
+| 4,6,8,0.3,0.4,2 ¦ On ajoute 4 à tous les gains. Le trait orange… ¦ ? Garde la même longueur / S'allonge / Raccourcit ¦ Tout glisse ensemble. Les valeurs ne sont pas plus dispersées.
+| 0,4,8,0.3,0.4,2 ¦ On double tous les gains. L'écart type… ¦ ? Double / Ne change pas / Est multiplié par 4 ¦ Les écarts sont deux fois plus grands.
+| 0,4,8,0.3,0.4,2 ¦ La variance, elle, travaille avec des carrés : elle est multipliée par $2^2=4$. D'où $V(aX+b)=a^2V(X)$ et $\sigma(aX+b)=|a|\sigma(X)$. Le $b$ a disparu.
+~ Simuler en Python ¦ des
+| 1 ¦ Un dé, un seul lancer. La « moyenne » est juste ce lancer : c'est n'importe quoi.
+| 10 ¦ On continue, en calculant la moyenne à chaque fois. Au début, elle saute dans tous les sens.
+| 10 ¦ Lance beaucoup plus de fois. ¦ ! 0,Nombre de lancers,10,300,10,>,250 ¦ Elle se calme et s'approche de 3,5, l'espérance d'un dé.
+| 300 ¦ Dans le programme, `randint(1, 6)` lance le dé. `s` additionne les résultats. À la fin, pourquoi `s / n` ? ¦ ? Total divisé par le nombre de lancers / Pour avoir un pourcentage / Pour arrondir ¦ C'est tout simplement le calcul d'une moyenne.
+| 300 ¦ Pour être 10 fois plus précis, il faut 100 fois plus de lancers. La précision coûte cher.
 @cours
 ## Variable aléatoire et loi
 :def Variable aléatoire ¦ C'est une fonction $X$ qui associe un réel à chaque issue de l'univers. $\{X=a\}$ est l'événement « $X$ prend la valeur $a$ », et $\{X\leq a\}$ : « $X$ prend une valeur inférieure ou égale à $a$ ».
