@@ -1,5 +1,36 @@
 @intro
 $\frac5{x^2+x-6}$ : comment l'intégrer ? En remarquant que c'est $\frac1{x-2}-\frac1{x+3}$. Défaire une addition de fractions, voilà tout le chapitre. C'est mécanique, et indispensable pour les intégrales et les sommes.
+@zero
+~ $\mathbb K(X)$ ¦ polesf
+| 0 ¦ $F=\frac{X-1}{(X+1)(X-2)}$. En bas, ça s'annule en $-1$ et en 2 : deux murs. Ce sont les **pôles**.
+| 0 ¦ Le point orange, c'est là où le **haut** s'annule : un… ¦ ? Zéro / Pôle ¦ $F(1)=0$.
+| 0 ¦ Avant de lire les pôles, il faut simplifier. $\frac{X-1}{X^2-1}$ : quels sont les pôles ? ¦ ? $-1$ seulement / $1$ et $-1$ ¦ $X^2-1=(X-1)(X+1)$, et $X-1$ se simplifie.
+| 0 ¦ Le degré est « haut moins bas » : ici $1-2=-1$. Négatif veut dire que $F$ tend vers 0 à l'infini.
+~ Sur $\mathbb C$ ¦ decfrac
+| 0 ¦ $\frac1{X^2-1}$, avec ses deux murs. On aimerait des morceaux avec **un seul** mur chacun.
+| 0 ¦ Fais apparaître les morceaux. ¦ ! 0,Morceaux,0,1,0.1,>,1 ¦ $\frac1{X^2-1}=\frac{1/2}{X-1}-\frac{1/2}{X+1}$. Chacun s'occupe de son mur.
+| 1 ¦ À quoi ça sert ? ¦ ? À intégrer, à faire des sommes / À trouver les racines ¦ $\frac1{X-1}$ donne un $\ln$, et les sommes se télescopent.
+| 1 ¦ Un pôle **double** $a$ demande deux morceaux : $\frac{c_1}{X-a}+\frac{c_2}{(X-a)^2}$. Et si le degré du haut est trop grand, on fait d'abord… ¦ ? La division euclidienne / Une dérivée ¦ Le quotient est la partie entière $E$. Si $\deg F<0$, alors $E=0$.
+~ Sur $\mathbb R$ ¦ fracq
+| -1 ¦ En bas, un trinôme avec deux racines : on sait couper.
+| 1 ¦ $X^2+1$ n'a pas de racine réelle : aucun mur. Peut-on le couper dans $\mathbb R$ ? ¦ ? Non / Oui ¦ On le garde entier.
+| 1 ¦ Au-dessus d'un trinôme comme ça, on met $aX+b$ et pas juste une constante. $\frac1{X(X^2+1)}$ s'écrit donc… ¦ ? $\frac aX+\frac{bX+c}{X^2+1}$ / $\frac aX+\frac b{X^2+1}$ ¦ Trois inconnues pour un dénominateur de degré 3.
+~ Pôle simple ¦ polesf
+| 0 ¦ On veut le coefficient devant $\frac1{X-2}$.
+| 1 ¦ On multiplie $F$ par $(X-2)$ : le mur en 2 disparaît ! On peut maintenant lire la valeur en 2 (point vert).
+| 1 ¦ $\frac{X-1}{X+1}$ en 2 vaut… ¦ ? $\frac13$ / $3$ / $1$ ¦ C'est le coefficient. En pratique : on **cache** $(X-2)$ avec le doigt et on remplace $X$ par 2.
+| 1 ¦ L'autre formule, $\frac{A(a)}{B'(a)}$, sert quand $B$ n'est pas factorisé. Pour $\frac1{X^n-1}$ en une racine $\omega$ : ¦ ? $\frac1{n\omega^{n-1}}$ / $\frac1n$ ¦ $B'=nX^{n-1}$. Et comme $\omega^n=1$, c'est aussi $\frac\omega n$.
+~ Gagner du temps ¦ tabl
+| 9,2 ¦ $a$, on le trouve en cachant $X-1$. Mais $b$ et $c$ ?
+| 9,3 ¦ On connaît déjà $a=\frac12$. Plutôt que de tout développer, on teste des endroits bien choisis.
+| 9,4 ¦ Quand $x\to+\infty$, $xF(x)\to0$ à gauche. À droite, on trouve… ¦ ? $a+b$ / $a+c$ / $c$ ¦ $\frac{ax}{x-1}\to a$ et $\frac{bx^2+cx}{x^2+1}\to b$.
+| 9,5 ¦ Puis $x=0$. Fini, sans aucun système. Pense aussi à la parité : si $F$ est paire, les coefficients en $a$ et en $-a$ sont liés.
+~ À retenir ¦ tabl
+| 10,1 ¦ Un polynôme avec une racine double 1, et une racine simple 3.
+| 10,2 ¦ Le $\ln$ transforme les produits en sommes, et les puissances en facteurs.
+| 10,4 ¦ On dérive : $\frac{P'}P$ se décompose tout seul. En haut, on lit… ¦ ? Les multiplicités / Les racines ¦ 2 au-dessus de $X-1$, et 1 au-dessus de $X-3$.
+| 10,4 ¦ $\sum\frac1{2-x_i}$, avec $x_i$ les racines de $P$ ? ¦ ? $\frac{P'(2)}{P(2)}$ / $\frac{P(2)}{P'(2)}$ ¦ Sans calculer une seule racine.
+* Démonstration ¦ On sort le facteur $(X-a)$, et on regarde ce qui reste en $a$. ¦ $a$ est une racine simple de $B$, donc $B=(X-a)Q$. On dérive : $B'=Q+(X-a)Q'$, et en $a$ il reste $Q(a)$. ¦ On multiplie la décomposition par $X-a$ : en $a$, tous les autres morceaux s'annulent, il reste $c$.
 @cours
 ## Fractions
 :def $\mathbb K(X)$ ¦ Quotients de polynômes. Degré : $\deg A-\deg B$. **Zéros** et **pôles** se lisent sur la forme irréductible.

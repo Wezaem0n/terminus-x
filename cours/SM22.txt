@@ -1,5 +1,36 @@
 @intro
 Un test fiable à $99\,\%$ te dit malade. Quelle est la probabilité que tu le sois ? Peut-être $10\,\%$. Les probabilités ne pardonnent pas l'intuition : il faut un univers, une mesure, et la formule de Bayes.
+@zero
+~ Probabilité ¦ des2
+| 5,0 ¦ Deux dés, 36 résultats possibles. C'est l'univers $\Omega$ : toute la grille, probabilité 1.
+| 0,7 ¦ L'événement « la somme fait 7 ». Sa probabilité ? ¦ ? $\frac6{36}$ / $\frac7{36}$ / $\frac1{11}$ ¦ On compte les cases orange.
+| 0,7 ¦ Descends à la somme 4. ¦ ! 1,Somme,2,12,1,<,4 ¦ Trois cases seulement. Toutes les sommes n'ont pas la même chance.
+| 0,4 ¦ Deux événements sans case commune : leurs probabilités… ¦ ? S'additionnent / Se multiplient ¦ C'est ça, « additive ».
+~ Trois formules ¦ mosaique
+| 10,90,20,0 ¦ 10 % de malades. Le test est positif pour 90 % des malades, mais aussi pour 20 % des gens sains.
+| 10,90,20,0 ¦ **Composées** : malade **et** positif, c'est $0{,}1\times0{,}9$. En orange. Et sain et positif ? ¦ ? $0{,}9\times0{,}2=18\,\%$ / $20\,\%$ ¦ En bleu. On multiplie le long du chemin.
+| 10,90,20,0 ¦ **Totales** : les positifs, c'est orange + bleu : $9+18=27\,\%$.
+| 10,90,20,1 ¦ **Bayes** : tu es positif. Es-tu malade ? C'est la part d'orange dans les positifs. ¦ ? $\frac9{27}\approx33\,\%$ / $90\,\%$ / $10\,\%$ ¦ Surprenant : il y a tellement de gens sains que leurs faux positifs dominent.
+| 10,90,20,1 ¦ Et si la maladie est plus répandue ? Monte à 40 %. ¦ ! 0,Malades en %,2,60,2,>,40 ¦ Le même test devient beaucoup plus fiable.
+~ Lois usuelles ¦ binb
+| 10,0.5,-1,0 ¦ On lance 10 fois une pièce et on compte les piles. Chaque barre : la probabilité d'en avoir $k$.
+| 10,0.5,-1,0 ¦ Truque la pièce. ¦ ! 1,Chance de pile,0.1,0.9,0.05,>,0.8 ¦ Le sommet se déplace vers $np$.
+| 10,0.5,-1,0 ¦ Dans $\binom nkp^kq^{n-k}$, le $\binom nk$ compte… ¦ ? À quels lancers tombent les k piles / Le nombre de piles ¦ Un seul lancer : Bernoulli. $n$ lancers indépendants : binomiale.
+| 10,0.5,-1,0 ¦ Un dé équilibré suit la loi… ¦ ? Uniforme / Binomiale ¦ Toutes les faces ont la même chance.
+~ Couples ¦ couple
+| 0,0 ¦ Deux variables $X$ et $Y$, valant 0 ou 1. Dans chaque case, la probabilité du couple : la loi **conjointe**.
+| 0,0 ¦ En additionnant une ligne, on retrouve la loi de $X$ seule, en vert : une **marginale**.
+| 0,0 ¦ Change le tableau. ¦ ! 0,Lien,-0.25,0.25,0.05,>,0.2 ¦ Les cases bougent, mais les totaux verts ne changent pas !
+| 0.2,0 ¦ Donc, si on connaît seulement les deux marginales, on connaît le tableau ? ¦ ? Non / Oui ¦ Il manque l'information sur le **lien** entre $X$ et $Y$.
+~ Indépendance ¦ couple
+| 0,0 ¦ $0{,}25=0{,}5\times0{,}5$ : chaque case est le produit de ses deux totaux. $X$ et $Y$ sont **indépendantes**.
+| 0.15,0 ¦ Et ici : $0{,}4$ contre $0{,}5\times0{,}5$ ? ¦ ? Pas indépendantes / Indépendantes quand même ¦ Une seule case qui rate suffit.
+| 0,0 ¦ Si $X$ et $Y$ sont indépendantes, $X^2$ et $Y+3$ le sont… ¦ ? Aussi / Pas forcément ¦ Transformer chacune de son côté ne crée pas de lien.
+~ Somme ¦ des2
+| 0,5 ¦ $P(X+Y=5)$ avec deux dés. On suit la diagonale : 1+4, 2+3, 3+2, 4+1.
+| 0,5 ¦ Pour chaque case, on multiplie, puis on additionne : $\sum_kP(X=k)P(Y=5-k)$. On a pu multiplier parce que les dés sont… ¦ ? Indépendants / Identiques ¦ C'est la **convolution**.
+| 0,8 ¦ Pour des variables de Bernoulli, tout est plus simple : en ajouter $n$ indépendantes, de même $p$, donne… ¦ ? $\mathcal B(n,p)$ / Une loi uniforme ¦ On compte des succès. Et $\mathcal B(3,p)+\mathcal B(5,p)$, c'est $\mathcal B(8,p)$.
+= Trois formules ¦ Trois façons d'utiliser les probabilités sachant que. ¦ $P_A(B)$ :: la chance de $B$ quand on sait que $A$ est arrivé ¦ $P(A)P_A(B)$ :: les deux arrivent : on multiplie le long du chemin ¦ $\sum$ :: on additionne tous les chemins qui mènent à $B$ ¦ $P_B(A_i)$ :: à l'envers : on connaît le résultat, on cherche la cause ¦ ex: Bayes = le chemin qui m'intéresse, divisé par tous les chemins. ¦ !: $P_A(B)$ et $P_B(A)$ n'ont rien à voir.
 @cours
 ## Espaces finis
 :def Probabilité ¦ $P:\mathcal P(\Omega)\to[0;1]$, $P(\Omega)=1$, additive sur les événements incompatibles.

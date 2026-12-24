@@ -1,5 +1,42 @@
 @intro
 Achille parcourt $\frac12$, puis $\frac14$, puis $\frac18$… Une infinité d'étapes, une distance totale de $1$. Mais avec $1+\frac12+\frac13+\frac14+\dots$, on dépasse n'importe quel nombre. Où est la frontière entre les deux ?
+@zero
+~ Série ¦ cumul
+| 0,1 ¦ On mange une tarte, puis une moitié, puis un quart, et ainsi de suite. On additionne : $1+\frac12+\frac14+\dots$
+| 0,1 ¦ Ajoute des termes. ¦ ! 1,Termes,1,12,1,>,9 ¦ Une infinité de termes, et pourtant la somme bute sur 2. La série **converge**.
+| 0,4 ¦ Une série, c'est donc la suite des sommes partielles $S_n$. Ce qui manque pour arriver à 2, c'est… ¦ ? Le reste $R_n$ / Le terme suivant ¦ $R_n=S-S_n$, et il tend vers 0.
+| 5,8 ¦ $1-1+1-1+\dots$ ? ¦ ? Diverge / Converge vers 0 / Converge vers ½ ¦ Les sommes sautent sans fin entre 1 et 0.
+~ Références ¦ cumul
+| 0,8 ¦ **Géométrique**, $q=\frac12$ : somme $\frac1{1-q}=2$. Elle converge si et seulement si $|q|<1$.
+| 1,8 ¦ $1+\frac12+\frac13+\frac14+\dots$ Les termes tendent vers 0. Continue. ¦ ! 1,Termes,8,40,1,>,30 ¦ Elle monte très lentement… mais sans jamais s'arrêter. Elle **diverge**.
+| 1,30 ¦ Donc « le terme tend vers 0 » suffit pour converger ? ¦ ? Non / Oui ¦ L'erreur numéro 1 du chapitre.
+| 2,12 ¦ Et $\sum\frac1{n^2}$ : elle, elle converge. La frontière de Riemann : $\sum\frac1{n^a}$ converge si et seulement si… ¦ ? $a>1$ / $a\geq1$ / $a>0$ ¦ Exactement 1, ça diverge encore.
+~ Comparaison ¦ cumul
+| 4,10 ¦ En bleu, $\sum\frac1{n^2+n}$. En orange, $\sum\frac1{n^2}$. La bleue reste toujours dessous.
+| 4,10 ¦ L'orange a un plafond. Donc la bleue… ¦ ? Converge aussi / On ne sait pas ¦ Elle monte et elle est majorée.
+| 4,10 ¦ $u_n\leq\frac1n$ : peut-on conclure que $\sum u_n$ diverge ? ¦ ? Non, on ne sait rien / Oui ¦ Être plus petit que quelque chose d'infini n'apprend rien.
+| 4,10 ¦ Le plus efficace : un équivalent. $\frac{2n+1}{n^3+5}\sim\frac2{n^2}$, donc la série… ¦ ? Converge / Diverge ¦ Même nature que $\frac1{n^2}$. Il faut des termes positifs.
+~ Série-intégrale ¦ escalint
+| 0,7 ¦ Des rectangles de hauteur $1,\frac12,\frac13\dots$ et la courbe $\frac1x$ en dessous.
+| 0,7 ¦ Les rectangles dépassent. Donc $1+\frac12+\dots+\frac1n\ldots\ln(n+1)$. ¦ ? $\geq$ / $\leq$ ¦ Et $\ln$ tend vers l'infini : la série diverge. Voilà la preuve.
+| 1,7 ¦ On décale les rectangles d'un cran à gauche : ils passent sous la courbe. On obtient l'autre côté : au plus $1+\ln n$.
+| 1,7 ¦ Coincée entre les deux : $1+\frac12+\dots+\frac1n\sim\ldots$ ¦ ? $\ln n$ / $n$ / $\sqrt n$ ¦ Pour $n$ = un million, la somme ne vaut que 14 environ. Il faut $f$ **décroissante**.
+~ Réflexe ¦ cumul
+| 2,10 ¦ Tu as un terme $u_n$ compliqué. Compare-le à une puissance.
+| 2,10 ¦ $u_n=\frac{\ln n}{n^2}$. On multiplie par $n^{3/2}$ : $\frac{\ln n}{\sqrt n}\to0$. Donc à la fin, $u_n$ est plus petit que $\frac1{n^{3/2}}$. ¦ ? Ça converge / Ça diverge ¦ $\frac32>1$.
+| 1,20 ¦ $u_n=\frac1{\sqrt n}$ : $nu_n=\sqrt n\to+\infty$. Donc $u_n$ est plus grand que $\frac1n$ : ¦ ? Ça diverge / Ça converge ¦ On compare toujours à $\frac1n$ pour diverger, à $\frac1{n^a}$ avec $a>1$ pour converger.
+~ Convergence absolue ¦ cumul
+| 3,10 ¦ Des termes positifs et négatifs. On zigzague.
+| 2,10 ¦ L'idée : on met tout en positif. Si **même comme ça** la somme est finie, alors avec des compensations… ¦ ? Elle l'est encore / Elle peut exploser ¦ Les signes moins ne peuvent qu'aider.
+| 3,10 ¦ $\sum\frac{\sin n}{n^2}$ ? ¦ ? Converge / Diverge ¦ $\left|\frac{\sin n}{n^2}\right|\leq\frac1{n^2}$.
+| 3,10 ¦ La réciproque est fausse : $1-\frac12+\frac13-\dots$ converge, alors qu'en valeur absolue elle diverge.
+~ Séries alternées ¦ cumul
+| 3,2 ¦ $1-\frac12+\frac13-\frac14\dots$ : un pas en avant, un pas en arrière, de plus en plus petits.
+| 3,2 ¦ Avance. ¦ ! 1,Termes,2,30,1,>,20 ¦ Les points bleus descendent, les orange montent. Ils se referment sur la limite, $\ln2$.
+| 3,8 ¦ La limite est toujours entre deux points voisins. L'erreur est donc plus petite que… ¦ ? Le terme suivant / La somme ¦ $|R_n|\leq a_{n+1}$. C'est gratuit et précieux.
+| 3,8 ¦ Il faut vérifier que $a_n$ tend vers 0 **et**… ¦ ? Décroît / Est rationnel ¦ On l'oublie souvent.
+* Démonstration ¦ On regarde à part les sommes d'indice pair et les sommes d'indice impair. ¦ Une famille descend, l'autre monte, et l'écart entre les deux tend vers 0 : ce sont des suites adjacentes, donc même limite. ¦ La limite est coincée entre deux sommes voisines, distantes de $a_{n+1}$.
+= Série ¦ On additionne sans s'arrêter, et on regarde si le total se stabilise. ¦ $u_n$ :: le terme que l'on ajoute ¦ $S_n$ :: le total après l'étape $n$ ¦ $S$ :: la limite, si elle existe ¦ $R_n$ :: ce qu'il manque encore ¦ ex: $1+\frac12+\frac14+\dots=2$. ¦ !: Ne confonds pas « $u_n\to0$ » et « $\sum u_n$ converge ».
 @cours
 ## Convergence
 :def Série ¦ $\sum u_n$ converge si $S_n=\sum_{k\leq n}u_k$ converge. Reste $R_n=S-S_n\to0$.

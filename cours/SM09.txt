@@ -1,5 +1,33 @@
 @intro
 Une fonction convexe est un bol : une bille y trouve toujours le fond, et il n'y en a qu'un niveau. C'est pour cela que les ingénieurs, les économistes et les IA prient pour que leurs problèmes soient convexes.
+@zero
+~ Convexe ¦ secan
+| 1,-2,2.5,0 ¦ Une courbe en forme de bol. On tend une corde entre deux points : la courbe passe en dessous.
+| 1,-2,2.5,0 ¦ Un point de la corde, c'est un mélange : « $1-t$ de $x$ et $t$ de $y$ ». Avec $t=\frac12$, on est… ¦ ? Au milieu / À gauche / À droite ¦ Donc $(1-t)f(x)+tf(y)$ est la hauteur sur la **corde**.
+| 1,-2,2.5,0 ¦ Et $f((1-t)x+ty)$ est la hauteur sur la **courbe**. Convexe : courbe… ¦ ? $\leq$ corde / $\geq$ corde ¦ Toute la grosse formule dit juste ça.
+| -1,-2,2,0 ¦ Au-dessus des cordes : concave, et $-f$ est convexe.
+~ Pentes ¦ pentecx
+| 0 ¦ On fixe le point $a$, et on trace la droite vers un autre point de la courbe.
+| 0 ¦ Déplace le point vers la droite et surveille la pente. ¦ ! 0,x,-0.8,2.5,0.1,>,2 ¦ Elle ne fait que monter.
+| 2 ¦ Pour une fonction **concave**, cette pente… ¦ ? Descend / Monte aussi ¦ Tout est renversé.
+| 2 ¦ Trois points $a<b<c$ d'une courbe convexe : la pente de $a$ à $b$ est plus petite que celle de $a$ à $c$, elle-même plus petite que celle de $b$ à $c$. On dit « les trois pentes ».
+~ Jensen ¦ jens
+| 0.33 ¦ Trois points orange sur la courbe, chacun avec un poids. Leur moyenne est dans le triangle, au-dessus de la courbe.
+| 0.33 ¦ Donne plus de poids au dernier. ¦ ! 0,Poids,0.1,0.9,0.05,>,0.7 ¦ La moyenne se déplace, mais reste au-dessus.
+| 0.33 ¦ Donc $f(\text{moyenne})\ldots\text{moyenne des }f$. ¦ ? $\leq$ / $\geq$ ¦ C'est la définition de convexe, avec plus de deux points.
+| 0.33 ¦ Avec $f(x)=x^2$ et trois poids égaux : $\left(\frac{a+b+c}3\right)^2\ldots\frac{a^2+b^2+c^2}3$. ¦ ? $\leq$ / $\geq$ ¦ Essaie avec 0, 0 et 3 : $1\leq3$.
+~ Dérivable ¦ secan
+| 1,-2,2,1 ¦ Le bol, avec sa tangente. La courbe est au-dessus.
+| 1,-2,2,1 ¦ Glisse vers la droite. ¦ ! 1,Position,-2,2,0.1,>,2 ¦ La pente augmente tout le temps : $f'$ est **croissante**.
+| 1,1,2,1 ¦ $f'$ croissante se vérifie avec… ¦ ? $f''\geq0$ / $f'\geq0$ / $f\geq0$ ¦ C'est le test le plus rapide, si on peut dériver deux fois.
+| 1,1,2,1 ¦ $x\ln x$ : dérivée $\ln x+1$, dérivée seconde $\frac1x$. Sur $]0;+\infty[$ ? ¦ ? Convexe / Concave ¦ $\frac1x>0$.
+~ Inégalités de convexité ¦ inegcx
+| 0,1 ¦ $e^x$ est convexe, donc au-dessus de sa tangente en 0 : $1+x$. Une inégalité gratuite.
+| 1,1.5 ¦ $\ln(1+x)$ est concave. Elle est donc… sa tangente $y=x$. ¦ ? En dessous de / Au-dessus de ¦ $\ln(1+x)\leq x$ pour tout $x>-1$.
+| 2,0.8 ¦ $\sin$ est concave sur $[0;\frac\pi2]$ : sous sa tangente (bleue), et au-dessus de sa **corde** (verte). Va au bout. ¦ ! 1,x,0,1.5,0.05,>,1.5 ¦ La corde relie $(0;0)$ à $(\frac\pi2;1)$. Sa pente est donc $\frac2\pi$.
+| 2,0.8 ¦ Pour retrouver ces trois inégalités, tu n'as qu'à refaire… ¦ ? Un dessin / Un tableau de signes ¦ Courbe, tangente, corde : et c'est lu.
+* Récurrence ¦ On regroupe tous les points sauf le dernier en un seul point $y$. Il ne reste alors que deux points. ¦ $s$ est le poids total du paquet. $y$ est la moyenne du paquet, avec des poids qui font bien 1 au total. ¦ Deux points, $y$ et $x_{n+1}$ : c'est la définition de convexe. ¦ Dans $f(y)$ il y a $n$ points : on connaît déjà le résultat pour $n$. On remplace, et les $s$ se simplifient.
+= Convexe ¦ La courbe est toujours sous la corde qui relie deux de ses points. ¦ $t$ :: où on est sur la corde : 0 en $x$, 1 en $y$ ¦ $(1-t)x+ty$ :: un point entre $x$ et $y$ ¦ $f(\ldots)$ :: hauteur sur la courbe ¦ $(1-t)f(x)+tf(y)$ :: hauteur sur la corde ¦ ex: $x^2$ entre 0 et 2, au milieu : $1\leq2$. ¦ !: Convexe ne veut pas dire croissante.
 @cours
 ## Définition
 :def Convexe ¦ $f((1-t)x+ty)\leq(1-t)f(x)+tf(y)$ pour tous $x,y\in I$ et $t\in[0;1]$ : la courbe est sous ses cordes.

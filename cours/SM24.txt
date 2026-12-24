@@ -1,5 +1,44 @@
 @intro
 Peut-on mesurer l'**angle** entre deux fonctions ? La distance d'une courbe à l'ensemble des droites ? Oui : il suffit d'un produit scalaire. Alors Pythagore marche avec des fonctions, et la droite de tendance devient une simple projection.
+@zero
+~ Définition ¦ ombre2
+| 40,2.5 ¦ Deux flèches. On projette l'orange sur la bleue : l'ombre verte. Le produit scalaire, c'est longueur bleue × ombre.
+| 40,2.5 ¦ Écarte-les jusqu'à ce qu'il s'annule. ¦ ! 0,Angle,0,150,5,>,90 ¦ Perpendiculaires. Après, il devient négatif.
+| 40,2.5 ¦ Trois règles suffisent à le définir : linéaire de chaque côté, symétrique, et $(x|x)>0$ si $x\neq0$. Du coup, d'autres objets y ont droit. Pour des fonctions : $(f|g)=\ldots$ ¦ ? $\int_a^bfg$ / $f(g(x))$ ¦ Une somme de produits qui devient une intégrale.
+| 40,2.5 ¦ Il faut des fonctions **continues**. Pourquoi ? ¦ ? Pour que $\int f^2=0$ donne $f=0$ / Pour pouvoir dériver ¦ C'est la stricte positivité. À écrire à chaque fois.
+~ Cauchy-Schwarz ¦ ombre2
+| 40,2.5 ¦ L'ombre est toujours plus courte que la flèche. Donc $|(x|y)|\ldots\|x\|\|y\|$. ¦ ? $\leq$ / $\geq$ ¦ C'est tout Cauchy-Schwarz.
+| 40,2.5 ¦ Trouve le cas d'égalité. ¦ ! 0,Angle,0,150,5,<,0 ¦ Les deux flèches sur la même droite : **colinéaires**.
+| 40,2.5 ¦ Avec $x=(a,b,c)$ et $y=(1,1,1)$, on trouve $(a+b+c)^2\leq\ldots$ ¦ ? $3(a^2+b^2+c^2)$ / $a^2+b^2+c^2$ ¦ Une inégalité, juste en choisissant les bons vecteurs.
+~ Identités ¦ diago
+| 70 ¦ Un parallélogramme et ses deux diagonales : $x+y$ en orange, $x-y$ en vert.
+| 70 ¦ Déforme-le. ¦ ! 0,Angle,30,150,5,>,120 ¦ L'une raccourcit, l'autre s'allonge, mais la somme des carrés reste la même.
+| 90 ¦ $\|x+y\|^2=\|x\|^2+2(x|y)+\|y\|^2$. Si $x$ et $y$ sont perpendiculaires, il reste… ¦ ? Pythagore / Rien ¦ $(x|y)=0$.
+| 70 ¦ Une norme qui ne respecte pas l'égalité du parallélogramme… ¦ ? Ne vient pas d'un produit scalaire / N'est pas une norme ¦ C'est le test classique.
+~ Famille orthogonale ¦ boitev
+| 2,1.5,1.5 ¦ Trois flèches perpendiculaires deux à deux, et leur somme en orange.
+| 2,1.5,1.5 ¦ Allonge la bleue. ¦ ! 0,Longueur,1,3,0.25,>,2.5 ¦ Pythagore marche en dimension 3, et en dimension $n$.
+| 2,1.5,1.5 ¦ Peut-on obtenir la bleue en combinant la verte et la violette ? ¦ ? Non / Oui ¦ Elle est perpendiculaire aux deux. La famille est donc **libre**, automatiquement (si aucun vecteur n'est nul).
+~ Base orthonormée ¦ basorth
+| 0 ¦ Deux flèches perpendiculaires de longueur 1. Pour lire les coordonnées de l'orange, on projette. C'est tout.
+| 0 ¦ Donc la coordonnée sur $e_1$ est… ¦ ? $(x|e_1)$ / $\frac{\|x\|}2$ ¦ Aucun système à résoudre : le grand avantage d'une base orthonormée.
+| 0 ¦ Tourne la base. ¦ ! 0,Angle,0,90,5,>,60 ¦ Les coordonnées changent, mais la somme de leurs carrés reste $\|x\|^2$.
+~ Gram-Schmidt ¦ gramsc
+| 0 ¦ Deux vecteurs quelconques. On veut en faire une base orthonormée.
+| 1 ¦ D'abord, on ramène le premier à la longueur 1 : on le divise par… ¦ ? Sa norme / 2 ¦ C'est $e_1$.
+| 2 ¦ Ensuite, on enlève au second son **ombre** sur $e_1$ : $x_2-(x_2|e_1)e_1$. Ce qui reste (en vert) est… ¦ ? Perpendiculaire à e₁ / Nul ¦ On a retiré tout ce qui allait dans la direction de $e_1$.
+| 3 ¦ On ramène à la longueur 1. S'il y a un troisième vecteur, on enlève ses **deux** ombres, et ainsi de suite.
+~ Projeté ¦ planproj
+| 0 ¦ Un point $x$ au-dessus d'un plan $F$. On descend tout droit : on arrive en $p(x)$.
+| 0 ¦ La flèche de $p(x)$ à $x$ est… ¦ ? Perpendiculaire à tout le plan / Dans le plan ¦ Elle est dans $F^\perp$. Et $x$ se découpe : un morceau dans $F$, un morceau dans $F^\perp$.
+| 0 ¦ Avec une base orthonormée de $F$, on additionne les ombres : $p(x)=\sum(x|e_i)e_i$. Si la base n'est pas orthonormée, cette formule est… ¦ ? Fausse / Encore vraie ¦ D'où Gram-Schmidt, juste avant.
+~ Distance ¦ planproj
+| 1 ¦ On prend un autre point $y$ du plan. Il est plus loin de $x$.
+| 1.6 ¦ Trouve le point du plan le plus proche de $x$. ¦ ! 0,Position de y,0,2,0.1,<,0 ¦ C'est le projeté, et lui seul.
+| 1 ¦ Pourquoi ? Le triangle $x$, $p(x)$, $y$ est rectangle. Donc distance² = hauteur² + … ¦ ? un carré, positif / rien ¦ Minimal quand ce carré est nul.
+| 1 ¦ « Trouver le minimum de $\int_0^1(t^2-at-b)^2dt$ » : c'est la distance de $t^2$ à… ¦ ? L'espace des $at+b$ / 0 ¦ Un exercice classique, qui se résout avec une projection.
+* Démonstration ¦ On compare $\|x-y\|$ et $\|x-p_F(x)\|$ avec Pythagore. ¦ $x-p_F(x)$ est perpendiculaire à $F$, et $p_F(x)-y$ est dans $F$ : le triangle est rectangle. ¦ Le second terme est un carré : il vaut 0 seulement si $y=p_F(x)$.
+= Projeté ¦ Le point de $F$ juste en dessous de $x$. ¦ $F^\perp$ :: tout ce qui est perpendiculaire à $F$ ¦ $(x|e_i)$ :: la longueur de l'ombre de $x$ sur $e_i$ ¦ $\sum(x|e_i)e_i$ :: on additionne toutes les ombres ¦ ex: Sur le plan $xOy$, le projeté de $(1,2,5)$ est $(1,2,0)$. ¦ !: Les $e_i$ doivent former une base **orthonormée** de $F$.
 @cours
 ## Produit scalaire
 :def Définition ¦ Forme bilinéaire, symétrique, définie positive. Exemples : $\sum x_iy_i$ ; $\int_a^bfg$ sur les fonctions continues ; $\text{tr}(A^TB)$.

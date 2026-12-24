@@ -1,5 +1,32 @@
 @intro
 Une facture par client et par mois : on peut additionner ligne par ligne ou colonne par colonne, le total est le même. Avec une infinité de cases, attention : parfois les deux totaux diffèrent. Il faut une condition, la **sommabilité**.
+@zero
+~ Définition ¦ famsig
+| 0,0 ¦ Une infinité de nombres positifs, en vrac dans un tableau. Comment les additionner, sans choisir d'ordre ?
+| 0,0 ¦ On prend des poignées **finies**, de plus en plus grosses. Le total est la borne supérieure. Des nombres positifs, ça ne se compense pas, donc l'ordre… ¦ ? Ne compte pas / Compte beaucoup ¦ On ne fait que monter.
+| 0,0 ¦ Le total peut valoir $+\infty$, et c'est permis. S'il est fini, on dit que la famille est… ¦ ? Sommable / Convergente ¦ Avec des positifs, on a donc toujours le droit d'écrire la somme.
+~ Paquets ¦ famsig
+| 1,0 ¦ On range par lignes. Première ligne : $1+\frac12+\frac14+\dots=2$.
+| 1,0 ¦ Ajoute les lignes. ¦ ! 1,Lignes,0,4,1,>,4 ¦ $2+1+\frac12+\dots=4$. Tout le tableau y passe.
+| 3,2 ¦ On peut aussi faire des paquets en diagonale. Diagonale $n$ : $n+1$ termes égaux à $\frac1{2^n}$. Le total sera… ¦ ? 4 aussi / Différent ¦ On en déduit $\sum\frac{n+1}{2^n}=4$, sans effort.
+~ Fubini positif ¦ famsig
+| 1,1 ¦ Par lignes d'abord…
+| 2,1 ¦ … ou par colonnes d'abord. Avec des nombres **positifs**, les deux totaux sont… ¦ ? Égaux, même si c'est infini / Égaux seulement si c'est fini ¦ Toujours. Aucune condition à vérifier.
+| 2,1 ¦ Le réflexe : une double somme difficile dans un sens est souvent facile dans l'autre.
+~ Définition#2 ¦ piegef
+| 0 ¦ Maintenant avec des signes. Un 1 sur la diagonale, et $-1$ juste à côté.
+| 1 ¦ Par lignes : $1-1=0$ à chaque fois. Total : 0.
+| 2 ¦ Par colonnes : la première donne 1, les autres 0. Total : ¦ ? 1 / 0 ¦ Deux ordres, deux résultats ! L'addition infinie avec des signes est dangereuse.
+| 0 ¦ La protection : exiger que $\sum|u_i|$ soit **finie**. Ici, $\sum|u_i|$ vaut… ¦ ? $+\infty$ / 0 / 1 ¦ Pas sommable, donc aucun droit. Si c'est fini, tout redevient permis.
+~ La démarche ¦ tabl
+| 14,1 ¦ Une somme avec des signes, et tu veux la réordonner.
+| 14,3 ¦ **Étape 1** : on met des valeurs absolues. Là, tout est positif, donc on calcule sans rien demander.
+| 14,5 ¦ **Étape 2** : c'est fini ? Alors on refait le même calcul sans les valeurs absolues. Et si on trouve $+\infty$ à l'étape 1 ? ¦ ? On n'a pas le droit / On continue ¦ Cette rédaction en deux temps est exactement ce qu'attend le correcteur.
+~ Produit de Cauchy ¦ famsig
+| 0,0 ¦ $\left(\sum a_n\right)\left(\sum b_n\right)$ : on développe. Chaque $a_i$ rencontre chaque $b_j$ : tout un tableau.
+| 3,0 ¦ On range par diagonales : $i+j=n$. Avance. ¦ ! 1,Diagonale,0,4,1,>,3 ¦ Sur la diagonale $n$ : $a_0b_n+a_1b_{n-1}+\dots+a_nb_0$.
+| 3,3 ¦ C'est comme multiplier deux polynômes : on regroupe les termes de même… ¦ ? Degré / Signe ¦ Avec $e^z$ et $e^{z'}$, la diagonale $n$ donne le binôme, donc $\frac{(z+z')^n}{n!}$.
+| 3,3 ¦ Les deux séries doivent converger… ¦ ? Absolument / Vers 0 ¦ Sinon, on n'a pas le droit de ranger.
 @cours
 ## Positifs
 :def Définition ¦ $\sum_{i\in I}u_i\in[0;+\infty]$ : borne supérieure des sommes finies. Sommable si finie. Aucune question d'ordre.

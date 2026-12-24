@@ -1,5 +1,41 @@
 @intro
 Un seul nombre dit si un système a une solution unique, si des vecteurs forment une base, et par combien une transformation multiplie les volumes. Ce nombre est le **déterminant**, et sa définition cachée est une histoire de mélanges de cartes.
+@zero
+~ $S_n$ ¦ permut
+| 0,0 ¦ Cinq personnes changent de place. 1 va en 2, 2 va en 3, 3 va en 1 : elles tournent en rond. Et 4 et 5 échangent.
+| 0,0 ¦ Chaque couleur est un **cycle**. Toute permutation se découpe ainsi. Combien de permutations de 5 personnes ? ¦ ? 120 / 25 / 10 ¦ $5!=5\times4\times3\times2\times1$.
+| 1,0 ¦ Le cycle le plus simple échange deux personnes : c'est une **transposition**. Toutes les permutations se fabriquent avec elles.
+| 0,0 ¦ Si on répète cette permutation, quand tout le monde est-il rentré chez soi ? ¦ ? Après 6 fois / Après 5 fois / Après 3 fois ¦ Le cycle de 3 et le cycle de 2 doivent finir ensemble : PPCM de 3 et 2.
+~ Signature ¦ permut
+| 1,1 ¦ On compte les **croisements**. Ici un seul : la signature vaut $-1$.
+| 0,1 ¦ Ici il y en a 3, nombre impair : $-1$. Un nombre pair donne… ¦ ? $+1$ / $-1$ / $0$ ¦ La signature dit juste pair ou impair.
+| 2,1 ¦ Un cycle de 5 personnes : $(-1)^{5-1}=\ldots$ ¦ ? $+1$ / $-1$ ¦ Compte les croisements : 4. Un cycle de longueur $p$ est fait de $p-1$ échanges.
+| 2,1 ¦ Et quand on enchaîne deux permutations, les signatures se multiplient. C'est donc un morphisme.
+~ Formule ¦ sarrus
+| 0 ¦ Un tableau $3\times3$. On choisit 3 cases : une par ligne et une par colonne. On les multiplie.
+| 0 ¦ Passe en revue tous les choix. ¦ ! 0,Terme,0,5,1,>,5 ¦ Il y en a $3!=6$. En bleu ceux qui comptent en $+$, en orange en $-$ : c'est la signature.
+| 4 ¦ On additionne les six : $\det=5+16+0-0-30-0=\ldots$ ¦ ? $-9$ / $51$ / $9$ ¦ Le déterminant est ce total.
+| 4 ¦ Pour une matrice $10\times10$, il y a $10!$ termes, plus de trois millions. On ne calcule donc jamais comme ça : la formule sert à **prouver**.
+~ Règles ¦ deforme
+| 1.5,0.5,0,1 ¦ Le déterminant, c'est de combien les aires sont multipliées. Ici, 1,5.
+| 1.5,0.5,0,1 ¦ On enchaîne deux transformations : aires × 2, puis × 3. Au total… ¦ ? × 6 / × 5 ¦ $\det(AB)=\det A\det B$.
+| 2,0,0,2 ¦ On double **tout** dans le plan : l'aire est multipliée par… ¦ ? 4 / 2 ¦ $\det(\lambda A)=\lambda^n\det A$, et pas $\lambda\det A$. Le piège du chapitre.
+| 1,2,0.5,1 ¦ Déterminant nul : tout est écrasé, on ne peut pas revenir. Donc $A$ est inversible si et seulement si $\det A\neq0$.
+~ Calculer ¦ parall
+| 0,1 ¦ Un parallélogramme. Le déterminant de $(u,v)$, c'est son aire.
+| 0,1 ¦ Ajoute du $u$ à $v$ : le haut glisse. ¦ ! 0,Combien de u,-0.4,1,0.1,>,0.8 ¦ Même base, même hauteur : l'aire n'a pas changé. C'est l'opération qu'on fait sans arrêt.
+| 0,1.5 ¦ Si on multiplie **une** colonne par 1,5, l'aire est… ¦ ? × 1,5 / × 2,25 ¦ Une seule direction s'allonge.
+| 0,1 ¦ Le but est d'arriver à une matrice triangulaire : on multiplie alors la diagonale. Et si on échange deux colonnes ? ¦ ? Le signe change / Rien ne change ¦ On retourne la feuille : l'aire devient négative.
+~ Vandermonde ¦ vander
+| 1.5 ¦ Trois nombres sur une droite. Le déterminant de Vandermonde multiplie **tous les écarts** entre eux.
+| 1.5 ¦ Amène $x_2$ sur $x_1$. ¦ ! 0,Position de x₂,0,4.5,0.5,<,0 ¦ Il s'annule : deux nombres égaux, donc deux lignes égales.
+| 1.5 ¦ Donc il est non nul exactement quand les nombres sont… ¦ ? Tous différents / Tous positifs ¦ C'est lui qui prouve l'unicité dans Lagrange.
+| 1.5 ¦ Avec 4 nombres, combien d'écarts ? ¦ ? 6 / 4 / 3 ¦ Autant que de paires : $\binom42$.
+~ Comatrice ¦ mats
+| 13 ¦ On multiplie $A$ par la transposée de sa comatrice. Le résultat est magnifique : le déterminant sur toute la diagonale.
+| 13 ¦ Donc $A^{-1}=\frac1{\det A}\text{Com}(A)^T$. En $2\times2$ : on échange la diagonale, et on change le signe des deux autres.
+| 13 ¦ Pour une $4\times4$, il faut 16 déterminants $3\times3$. Pour calculer un inverse, on préfère donc… ¦ ? Le pivot / La comatrice ¦ Elle sert surtout à prouver des choses : par exemple que l'inverse a des coefficients entiers si $\det A=\pm1$.
+= Formule ¦ On choisit une case par ligne et par colonne, on multiplie, on met un signe, on additionne tous les choix. ¦ $\sigma$ :: une permutation, c'est-à-dire un choix de cases ¦ $\varepsilon(\sigma)$ :: son signe, $+1$ ou $-1$ ¦ $\prod_ia_{\sigma(i),i}$ :: le produit des cases choisies ¦ ex: En $2\times2$, deux choix : $ad$ et $-bc$. ¦ !: En pratique, on fait un pivot.
 @cours
 ## Permutations
 :prop $S_n$ ¦ $n!$ éléments. Toute permutation est produit de cycles à supports disjoints (unique), et produit de transpositions.

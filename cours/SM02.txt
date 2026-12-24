@@ -1,5 +1,59 @@
 @intro
 Les étudiants qui réussissent en prépa ne sont pas forcément les plus brillants : ce sont ceux qui calculent sans trembler. Sommes, binômes, trigo : à la fin de ce chapitre, tes mains doivent savoir avant ta tête.
+@zero
+~ À connaître ¦ gnomon
+| 3 ¦ $1^3+2^3+3^3$ : un petit cube, puis deux carrés de 2 sur 2, puis trois carrés de 3 sur 3. On les pose en équerre.
+| 3 ¦ Tout forme un grand carré, de côté $1+2+3$. Donc la somme vaut… ¦ ? $6^2=36$ / $3^3=27$ / $14$ ¦ Vérifie : $1+8+27=36$.
+| 3 ¦ Va jusqu'à 5. ¦ ! 0,n,1,5,1,>,5 ¦ Toujours un carré, de côté $1+2+\dots+n=\frac{n(n+1)}2$.
+| 5 ¦ D'où $\sum k^3=\left(\frac{n(n+1)}2\right)^2$ : c'est la somme des entiers, au carré. Une formule de moins à retenir.
+| 5 ¦ Et pour une suite géométrique, $1+2+4+8+16$ ? ¦ ? $2^5-1$ / $2^4$ / $2^5+1$ ¦ $\frac{1-q^{n+1}}{1-q}$ avec $q=2$ et $n=4$ : $31$.
+~ Télescopage ¦ teles
+| 5,0 ¦ $\frac1{k(k+1)}$, c'est aussi $\frac1k-\frac1{k+1}$. On écrit tous les termes à la suite.
+| 5,0 ¦ $-\frac12$ est suivi de $+\frac12$. Il se passe quoi ? ¦ ? Ils s'annulent / Ils s'ajoutent ¦ Et pareil pour chaque paire de voisins.
+| 5,1 ¦ Tout s'efface, sauf le **premier** et le **dernier**. Comme une longue-vue qui se replie.
+| 5,1 ¦ Mets 8 termes. ¦ ! 0,n,2,8,1,>,8 ¦ Il reste $1-\frac1{n+1}$, et ça s'approche de 1.
+~ Sommes doubles ¦ triij
+| 0,3 ¦ On veut additionner toutes les cases du triangle, celles où $i\leq j$. On peut commencer par les **colonnes**.
+| 0,3 ¦ Dans la colonne $j=3$, $i$ va… ¦ ? De 1 à 3 / De 3 à 5 / De 1 à 5 ¦ Il s'arrête quand il atteint $j$.
+| 1,3 ¦ Ou bien par les **lignes**. Dans la ligne $i=3$, $j$ va… ¦ ? De 3 à 5 / De 1 à 3 ¦ Il part de $i$.
+| 1,3 ¦ C'est le même tas de cases, donc la même somme. Fais toujours ce petit dessin avant d'échanger deux sommes.
+~ Deux formules ¦ triangleP
+| 4,2,0 ¦ Pour développer $(a+b)^4$, les coefficients sont dans la ligne 4 : 1, 4, 6, 4, 1.
+| 4,2,0 ¦ Le 6 est devant… ¦ ? $a^2b^2$ / $a^4b^2$ / $a^3b$ ¦ Les puissances font toujours 4 au total.
+| 4,2,1 ¦ Chaque nombre est la somme des deux au-dessus : pratique si tu as un doute.
+| 4,2,0 ¦ L'autre formule, à connaître dans les deux sens : $a^3-b^3=(a-b)(a^2+ab+b^2)$. Pour $a^n-b^n$, le premier facteur est… ¦ ? $a-b$ / $a+b$ ¦ C'est logique : si $a=b$, tout vaut 0.
+~ Valeur absolue ¦ detour
+| 3,1.5 ¦ On marche de $x$, puis de $y$, dans le même sens. On arrive à $|x|+|y|$ du départ.
+| 3,1.5 ¦ Fais reculer $y$ jusqu'à $-2$. ¦ ! 1,y,-3,2,0.5,<,-2 ¦ On revient sur ses pas : on finit **plus près** du départ.
+| 3,-2 ¦ Donc $|x+y|\ldots|x|+|y|$. ¦ ? $\leq$ / $\geq$ / $=$ ¦ Il y a égalité si on marche toujours dans le même sens.
+| 3,-2 ¦ Et au pire, on recule complètement : il reste $3-2=1$. Donc $|x+y|\geq\big||x|-|y|\big|$.
+~ Partie entière ¦ entier1
+| 2.3 ¦ $\lfloor x\rfloor$ est la marche sur laquelle on est : le plus grand entier **en dessous** (ou égal).
+| 2.3 ¦ Va en $-0{,}5$. ¦ ! 0,x,-1.5,3.4,0.1,<,-0.5 ¦ On tombe sur $-1$, pas sur 0. On descend toujours.
+| -1.5 ¦ $\lfloor-1{,}5\rfloor$ ? ¦ ? $-2$ / $-1$ ¦ $-2$ est l'entier juste en dessous.
+| 2.3 ¦ La phrase à écrire en exercice est toujours celle-ci : $\lfloor x\rfloor\leq x<\lfloor x\rfloor+1$.
+~ Majorer un quotient ¦ quotb
+| 4,2 ¦ Une fraction : 4 divisé par 2.
+| 4,2 ¦ Agrandis le haut jusqu'à 6. ¦ ! 0,Haut,3,7,0.5,>,6 ¦ Plus grand en haut : la fraction monte.
+| 6,2 ¦ On veut la fraction la plus grande possible. En bas, il faut mettre le nombre… ¦ ? Le plus petit / Le plus grand ¦ On partage en moins de parts, donc chaque part est plus grosse.
+| 6,1 ¦ Exemple : $\frac{\cos x+3}{2+\sin x}$. En haut, au plus 4. En bas, au moins 1. Donc c'est au plus 4.
+~ Formules ¦ deuxang
+| 30,45 ¦ On tourne de $a=30°$, puis encore de $b=45°$. $\cos(a+b)$ est la position horizontale du point.
+| 30,45 ¦ Est-ce que $\cos(a+b)=\cos a+\cos b$ ? Regarde le nombre en bas, et pense que $\cos30°\approx0{,}87$. ¦ ? Non / Oui ¦ La somme ferait plus de 1, et un cosinus ne dépasse jamais 1.
+| 30,45 ¦ La vraie formule : $\cos(a+b)=\cos a\cos b-\sin a\sin b$. « Cos cos, sin sin, et le signe change ».
+| 30,30 ¦ Avec $a=b$, on trouve $\cos2a$. Et comme $\cos^2+\sin^2=1$ : ¦ ? $\cos2a=2\cos^2a-1$ / $\cos2a=2\cos a$ ¦ Avec cette formule, tout s'écrit ensuite avec $t=\tan\frac x2$.
+~ $a\cos x+b\sin x$ ¦ phase
+| 3,2 ¦ Deux vagues de même longueur : $3\cos x$ en bleu et $2\sin x$ en orange. Leur somme est… ¦ ? Encore une vague / Un gribouillis ¦ Une seule vague, plus haute et décalée.
+| 3,4 ¦ Avec 3 et 4, elle monte jusqu'à… ¦ ? 5 / 7 / 12 ¦ $\sqrt{3^2+4^2}=5$. Comme dans un triangle rectangle.
+| 3,4 ¦ C'est pour ça qu'on met $\sqrt{a^2+b^2}$ en facteur : il reste $5\cos(x-\varphi)$, avec $\varphi$ le décalage.
+| 3,4 ¦ L'équation $3\cos x+4\sin x=6$ a donc combien de solutions ? ¦ ? Aucune / Une infinité ¦ La vague ne dépasse jamais 5.
+~ Pivot ¦ tabl
+| 0,2 ¦ Trois inconnues, et trois équations. On s'occupe d'abord de $x$ : on veut le faire **disparaître** sous la première ligne.
+| 0,3 ¦ La ligne 2 contient $2x$. On enlève combien de fois la ligne 1 ? ¦ ? 2 fois / 1 fois / 3 fois ¦ $2x-2x=0$. On note $L_2\leftarrow L_2-2L_1$.
+| 0,4 ¦ Il reste $y-z=-1$. Plus de $x$.
+| 0,6 ¦ Même jeu avec les autres lignes. Le système devient un escalier.
+| 0,8 ¦ La dernière ligne donne $z$ tout seul. Puis on remonte. Avec $z=3$ et $y-z=-1$, on a $y=\ldots$ ¦ ? 2 / 4 / $-4$ ¦ Et enfin $x=6-2-3=1$. On descend pour simplifier, on remonte pour trouver.
+= À connaître ¦ Quatre sommes que tu dois sortir sans réfléchir. ¦ $\sum k$ :: les entiers de 1 à $n$ ¦ $\sum k^2$ :: leurs carrés ¦ $\sum k^3$ :: leurs cubes ¦ $\sum q^k$ :: une suite géométrique, qui commence à 1 ¦ ex: Avec $n=3$ : $6$, $14$, $36$. ¦ !: Pour vérifier une formule oubliée, essaie-la avec $n=1$ et $n=2$.
 @cours
 ## Sommes et produits
 :prop À connaître ¦ $\sum_{k=1}^nk=\frac{n(n+1)}2$, $\sum k^2=\frac{n(n+1)(2n+1)}6$, $\sum k^3=\left(\frac{n(n+1)}2\right)^2$, $\sum_{k=0}^nq^k=\frac{1-q^{n+1}}{1-q}$ ($q\neq1$).

@@ -1,5 +1,34 @@
 @intro
 Combien de grilles de loto ? De mots de passe ? De façons de distribuer des cadeaux ? Dénombrer n'exige presque aucun théorème, mais une discipline de fer : dire **exactement** ce qu'on compte, une fois et une seule.
+@zero
+~ Bijection ¦ codage
+| 0 ¦ Combien y a-t-il de parties de $\{a,b,c\}$ ? On écrit pour chacune un code : 1 si on prend l'élément, 0 sinon.
+| 0 ¦ Parcours la liste. ¦ ! 0,Partie,0,7,1,>,7 ¦ À chaque partie son code, à chaque code sa partie : une **bijection**.
+| 5 ¦ Or les codes, c'est facile à compter : 2 choix, trois fois. Donc… ¦ ? $2^3=8$ parties / $3^2=9$ parties / 6 parties ¦ Pour $n$ éléments : $2^n$.
+| 5 ¦ Compter, c'est presque toujours trouver le bon **codage**.
+~ Bergers ¦ moutons
+| 4 ¦ Un berger compte 16 pattes. Combien de moutons ? Il divise par 4.
+| 4 ¦ Ça marche parce que chaque mouton a exactement… ¦ ? Le même nombre de pattes / Une tête ¦ Si un mouton a 3 pattes, tout s'écroule.
+| 3 ¦ On assoit 5 personnes autour d'une table ronde. Il y a $5!$ façons de les nommer, et chaque table tournée donne la même : 5 fois. ¦ ? $\frac{5!}5=24$ / $5!=120$ / $5!-5$ ¦ On compte trop, mais régulièrement trop, puis on divise.
+~ Réunion ¦ venn2
+| 2,3,1 ¦ $A$ a 5 éléments, $B$ en a 3. Et ensemble ?
+| 2,3,1 ¦ $5+3=8$, mais on voit 6 points. Pourquoi ? ¦ ? Les verts sont comptés deux fois / Il en manque ¦ On les retire une fois.
+| 2,3,1 ¦ Vide le milieu. ¦ ! 0,Communs,0,3,1,<,0 ¦ Là seulement, on additionne tout simplement. On dit que les ensembles sont disjoints.
+| 1,3,1 ¦ Et le **produit** : 3 entrées et 4 plats, ça fait… ¦ ? 12 menus / 7 menus ¦ « Et puis » : on multiplie. « Ou bien » : on additionne.
+~ Nombre d'applications ¦ choixp
+| 3,5,0 ¦ Trois élèves choisissent chacun un dessert parmi 5. Chacun a 5 choix : $5^3$.
+| 3,5,1 ¦ Et si deux élèves ne peuvent pas prendre le même ? ¦ ? $5\times4\times3$ / $5^3$ / $\binom53$ ¦ C'est une **injection** : le choix baisse d'un cran à chaque fois.
+| 5,5,1 ¦ Avec 5 élèves et 5 desserts, tout est pris : une bijection, $5!=120$. Et avec 6 élèves ? ¦ ? 0 façon / 720 façons ¦ Le dernier n'a plus aucun choix.
+| 3,5,1 ¦ Le mot « $p\to n$ » se retient ainsi : **$n^p$**, où $n$ est le nombre de choix et $p$ le nombre de… ¦ ? Fois où l'on choisit / Desserts ¦ L'exposant compte les choix successifs.
+~ Combinaisons ¦ triangleP
+| 5,2,0 ¦ $\binom52=10$ : le nombre d'équipes de 2 parmi 5. L'ordre ne compte pas.
+| 5,2,1 ¦ Pascal : soit je prends Léa et il en reste 1 à choisir parmi 4, soit je ne la prends pas, et il en reste… ¦ ? 2 parmi 4 / 1 parmi 5 ¦ $\binom41+\binom42=4+6$.
+| 5,2,0 ¦ Vandermonde, même idée : 3 filles et 2 garçons, on en choisit 2. On compte selon le nombre de filles : $\binom30\binom22+\binom31\binom21+\binom32\binom20=\ldots$ ¦ ? 10 / 9 / 12 ¦ $1+6+3$. C'est bien $\binom52$.
+| 5,2,0 ¦ Et la formule utile $k\binom nk=n\binom{n-1}{k-1}$ : choisir une équipe avec son capitaine, ou choisir d'abord le… ¦ ? Capitaine / Gardien ¦ Deux façons de compter la même chose.
+~ Double comptage ¦ complet
+| 5 ¦ 5 personnes se serrent toutes la main. Combien de poignées ?
+| 5 ¦ Chacun en serre 4, donc $5\times4=20$. Mais chaque poignée a été comptée… ¦ ? Deux fois / Une fois / Cinq fois ¦ Donc 10.
+| 5 ¦ Autre façon : le premier serre 4 mains, le suivant 3 nouvelles, puis 2, puis 1. Donc $1+2+3+4=\ldots$ ¦ ? $\frac{4\times5}2$ / $4^2$ ¦ On vient de **prouver** une formule, sans calcul, en comptant deux fois la même chose.
 @cours
 ## Principes
 :prop Bijection ¦ Deux ensembles finis en bijection ont le même cardinal. Compter, c'est souvent trouver un codage.

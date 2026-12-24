@@ -1,5 +1,48 @@
 @intro
 Une loterie rapporte en moyenne $2$ € pour un billet à $3$ €. Voilà pour l'espérance. Mais elle ne dit pas si tu gagneras $2$ € à coup sûr ou un million une fois sur un million. Pour cela, il y a la variance.
+@zero
+~ Définition ¦ pesee
+| 1 ¦ On empile un bloc par chance d'obtenir chaque valeur. L'espérance est le **point d'équilibre**.
+| 1 ¦ Ajoute des blocs sur la valeur 6. ¦ ! 0,Blocs sur 6,0,6,1,>,5 ¦ L'équilibre se déplace vers eux : une valeur extrême tire fort.
+| 1 ¦ On joue : je gagne 10 € avec une chance sur 5, et sinon je perds 3 €. En moyenne ? ¦ ? $-0{,}40$ € / $+3{,}50$ € / $+10$ € ¦ $10\times0{,}2-3\times0{,}8$.
+| 1 ¦ **Linéaire** : $E(X+Y)=E(X)+E(Y)$. Faut-il l'indépendance ? ¦ ? Non, jamais / Oui ¦ C'est ce qui rend l'espérance si pratique.
+~ Transfert ¦ tabl
+| 13,2 ¦ $X$ vaut $-1$, 0 ou 1, avec la même chance.
+| 13,3 ¦ On veut $E(X^2)$. On remplace chaque valeur par son carré, et on garde les **mêmes** probabilités.
+| 13,4 ¦ $E(X^2)=\frac23$. On n'a pas eu besoin de chercher la loi de $X^2$.
+| 13,5 ¦ Et $E(X)^2$ ? ¦ ? 0 / $\frac23$ ¦ $E(X)=0$. Donc $E(X^2)\neq E(X)^2$ : l'écart entre les deux, c'est justement la variance.
+~ Produit ¦ couple
+| 0,1 ¦ $X$ et $Y$ valent 0 ou 1. Le produit $XY$ vaut 1 seulement dans la case en bas à droite.
+| 0,1 ¦ Crée un lien entre les deux. ¦ ! 0,Lien,-0.25,0.25,0.05,>,0.2 ¦ $E(XY)$ s'éloigne de $E(X)E(Y)$.
+| 0,1 ¦ L'égalité $E(XY)=E(X)E(Y)$ demande donc… ¦ ? L'indépendance / Rien du tout ¦ Pour la somme, toujours. Pour le produit, attention.
+~ Indicatrices ¦ fixes
+| 0 ¦ Trois personnes reprennent leur chapeau au hasard. Six cas. Combien, en moyenne, retrouvent le leur ?
+| 1 ¦ En comptant tout : 6 bons chapeaux pour 6 cas, donc 1 en moyenne. Mais avec 100 personnes, on ne peut plus faire de liste.
+| 1 ¦ L'astuce : une variable par personne, qui vaut 1 si elle a son chapeau, 0 sinon. Son espérance, avec 100 personnes ? ¦ ? $\frac1{100}$ / $\frac12$ / $1$ ¦ $E(\mathbf1_A)=P(A)$.
+| 1 ¦ On additionne les 100 : la moyenne est encore… ¦ ? 1 / 100 / 50 ¦ $100\times\frac1{100}$. Les variables ne sont pas indépendantes, et on s'en moque.
+~ Formules ¦ etale
+| 1,0 ¦ $X$ en bleu. En orange, $aX+b$.
+| 1,3 ¦ On ajoute 3 : tout se décale. La variance… ¦ ? Ne change pas / Augmente de 3 ¦ Les points sont aussi dispersés qu'avant.
+| 1,0 ¦ Multiplie par 3. ¦ ! 0,a,-3,4,0.5,>,3 ¦ La largeur est multipliée par 3, la variance par $3^2=9$.
+| -2,0 ¦ $V(-2X)=\ldots$ ¦ ? $4V(X)$ / $-2V(X)$ / $2V(X)$ ¦ Une variance n'est jamais négative.
+| 1,0 ¦ À retenir pour la binomiale : espérance $np$, variance $npq$. Pour 100 lancers d'une pièce, variance 25, donc écart-type… ¦ ? 5 / 25 / 50 ¦ On s'attend à $50\pm5$ piles environ.
+~ Covariance ¦ nuage
+| 0.8,0 ¦ Chaque point est un couple $(X,Y)$. Quand $X$ est grand, $Y$ aussi : la covariance est positive.
+| 0.8,0 ¦ Renverse la tendance. ¦ ! 0,Tendance,-0.9,0.9,0.1,<,-0.7 ¦ Covariance négative : l'un monte quand l'autre descend.
+| 0,0 ¦ Variables indépendantes : aucune tendance, covariance nulle. Alors $V(X+Y)=\ldots$ ¦ ? $V(X)+V(Y)$ / $V(X)V(Y)$ ¦ Le terme $2\text{Cov}$ disparaît.
+| 0,1 ¦ Et là ? La covariance est nulle aussi. $X$ et $Y$ sont-elles indépendantes ? ¦ ? Non / Oui ¦ $Y$ est presque $X^2$ : si tu connais $X$, tu devines $Y$. La covariance ne voit que les tendances **droites**.
+~ Markov ¦ markoin
+| 3 ¦ Une variable positive, de moyenne environ 2. Quelle chance de dépasser 3 ? Exactement : la partie orange.
+| 3 ¦ Pousse la barre. ¦ ! 0,Barre a,2,7,1,>,6 ¦ Markov donne toujours un plafond, souvent bien trop haut. Mais il ne demande presque rien.
+| 3 ¦ Dans une classe, la moyenne d'argent de poche est 10 €. Quelle part, au plus, peut avoir 50 € ou plus ? ¦ ? $\frac15$ / $\frac12$ / On ne peut rien dire ¦ $\frac{10}{50}$. S'ils étaient plus nombreux, la moyenne serait déjà dépassée.
+| 3 ¦ Il faut $X\geq0$. Pourquoi ? ¦ ? Des dettes pourraient compenser / Pour avoir une moyenne ¦ Avec des valeurs négatives, l'argument de la moyenne tombe.
+~ Bienaymé-Tchebychev ¦ tcheb
+| 1.5 ¦ Cette fois, on veut la chance d'être **loin de la moyenne**, d'un côté ou de l'autre : les deux bouts orange.
+| 1.5 ¦ Éloigne-toi à 3 écarts-types. ¦ ! 0,Écarts-types,1.2,3.5,0.1,>,3 ¦ Au plus $\frac19$, quelle que soit la loi.
+| 2 ¦ C'est Markov, appliqué à… ¦ ? $(X-E(X))^2$ / $X-E(X)$ ¦ Il fallait une variable positive : un carré.
+| 2 ¦ Pour une moyenne de $n$ lancers, la variance est divisée par $n$. Donc la chance d'être loin tend vers… ¦ ? 0 / 1 ¦ Voilà la loi des grands nombres.
+* Démonstration ¦ On remplace $X$ par quelque chose de plus petit, facile à calculer. ¦ Si $X\geq a$, on garde seulement $a$. Sinon, on garde 0. On a toujours perdu quelque chose, car $X$ est positive. ¦ La moyenne de cette petite variable est $a\times P(X\geq a)$. Elle est plus petite que $E(X)$. On divise par $a$.
+= Covariance ¦ Elle mesure si $X$ et $Y$ montent ensemble. ¦ $E(XY)$ :: la moyenne du produit ¦ $E(X)E(Y)$ :: le produit des moyennes ¦ $>0$ :: ils varient dans le même sens ¦ ex: $\text{Cov}(X,X)=V(X)$. ¦ !: Covariance nulle ne veut pas dire indépendantes.
 @cours
 ## Espérance
 :def Définition ¦ $E(X)=\sum_xxP(X=x)$. Linéaire, croissante.

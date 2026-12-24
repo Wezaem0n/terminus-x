@@ -1,5 +1,47 @@
 @intro
 Multiplier par $2\text e^{i\pi/3}$, c'est agrandir deux fois et tourner de $60°$. Une fois qu'on **voit** cela, les complexes cessent d'être un calcul et deviennent un outil de géométrie, d'électricité et d'ondes.
+@zero
+~ Module ¦ losange
+| 60,20,1 ¦ Deux flèches de longueur 1. On les met bout à bout : on arrive en orange, à $z+z'$.
+| 60,20,1 ¦ Écarte-les jusqu'à $140°$. ¦ ! 0,Angle,20,180,5,>,140 ¦ Plus les flèches s'opposent, plus la somme est courte.
+| 20,20,1 ¦ La somme mesure exactement $1+1$ quand les flèches… ¦ ? Pointent dans la même direction / Sont perpendiculaires / Sont opposées ¦ C'est le cas d'égalité : $\frac z{z'}$ est un réel positif.
+| 20,20,1 ¦ Et le réflexe pour calculer : $|z|^2=z\bar z$. Avec un carré, on n'a plus de racine à traîner.
+~ Angle moitié ¦ losange
+| 80,20,0 ¦ $e^{ia}+e^{ib}$ : deux flèches de longueur 1, aux angles $80°$ et $20°$. Leur somme est la diagonale du losange.
+| 80,20,0 ¦ Vers quel angle pointe la diagonale ? ¦ ? 50° / 100° / 60° ¦ Pile au milieu : $\frac{80+20}2$.
+| 80,20,0 ¦ Donc la somme a la direction $e^{i\frac{a+b}2}$. On met cet angle moitié en facteur, et il reste un cosinus : la longueur.
+| 100,20,0 ¦ Pour $1+e^{ix}$, l'angle moitié est… ¦ ? $x/2$ / $x$ / $2x$ ¦ $1=e^{i0}$. On trouve $2\cos\frac x2\,e^{ix/2}$.
+~ Linéariser, délinéariser ¦ linea
+| 0 ¦ En gris, $\cos x$. En bleu, $\cos^2x$. Elle reste au-dessus de 0 et oscille deux fois plus vite.
+| 0 ¦ Transforme jusqu'au bout. ¦ ! 0,Étape,0,1,0.05,>,1 ¦ On obtient exactement la même courbe avec $\frac12+\frac12\cos2x$ : plus aucun carré !
+| 1 ¦ C'est ça, **linéariser**. On remplace $\cos x$ par $\frac{e^{ix}+e^{-ix}}2$ et on développe. À quoi ça sert surtout ? ¦ ? À intégrer / À dériver ¦ $\cos2x$ s'intègre de tête, $\cos^2x$ non.
+| 1 ¦ Dans l'autre sens, on veut $\cos3x$ avec des puissances de $\cos x$ : on développe $(\cos x+i\sin x)^3$, c'est Moivre, et on garde la partie réelle.
+~ Racines carrées ¦ raccar
+| 2,80 ¦ En bleu, $z$. En orange, ses deux racines carrées. On partage l'angle en deux, et on prend la racine de la longueur.
+| 2,80 ¦ Pourquoi l'angle en deux ? Parce qu'en élevant au carré, l'angle… ¦ ? Double / Reste le même / Est mis au carré ¦ $\left(e^{i\theta}\right)^2=e^{2i\theta}$.
+| 2,80 ¦ Mets $z$ à $180°$ : un réel négatif. ¦ ! 1,Angle,0,180,5,>,180 ¦ Ses racines sont à $\pm90°$ : c'est $\pm i\sqrt2$.
+| 2,120 ¦ Sans l'angle, on cherche $x+iy$ : $x^2-y^2=a$, $2xy=b$. L'astuce est d'ajouter $x^2+y^2=|z|$. ¦ ? On trouve x² et y² tout de suite / Il faut résoudre un degré 4 ¦ On additionne deux lignes : $2x^2=a+|z|$.
+~ Second degré ¦ tabl
+| 1,1 ¦ Une équation du second degré, avec des coefficients complexes.
+| 1,2 ¦ On calcule $\Delta$ comme d'habitude. $8i$, est-ce positif ou négatif ? ¦ ? Ça n'a pas de sens / Positif / Négatif ¦ Un complexe n'a pas de signe. Interdit d'écrire $\sqrt\Delta$.
+| 1,4 ¦ On cherche plutôt un nombre $\delta$ dont le carré vaut $\Delta$. Vérifie : $(2+2i)^2=4+8i-4=8i$.
+| 1,6 ¦ Puis la formule habituelle, avec $\delta$ à la place de la racine. Il y a toujours deux solutions, sauf si $\Delta=0$.
+~ Racines $n$-ièmes ¦ racn
+| 3,1,0 ¦ Qui vérifie $z^3=1$ ? Il y a 1, bien sûr. Et deux autres, sur le cercle.
+| 3,1,0 ¦ Mets $n=6$. ¦ ! 0,n,2,8,1,>,6 ¦ Toujours $n$ points, régulièrement espacés : un polygone.
+| 6,1,0 ¦ Si on additionne toutes ces flèches, on trouve… ¦ ? 0 / 6 / 1 ¦ Elles tirent également dans toutes les directions.
+| 5,2,60 ¦ Et pour $z^5=a$ ? On prend la racine 5ᵉ de la longueur, on divise l'angle par 5 : ça donne **une** racine. Les autres suivent en tournant de… ¦ ? $\frac{2\pi}5$ / $5\pi$ / $\frac\pi5$ ¦ Un tour complet partagé en 5.
+~ $\text e^z$ ¦ expz
+| 0,30 ¦ $e^{x+iy}$ : une flèche. $x$ règle la longueur, $y$ règle l'angle.
+| 0,30 ¦ Allonge la flèche avec $x$. ¦ ! 0,x,-1,1,0.1,>,0.8 ¦ L'angle n'a pas bougé.
+| 0.5,30 ¦ Et si $y$ augmente de $2\pi$ ? ¦ ? On revient au même point / La flèche s'allonge ¦ Un tour complet.
+| 0.5,30 ¦ Donc plusieurs $z$ donnent le même $e^z$ : ils diffèrent de $2i\pi$, ou $4i\pi$… Et $e^z=0$, c'est possible ? ¦ ? Non / Oui ¦ La longueur $e^x$ n'est jamais nulle.
+~ $z\mapsto az+b$ ¦ simil
+| 1.2,40,4 ¦ Le drapeau bleu, transformé 4 fois de suite. À chaque fois, il tourne et il grandit autour du même point.
+| 1.2,40,4 ¦ C'est le module de $a$ qui agrandit. Fais-le rétrécir. ¦ ! 0,Module de a,0.7,1.2,0.05,<,0.8 ¦ Plus petit que 1 : le drapeau s'enroule vers le centre.
+| 1,60,4 ¦ Avec $|a|=1$, il… ¦ ? Tourne sans changer de taille / Ne bouge plus ¦ L'argument de $a$ est l'angle.
+| 1.2,40,4 ¦ Le **centre** est le point qui ne bouge pas : $z=az+b$, donc $z=\ldots$ ¦ ? $\frac b{1-a}$ / $\frac b{a}$ / $b$ ¦ On isole $z$. C'est impossible si $a=1$ : là, tout glisse, c'est une translation.
+= Racines $n$-ièmes ¦ Les solutions de $z^n=1$ sont $n$ points régulièrement placés sur le cercle. ¦ $\omega$ :: le premier point après 1 ¦ $\omega^k$ :: le point numéro $k$ ¦ $\sqrt[n]r$ :: la racine de la longueur, un réel positif ¦ ex: $n=4$ : $1,i,-1,-i$. ¦ !: Pour $z^n=a$, on n'oublie pas les $n$ solutions.
 @cours
 ## Module et argument
 :prop Module ¦ $|z|^2=z\bar z$, $|zz'|=|z||z'|$, $|z+z'|\leq|z|+|z'|$ avec égalité si et seulement si $z'=0$ ou $\frac z{z'}\in\mathbb R_+$.

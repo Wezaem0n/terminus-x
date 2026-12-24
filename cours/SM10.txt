@@ -1,5 +1,43 @@
 @intro
 L'arithmétique est la seule branche où une question de collégien peut rester ouverte trois siècles. Elle demande peu de cours et beaucoup d'astuce. Et c'est elle qui protège ta carte bleue.
+@zero
+~ Division euclidienne ¦ paquets
+| 17,5 ¦ 17 billes, en paquets de 5. On fait 3 paquets, et il reste 2 billes en orange.
+| 17,5 ¦ Ajoute des billes jusqu'à ce que le reste devienne 0. ¦ ! 0,Billes,15,24,1,>,20 ¦ Dès qu'il y a 5 billes seules, elles font un paquet de plus.
+| 17,5 ¦ Donc le reste est toujours… ¦ ? Entre 0 et 4 / Entre 1 et 5 / N'importe quoi ¦ C'est la condition $0\leq r<|b|$. C'est elle qui rend l'écriture unique.
+| 17,5 ¦ Et $-17$ divisé par 5 ? $-17=5\times(-4)+3$. Le reste est… ¦ ? 3 / $-2$ / $-3$ ¦ Un reste n'est jamais négatif.
+~ Sous-groupes de $\mathbb Z$ ¦ sauts
+| 6,4,0,0 ¦ On part de 0. On a le droit d'avancer de 6 et de reculer de 4, autant qu'on veut. Où peut-on arriver ?
+| 6,4,1,1 ¦ Un de chaque : on arrive à 2. Peut-on arriver à 1 ? ¦ ? Non / Oui ¦ 6 et 4 sont pairs, on reste toujours sur des nombres pairs.
+| 6,4,1,1 ¦ On atteint exactement les multiples de $2$, qui est le PGCD. On écrit $6\mathbb Z+4\mathbb Z=2\mathbb Z$.
+| 5,3,2,3 ¦ Avec 5 et 3, premiers entre eux, on atteint même 1 : $2\times5-3\times3=1$. C'est **Bézout**. On peut alors atteindre… ¦ ? Tous les entiers / Seulement 1 ¦ Il suffit de recommencer autant de fois qu'il faut.
+~ Gauss ¦ briques
+| 180,4 ¦ $180=9\times20$, et 4 divise 180. Les briques de 4 sont quelque part dans 180.
+| 9,4 ¦ Sont-elles dans 9 ? ¦ ? Non, aucune / Oui ¦ 9 et 4 n'ont pas de brique commune : ils sont premiers entre eux.
+| 20,4 ¦ Alors elles sont toutes dans 20 : 4 divise 20. C'est **Gauss**.
+| 36,6 ¦ Sans la condition, ça casse : 6 divise $4\times9=36$. Est-ce que 6 divise 4, ou 9 ? ¦ ? Ni l'un ni l'autre / Il divise 9 ¦ Ses deux briques sont séparées : le 2 dans 4, le 3 dans 9.
+~ PPCM ¦ briques
+| 12,18 ¦ 12 et 18 en briques de nombres premiers.
+| 12,18 ¦ Le PGCD prend ce qu'ils ont en commun : $2\times3$. Il vaut… ¦ ? 6 / 36 / 2 ¦ Pour chaque brique, le plus petit nombre des deux.
+| 12,18 ¦ Le PPCM prend le plus grand nombre : deux 2 et deux 3. Il vaut… ¦ ? 36 / 216 / 6 ¦ $2\times2\times3\times3$.
+| 12,18 ¦ Et $6\times36=216=12\times18$. À chaque brique, le petit va d'un côté et le grand de l'autre : rien ne se perd.
+~ Valuation ¦ briques
+| 72,1 ¦ Combien de fois la brique 2 dans 72 ? ¦ ? 3 fois / 2 fois / 36 fois ¦ On écrit $v_2(72)=3$. Et $v_3(72)=2$.
+| 72,60 ¦ Si on multiplie 72 par 60, on met toutes les briques ensemble. $v_2$ devient… ¦ ? $3+2=5$ / $3\times2=6$ ¦ Les valuations s'**ajoutent**.
+| 72,24 ¦ 24 divise 72 : chaque brique de 24 se retrouve dans 72. C'est tout le sens de « $v_p(a)\leq v_p(b)$ pour tout $p$ ».
+| 72,24 ¦ Pour une somme, on sait seulement $v_p(a+b)\geq$ le minimum. $2+2=4$ : $v_2$ passe de 1 et 1 à… ¦ ? 2 / 1 ¦ Elle peut donc monter.
+~ Fermat ¦ pascmod
+| 5 ¦ Le triangle de Pascal. En orange, les multiples de 5. Regarde la ligne 5 : au milieu, il n'y a que ça.
+| 5 ¦ Essaie avec 7. ¦ ! 0,p,3,8,1,>,7 ¦ Encore vrai.
+| 6 ¦ Et avec 6 ? ¦ ? Ça rate / Ça marche ¦ 15 et 20 ne sont pas multiples de 6. Il faut que $p$ soit **premier**.
+| 5 ¦ Donc, modulo 5 : $(a+1)^5\equiv a^5+1$. Tout le milieu disparaît ! De proche en proche, $a^5\equiv a$.
+| 7 ¦ $3^7$ modulo 7 ? ¦ ? 3 / 1 / 0 ¦ $a^p\equiv a\ [p]$, sans aucun calcul.
+~ Équation en congruence ¦ melange
+| 3 ¦ On veut $3x\equiv5\ [7]$. On ne peut pas « diviser par 3 » : pas de fractions ici.
+| 3 ¦ Suis les traits : quel $x$ en haut arrive sur 1 en bas ? ¦ ? 5 / 3 / 4 ¦ $3\times5=15\equiv1$. Donc 5 est l'**inverse** de 3.
+| 5 ¦ On multiplie toute l'équation par 5 : $15x\equiv25$, c'est-à-dire… ¦ ? $x\equiv4$ / $x\equiv5$ / $x\equiv25$ exactement ¦ $25=3\times7+4$. Vérifie : $3\times4=12\equiv5$.
+| 5 ¦ L'inverse existe seulement si $a$ et $n$ sont premiers entre eux. On le trouve avec Bézout : $5\times3-2\times7=1$.
+* Par le binôme ¦ On montre que toutes les cases du milieu de la ligne $p$ sont multiples de $p$, puis on avance de $a$ à $a+1$. ¦ $p$ divise $k\binom pk$, mais il n'a rien en commun avec $k$, qui est plus petit que lui. Par Gauss, il divise $\binom pk$. ¦ Dans le développement, tout le milieu vaut 0 modulo $p$. ¦ Si $a^p\equiv a$, alors $(a+1)^p\equiv a+1$. On démarre à $0^p=0$.
 @cours
 ## Diviser
 :prop Division euclidienne ¦ $a=bq+r$, $0\leq r<|b|$, unique ($b\neq0$).

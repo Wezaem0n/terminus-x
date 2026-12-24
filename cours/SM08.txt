@@ -1,5 +1,38 @@
 @intro
 Deux radars à $10$ km l'un de l'autre. Tu passes devant chacun à $80$ km/h, mais quatre minutes après. Amende. Pourquoi ? Parce qu'à un instant au moins, tu roulais à $150$. C'est le théorème des **accroissements finis**, version gendarmerie.
+@zero
+~ Extremum local ¦ virage
+| -1.6,0 ¦ Une route avec une bosse et un creux. Le trait orange est la tangente.
+| -1.6,0 ¦ Va au sommet de la bosse. ¦ ! 0,Position,-1.8,0,0.1,>,-1 ¦ Là-haut, la tangente est plate : $f'(-1)=0$.
+| 0,1 ¦ Et si $f'(a)=0$, est-on forcément sur une bosse ou un creux ? ¦ ? Non / Oui ¦ $x^3$ a une dérivée nulle en 0 et monte sans s'arrêter.
+| -1.6,0 ¦ Autre piège : sur $[0;1]$, $f(x)=x$ a son maximum en 1, avec $f'(1)=1$. Pourquoi ce n'est pas zéro ? ¦ ? 1 est au bord / f n'est pas continue ¦ Au bord, on est stoppé par le mur, pas par un sommet. D'où le mot **intérieur**.
+~ Rolle ¦ rollef
+| 0,1 ¦ On part et on arrive à la même hauteur. Entre les deux, on a monté puis redescendu.
+| 0,1 ¦ Trouve l'endroit où la pente est nulle. ¦ ! 1,c,0.8,3.8,0.02,>,2.64 ¦ Il y en a forcément un : au plus haut.
+| 0,2.64 ¦ Le théorème dit où est $c$ ? ¦ ? Non, seulement qu'il existe / Oui, au milieu ¦ Et il peut y en avoir plusieurs.
+| 0,2.64 ¦ $|x|$ sur $[-1;1]$ : même hauteur aux deux bouts. Y a-t-il une pente nulle ? ¦ ? Non / Oui, en 0 ¦ Il y a une pointe : pas dérivable en 0. Toutes les conditions comptent.
+~ Accroissements finis ¦ rollef
+| 1.9,1 ¦ Cette fois, on arrive plus haut qu'on est parti. Le trait gris donne la pente **moyenne** du trajet.
+| 1.9,1 ¦ Tu fais 100 km en une heure. À un moment, ton compteur a affiché exactement… ¦ ? 100 km/h / Au moins 130 km/h ¦ On ne peut pas être toujours au-dessus, ni toujours en dessous de la moyenne.
+| 1.9,1 ¦ Trouve ce moment. ¦ ! 1,c,0.8,3.8,0.02,>,2.64 ¦ La tangente est parallèle au trait gris : $f'(c)=\frac{f(b)-f(a)}{b-a}$.
+| 1.9,2.64 ¦ C'est Rolle, en penchant la tête.
+~ Inégalité ¦ conek
+| 1 ¦ $\sin$ a une pente toujours entre $-1$ et $1$. Depuis n'importe quel point, elle reste donc dans ce cône.
+| 1 ¦ Resserre le cône. ¦ ! 0,Pente,0.3,1,0.05,<,0.6 ¦ Trop étroit : la courbe en sort. Il faut $k\geq$ la plus grande pente.
+| 1 ¦ On écrit $|f(x)-f(y)|\leq k|x-y|$. Avec $\sin$ et $y=0$, on a donc… ¦ ? $|\sin x|\leq|x|$ / $|\sin x|\geq|x|$ ¦ Une inégalité célèbre, en une ligne.
+| 1 ¦ « Vitesse limitée à $k$, donc distance limitée à $k\times$ durée ». C'est l'outil à sortir pour les suites $u_{n+1}=f(u_n)$.
+~ Limite de la dérivée ¦ pentelim
+| 1.4 ¦ On veut la pente en 0 (point de gauche). En orange, la corde. En vert, la dérivée un peu plus loin.
+| 1.4 ¦ Approche le point de 0. ¦ ! 0,Distance,0.1,1.5,0.05,<,0.15 ¦ Les deux pentes vont vers la **même** valeur.
+| 0.1 ¦ Par les accroissements finis, chaque corde est une tangente prise entre les deux points. Donc si $f'\to\ell$, alors $f'(0)=\ldots$ ¦ ? $\ell$ / $0$ ¦ Pratique après un prolongement par continuité : on évite le taux d'accroissement.
+| 0.1 ¦ Une condition qu'on oublie : $f$ doit être… ¦ ? Continue en a / Positive en a ¦ Avec un saut, les pentes de chaque côté ne disent rien.
+~ Leibniz ¦ triangleP
+| 2,1,0 ¦ $(fg)'=f'g+fg'$. On dérive encore : $(fg)''=f''g+2f'g'+fg''$. Coefficients : 1, 2, 1.
+| 3,1,0 ¦ À la troisième dérivée, ce sera… ¦ ? 1, 3, 3, 1 / 1, 2, 2, 1 / 3, 3, 3, 3 ¦ Le triangle de Pascal. Comme $(a+b)^n$, mais avec des dérivées à la place des puissances.
+| 5,2,0 ¦ L'astuce : si $g$ est un polynôme, ses dérivées finissent par être nulles. Pour $x^2e^x$, combien de termes à la 50ᵉ dérivée ? ¦ ? 3 / 50 / 51 ¦ $x^2$, $2x$, $2$, puis 0.
+* Rolle ¦ On cherche un point plat. Les meilleurs candidats : le plus haut et le plus bas. ¦ $f$ est continue sur un segment : le plus haut point et le plus bas existent. ¦ Les deux bords sont à la même hauteur. Si le plus haut et le plus bas y sont, tout est à cette hauteur : la fonction est plate, et tout $c$ convient. ¦ Sinon, l'un des deux est à l'intérieur. C'est un extremum intérieur, donc $f'(c)=0$.
+* Démonstration ¦ On penche la courbe pour que les deux bouts soient à la même hauteur, puis on utilise Rolle. ¦ On enlève à $f$ la droite qui relie les deux bouts. ¦ Maintenant $g$ part et arrive à la même hauteur. Rolle donne $g'(c)=0$, c'est-à-dire $f'(c)$ = pente de la droite.
+= Leibniz ¦ Pour dériver $n$ fois un produit, on répartit les $n$ dérivées entre $f$ et $g$. ¦ $f^{(k)}$ :: $f$ dérivée $k$ fois ¦ $g^{(n-k)}$ :: $g$ dérivée les fois qui restent ¦ $\binom nk$ :: le nombre de façons de répartir ¦ ex: $(x\,e^x)^{(n)}=x\,e^x+n\,e^x$. ¦ !: $f^{(0)}$ veut dire $f$ elle-même, pas dérivée du tout.
 @cours
 ## Dérivée
 :prop Extremum local ¦ Si $f$ est dérivable en $a$ **intérieur** et y a un extremum local, $f'(a)=0$.

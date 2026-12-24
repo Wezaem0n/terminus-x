@@ -1,5 +1,37 @@
 @intro
 La température dépend de la latitude **et** de la longitude. Le profit, du prix et de la publicité. Dans quelle direction ça monte le plus vite ? Où est le sommet ? Une réponse à tout : le **gradient**, une flèche qui montre la pente.
+@zero
+~ Dérivées partielles ¦ surf
+| 0,1,0.6,4 ¦ Une fonction de deux variables : pour chaque point $(x,y)$ du sol, une hauteur. Ça dessine une surface.
+| 0,1,0.6,1 ¦ On bloque $y$, et on ne bouge que $x$ : on coupe la surface comme un gâteau. Il reste une courbe, et sa pente est $\frac{\partial f}{\partial x}$.
+| 0,1,0.6,1 ¦ Déplace-toi vers $x=-1$. ¦ ! 1,x,-1.6,1.6,0.1,<,-1 ¦ La pente change de signe en passant au fond.
+| 0,1,0.6,2 ¦ $f(x,y)=x^2y+3y$. Pour $\frac{\partial f}{\partial x}$, $y$ est un simple nombre. ¦ ? $2xy$ / $2xy+3$ / $x^2+3$ ¦ $3y$ est constant, il disparaît.
+~ DL d'ordre 1 ¦ surf
+| 0,0.8,0.6,3 ¦ Avec une variable, on remplaçait la courbe par sa tangente. Ici, on remplace la surface par son **plan tangent**.
+| 0,0.8,0.6,3 ¦ Promène-le jusqu'au fond. ¦ ! 1,x,-1.4,1.4,0.1,<,0 ¦ Le plan s'incline avec la surface.
+| 0,0.8,0.6,3 ¦ On se déplace de $h$ vers $x$ et de $k$ vers $y$. La hauteur change d'environ… ¦ ? $h\frac{\partial f}{\partial x}+k\frac{\partial f}{\partial y}$ / $hk$ ¦ Une montée pour chaque direction, et on additionne. C'est $\nabla f\cdot(h,k)$.
+| 0,0.8,0.6,3 ¦ La condition pour que ça marche : $f$ de classe $C^1$, c'est-à-dire des dérivées partielles… ¦ ? Continues / Nulles ¦ Exister ne suffit pas.
+~ Gradient ¦ gradn
+| 1.6,0.8,0 ¦ Une carte vue de dessus. Chaque ligne bleue relie des points de **même altitude**. La flèche orange est le gradient.
+| 1.6,0.8,0 ¦ Bouge le point : la flèche reste toujours… la ligne bleue. ¦ ? Perpendiculaire à / Parallèle à ¦ Le chemin le plus raide coupe les lignes tout droit.
+| 1.6,0.8,0 ¦ Elle montre vers où ça… ¦ ? Monte le plus vite / Descend le plus vite ¦ Pour descendre, on suit $-\nabla f$. C'est ainsi que les IA apprennent.
+| 1.6,0.8,0 ¦ Va là où elle disparaît. ¦ ! 0,x,0,2.4,0.1,<,0 ¦ Il reste une pente en $y$ : il faut que les **deux** dérivées soient nulles.
+~ Règle de la chaîne ¦ randon
+| 0.4 ¦ Tu marches sur la montagne, en suivant le chemin gris. Flèche verte : ta vitesse. Flèche orange : la pente la plus forte.
+| 0.4 ¦ Avance dans le temps. ¦ ! 0,Temps,0.2,3,0.05,>,1.5 ¦ Ton altitude change selon que tu marches avec ou contre la pente.
+| 0.4 ¦ Ta vitesse de montée : $x'\frac{\partial f}{\partial x}+y'\frac{\partial f}{\partial y}$, soit… ¦ ? Vitesse · gradient / Vitesse × altitude ¦ Un produit scalaire. S'il est nul, tu marches à plat, le long d'une ligne de niveau.
+| 0.4 ¦ $f(t,t^2)$, on dérive par rapport à $t$ : ¦ ? $\frac{\partial f}{\partial x}+2t\frac{\partial f}{\partial y}$ / $\frac{\partial f}{\partial x}\times2t$ ¦ $x'=1$ et $y'=2t$.
+~ Condition nécessaire ¦ surf
+| 0,0,0,4 ¦ Au fond du bol, c'est plat dans toutes les directions : $\nabla f=0$. Un **point critique**.
+| 1,0,0,4 ¦ Ici aussi c'est plat au centre. Est-ce un minimum ? ¦ ? Ni minimum, ni maximum / Un minimum ¦ C'est un **col** : ça monte d'un côté, et ça descend de l'autre. Comme une selle de cheval.
+| 1,0,0,1 ¦ Le long de $x$, le centre est un creux…
+| 1,0,0,2 ¦ … et le long de $y$, une bosse. Donc $\nabla f=0$ est une condition… ¦ ? Nécessaire, mais pas suffisante / Suffisante ¦ Et elle ne vaut que sur un ouvert : au bord, un maximum peut avoir une pente.
+~ Étudier un point critique ¦ surf
+| 2,0,0,4 ¦ $f=x^2-xy+y^2$ (à une échelle près). Point critique en 0. Minimum ou col ?
+| 2,0,0,4 ¦ On **complète un carré** : $\left(x-\frac y2\right)^2+\frac34y^2$. C'est donc… ¦ ? Un minimum / Un col ¦ Deux carrés : toujours positif.
+| 1,0,0,4 ¦ Et $x^2+3xy+y^2$ ? On teste deux directions : $(1,1)$ donne 5, et $(1,-1)$ donne $-1$. ¦ ? Un col / Un minimum ¦ Un signe plus, un signe moins : c'est réglé en une ligne.
+| 0,1.6,1.6,4 ¦ Sur un domaine **fermé**, on compare enfin avec les valeurs du bord : c'est souvent là que se cache le maximum.
+= Gradient ¦ Une flèche posée sur la carte, qui montre où ça monte le plus. ¦ $\frac{\partial f}{\partial x}$ :: la pente quand on ne bouge que $x$ ¦ $\nabla f$ :: les deux pentes rangées dans une flèche ¦ $\nabla f\cdot u$ :: la pente dans la direction $u$ ¦ ex: $f=x^2+y^2$ : $\nabla f=(2x,2y)$, il s'éloigne du centre. ¦ !: Dérivée selon $u$ : prends $u$ de longueur 1 pour lire une pente.
 @cours
 ## Continuité et dérivées
 :def Dérivées partielles ¦ On dérive par rapport à une variable, l'autre étant fixée : $\frac{\partial f}{\partial x}$, $\frac{\partial f}{\partial y}$.

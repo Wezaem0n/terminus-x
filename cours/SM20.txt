@@ -1,5 +1,37 @@
 @intro
 Jusqu'ici, l'intégrale était « l'aire » et on calculait avec des primitives. Mais pourquoi l'aire existe-t-elle ? Et si on ne connaît pas de primitive ? On découpe en escaliers, et on passe à la limite. C'est aussi la méthode de l'ordinateur.
+@zero
+~ Continuité uniforme ¦ fenetre
+| 0,0.5 ¦ $x^2$. On prend deux points distants de 0,25 et on regarde l'écart de hauteur.
+| 0,0.5 ¦ Déplace la fenêtre vers la droite, sans changer sa largeur. ¦ ! 1,x,0,2.9,0.1,>,2.6 ¦ L'écart de hauteur grandit, encore et encore.
+| 0,2.8 ¦ Sur $\mathbb R$ entier, une largeur donnée finira toujours par être… ¦ ? Trop grande / Trop petite ¦ Aucun $\eta$ ne marche partout : $x^2$ n'est **pas** uniformément continue sur $\mathbb R$.
+| 1,1 ¦ Pour une fonction uniformément continue, un seul $\eta$ suffit pour tous les endroits. Dans la phrase, $\eta$ est donc choisi avant… ¦ ? x et y / ε ¦ Avec la continuité simple, $\eta$ avait le droit de dépendre de $x$.
+~ Heine ¦ fenetre
+| 2,1.5 ¦ $\frac1x$ sur $]0;3]$. Approche la fenêtre de 0. ¦ ! 1,x,0.1,2.5,0.1,<,0.2 ¦ L'écart explose : pas uniformément continue.
+| 1,1 ¦ Sur un **segment**, bords compris, plus de fuite possible : il y a un endroit où ça bouge le plus, et on règle $\eta$ dessus.
+| 1,1 ¦ $\sqrt x$ sur $[0;1]$, avec sa tangente verticale en 0 : uniformément continue ? ¦ ? Oui / Non ¦ Continue sur un segment : Heine suffit. Pas besoin de dérivée.
+~ Inégalité triangulaire ¦ airabs
+| 0 ¦ L'intégrale compte en négatif ce qui est sous l'axe. Le bleu et l'orange se compensent un peu.
+| 0 ¦ Retourne la partie orange. ¦ ! 0,Retourner,0,1,0.1,>,1 ¦ Maintenant tout s'ajoute : on a $\int|f|$.
+| 1 ¦ Donc $\left|\int f\right|\ldots\int|f|$. ¦ ? $\leq$ / $\geq$ ¦ C'est l'inégalité triangulaire, avec une somme qui devient une intégrale.
+| 1 ¦ À quoi elle sert : si $|f|\leq M$ sur $[a;b]$, alors $\left|\int f\right|\leq\ldots$ ¦ ? $M(b-a)$ / $M$ ¦ L'aire du rectangle.
+~ Stricte positivité ¦ bosse
+| 1.2 ¦ Une fonction continue et positive, qui n'est pas nulle : il y a au moins une bosse.
+| 1.2 ¦ Rétrécis la bosse. ¦ ! 0,Largeur,0.1,1.5,0.1,<,0.2 ¦ L'aire devient petite, mais jamais nulle.
+| 0.6 ¦ Donc si $f\geq0$ est continue et $\int f=0$, alors $f$ est… ¦ ? Nulle partout / Nulle en un point ¦ Sans la continuité, c'est faux : un point isolé n'a pas d'aire.
+| 0.6 ¦ Il y a trois choses à vérifier et on oublie presque toujours… ¦ ? La continuité / Que l'intégrale est nulle ¦ Écris : « $f$ est **continue**, positive, d'intégrale nulle ».
+~ Sommes de Riemann ¦ integ
+| 4 ¦ On remplace l'aire par des rectangles.
+| 4 ¦ Mets-en plus. ¦ ! 0,Rectangles,2,40,1,>,30 ¦ La somme s'approche de la vraie aire.
+| 8 ¦ En concours, on le lit à l'envers : une somme bizarre est en fait une aire. $\frac1n\sum_{k=0}^{n-1}\frac1{1+k/n}$ tend vers… ¦ ? $\int_0^1\frac{dx}{1+x}=\ln2$ / $0$ / $1$ ¦ $\frac1n$ est la largeur, $\frac kn$ joue le rôle de $x$.
+| 8 ¦ La marche à suivre : sortir $\frac1n$ devant, puis faire apparaître $\frac kn$ partout.
+~ Taylor ¦ taylor
+| 1,1 ¦ $\sin x$ et son polynôme. Entre les deux, une **erreur** : le reste.
+| 1,1 ¦ Monte l'ordre. ¦ ! 1,Ordre,1,11,2,>,9 ¦ L'erreur devient minuscule, même loin de 0.
+| 1,5 ¦ Lagrange borne l'erreur : $M\frac{|x|^{n+1}}{(n+1)!}$. Pour $\sin$, toutes les dérivées sont entre $-1$ et 1, donc $M=\ldots$ ¦ ? 1 / n / x ¦ Et la factorielle gagne toujours : l'erreur tend vers 0 pour tout $x$.
+| 1,5 ¦ Tu veux une limite en un point ? Young. Tu veux une majoration sur un intervalle ? ¦ ? Lagrange / Young ¦ Et si tu veux une égalité exacte : reste intégral.
+* Par l'absurde ¦ On suppose que ça rate, et on coince les points qui font rater. ¦ Si aucun $\eta$ ne marche, on peut prendre $\eta=\frac1n$ : on trouve deux points très proches, avec des hauteurs éloignées de plus de $\varepsilon$. ¦ On est sur un segment : une partie des $x_n$ converge vers $c$. Les $y_n$ les suivent. ¦ En $c$, $f$ est continue : les deux hauteurs vont vers $f(c)$, donc leur écart vers 0. Mais il devait rester plus grand que $\varepsilon$.
+= Continuité uniforme ¦ La même précision en $x$ convient partout. ¦ $\varepsilon$ :: l'écart de hauteur permis ¦ $\eta$ :: l'écart en $x$, choisi une fois pour toutes ¦ $\forall x,y$ :: n'importe quels deux points, n'importe où ¦ ex: $\sin$ : $\eta=\varepsilon$ convient partout. ¦ !: L'ordre compte : $\exists\eta$ vient avant $\forall x$.
 @cours
 ## Construire
 :def Continuité uniforme ¦ $\forall\varepsilon,\exists\eta,\forall x,y,|x-y|\leq\eta\Rightarrow|f(x)-f(y)|\leq\varepsilon$ : le même $\eta$ partout.

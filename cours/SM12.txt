@@ -1,5 +1,42 @@
 @intro
 Résoudre trois équations à trois inconnues, tu sais faire. Et un million à un million ? C'est ce que fait un logiciel pour prévoir la météo. Même méthode, le pivot de Gauss, connue en Chine il y a deux mille ans.
+@zero
+~ Produit ¦ matprod
+| 0 ¦ Une case du résultat : une **ligne** de la première matrice contre une **colonne** de la seconde.
+| 0 ¦ Remplis les autres cases. ¦ ! 0,Case,0,3,1,>,3 ¦ Toujours ligne × colonne, et on additionne.
+| 3 ¦ Pour multiplier $A$ par $B$, il faut autant de **colonnes** dans $A$ que de… dans $B$. ¦ ? Lignes / Colonnes ¦ Sinon les deux listes n'ont pas la même longueur.
+| 3 ¦ $AB$ et $BA$ ? En général différents. Et la transposée retourne l'ordre : $(AB)^T=B^TA^T$, parce que les lignes deviennent des colonnes.
+~ Particulières ¦ forme
+| 0 ¦ Regarde les cases de part et d'autre de la diagonale : les mêmes nombres. C'est une matrice **symétrique**.
+| 1 ¦ Ici, le signe change. Sur la diagonale, un nombre doit être égal à son opposé. Il vaut donc… ¦ ? 0 / 1 / N'importe quoi ¦ **Antisymétrique** : diagonale nulle, obligatoirement.
+| 3 ¦ **Triangulaire** : des zéros sous la diagonale. Le produit de deux triangulaires supérieures est… ¦ ? Triangulaire supérieure / Quelconque ¦ Et sur la diagonale, on multiplie simplement les nombres entre eux.
+| 2 ¦ La plus confortable : **diagonale**. Pour la puissance $n$, on met chaque nombre à la puissance $n$.
+~ Puissances ¦ nilp
+| 1 ¦ Cette matrice $N$ a une diagonale de 1, un cran au-dessus de la vraie diagonale.
+| 1 ¦ Monte la puissance. ¦ ! 0,Puissance,0,4,1,>,4 ¦ Elle monte d'un cran à chaque fois, et finit par sortir : $N^4=0$. On dit **nilpotente**.
+| 2 ¦ $A=2I+N$. Le binôme donne $A^{100}$. Combien de termes non nuls ? ¦ ? 4 / 101 / 100 ¦ Ceux avec $N^0,N^1,N^2,N^3$. Tout le reste est nul.
+| 2 ¦ On a le droit d'utiliser le binôme parce que… ¦ ? I commute avec tout le monde / N est nilpotente ¦ À écrire sur la copie avant de développer.
+~ $GL_n(\mathbb K)$ ¦ deforme
+| 1.5,0.5,0,1 ¦ Une matrice déforme le plan. Inversible veut dire : on peut **revenir en arrière**.
+| 1,2,0.5,1 ¦ Ici, la maison est écrasée sur une droite. Peut-on la retrouver ? ¦ ? Non / Oui ¦ Trop d'information perdue : pas inversible.
+| 1.5,0.5,0,1 ¦ Le matin, tu mets tes chaussettes puis tes chaussures. Pour défaire, tu enlèves d'abord… ¦ ? Les chaussures / Les chaussettes ¦ D'où $(AB)^{-1}=B^{-1}A^{-1}$ : l'ordre se renverse.
+~ Opérations élémentaires ¦ mats
+| 1 ¦ À gauche, une petite matrice avec un 2 en plus. Elle fait exactement l'opération $L_1\leftarrow L_1+2L_2$.
+| 2 ¦ On la met **à droite** : ce sont les colonnes qui bougent. Ici, la colonne 2 a reçu… ¦ ? 2 × la colonne 1 / 2 × la ligne 1 ¦ À gauche les lignes, à droite les colonnes.
+| 1 ¦ Faire un pivot, c'est donc multiplier par des matrices **inversibles** : on ne perd rien, on peut toujours revenir.
+~ Critère ¦ mats
+| 6 ¦ Une matrice triangulaire, après le pivot. En couleur, trois pivots : elle est inversible.
+| 7 ¦ Et avec un 0 sur la diagonale ? ¦ ? Pas inversible / Inversible quand même ¦ Il manque un pivot.
+| 7 ¦ Sans pivot sous la deuxième colonne, $AX=0$ a une solution non nulle : ici $X=(-2,1,0)$. Donc $X$ et 0 ont la même image : impossible de revenir en arrière.
+| 6 ¦ En exercice abstrait, la phrase à écrire est : « soit $X$ tel que $AX=0$, montrons que… » ¦ ? $X=0$ / $A=0$ ¦ C'est le critère le plus utile.
+~ Calculer $A^{-1}$ ¦ mats
+| 3 ¦ On écrit $A$ et $I$ côte à côte. Le but : transformer $A$ en $I$, et faire **la même chose** à droite.
+| 4 ¦ On fait disparaître le 3. À droite, la même opération a mis un $-3$.
+| 5 ¦ On fait disparaître le 2. À gauche il y a $I$. À droite, il y a donc… ¦ ? $A^{-1}$ / $A$ / $2A$ ¦ Vérifie toujours une ligne : $1\times7+2\times(-3)=1$.
+~ Structure ¦ affsol
+| 2,0 ¦ Les solutions de $AX=0$ : une droite qui passe par 0. On peut aller et venir dessus.
+| 2,1.2 ¦ Avec un second membre : **une** solution (en vert), plus n'importe quoi de la droite bleue. Promène-toi. ¦ ! 0,Position,-3,3,0.5,<,-2 ¦ On parcourt la droite orange : elle est parallèle, et décalée.
+| 2,1.2 ¦ Combien de solutions peut avoir $AX=B$, dans $\mathbb R$ ? ¦ ? 0, 1 ou une infinité / Exactement 2 parfois ¦ Dès qu'il y en a deux, toute la droite qui les relie convient.
 @cours
 ## Opérations
 :prop Produit ¦ $(AB)_{ij}=\sum_ka_{ik}b_{kj}$. Associatif, non commutatif. $E_{ij}E_{kl}=\delta_{jk}E_{il}$. $(AB)^T=B^TA^T$.
