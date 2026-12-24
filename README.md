@@ -6,7 +6,14 @@ Une app pour téléphone : maths, physique, chimie, biologie, économie, histoir
 
 **L'installer sur iPhone :** ouvrir le lien dans Safari, puis Partager, puis « Sur l'écran d'accueil ». Après le premier chargement, elle marche sans connexion.
 
-La progression reste sur l'appareil. Pour la passer sur un autre : menu en haut à droite, « Code de progression ».
+La progression reste sur l'appareil. Pour la passer sur un autre : bouton de réglages en haut d'« Aujourd'hui », puis « Code de progression ».
+
+## Organisation
+
+- Quatre entrées dans la barre du bas : Aujourd'hui, Cours, S'entraîner, Culture G. La barre disparaît pendant une leçon, un exercice ou un jeu.
+- Un seul geste : sur le côté, on avance ou on recule dans ce qui est ouvert. De haut en bas, on fait défiler.
+- Chaque écran a son adresse (`#1m05`, `#1m05-cours`, `#entrainer`…, liste en tête de la partie navigation d'`app.js`), et « retour » remonte d'un niveau.
+- Une question ratée, en cours ou en Culture G, revient après 2 jours, puis 7 (`S.g.Rcours` pour les cours).
 
 ## Modifier le contenu
 
