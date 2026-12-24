@@ -1,5 +1,33 @@
 @intro
 Envoie des électrons **un par un** vers deux fentes. Chacun fait un seul point sur l'écran. Au bout de milliers, les points dessinent… des franges. Chaque électron a-t-il interféré avec lui-même ? « Personne ne comprend la mécanique quantique », disait Feynman. On peut quand même calculer.
+@zero
+~ Relations ¦ brogl
+| 100 ¦ La lumière est une onde qui se comporte aussi comme des grains. De Broglie propose l'inverse : un électron, un grain, est **aussi** une onde.
+| 100 ¦ Accélère l'électron. ¦ ! 0,Tension (V),20,400,10,>,350 ¦ L'onde se resserre : $\lambda=\frac hp$, et $p$ a augmenté.
+| 100 ¦ Avec 100 V, $\lambda\approx0{,}12$ nm : c'est la taille d'un atome. Les électrons peuvent donc servir à… ¦ ? Voir des atomes / Rien ¦ C'est le microscope électronique.
+| 100 ¦ Et une balle de tennis ? $\lambda\approx10^{-34}$ m. Elle est… ¦ ? Bien trop petite pour se voir / Très visible ¦ Voilà pourquoi le monde ne nous semble pas quantique.
+~ Fonction d'onde ¦ unparun
+| 10 ¦ On envoie des électrons **un par un** à travers deux fentes. Chacun fait un seul point, au hasard.
+| 10 ¦ Envoies-en beaucoup. ¦ ! 0,Électrons,10,900,10,>,700 ¦ Des franges ! Comme si chaque électron était passé par les deux fentes à la fois.
+| 700 ¦ $|\psi|^2$ dit où il a le plus de **chances** d'arriver. Les bandes vides sont les endroits où… ¦ ? Les deux ondes s'annulent / Il y a un mur ¦ On ajoute les $\psi$, puis on prend le carré.
+| 700 ¦ Peut-on prévoir où tombera le prochain ? ¦ ? Non, seulement la probabilité / Oui, avec un meilleur appareil ¦ Ce n'est pas de l'ignorance, c'est la nature.
+~ Heisenberg ¦ heisen
+| 0.6 ¦ À gauche, où peut être la particule. À droite, quelle vitesse elle peut avoir.
+| 0.6 ¦ Resserre la position. ¦ ! 0,Flou de position,0.25,1.2,0.05,<,0.3 ¦ La vitesse devient complètement floue. On ne peut pas gagner des deux côtés.
+| 0.6 ¦ $\Delta x\,\Delta p\geq\frac\hbar2$. Si $\Delta x$ est divisé par 2, $\Delta p$ est au moins… ¦ ? Multiplié par 2 / Divisé par 2 ¦ Le produit a un minimum.
+| 0.6 ¦ Est-ce la faute de l'appareil ? ¦ ? Non / Oui ¦ C'est une propriété des ondes : une onde très courte n'a pas de longueur d'onde précise.
+~ Confinement ¦ puitsn
+| 1,1 ¦ Une particule enfermée entre deux murs. Son onde doit être nulle aux murs, comme une corde de guitare.
+| 1,1 ¦ Change le nombre de ventres. ¦ ! 0,n,1,4,0.25,>,3 ¦ Entre deux entiers, l'onde ne tombe pas juste : c'est interdit. Seules **certaines** énergies existent.
+| 2,1 ¦ $E_n=\frac{n^2h^2}{8mL^2}$. Le niveau 2 vaut… le niveau 1. ¦ ? 4 fois / 2 fois ¦ $n^2$.
+| 1,0.6 ¦ Dans une boîte plus petite, l'énergie est… ¦ ? Plus grande / Plus petite ¦ $L^2$ est en bas. Enfermer coûte de l'énergie. C'est ainsi que la taille des « points quantiques » choisit la couleur d'un écran.
+~ Bohr ¦ bohr
+| 3 ¦ L'électron autour du noyau : une onde enroulée en cercle. Elle doit se refermer sur elle-même.
+| 3 ¦ Essaie d'autres valeurs. ¦ ! 0,n,1,6,0.25,>,5 ¦ Seuls les nombres entiers marchent. Voilà pourquoi un atome n'a que certains niveaux.
+| 1 ¦ $E_n=-\frac{13{,}6}{n^2}$ eV. Pour arracher l'électron du niveau 1, il faut donc… ¦ ? 13,6 eV / 3,4 eV / 0 ¦ Pour monter jusqu'à l'énergie 0.
+| 2 ¦ De $n=3$ (−1,51 eV) à $n=2$ (−3,40 eV), l'atome émet un photon de… ¦ ? 1,89 eV / 4,91 eV ¦ De la lumière rouge, 656 nm. On la voit dans les nébuleuses.
+* Démonstration ¦ On fait tenir un nombre entier de demi-ondes entre les murs. ¦ Comme pour une corde : $L=n\frac\lambda2$. On en tire $\lambda_n$. ¦ De Broglie donne $p_n=\frac h{\lambda_n}$. À l'intérieur, toute l'énergie est cinétique : $\frac{p^2}{2m}$.
+= Fonction d'onde ¦ Une onde dont le carré donne les chances de présence. ¦ $\psi$ :: l'amplitude, qui peut s'annuler avec une autre ¦ $|\psi|^2$ :: la probabilité par unité de longueur ¦ ex: $\psi_1=\psi_2=1$ : la somme fait 2, son carré 4, pas 2. ¦ !: Ce ne sont pas les probabilités qu'on ajoute, mais les $\psi$.
 @cours
 ## Dualité
 :prop Relations ¦ Photon : $E=h\nu$, $p=\frac h\lambda$. Matière (**de Broglie**, 1924) : $\lambda=\frac hp$.

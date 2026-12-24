@@ -1,5 +1,32 @@
 @intro
 En 1820, pendant un cours, Ørsted branche une pile et voit une boussole bouger. Électricité et magnétisme, qu'on croyait étrangers, sont une seule famille. Six ans plus tard, tout est compris, et les moteurs suivent.
+@zero
+~ Sources ¦ filb
+| 2 ¦ Un fil vu de face, le courant vient vers toi. Le champ magnétique tourne **autour** du fil.
+| 2 ¦ Inverse le courant. ¦ ! 0,Courant,-3,3,0.5,<,-1 ¦ Le champ tourne dans l'autre sens. Main droite : le pouce suit le courant, les doigts montrent le champ.
+| 2 ¦ Plus loin du fil, le champ est… ¦ ? Plus faible / Plus fort ¦ Les lignes sont plus écartées.
+| -2 ¦ Une ligne de champ magnétique est toujours… ¦ ? Fermée / Droite ¦ Elle ne commence nulle part. Rien à voir avec le champ électrique, qui part des charges.
+~ Ordres de grandeur ¦ solenb
+| 200,1 ¦ On enroule un fil : les champs de chaque tour s'ajoutent. À l'intérieur, le champ est fort et bien droit.
+| 200,1 ¦ Ajoute des tours. ¦ ! 0,Spires,40,400,20,>,380 ¦ $B=\mu_0nI$, où $n$ est le nombre de tours **par mètre**.
+| 200,1 ¦ 1,3 mT, c'est 25 fois le champ de la Terre. Et une IRM, 3 T ? ¦ ? 60 000 fois la Terre / 60 fois la Terre ¦ C'est pour ça qu'on enlève tous les objets en fer.
+| 200,1 ¦ Si on coupe le solénoïde en deux et qu'on garde une moitié, avec le même courant, le champ au centre est… ¦ ? Le même / Deux fois plus petit ¦ $n$, le nombre de tours par mètre, n'a pas changé.
+~ Moment magnétique ¦ dipoleb
+| 0 ¦ Un aimant. Son champ sort par le nord et rentre par le sud.
+| 1 ¦ Une simple boucle de courant. Son champ… ¦ ? Ressemble à celui d'un aimant / Est nul ¦ De loin, on ne voit pas la différence.
+| 1 ¦ On la résume par une flèche : $\vec{\mathcal M}=IS\vec n$. Un courant double et une surface double donnent un moment… ¦ ? × 4 / × 2 ¦ $I\times S$.
+| 0 ¦ Et un aimant, d'où tient-il le sien ? De ses électrons, qui font comme de minuscules boucles de courant, toutes alignées.
+~ Laplace ¦ laplaceb
+| 5,0.5 ¦ Un fil traversé par un courant, dans un champ qui sort de l'écran. Il est poussé sur le côté !
+| 5,0.5 ¦ Inverse le courant. ¦ ! 0,Courant (A),-10,10,1,<,-3 ¦ La force s'inverse. C'est le principe de tous les moteurs électriques, et des haut-parleurs.
+| 5,0.5 ¦ $F=ILB$. Avec 5 A, 10 cm et 0,5 T : ¦ ? 0,25 N / 25 N ¦ $5\times0{,}1\times0{,}5$. Longueur en mètres.
+| 5,0.5 ¦ Si le fil est parallèle au champ, la force est… ¦ ? Nulle / Maximale ¦ Un produit vectoriel : $d\vec F=Id\vec\ell\wedge\vec B$.
+~ Couple ¦ aligne
+| 60 ¦ Une boussole dans un champ. Le nord est tiré d'un côté, le sud de l'autre : les deux forces s'annulent, mais font **tourner**.
+| 60 ¦ Laisse-la tourner. ¦ ! 0,Angle,0,180,5,<,2 ¦ Alignée : plus de couple, et l'énergie est au plus bas.
+| 90 ¦ Le couple $\Gamma=\mathcal MB\sin\theta$ est le plus fort à… ¦ ? 90° / 0° ¦ Et nul à 0° et à 180°.
+| 180 ¦ À 180°, le couple est nul aussi. Mais cette position est… ¦ ? Instable / Stable ¦ L'énergie $-\mathcal MB\cos\theta$ y est maximale.
+= Laplace ¦ La force d'un champ magnétique sur un fil. ¦ $I\,d\vec\ell$ :: un petit bout de fil, dans le sens du courant ¦ $\wedge$ :: la force est perpendiculaire aux deux ¦ $\vec B$ :: le champ, en teslas ¦ ex: 10 A, 20 cm, 0,1 T : 0,2 N. ¦ !: Main droite : pouce $I$, index $B$, majeur $F$.
 @cours
 ## Champ magnétique
 :prop Sources ¦ Courants et aimants. Lignes de champ **fermées**, qui tournent autour des courants (main droite). Resserrées : champ plus intense.

@@ -1,5 +1,32 @@
 @intro
 Un verre se casse, jamais l'inverse. Le lait se mélange au café et ne ressort pas. Pourtant, l'énergie serait la même dans les deux sens. Quelque chose d'autre donne une direction au temps : l'**entropie**.
+@zero
+~ Deuxième principe ¦ entroc
+| 600 ¦ 600 J passent d'un corps chaud à un corps froid. L'énergie est conservée. Mais dans l'autre sens, ça n'arrive **jamais**. Il manque une règle.
+| 600 ¦ On compte $\frac QT$ de chaque côté. Le chaud perd $\frac{600}{600}=1$. Le froid gagne $\frac{600}{300}=2$. Au total : ¦ ? +1 / 0 / −1 ¦ Quelque chose a été **créé** : de l'entropie.
+| 600 ¦ Rapproche les deux températures. ¦ ! 0,Source chaude (K),310,900,10,<,320 ¦ Presque rien n'est créé. À la limite, la transformation est **réversible**.
+| 600 ¦ La règle : $\Delta S=S_e+S_c$, et $S_c$ est toujours… ¦ ? Positive ou nulle / Négative ¦ Dans l'autre sens, on aurait $S_c=-1$. Interdit.
+~ Irréversibilité ¦ detentev
+| 0,30 ¦ Du gaz à gauche, rien à droite. On ouvre la cloison.
+| 0,30 ¦ Laisse passer le temps. ¦ ! 0,Temps,0,1,0.05,>,0.9 ¦ Il se répartit tout seul. Il ne revient jamais à gauche.
+| 1,30 ¦ Avec 30 molécules, la chance de les retrouver toutes à gauche est $\frac1{2^{30}}$ : une sur un milliard. Avec $10^{23}$ ? ¦ ? Jamais / De temps en temps ¦ L'univers va vers ce qui est le plus probable.
+| 1,30 ¦ Ce qui rend une transformation irréversible : les écarts de température, de pression, de concentration, et… ¦ ? Les frottements / La lenteur ¦ Au contraire, aller lentement évite de créer de l'entropie.
+~ Gaz parfait ¦ entrov
+| 1,300 ¦ L'entropie d'un gaz mesure son désordre : combien de façons les molécules ont de se ranger.
+| 1,300 ¦ Donne-lui plus de place. ¦ ! 0,Volume,1,3,0.1,>,2 ¦ Plus de place, plus de possibilités : $+nR\ln\frac{V_f}{V_i}$.
+| 1,300 ¦ Maintenant chauffe-le. ¦ ! 1,Température (K),300,600,10,>,560 ¦ Plus de vitesses possibles : $+C_V\ln\frac{T_f}{T_i}$.
+| 1,600 ¦ Une seule addition, pour n'importe quel chemin. Un glaçon qui fond à 273 K : la température est constante, donc simplement $\Delta S=\ldots$ ¦ ? $\frac{m\ell}{273}$ / $m\ell\times273$ ¦ Le liquide est plus désordonné que la glace.
+~ Laplace ¦ compadi
+| 0.9 ¦ Un piston qu'on enfonce d'un coup sec. La chaleur n'a pas le temps de sortir.
+| 0.9 ¦ Comprime très fort. ¦ ! 0,Volume,0.05,1,0.01,<,0.08 ¦ Plus de 550 °C ! Un moteur **diesel** s'allume comme ça, sans bougie.
+| 0.5 ¦ $PV^\gamma$ reste constant. Volume divisé par 2, avec $\gamma=1{,}4$ : la pression est multipliée par… ¦ ? 2,6 / 2 / 1,4 ¦ Plus que 2, parce que le gaz est aussi plus chaud.
+| 0.5 ¦ Deux conditions à vérifier avant d'écrire Laplace : gaz parfait, et transformation adiabatique… ¦ ? Réversible / Brutale ¦ La détente dans le vide, par exemple, ne marche pas.
+~ Démarche ¦ bilans
+| 3,2 ¦ Un exercice d'entropie, toujours en trois temps. **1.** $\Delta S$, avec la formule d'état. Le vrai chemin n'a pas d'importance.
+| 3,2 ¦ **2.** L'entropie échangée : $S_e=\frac QT$, avec la chaleur réelle et la température… ¦ ? Du thermostat / Du système ¦ La source extérieure.
+| 3,2 ¦ **3.** La créée, par différence. ¦ ! 1,Échangée,-2,4,0.2,>,3.4 ¦ Une créée négative ? Tu as fait une erreur, ou l'énoncé est impossible.
+| 0,-2 ¦ Sur un cycle complet, $\Delta S=0$. Donc $S_e$ est… ¦ ? Négative ou nulle / Positive ¦ La machine doit évacuer l'entropie qu'elle crée. C'est l'inégalité de Clausius.
+= Deuxième principe ¦ L'entropie peut être échangée, ou créée, mais jamais détruite. ¦ $\Delta S$ :: la variation de celle du système ¦ $S_e$ :: ce qui est entré avec la chaleur ¦ $T_i$ :: la température de la source, en kelvins ¦ $S_c$ :: ce qui a été créé : la marque de l'irréversible ¦ ex: 600 J de 600 K vers 300 K : $S_c=1$ J/K. ¦ !: L'entropie d'un système peut diminuer (un frigo le fait). Celle d'un système **isolé**, non.
 @cours
 ## Énoncé
 :prop Deuxième principe ¦ $\Delta S=S_e+S_c$ (échangée et créée), $S_e=\sum\frac{Q_i}{T_i}$ ($T_i$ : température des thermostats), $S_c\geq0$, nulle si **réversible**.

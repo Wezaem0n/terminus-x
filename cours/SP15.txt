@@ -1,5 +1,28 @@
 @intro
 Bouche une pompe à vélo et appuie : elle chauffe. Tu n'as pas allumé de feu, tu as **travaillé**. Chaleur et travail sont deux façons de transférer de l'énergie, et on peut souvent choisir laquelle.
+@zero
+~ Définition ¦ quatret
+| 1,2 ¦ Un gaz part d'un état (le point du haut). Plusieurs routes sont possibles. Ici, la pression ne change pas : **isobare**.
+| 0,2 ¦ Celle-ci monte ou descend tout droit : le volume est bloqué. ¦ ? Isochore / Isotherme ¦ Comme dans une cocotte fermée.
+| 2,2 ¦ À température constante, $P=\frac{nRT}V$. C'est l'**isotherme**. Il faut aller… ¦ ? Très lentement / Très vite ¦ Pour laisser à la chaleur le temps de passer.
+| 3,2 ¦ Et trop vite pour que la chaleur passe : **adiabatique**, $Q=0$. Elle descend plus que l'isotherme, car le gaz… ¦ ? Se refroidit / Se réchauffe ¦ Il pousse sans rien recevoir : il puise dans son énergie.
+~ Résultat ¦ quatret
+| 1,1.2 ¦ Un gaz pousse un piston. Il fournit un travail : force × distance, c'est pression × variation de volume.
+| 1,1.2 ¦ Laisse-le pousser. ¦ ! 1,Volume final,1.1,3,0.1,>,2.5 ¦ Le travail, c'est l'**aire bleue** sous la courbe.
+| 1,2 ¦ On compte ce que le gaz **reçoit** : $\delta W=-P_{ext}dV$. Quand il se détend, $W$ est… ¦ ? Négatif / Positif ¦ Il donne du travail à l'extérieur.
+| 2,2 ¦ Sur une boucle fermée, l'aller et le retour ne se compensent pas. Le travail total est… ¦ ? L'aire de la boucle / Zéro ¦ Sens horaire : le gaz donne. C'est un moteur.
+~ Cas ¦ quatret
+| 0,2 ¦ Isochore : le piston ne bouge pas. $W=\ldots$ ¦ ? 0 / $P\Delta V$ ¦ Pas de déplacement, pas de travail.
+| 1,2.5 ¦ Isobare : l'aire est un rectangle. $W=-P\Delta V$. Avec $P=10^5$ Pa et $+1$ litre : ¦ ? −100 J / −100 000 J / +100 J ¦ 1 litre, c'est $10^{-3}$ m³.
+| 2,2.5 ¦ Isotherme : l'aire sous $\frac1V$ donne un… ¦ ? Logarithme / Carré ¦ $W=-nRT\ln\frac{V_f}{V_i}$.
+| 2,2.5 ¦ De 1 L à 2 L, puis de 2 L à 4 L, à la même température. Le travail est… ¦ ? Le même / Le double ¦ Seul le rapport $\frac{V_f}{V_i}$ compte.
+~ Modes ¦ chaleur3
+| 0 ¦ Une cuillère dans une soupe : l'agitation passe de voisin en voisin. **Conduction**.
+| 1 ¦ Une casserole : l'eau chaude monte, la froide descend. ¦ ? Convection / Rayonnement ¦ Le fluide se déplace et emporte la chaleur.
+| 2 ¦ Le Soleil nous chauffe à travers le vide. Par… ¦ ? Rayonnement / Conduction ¦ Le seul des trois qui n'a pas besoin de matière.
+| 1 ¦ Un lac où on jette un glaçon ne change pas de température. C'est un… ¦ ? Thermostat / Isolant ¦ Un réservoir si grand que rien ne le change.
+* Isotherme ¦ On additionne tous les petits travaux. ¦ La pression change pendant la détente. On l'écrit avec $V$, grâce au gaz parfait. ¦ $nRT$ est constant, il sort de l'intégrale. La primitive de $\frac1V$ est $\ln V$.
+= Résultat ¦ Le travail reçu par un gaz quand son volume change. ¦ $P_{ext}$ :: la pression de l'extérieur sur le piston ¦ $dV$ :: la petite variation de volume ¦ le signe − :: si le gaz grossit, il donne du travail ¦ ex: Compression de 1 L sous 1 bar : $W=+100$ J. ¦ !: Remplacer $P_{ext}$ par $P$ demande une transformation quasi-statique.
 @cours
 ## Transformations
 :def Définition ¦ **Isochore** ($V$), **isobare** ($P$), **isotherme** ($T$) : constantes tout du long. **Monobare**, **monotherme** : l'extérieur est constant. **Adiabatique** : $Q=0$. **Quasi-statique** : suite d'équilibres.

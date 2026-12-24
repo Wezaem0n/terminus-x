@@ -1,5 +1,42 @@
 @intro
 Faraday passe un aimant dans une bobine : l'aiguille bouge. « À quoi ça sert ? », lui demande-t-on. « À quoi sert un nouveau-né ? » Aujourd'hui, presque toute l'électricité du monde est produite ainsi.
+@zero
+~ Flux ¦ fluxs
+| 0 ¦ Une boucle dans un champ magnétique. Le **flux** compte combien de lignes la traversent.
+| 0 ¦ Penche-la. ¦ ! 0,Angle,0,90,5,>,90 ¦ Plus aucune ligne ne passe : flux nul.
+| 60 ¦ $\Phi=BS\cos\theta$. À 60°, il reste… ¦ ? La moitié / Un tiers ¦ $\cos60°=0{,}5$.
+| 60 ¦ Comment faire changer le flux ? En changeant $B$, en changeant la surface, ou en… ¦ ? Tournant la boucle / Changeant la résistance ¦ C'est ce que fait un alternateur.
+~ Faraday ¦ aimantb
+| 2,0 ¦ Un aimant immobile devant une bobine. Rien.
+| 2,0 ¦ Approche-le. ¦ ! 1,Vitesse,-2,2,0.2,>,1.4 ¦ Une tension apparaît, en bas ! Et elle change de signe quand on recule.
+| 2,1.4 ¦ Ce qui compte n'est pas le flux, mais sa… ¦ ? Variation / Valeur ¦ $e=-\frac{d\Phi}{dt}$. Un aimant énorme mais immobile ne donne rien.
+| 2,1.4 ¦ Si on va deux fois plus vite, la tension est… ¦ ? Deux fois plus grande / La même ¦ Le flux change en deux fois moins de temps.
+~ Lenz ¦ aimantb
+| 1.5,1.5 ¦ J'approche l'aimant. La bobine crée un courant qui… l'aimant (flèche verte). ¦ ? Repousse / Attire ¦ Elle s'oppose à ce qui arrive.
+| 1.5,-1.5 ¦ Je l'éloigne. Maintenant, elle… ¦ ? Le retient / Le pousse ¦ Toujours contre le changement.
+| 1.5,1.5 ¦ Si c'était l'inverse, l'aimant serait aspiré de plus en plus vite, et on aurait de l'énergie gratuite. Impossible !
+| 1.5,-1.5 ¦ Dans un exercice, Lenz sert à… ¦ ? Vérifier les signes / Calculer la valeur ¦ Prends l'habitude : après chaque calcul, demande-toi si l'effet s'oppose à la cause.
+~ Auto-induction ¦ sautc
+| 1 ¦ Une bobine crée un champ, et ce champ la traverse elle-même. Si son courant change, elle réagit… contre elle-même.
+| 1 ¦ Le courant ne peut donc pas s'établir d'un coup. $e=-L\frac{di}{dt}$. Quand le courant ne bouge plus, $e=\ldots$ ¦ ? 0 / Maximum ¦ Elle redevient un simple fil.
+| 1 ¦ On coupe brutalement un circuit avec une grosse bobine. Il se produit… ¦ ? Une étincelle / Rien ¦ $\frac{di}{dt}$ est énorme, donc la tension aussi. C'est l'allumage des voitures à essence.
+| 1 ¦ $L=\frac{\mu_0N^2S}\ell$. Deux fois plus de tours, même longueur : $L$ est… ¦ ? × 4 / × 2 ¦ Champ deux fois plus fort, et deux fois plus de boucles pour le recevoir.
+~ Mutuelle ¦ transfob
+| 8,4 ¦ Deux bobines sur le même noyau de fer. Le courant de l'une crée un flux dans l'autre. Elles ne se touchent pas !
+| 8,4 ¦ Change le nombre de tours à la sortie. ¦ ! 1,Tours (× 50),1,16,1,>,16 ¦ Deux fois plus de tours, deux fois plus de tension. C'est un **transformateur**.
+| 8,1 ¦ Un chargeur : $\frac{u_2}{u_1}=\frac{N_2}{N_1}$. Pour passer de 230 V à 23 V, il faut… tours à la sortie. ¦ ? 10 fois moins de / 10 fois plus de ¦ Et le courant, lui, est 10 fois plus grand.
+| 8,4 ¦ En courant **continu**, un transformateur… ¦ ? Ne marche pas / Marche mieux ¦ Le flux ne varie pas, donc pas de tension.
+~ Rails de Laplace ¦ railsv
+| 2 ¦ Une barre qu'on pousse sur deux rails, dans un champ. Le circuit s'agrandit, donc le flux augmente : un courant naît.
+| 2 ¦ Va plus vite. ¦ ! 0,Vitesse (m/s),0,5,0.5,>,4 ¦ $e=BLv$ augmente, le courant aussi, et la force qui **freine** (orange) aussi.
+| 2 ¦ Si on lâche la barre, elle… ¦ ? Ralentit et s'arrête / Accélère ¦ Le frein est proportionnel à la vitesse : arrêt en douceur, en exponentielle.
+| 2 ¦ Les camions et les trains freinent ainsi, sans contact ni usure. Mais à l'arrêt, ce frein… ¦ ? Ne marche plus / Est très fort ¦ Pas de vitesse, pas de courant. Il faut un vrai frein pour rester garé.
+~ Bilan ¦ chainep
+| 2 ¦ La main pousse, la barre crée du courant, la résistance chauffe. Rien ne se perd en route.
+| 2 ¦ Pousse plus vite. ¦ ! 0,Vitesse (m/s),1,5,0.5,>,4 ¦ Les deux nombres restent égaux.
+| 2 ¦ $e\,i+\mathcal P_{Laplace}=0$ : ce que la force de Laplace prend au mouvement, le circuit le reçoit en… ¦ ? Énergie électrique / Lumière ¦ Conversion parfaite. C'est l'alternateur.
+| 2 ¦ Et si au contraire on envoie un courant dans les rails, la barre avance. C'est un… ¦ ? Moteur / Alternateur ¦ La même machine, dans l'autre sens.
+= Faraday ¦ Une tension apparaît quand le flux change. ¦ $e$ :: la tension créée, en volts ¦ $\Phi$ :: le flux, en webers ¦ $\frac{d}{dt}$ :: la vitesse à laquelle il change ¦ le signe − :: la loi de Lenz, l'opposition ¦ ex: Le flux passe de 0 à 0,1 Wb en 0,02 s : 5 V. ¦ !: Choisis d'abord un sens positif sur la boucle, le vecteur $\vec n$ suit avec la main droite.
 @cours
 ## Lois
 :def Flux ¦ $\Phi=\vec B\cdot S\vec n$ (uniforme), en webers.

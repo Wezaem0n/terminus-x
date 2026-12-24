@@ -11,10 +11,10 @@ Pourquoi les lumières baissent-elles un instant quand le frigo démarre ? Pourq
 | 2,1 ¦ 5 A entrent, 2 A sortent par une branche. Et par l'autre ? ¦ ? 3 A / 7 A / 2,5 A ¦ $5=2+3$.
 | 2,1 ¦ L'autre loi, celle des **mailles**, parle de tensions : quand on fait un tour complet, la somme vaut… ¦ ? 0 / La tension de la pile ¦ Comme une randonnée en boucle : on finit à l'altitude de départ.
 ~ Dipôles (récepteur) ¦ reserve
-| 4,40 ¦ Un condensateur : une réserve de charges. Plus la tension est haute, plus il est plein.
-| 4,40 ¦ Le courant, c'est la vitesse à laquelle il se remplit : $i=C\frac{du}{dt}$. Si $u$ ne bouge plus, $i=\ldots$ ¦ ? 0 / $Cu$ / $\infty$ ¦ Plein, il laisse la porte fermée.
-| 8,40 ¦ Énergie : $\frac12Cu^2$. On passe de 4 V à 8 V : elle est multipliée par… ¦ ? 4 / 2 / 8 ¦ À cause du carré.
-| 8,40 ¦ La bobine fait l'inverse : $u=L\frac{di}{dt}$, elle s'oppose aux changements de **courant**. Énergie $\frac12Li^2$. Et la résistance $u=Ri$ ne garde rien : elle chauffe.
+| 4,10 ¦ Un condensateur : une réserve de charges. Plus la tension est haute, plus il est plein.
+| 4,10 ¦ Le courant, c'est la vitesse à laquelle il se remplit : $i=C\frac{du}{dt}$. Si $u$ ne bouge plus, $i=\ldots$ ¦ ? 0 / $Cu$ / $\infty$ ¦ Plein, il laisse la porte fermée.
+| 8,10 ¦ Énergie : $\frac12Cu^2$. On passe de 4 V à 8 V : elle est multipliée par… ¦ ? 4 / 2 / 8 ¦ À cause du carré.
+| 8,10 ¦ La bobine fait l'inverse : $u=L\frac{di}{dt}$, elle s'oppose aux changements de **courant**. Énergie $\frac12Li^2$. Et la résistance $u=Ri$ ne garde rien : elle chauffe.
 ~ Continuité ¦ sautc
 | 0 ¦ On ferme l'interrupteur. En haut, la tension du condensateur : elle démarre de 0 et monte, sans saut.
 | 0 ¦ Un saut voudrait dire remplir le condensateur en un temps nul, donc avec un courant… ¦ ? Infini / Nul ¦ Impossible. Mais le courant, lui, a le droit de sauter.

@@ -1,5 +1,36 @@
 @intro
 Un café, un glaçon : quelle température à la fin ? Une bombe calorifique, une centrale, ton corps au repos : même comptabilité. L'énergie est la seule monnaie jamais dévaluée. Encore faut-il choisir le bon carnet de comptes : $U$ ou $H$.
+@zero
+~ Résultat ¦ compteU
+| 40,20 ¦ Un compte en banque d'énergie, $U$. On y verse du travail ou de la chaleur.
+| 40,20 ¦ Fais perdre de la chaleur au système. ¦ ! 1,Chaleur Q,-80,80,5,<,-40 ¦ Le compte est dans le rouge : $\Delta U=W+Q$, chacun avec son signe.
+| 40,-40 ¦ $W=40$ J et $Q=-40$ J. La température d'un gaz parfait… ¦ ? Ne change pas / Augmente ¦ $\Delta U=0$.
+| 40,-40 ¦ $\Delta U$ ne dépend que du départ et de l'arrivée. $W$ et $Q$, eux… ¦ ? Dépendent du chemin / Aussi ¦ Comme deux routes vers le même sommet : même altitude gagnée, pas la même fatigue.
+~ Définition ¦ enthal
+| 60 ¦ On chauffe un gaz sous un piston libre. Une partie de la chaleur agite les molécules. L'autre soulève le piston.
+| 60 ¦ Chauffe plus. ¦ ! 0,Chaleur (J),20,120,5,>,100 ¦ Toujours les deux en même temps.
+| 60 ¦ C'est agaçant de compter les deux. On invente donc une énergie qui contient déjà la part du piston : ¦ ? $H=U+PV$ / $H=U-PV$ ¦ C'est l'**enthalpie**.
+~ Monobare ¦ enthal
+| 60 ¦ À l'air libre, la pression extérieure ne change pas. Alors la chaleur reçue est exactement $\Delta H$. Rien d'autre à calculer !
+| 60 ¦ Une casserole ouverte reçoit 1 000 J. $\Delta H=\ldots$ ¦ ? 1 000 J / 714 J ¦ $\Delta U$, elle, est un peu plus petite.
+| 60 ¦ Dans une bouteille **fermée** et rigide, le volume est constant. On utilise plutôt… ¦ ? $\Delta U=Q$ / $\Delta H=Q$ ¦ Pas de piston, pas de travail.
+~ Capacités ¦ mayer
+| 0 ¦ Une mole d'air dans une boîte bloquée. Il faut 20,8 J pour gagner 1 degré : c'est $C_V$.
+| 0 ¦ Libère le piston. ¦ ! 0,Piston,0,1,0.1,>,1 ¦ Il faut 29,1 J : le gaz doit en plus soulever le piston. C'est $C_P$.
+| 1 ¦ La différence : $29{,}1-20{,}8=8{,}3$. Tu connais ce nombre : ¦ ? $R$ / $g$ ¦ Relation de **Mayer** : $C_P-C_V=nR$.
+| 1 ¦ Pour l'eau liquide, qui se dilate à peine, $C_P$ et $C_V$ sont… ¦ ? Presque égales / Très différentes ¦ On écrit juste $C$. Pour l'eau : 4 180 J par kg et par degré.
+~ Changement d'état ¦ paliert
+| 20 ¦ Un kilo de glace à −20 °C. On le chauffe doucement.
+| 20 ¦ Va jusqu'à l'eau liquide. ¦ ! 0,Énergie (kJ),0,3200,20,>,400 ¦ Pendant toute la fonte, la température est restée à 0 °C ! L'énergie sert à casser les liens.
+| 200 ¦ Fondre 1 kg coûte 334 kJ : $\Delta H=m\ell$. Et pour 500 g ? ¦ ? 167 kJ / 334 kJ / 668 kJ ¦ Ça ne dépend que de la masse.
+| 1500 ¦ Faire bouillir toute l'eau coûte bien plus que la chauffer de 0 à 100 °C : environ… ¦ ? 5 fois plus / 2 fois plus ¦ 2 260 kJ contre 418. Voilà pourquoi la vapeur brûle si fort.
+~ Calorimétrie ¦ glacon
+| 20 ¦ 200 g d'eau à 20 °C, 20 g de glace à 0 °C, dans un thermos. Rien ne sort : $\sum\Delta H=0$.
+| 20 ¦ Ajoute des glaçons. ¦ ! 0,Glace (g),5,100,5,>,60 ¦ L'eau n'a plus assez d'énergie pour tout fondre. Il reste de la glace, et il fait 0 °C.
+| 20 ¦ La méthode : on **suppose** que tout fond, on calcule $T_f$. Si on trouve $T_f=-8$ °C… ¦ ? L'hypothèse était fausse / C'est la bonne réponse ¦ De l'eau liquide à −8 °C ? On recommence en supposant qu'il reste de la glace.
+| 20 ¦ On découpe : la glace fond ($m\ell$), puis l'eau de fonte se réchauffe ($mcT$), et l'eau du verre refroidit. La somme vaut… ¦ ? 0 / $Q$ ¦ Ce que l'un perd, l'autre le gagne.
+* Démonstration ¦ On part du premier principe, avec une pression extérieure constante $P_0$. ¦ Le travail reçu vaut $-P_0\Delta V$. ¦ On fait passer ce terme de l'autre côté : c'est exactement la variation de $PV$.
+= Capacités ¦ Combien de joules pour gagner un degré. ¦ $C_V$ :: à volume bloqué ¦ $C_P$ :: à pression constante, un peu plus grand ¦ $nR$ :: ce que coûte la poussée du piston ¦ $\gamma$ :: le rapport des deux, 1,4 pour l'air ¦ ex: 1 mole d'air : $C_V=20{,}8$ et $C_P=29{,}1$ J/K. ¦ !: Massique, molaire ou totale ? Regarde l'unité.
 @cours
 ## Premier principe
 :prop Résultat ¦ Système fermé : $\Delta U+\Delta E_{c,macro}=W+Q$. $U$ est une fonction d'**état** : $\Delta U$ ne dépend pas du chemin.
