@@ -97,6 +97,15 @@ fig arith
 | 1 ¦ À chaque tour, il se demande : « u est-il encore à 200 ou moins ? » Si oui, il multiplie `u` par 1,05 et ajoute 1 à `n`.
 | 1 ¦ Avance tour par tour jusqu'à ce qu'il s'arrête. ¦ ! 0,Nombre de tours,0,16,1,>,15 ¦ À 14 tours, on est à 198 €. Au 15ᵉ, on dépasse 200. Le programme affiche 15.
 | 15 ¦ `while` veut dire « tant que ». On écrit la condition pour **continuer**, pas pour s'arrêter. Pour chercher quand `u` dépasse 500, on écrit… ¦ ? while u <= 500 / while u > 500 / while u == 500 ¦ On continue tant qu'on n'a **pas encore** dépassé. Avec `u > 500`, la boucle ne démarrerait même pas.
+~ Factorielle ¦ factob
+| 1 ¦ $6!$ se lit « factorielle 6 ». C'est $1\times2\times3\times4\times5\times6$. On garde le résultat dans une boîte $p$.
+| 1 ¦ Fais tourner la boucle. ¦ ! 0,k,1,6,1,>,6 ¦ À chaque tour, $p$ est multiplié par $k$ (en orange). On finit à 720.
+| 4 ¦ $4!=24$. Alors $5!=$… ¦ ? 120 / 29 / 60 ¦ $24\times5$. Pas besoin de tout refaire.
+| 1 ¦ Pourquoi commencer à $p=1$ et pas à $0$ ? ¦ ? Sinon tout reste à 0 / C'est plus rapide ¦ $0$ fois n'importe quoi donne $0$.
+~ Fibonacci ¦ fibob
+| 0 ¦ On part de 0 et 1. Chaque nombre est la somme des **deux précédents**.
+| 0 ¦ Fais tourner la boucle. ¦ ! 0,Tours,0,7,1,>,5 ¦ $a$ et $b$ avancent ensemble d'une case. Le nouveau $b$, c'est $a+b$.
+| 6 ¦ $a=8$ et $b=13$. Après un tour ? ¦ ? $a=13$ et $b=21$ / $a=21$ et $b=13$ / $a=9$ et $b=14$ ¦ $a$ prend l'ancien $b$, et $b$ prend la somme.
 @cours
 ## Définir une suite
 :def Suite numérique ¦ Une suite $(u_n)$ associe à chaque entier naturel $n$ un réel $u_n$, appelé terme de rang $n$.

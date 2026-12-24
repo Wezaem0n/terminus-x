@@ -870,3 +870,14 @@ protec(g,[k]){k=R(k);const{w,h}=g,y=h*.42,x=w/2,S=(X,c,t)=>{g.rect(X-34,y-26,68,
 // économie d'atomes : masses du produit voulu p et des déchets d
 atomec(g,[p,d]){const{w,h}=g,T=p+d,W=w-40,y=h*.3;g.rect(20,y,W*p/T,48,g.hi,6);if(d>.5)g.rect(20+W*p/T,y,W*d/T,48,OR,6);cal(g,"produit",20+W*p/T/2,y+24,15,"center",NO);if(d/T>.2)cal(g,"déchets",20+W*(p+d/2)/T,y+24,15,"center",NO);g.text(`${vg(p,0)} g/mol`,20+W*p/T/2,y+70,14,700);if(d/T>.12)g.text(`${vg(d,0)} g/mol`,20+W*(p+d/2)/T,y+70,14,700);g.text("tous les atomes de départ",w/2,h*.2,14,600);bas(g,`${vg(p,0)} ÷ ${vg(T,0)} = ${vg(p/T*100,0)} % des atomes utiles`)}
 })}
+// Première, maths, compléments : factorielle et Fibonacci.
+{const BL="#5aa9ff",OR="#ff8f6b",JA="#ffc83d",bl=a=>`rgba(90,169,255,${a})`,NO="#15151b",R=Math.round,PI=Math.PI,vg=(x,k=2)=>String(+x.toFixed(k)).replace(".",",").replace("-","−").replace(/^−0$/,"0"),fr=x=>R(x).toLocaleString("fr-FR").replace("-","−"),bas=(g,t,c)=>g.text(t,g.w/2,g.h-6,16,700,"center",c||g.ink),
+cal=(g,t,x,y,s,a,c)=>g.text(t,x,y+s*.36,s,700,a||"center",c||g.ink),al=(g,a,f)=>{g.c.globalAlpha=Math.max(0,Math.min(1,a));f();g.c.globalAlpha=1},
+fl=(g,a,b,c,d,col,l=4)=>{const t=Math.atan2(d-b,c-a),r=11;if(Math.hypot(c-a,d-b)<3)return;g.line(a,b,c-Math.cos(t)*5,d-Math.sin(t)*5,col,l);const q=g.c;q.fillStyle=col;q.beginPath();q.moveTo(c,d);q.lineTo(c-r*Math.cos(t-.45),d-r*Math.sin(t-.45));q.lineTo(c-r*Math.cos(t+.45),d-r*Math.sin(t+.45));q.fill()},
+rond=(g,x,y,r,c,l=3,a=0,b=7)=>{const q=g.c;q.strokeStyle=c;q.lineWidth=l;q.beginPath();q.arc(x,y,r,a,b);q.stroke()};
+Object.assign(FIG,{
+// boucle de la factorielle : k tours faits jusqu'à k ; p accumule
+factob(g,[k]){k=R(k);const{w,h}=g,F=[1,1,2,6,24,120,720],s=(w-24)/6;for(let i=1;i<=6;i++){const x=12+s*(i-.5),on=i<=k;g.rect(x-s*.42,h*.14,s*.84,h*.2,i==k?OR:on?g.hi:g.faint,7);cal(g,i,x,h*.24,20,"center",on?NO:g.ink);if(i<6)g.text("×",x+s/2,h*.27,16,700)}g.text("p",w*.24,h*.56,16,700,"center",g.hi);cal(g,fr(F[k]),w*.55,h*.54,38,"center",g.hi);bas(g,k<2?"au départ, p = 1":`p = ${fr(F[k-1])} × ${k} = ${fr(F[k])}`)},
+// Fibonacci en barres : a et b après n tours
+fibob(g,[n]){n=R(n);const{w,h}=g,F=[0,1,1,2,3,5,8,13,21,34],s=(w-20)/9,k=h*.5/F[Math.max(5,n+1)],y=h*.7;for(let i=0;i<=8;i++){const x=10+s*(i+.5);if(i<=n+1){g.rect(x-s*.36,y-Math.max(3,F[i]*k),s*.72,Math.max(3,F[i]*k),i==n+1?OR:i==n?g.hi:g.soft,3);g.text(F[i],x,y-Math.max(3,F[i]*k)-7,15,700)}g.text(i==n?"a":i==n+1?"b":"",x,y+20,17,700,"center",i==n?g.hi:OR)}bas(g,`a + b = ${F[n]} + ${F[n+1]} = ${F[n+2]??F[n]+F[n+1]}`)}
+})}
