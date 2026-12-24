@@ -1,5 +1,42 @@
 @intro
 Une pile, un clou qui rouille, l'eau de Javel, la respiration : des électrons changent de main. Cette fois, on peut **chiffrer** l'envie de chaque espèce de les prendre. C'est une tension, en volts, donnée par une formule d'une ligne : Nernst.
+@zero
+~ Définition ¦ noxy
+| 0 ¦ L'eau. On fait comme si l'atome le plus gourmand prenait tous les électrons. O en gagne 2 : il est à −2. Chaque H en perd un : +1.
+| 1 ¦ Dans $\text{CO}_2$, la somme doit faire 0, et chaque O compte −2. Le carbone est à… ¦ ? +4 / −4 / +2 ¦ $4-2-2=0$.
+| 2 ¦ L'ion permanganate a une charge −1. $x+4\times(-2)=-1$ : ¦ ? +7 / +3 / −1 ¦ Sept électrons en moins : il a très envie d'en reprendre. C'est un oxydant puissant.
+| 3 ¦ L'exception : l'eau oxygénée. Les deux O sont liés entre eux et partagent équitablement. Chacun est à… ¦ ? −1 / −2 ¦ Une espèce est **oxydée** quand son nombre augmente.
+~ Nernst ¦ nernstf
+| 0 ¦ Le potentiel dit à quel point une solution veut prendre des électrons. Avec autant de $\text{Fe}^{3+}$ que de $\text{Fe}^{2+}$, c'est la valeur du tableau : $E^0$.
+| 0 ¦ Ajoute de l'oxydant. ¦ ! 0,log du rapport,-4,4,0.5,>,3 ¦ Le potentiel monte. 0,06 V à chaque fois que le rapport est multiplié par 10.
+| 0 ¦ Si 2 électrons sont échangés au lieu d'un, une multiplication par 10 fait monter de… ¦ ? 0,03 V / 0,12 V ¦ $\frac{0{,}06}n$.
+| 0 ¦ Dans la formule, l'oxydant est… ¦ ? En haut / En bas ¦ Avec les $\text H^+$ s'il y en a. Plus d'oxydant, plus grand potentiel : c'est logique.
+~ Références ¦ refel
+| 0.8,0 ¦ Un potentiel, c'est comme une altitude : il faut un niveau zéro. Le zéro officiel, c'est l'**ESH**, avec du dihydrogène.
+| 0.8,0 ¦ Au labo, on utilise plutôt une électrode plus pratique, à +0,24 V. ¦ ! 1,Référence,0,1,1,>,1 ¦ L'altitude du point n'a pas changé, mais on la mesure depuis une marche.
+| 0.74,1 ¦ Un voltmètre branché sur l'ECS affiche 0,50 V. Le potentiel vaut… ¦ ? 0,74 V / 0,26 V ¦ On **ajoute** 0,24.
+~ Prévoir ¦ gammae
+| 0.77,-0.44 ¦ Deux couples sur l'axe. L'oxydant de l'un va-t-il réagir avec le réducteur de l'autre ?
+| 0.77,-0.44 ¦ Oui : l'oxydant est au-dessus. Baisse-le. ¦ ! 0,E° de l'oxydant (V),-0.9,1.5,0.1,<,-0.9 ¦ En dessous, plus rien ne se passe.
+| 1.51,0.77 ¦ $K=10^{\frac n{0{,}06}(E_1^0-E_2^0)}$. Avec un écart de 0,3 V et $n=1$ : ¦ ? $10^5$ / $10^{0{,}3}$ ¦ Il suffit d'un petit écart pour que ce soit total.
+| 0.8,0.34 ¦ Ag⁺ (0,80 V) et du cuivre (0,34 V) : ¦ ? Le cuivre se couvre d'argent / Rien ¦ L'argent prend les électrons, et se dépose en jolis cristaux.
+~ Dismutation ¦ dismu
+| 0 ¦ Deux molécules d'eau oxygénée, exactement pareilles.
+| 0 ¦ Fais passer deux électrons de l'une à l'autre. ¦ ! 0,Avancement,0,1,0.05,>,1 ¦ L'une est oxydée, l'autre réduite. La même espèce a joué les deux rôles.
+| 1 ¦ Ça se fait tout seul, lentement. Voilà pourquoi une vieille bouteille d'eau oxygénée… ¦ ? Ne marche plus / Devient dangereuse ¦ Elle est devenue de l'eau et du dioxygène.
+| 1 ¦ Le chemin inverse, deux espèces différentes qui donnent la même : ¦ ? Médiamutation / Oxydation ¦ C'est ce qui arrive quand on mélange de la javel et un acide : du dichlore, toxique. Ne le fais jamais.
+~ Lecture ¦ pourfe
+| 5,-0.2 ¦ Une carte pour le fer. Le pH en bas, le potentiel à gauche. Chaque zone dit sous quelle forme est le fer.
+| 5,-0.2 ¦ Monte le potentiel : un milieu plus oxydant. ¦ ! 1,Potentiel (V),-1,1.4,0.1,>,0.6 ¦ De la **rouille**. C'est ce que fait l'air humide.
+| 1,0.9 ¦ Une ligne verticale : le pH seul fait changer d'espèce. C'est une réaction… ¦ ? Acide-base / D'oxydoréduction ¦ $\text{Fe}^{3+}$ et $\text{Fe(OH)}_3$ ont le même nombre d'oxydation.
+| 5,-0.8 ¦ Deux espèces dont les zones ne se touchent pas, comme $\text{Fe}$ et $\text{Fe}^{3+}$, mises ensemble… ¦ ? Réagissent / Cohabitent ¦ Elles donnent $\text{Fe}^{2+}$, la zone entre les deux.
+~ Eau ¦ eaueph
+| 3,0.5 ¦ La même carte, pour l'eau. Elle n'est stable que dans la bande bleue.
+| 3,0.5 ¦ Mets un oxydant très fort. ¦ ! 1,Potentiel (V),-1,1.6,0.1,>,1 ¦ Il attaque l'eau elle-même, et du dioxygène se dégage.
+| 10,-1 ¦ Le sodium a un potentiel de −2,7 V, bien en dessous de la bande. Dans l'eau, il… ¦ ? Réagit et donne du dihydrogène / Reste intact ¦ Violemment, même.
+| 3,0.5 ¦ La bande fait 1,23 V de haut, partout. C'est la tension minimale pour… ¦ ? Électrolyser l'eau / Chauffer l'eau ¦ En dessous, l'eau ne se sépare pas.
+* Démonstration ¦ À l'équilibre, les deux couples ont le même potentiel. ¦ On écrit Nernst pour chacun, avec le même nombre $n$ d'électrons. ¦ On met les $E^0$ d'un côté et les logarithmes de l'autre. Leur réunion donne exactement $\log K$.
+= Nernst ¦ Le potentiel réel d'un couple, selon les concentrations. ¦ $E^0$ :: la valeur du tableau, quand toutes les activités valent 1 ¦ $n$ :: le nombre d'électrons échangés ¦ $h^q$ :: les $\text H^+$ de l'équation, côté oxydant ¦ $0{,}06$ :: en volts, à 25 °C ¦ ex: $\text{MnO}_4^-$, $n=5$ et $q=8$ : le potentiel baisse de 0,096 V par unité de pH. ¦ !: Il faut équilibrer la demi-équation **avant** d'écrire Nernst.
 @cours
 ## Nombre d'oxydation
 :def Définition ¦ Charge fictive si l'atome le plus électronégatif prenait tous les électrons. O : $-II$ (sauf peroxydes $-I$), H : $+I$. Somme = charge. Oxydation : il augmente.

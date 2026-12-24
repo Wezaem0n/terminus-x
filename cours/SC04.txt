@@ -1,5 +1,37 @@
 @intro
 Un gecko pèse $70$ g et marche au plafond, sans colle ni ventouse. Ses pattes ont des centaines de milliers de poils qui touchent le mur de si près que des forces minuscules, entre molécules, suffisent à le tenir.
+@zero
+~ Van der Waals ¦ vdwaals
+| 2.3 ¦ Deux molécules, loin l'une de l'autre. Elles s'attirent un peu, même sans aucune charge.
+| 2.3 ¦ Rapproche-les. ¦ ! 0,Distance,0.9,2.4,0.05,<,1 ¦ L'attraction grandit très vite, en $\frac1{r^6}$, puis elles se touchent : elles s'arrêtent à la bonne distance.
+| 1.6 ¦ Deux fois plus loin, l'attraction est divisée par… ¦ ? 64 / 2 / 12 ¦ $2^6$. Elle n'agit qu'au contact.
+| 1.6 ¦ Trois origines : Keesom (deux molécules polaires), Debye (une polaire et une non), et London, entre **toutes** les molécules. La seule qui existe entre deux atomes d'hélium : ¦ ? London / Keesom ¦ Leurs électrons bougent, et créent de petits dipôles qui se répondent.
+~ London ¦ halog
+| 0 ¦ Le difluor, petite molécule : c'est un gaz, il bout à −188 °C.
+| 0 ¦ Descends la colonne. ¦ ! 0,Halogène,0,3,1,>,3 ¦ Le diiode est solide à 20 °C ! Même type de molécule, mais bien plus grosse.
+| 3 ¦ Un gros nuage d'électrons se déforme plus facilement : il est plus **polarisable**. Donc l'attraction de London est… ¦ ? Plus forte / Plus faible ¦ Et il faut chauffer plus pour séparer les molécules.
+| 2 ¦ Entre le butane (4 carbones) et l'essence (8 carbones), lequel est liquide dans ton garage ? ¦ ? L'essence / Le butane ¦ Plus la molécule est grande, plus elle s'accroche.
+~ Liaison hydrogène ¦ ponts
+| 0 ¦ Une molécule d'eau. Ses H sont un peu positifs, son O un peu négatif, avec des doublets libres.
+| 0 ¦ Ajoute des voisines. ¦ ! 0,Voisines,0,4,1,>,4 ¦ Un H se place entre deux O : une **liaison hydrogène**. Chaque molécule peut en former quatre.
+| 4 ¦ Elle demande un H porté par N, O ou F. Dans le méthane $\text{CH}_4$ ? ¦ ? Aucune liaison hydrogène / Quatre ¦ C n'est pas assez gourmand.
+| 4 ¦ 20 kJ/mol, contre 400 pour une vraie liaison. Quand l'eau bout, on casse… ¦ ? Les liaisons hydrogène / Les liaisons O–H ¦ La vapeur, c'est toujours de l'eau.
+~ Comparer des températures d'ébullition ¦ hydrur
+| 1 ¦ Quatre molécules de la même famille. Du soufre au tellure, la taille augmente, et la température d'ébullition aussi. Normal : London.
+| 1 ¦ En suivant la ligne, l'eau devrait bouillir vers −80 °C. En vrai : 100 °C ! Pourquoi ? ¦ ? Les liaisons hydrogène / Sa petite taille ¦ Sans elles, pas d'eau liquide sur Terre.
+| 1 ¦ La méthode, dans l'ordre : **1.** liaisons H ? **2.** taille ? **3.** polarité ? Éthanol $\text C_2\text H_5\text{OH}$ ou propane $\text C_3\text H_8$, taille proche. Le plus haut : ¦ ? L'éthanol / Le propane ¦ Il a un O–H. 78 °C contre −42.
+| 0 ¦ Et si la liaison H se fait à l'intérieur de la même molécule ? L'ébullition est… ¦ ? Plus basse / Plus haute ¦ Elle est occupée avec elle-même, et s'accroche moins aux autres.
+~ Trois caractères ¦ epsil
+| 2 ¦ Deux ions de charges opposées. Dans l'hexane, ils s'attirent très fort : ils restent collés.
+| 2 ¦ Change de solvant. ¦ ! 0,Constante εr,2,80,2,>,78 ¦ L'eau divise l'attraction par 80 ! Les ions se séparent facilement : elle est très **dispersante**.
+| 80 ¦ **Protique** : avec un H sur un O ou un N, capable de liaisons hydrogène. L'éthanol ? ¦ ? Protique / Pas protique ¦ Il a un O–H. L'acétone, non.
+| 80 ¦ **Polaire** : la molécule a un moment dipolaire. Le cyclohexane ? ¦ ? Apolaire / Polaire ¦ Il ne dissout donc pas le sel, mais très bien le gras.
+~ Mise en solution ¦ cristal
+| 0,1 ¦ Un grain de sel dans l'eau. Les molécules d'eau s'approchent, avec le bon côté vers chaque ion.
+| 0,1 ¦ Laisse faire. ¦ ! 0,Avancement,0,1,0.05,>,0.95 ¦ Les ions sont arrachés un par un, séparés, puis entourés d'eau : **solvatés**.
+| 1,1 ¦ « Qui se ressemble s'assemble. » L'huile dans l'eau ? ¦ ? Ne se mélange pas / Se dissout ¦ L'huile est apolaire, l'eau est polaire.
+| 1,1 ¦ Pour enlever une tache de graisse, il faut un solvant… ¦ ? Apolaire / Très polaire ¦ Ou du savon, qui a les deux côtés.
+= Van der Waals ¦ Une petite attraction entre toutes les molécules, à très courte distance. ¦ Keesom :: entre deux dipôles permanents ¦ Debye :: un dipôle permanent en crée un chez son voisin ¦ London :: deux dipôles instantanés qui se répondent, toujours présent ¦ $\frac1{r^6}$ :: ça disparaît très vite avec la distance ¦ ex: Un gecko tient au plafond grâce à elle. ¦ !: Elle agit **entre** les molécules, ce n'est pas elle qui tient les atomes ensemble.
 @cours
 ## Interactions
 :prop Van der Waals ¦ En $-\frac1{r^6}$ : dipôle permanent-permanent (Keesom), permanent-induit (Debye), induit-induit (**London**, toujours présente). $\sim1$ à $10$ kJ/mol.

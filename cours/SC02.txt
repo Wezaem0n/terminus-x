@@ -1,5 +1,37 @@
 @intro
 Le bois et l'air devraient brûler tout seuls : la réaction est favorable. Pourtant ta table est toujours là. Il faut franchir une barrière. La cinétique étudie cette barrière, et comment la contourner.
+@zero
+~ Définition ¦ vit
+| 0,0 ¦ Un réactif qui disparaît. La vitesse, c'est la **pente** de la courbe : combien on en perd par seconde.
+| 0,0 ¦ Avance dans le temps. ¦ ! 0,Temps,0,36,1,>,28 ¦ La pente s'adoucit : il reste moins de réactif, donc moins de rencontres.
+| 0,1 ¦ Pour $\text N_2+3\text H_2\to2\text{NH}_3$, le dihydrogène disparaît 3 fois plus vite que le diazote. Pour avoir une seule vitesse, on divise par… ¦ ? Le coefficient / La concentration ¦ $v=\frac1{\nu_i}\frac{d[A_i]}{dt}$, avec un signe moins pour un réactif.
+~ Loi de vitesse ¦ loiv
+| 1,1 ¦ Deux fois plus de réactif : la réaction va-t-elle deux fois plus vite ? Ça dépend de l'**ordre**.
+| 1,1 ¦ Double la concentration. ¦ ! 1,[A] (× le départ),1,3,0.1,>,2 ¦ Ordre 1 : la vitesse a doublé aussi.
+| 2,2 ¦ Ordre 2 : quand on double $[\text A]$, la vitesse est… ¦ ? × 4 / × 2 / × 8 ¦ $2^2$.
+| 0,2 ¦ Ordre 0 : ¦ ? La vitesse ne change pas / La réaction s'arrête ¦ C'est le cas quand autre chose est saturé, comme une enzyme déjà débordée.
+| 2,2 ¦ L'ordre se lit-il dans l'équation de la réaction ? ¦ ? Non, il se mesure / Oui, c'est le coefficient ¦ Sauf si la réaction se fait en un seul choc : un acte élémentaire.
+~ $\text A\to$ produits ¦ ordres
+| 1,0 ¦ Trois réactions qui démarrent avec la même demi-vie. Ordre 1 : on perd la moitié, puis encore la moitié, toujours dans la **même durée**.
+| 0,0 ¦ Ordre 0 : une droite. La concentration baisse au même rythme jusqu'à… ¦ ? Zéro, et elle s'arrête net / Jamais zéro ¦ $[\text A]=a-kt$.
+| 2,0 ¦ Ordre 2 : la seconde demi-vie est… que la première. ¦ ? Deux fois plus longue / Plus courte ¦ Les molécules ont de plus en plus de mal à se trouver par deux.
+| 1,0 ¦ Avance dans le temps. ¦ ! 1,Temps (en demi-vies),0,5,0.1,>,3 ¦ Il reste $\frac12\times\frac12\times\frac12=\frac18$. Pour l'ordre 1, $t_{1/2}=\frac{\ln2}k$ : elle ne dépend pas du départ.
+~ Trouver l'ordre ¦ testord
+| 0 ¦ Des mesures. Quel est l'ordre ? L'œil ne sait pas reconnaître une exponentielle, mais il sait reconnaître une **droite**.
+| 0 ¦ Essaie les trois tracés. ¦ ! 0,Tracé,0,2,1,>,2 ¦ Seul $\ln[\text A]$ s'aligne bien. C'est donc l'ordre 1.
+| 1 ¦ Et la pente de cette droite donne… ¦ ? $-k$ / $t_{1/2}$ ¦ $\ln[\text A]=\ln a-kt$.
+| 1 ¦ Un raccourci : on regarde les demi-vies. Si elles sont toutes égales, c'est l'ordre… ¦ ? 1 / 0 / 2 ¦ De plus en plus courtes : 0. De plus en plus longues : 2.
+~ Simplifier ¦ degen
+| 1,0.9 ¦ La vitesse dépend de A **et** de B. Difficile de suivre les deux à la fois.
+| 1,0.9 ¦ Mets beaucoup de B. ¦ ! 0,B au départ,1,20,1,>,18 ¦ A a presque disparu, mais B n'a presque pas bougé. On le considère constant.
+| 20,0.9 ¦ $v=k[\text A][\text B]$ devient donc $v=k_{app}[\text A]$, avec $k_{app}=\ldots$ ¦ ? $k[\text B]_0$ / $\frac k{[\text B]_0}$ ¦ C'est la **dégénérescence de l'ordre**.
+| 20,0.9 ¦ Comment trouver ensuite l'ordre par rapport à B ? ¦ ? Changer [B]₀ et regarder k_app / Attendre plus longtemps ¦ Si $k_{app}$ double quand $[\text B]_0$ double, l'ordre est 1.
+~ Arrhenius ¦ arrh
+| 50,20 ¦ Pour réagir, les molécules doivent passer une bosse : l'**énergie d'activation**. À 20 °C, peu y arrivent.
+| 50,20 ¦ Chauffe. ¦ ! 1,Température (°C),0,100,5,>,60 ¦ Déjà plus de 10 fois plus vite ! L'effet est exponentiel.
+| 90,60 ¦ Avec une bosse plus haute, la réaction est… à la température. ¦ ? Plus sensible / Moins sensible ¦ C'est pourquoi un œuf cuit très vite à 100 °C et presque pas à 50.
+| 50,60 ¦ Un catalyseur accélère la réaction en… ¦ ? Abaissant la bosse / Chauffant le mélange ¦ Il ouvre un autre chemin, plus facile.
+= Loi de vitesse ¦ La vitesse dépend des concentrations, à certaines puissances. ¦ $k$ :: la constante de vitesse, qui dépend de la température ¦ $p$ :: l'ordre pour A ¦ $q$ :: l'ordre pour B ¦ $p+q$ :: l'ordre global ¦ ex: $v=k[\text A]^2[\text B]$ : si on double tout, la vitesse est × 8. ¦ !: Les ordres se mesurent, ils ne se lisent pas dans l'équation.
 @cours
 ## Vitesse
 :def Définition ¦ $v=\frac1{\nu_i}\frac{d[A_i]}{dt}$ ($\nu_i<0$ pour un réactif), volume constant.

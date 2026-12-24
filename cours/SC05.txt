@@ -1,5 +1,37 @@
 @intro
 Le diamant et la mine de ton crayon sont faits des mêmes atomes. L'un raye le verre, l'autre s'effrite sur le papier. Toute la différence est dans le rangement. Ce chapitre, c'est de la géométrie dans un cube.
+@zero
+~ Définition ¦ desordre
+| 0 ¦ Des atomes parfaitement rangés. Si tu connais un petit morceau, tu connais tout : c'est un **cristal**.
+| 0 ¦ Mets du désordre. ¦ ! 0,Désordre,0,1,0.05,>,0.7 ¦ Un solide sans ordre : **amorphe**. Le verre en est un.
+| 0 ¦ Le diamant et le graphite sont tous les deux du carbone pur, mais rangé autrement. On parle de… ¦ ? Variétés allotropiques / Deux éléments ¦ L'un raye tout, l'autre s'écrase sur ta feuille.
+~ Maille ¦ partm
+| 0 ¦ La maille : la petite boîte qu'on répète partout. Un atome au sommet est partagé entre 8 boîtes. Il compte pour $\frac18$.
+| 0 ¦ Déplace l'atome. ¦ ! 0,Position,0,3,1,>,3 ¦ Arête $\frac14$, face $\frac12$, centre 1.
+| 2 ¦ Le CFC a 8 sommets et 6 faces : $8\times\frac18+6\times\frac12=\ldots$ ¦ ? 4 / 14 / 7 ¦ C'est la **population** de la maille.
+| 0 ¦ La **compacité** : la place prise par les atomes, sur la place totale. Peut-elle dépasser 1 ? ¦ ? Non / Oui ¦ Pour des boules toutes égales, le maximum est même 74 %.
+~ CFC ¦ facecfc
+| 0.28,0 ¦ Une face de la maille cubique à faces centrées. Un atome à chaque coin, un au milieu.
+| 0.28,0 ¦ Fais-les grossir jusqu'au contact. ¦ ! 0,Rayon (en arêtes),0.2,0.38,0.002,>,0.354 ¦ Ils se touchent sur la **diagonale**, pas sur l'arête.
+| 0.354,0 ¦ La diagonale mesure $a\sqrt2$. Combien de rayons y a-t-il dessus ? ¦ ? 4 / 2 / 3 ¦ $R+2R+R$. Donc $a\sqrt2=4R$.
+| 0.354,0 ¦ Chaque atome touche 12 voisins : c'est la **coordinence**. Et la compacité est de 74 %. C'est aussi la façon dont on empile… ¦ ? Des oranges au marché / Des briques ¦ On ne peut pas faire mieux.
+~ Masse volumique ¦ rhocfc
+| 361,63.5 ¦ Une maille de cuivre, 361 pm de côté. On peut calculer la masse volumique du métal, depuis un seul petit cube !
+| 361,63.5 ¦ Dedans, 4 atomes. La masse d'un atome est… ¦ ? $\frac M{N_A}$ / $M\times N_A$ ¦ $\rho=\frac{ZM}{N_Aa^3}$, avec $Z=4$.
+| 361,63.5 ¦ Agrandis la maille. ¦ ! 0,Arête (pm),300,500,5,>,450 ¦ Même masse, plus de place : la densité s'effondre. L'arête compte au cube.
+| 361,63.5 ¦ Le piège : 361 pm, c'est… ¦ ? $3{,}61\times10^{-10}$ m / $3{,}61\times10^{-12}$ m ¦ Et $M$ en kg/mol pour avoir des kg/m³.
+~ Sites du CFC ¦ facecfc
+| 0.354,0.2 ¦ Les atomes se touchent, mais il reste des trous. On peut y loger un petit atome, en bleu.
+| 0.354,0.2 ¦ Trouve la plus grande taille possible. ¦ ! 1,Rayon du petit (en R),0.1,0.5,0.01,>,0.41 ¦ $0{,}414R$ : c'est le site **octaédrique**, au milieu des arêtes et au centre.
+| 0.354,0.41 ¦ Le calcul, sur une arête : $a=2R+2r$, et $a=2\sqrt2R$. Donc $r=\ldots$ ¦ ? $(\sqrt2-1)R$ / $\sqrt2R$ ¦ On remplace, on isole.
+| 0.354,0.23 ¦ Il y a aussi 8 trous **tétraédriques**, plus petits : $0{,}225R$. L'acier, c'est du fer avec du carbone dans ses trous. Il devient… ¦ ? Plus dur / Plus mou ¦ Les couches d'atomes glissent moins bien.
+~ Résultat ¦ familc
+| 0 ¦ Un métal : des ions dans une mer d'électrons libres. Il conduit donc… ¦ ? Très bien / Pas du tout ¦ Et on peut le plier : les couches glissent sans casser.
+| 1 ¦ Le diamant : chaque atome est lié solidement à tous ses voisins. Il est… ¦ ? Très dur / Très mou ¦ Et il fond à plus de 3 500 °C.
+| 2 ¦ Le sel : + et − en damier. Un choc décale une rangée, les + se retrouvent face aux +, et… ¦ ? Il casse / Il se plie ¦ Solide, il ne conduit pas. Fondu, oui.
+| 3 ¦ La glace : des molécules qui se tiennent à peine. Elle fond… ¦ ? Facilement / À 3 000 °C ¦ On ne casse que de petites attractions, pas les molécules.
+* Compacité ¦ Volume de 4 boules, divisé par le volume du cube. ¦ On exprime $a$ avec $R$ : le contact sur la diagonale donne $a=2\sqrt2R$. ¦ $a^3=16\sqrt2R^3$. Les $R^3$ se simplifient : le résultat ne dépend pas du métal.
+= Maille ¦ La petite boîte qui, répétée, remplit tout le cristal. ¦ Population :: le nombre d'atomes **à elle**, en comptant les partages ¦ Coordinence :: le nombre de voisins qui touchent un atome ¦ Compacité :: la part du volume occupée ¦ ex: CFC : 4, 12 et 74 %. ¦ !: Compter les atomes visibles (14) sans les partager est l'erreur classique.
 @cours
 ## Empiler
 :def Définition ¦ **Amorphe** (verre) ou **cristallin** (motif répété). Plusieurs cristaux pour un même corps : **allotropie**.

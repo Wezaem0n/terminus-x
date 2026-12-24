@@ -1,5 +1,41 @@
 @intro
 Deux crayons suffisent : un trait pour une liaison, un trait pour un doublet. Avec ces dessins inventés par Gilbert Lewis en 1916, on devine la forme d'une molécule, sa polarité, et même l'endroit où elle va réagir.
+@zero
+~ Construire ¦ lewis
+| 1,1 ¦ L'eau. On compte les électrons de valence : 6 pour O, 1 pour chaque H. Total 8, donc 4 **doublets** à placer.
+| 1,1 ¦ Deux servent à relier les H. Il en reste… sur l'oxygène. ¦ ? Deux / Quatre / Aucun ¦ Ce sont les doublets non liants.
+| 2,1 ¦ L'ammoniac : $5+3=8$ électrons, 4 doublets, dont 3 liaisons. ¦ ? Il reste 1 doublet / Il en reste 2 ¦ Sur l'azote.
+| 4,1 ¦ Le $\text{CO}_2$ : $4+12=16$ électrons, 8 doublets. Pour que chacun ait son octet, il faut des liaisons… ¦ ? Doubles / Simples ¦ On rapproche des doublets non liants.
+| 6,1 ¦ L'ion $\text H_3\text O^+$ : l'oxygène a partagé un doublet de plus. Il a perdu un électron « à lui », d'où la charge formelle… ¦ ? +1 / −1 ¦ On compte la moitié de chaque liaison, et on compare à l'atome seul.
+~ Règles ¦ lewis
+| 3,1 ¦ Le méthane : le carbone est entouré de 4 doublets, soit 8 électrons. C'est l'**octet**. Et chaque H en a… ¦ ? 2 / 8 ¦ Le duet.
+| 5,1 ¦ Le bore de $\text{BF}_3$ n'a que 3 doublets autour de lui. Il lui en manque un : il va… ¦ ? Accepter un doublet / En donner un ¦ C'est un acide de Lewis.
+| 3,1 ¦ Le phosphore ou le soufre, plus gros, peuvent dépasser 8 : c'est l'**hypervalence**. Le carbone et l'oxygène ? ¦ ? Jamais / Souvent ¦ 2ᵉ période : 8 au maximum. Un carbone à 5 liaisons est toujours une erreur.
+~ Mésomérie ¦ carbon
+| 0 ¦ L'ion carbonate. Une liaison double, deux simples. Mais où mettre la double ?
+| 0 ¦ Essaie les schémas. ¦ ! 0,Schéma,0,3,1,>,3 ¦ En vrai, aucun des trois n'est le bon : les trois liaisons sont **identiques**, entre simple et double.
+| 3 ¦ La molécule saute-t-elle d'un schéma à l'autre ? ¦ ? Non / Oui, très vite ¦ Elle est la moyenne, tout le temps. Un mulet n'est pas un cheval une minute sur deux.
+| 3 ¦ La charge $-2$ est donc répartie sur les trois oxygènes. Une charge étalée rend l'ion… ¦ ? Plus stable / Moins stable ¦ C'est une règle très utile en chimie.
+~ Liaisons ¦ ordrel
+| 1 ¦ Une liaison simple entre deux carbones : 154 pm.
+| 1 ¦ Passe à la triple. ¦ ! 0,Ordre,1,3,1,>,3 ¦ Plus courte et plus solide.
+| 2 ¦ Une double est-elle deux fois plus solide qu'une simple ? ¦ ? Non, un peu moins / Oui, pile ¦ 614 contre 694. La seconde liaison est plus faible. C'est elle qui réagit.
+~ VSEPR ¦ direc
+| 4,0 ¦ Quatre doublets autour d'un atome. Ils se repoussent et s'écartent au maximum : un **tétraèdre**, 109,5°.
+| 4,0 ¦ Transforme des liaisons en doublets non liants. ¦ ! 1,Doublets non liants,0,2,1,>,2 ¦ C'est l'eau. La forme générale reste la même, mais on ne voit que les atomes : coudée.
+| 4,1 ¦ Les doublets non liants prennent plus de place. Les angles entre liaisons sont donc… ¦ ? Plus petits / Plus grands ¦ 109,5° pour $\text{CH}_4$, 107° pour $\text{NH}_3$, 104,5° pour $\text H_2\text O$.
+| 3,0 ¦ $n+m=3$ : ¦ ? Un triangle plat / Une pyramide ¦ 120°. Et $n+m=2$ : une droite, comme $\text{CO}_2$.
+~ Électronégativité ¦ tire
+| 0 ¦ Deux H se partagent leurs électrons équitablement.
+| 0 ¦ Remplace le second par un atome plus gourmand. ¦ ! 0,Atome,0,4,1,>,4 ¦ Les électrons sont tirés vers lui : il devient un peu négatif.
+| 4 ¦ Dans le tableau périodique, les plus gourmands sont… ¦ ? En haut à droite / En bas à gauche ¦ Le fluor est le champion.
+| 4 ¦ Le moment dipolaire $\vec\mu$ est une flèche. En chimie comme en physique, elle va… ¦ ? Du − vers le + / Du + vers le − ¦ Attention, les Anglo-Saxons font parfois l'inverse.
+~ Molécule ¦ polar
+| 105 ¦ L'eau : deux flèches qui ne sont pas opposées. Leur somme n'est pas nulle, donc la molécule est **polaire**.
+| 105 ¦ Ouvre l'angle à fond. ¦ ! 0,Angle,90,180,5,>,180 ¦ Les deux flèches s'annulent : c'est le cas de $\text{CO}_2$, droit.
+| 180 ¦ $\text{CCl}_4$ a quatre liaisons polarisées, disposées en tétraèdre parfait. La molécule est… ¦ ? Apolaire / Polaire ¦ La symétrie annule tout.
+| 105 ¦ Et $\text{CHCl}_3$, où un Cl est remplacé par un H ? ¦ ? Polaire / Apolaire ¦ La symétrie est cassée.
+= VSEPR ¦ La forme d'une molécule vient de la répulsion entre doublets. ¦ A :: l'atome central ¦ X :: les atomes accrochés ($n$) ¦ E :: les doublets non liants ($m$) ¦ $n+m$ :: le nombre de directions, qui donne la figure ¦ ex: $\text{NH}_3$ : $\text{AX}_3\text E$, une pyramide. ¦ !: Une liaison double compte comme **une** direction.
 @cours
 ## Lewis
 :meth Construire ¦ Compter les électrons de valence, diviser par $2$ : nombre de doublets. Relier, compléter les octets, placer les charges formelles.

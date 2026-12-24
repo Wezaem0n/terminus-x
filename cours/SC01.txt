@@ -1,5 +1,36 @@
 @intro
 Une réaction s'arrête-t-elle quand un réactif est épuisé ? Pas toujours. Souvent, elle s'arrête à mi-chemin, à un point que l'on peut calculer d'avance avec un seul nombre, $K$. Ce chapitre est la machine à prévoir l'état final.
+@zero
+~ Définition ¦ partielle
+| 8,2 ¦ Deux gaz dans la même boîte. Chacun pousse sur les parois, comme s'il était seul. Sa part s'appelle sa **pression partielle**.
+| 8,2 ¦ Ajoute du gaz bleu. ¦ ! 1,Molécules bleues,0,16,1,>,12 ¦ La pression du vert n'a pas bougé. Seul le total augmente.
+| 8,2 ¦ Fraction molaire : la part de chacun. Ici, pour le vert, $x=\frac8{10}$. Et $P_i=x_iP$ : avec $P=1$ bar… ¦ ? 0,8 bar / 8 bar / 0,2 bar ¦ L'air marche pareil : 21 % de dioxygène, donc 0,21 bar.
+| 8,2 ¦ Pour une solution, on parle plutôt de concentration : $c=\frac nV$. 0,1 mol dans 0,5 L : ¦ ? 0,2 mol/L / 0,05 mol/L ¦ $0{,}1\div0{,}5$.
+~ Activité ¦ activ
+| 0 ¦ Pour écrire $K$, chaque espèce compte par un nombre **sans unité** : son activité. Pour un soluté : sa concentration, divisée par 1 mol/L.
+| 1 ¦ Pour un gaz, on divise sa pression partielle par… ¦ ? 1 bar / 1 mol/L ¦ La pression en bars, donc. Pas en pascals !
+| 2 ¦ Un solide pur, lui, compte toujours pour 1. Un morceau de calcaire deux fois plus gros a une activité… ¦ ? Égale à 1 / Égale à 2 ¦ Plus de matière, mais pas plus « concentrée ».
+| 3 ¦ Et l'eau, quand elle est le solvant ? ¦ ? 1 / 55 ¦ Elle est presque pure. On ne l'écrit donc pas dans $K$.
+~ Loi d'action de masse ¦ memeK
+| 0,2 ¦ On part des réactifs seuls. La réaction s'arrête en route, et $Q_r$ vaut alors 4.
+| 0,2 ¦ Pars d'un autre mélange. ¦ ! 0,Produits au départ,0,1.6,0.1,>,1.2 ¦ L'arrivée est différente, mais le rapport final est toujours 4. C'est la **constante d'équilibre** $K^0$.
+| 0,2 ¦ $K^0$ ne dépend que de… ¦ ? La température / La quantité de départ ¦ Donc un seul tableau de valeurs suffit.
+| 0,2 ¦ $Q_r=\prod a_i^{\nu_i}$ : les produits sont en haut, les réactifs en bas. Un coefficient 2 devient… ¦ ? Un carré / Un facteur 2 ¦ C'est ce que dit l'exposant $\nu_i$.
+~ Évolution ¦ sensq
+| -3,1 ¦ $Q_r$ dit où on est. $K$ dit où on va. Ici $Q_r<K$ : il manque des produits, donc la réaction va… ¦ ? Dans le sens direct / Dans le sens inverse ¦ Elle en fabrique.
+| -3,1 ¦ Ajoute beaucoup de produits. ¦ ! 0,log Q,-4,4,0.5,>,2.5 ¦ Maintenant $Q_r>K$ : elle recule.
+| 1,1 ¦ Et à $Q_r=K$ ? ¦ ? Plus rien ne change / Tout est consommé ¦ Équilibre. En vrai, les deux sens continuent, à la même vitesse.
+~ Combiner ¦ combik
+| 6,-2 ¦ Deux réactions qui se suivent. Leurs constantes se **multiplient**, donc leurs log s'ajoutent.
+| 6,-2 ¦ Rends la seconde encore plus défavorable. ¦ ! 1,log K de la réaction 2,-9,5,1,<,-7 ¦ La première ne suffit plus à la tirer : l'ensemble devient défavorable.
+| 6,-2 ¦ Si on écrit une réaction à l'envers, $K$ devient… ¦ ? $\frac1K$ / $-K$ ¦ Le log change de signe.
+| 6,-2 ¦ Et si on double tous les coefficients ? ¦ ? $K^2$ / $2K$ ¦ C'est la réaction ajoutée à elle-même.
+~ État final ¦ etatf
+| 0 ¦ Selon $K$, la réaction s'arrête à mi-chemin, ou va presque au bout.
+| 0 ¦ Prends un grand $K$. ¦ ! 0,log K,-8,8,0.5,>,5 ¦ Presque tout a réagi. On **suppose** alors la réaction totale, et on calcule la petite trace qui reste.
+| -6 ¦ Avec un tout petit $K$, presque rien ne réagit. On peut donc négliger… ¦ ? L'avancement devant les concentrations / Les concentrations ¦ $c-\xi\approx c$. L'équation devient très simple.
+| 0 ¦ Entre les deux, il faut résoudre l'équation du second degré. Et à la fin, toujours… ¦ ? Vérifier l'hypothèse / Arrondir à 1 ¦ On compare la trace trouvée aux autres concentrations.
+= Loi d'action de masse ¦ À l'équilibre, un certain rapport a toujours la même valeur. ¦ $a_i$ :: l'activité : concentration, pression, ou 1 ¦ $\nu_i$ :: le coefficient, positif pour un produit, négatif pour un réactif ¦ $\prod$ :: on multiplie tout ¦ $K^0(T)$ :: la valeur à l'équilibre, qui dépend de la température ¦ ex: $\text N_2+3\text H_2=2\text{NH}_3$ : $Q=\frac{P_{\text{NH}_3}^2}{P_{\text N_2}P_{\text H_2}^3}$, en bars. ¦ !: Solides et solvant ne s'écrivent pas : ils valent 1.
 @cours
 ## Composition
 :def Définition ¦ Concentration $c_i=\frac{n_i}V$, fraction molaire $x_i=\frac{n_i}{n_{tot}}$, **pression partielle** $P_i=x_iP=\frac{n_iRT}V$.
