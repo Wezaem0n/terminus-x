@@ -1,5 +1,50 @@
 @intro
 En prépa, on ne te demande plus seulement de trouver : on te demande de **prouver**. Ce chapitre donne la grammaire. Il paraît abstrait, mais tout le reste s'écrit avec.
+@zero
+~ Négations ¦ contra
+| 0 ¦ « Si c'est un chat, alors c'est un animal ». Quelqu'un dit que c'est faux. Que doit-il te montrer ?
+| 0 ¦ Il doit te montrer… ¦ ? Un chat qui n'est pas un animal / Un animal qui n'est pas un chat / Un truc qui n'est ni l'un ni l'autre ¦ Un animal qui n'est pas un chat (un chien), ça ne casse rien du tout.
+| 0 ¦ Donc le contraire de $P\Rightarrow Q$ est « **$P$ est vrai et pourtant $Q$ est faux** ». Ce n'est pas une autre flèche !
+~ Analyse-synthèse ¦ pairimp
+| 0 ¦ Voici $e^x$. Est-elle la somme d'une fonction paire $p$ et d'une impaire $i$ ? On n'en sait rien. **Faisons comme si** c'était vrai.
+| 0 ¦ Alors $f(x)=p(x)+i(x)$. Et en $-x$ ? ¦ ? $f(-x)=p(x)-i(x)$ / $f(-x)=-p(x)+i(x)$ / $f(-x)=f(x)$ ¦ La paire ne change pas, l'impaire change de signe.
+| 1 ¦ On ajoute les deux lignes : $p(x)=\frac{f(x)+f(-x)}2$. On n'a pas le choix, donc $p$ est **unique**. C'est l'**analyse**.
+| 2 ¦ On soustrait : $i(x)=\frac{f(x)-f(-x)}2$. Mais est-ce fini ? ¦ ? Non, il faut vérifier que ça marche / Oui ¦ Pour l'instant on a dit « si ça existe, c'est ça ».
+| 2 ¦ **Synthèse** : on vérifie. Ici $p$ est paire, $i$ est impaire, et $p+i=f$. Cette fois, c'est prouvé.
+~ Récurrence forte ¦ arbref
+| 60 ¦ Tout entier $\geq2$ est un produit de nombres premiers. Ici 60 se coupe en morceaux plus petits, puis encore.
+| 60 ¦ Fais glisser jusqu'à un nombre qui ne se coupe pas. ¦ ! 0,n,53,60,1,<,53 ¦ 53 est premier : il est déjà tout seul.
+| 60 ¦ 60 donne 6 et 10. Pour conclure sur 60, il faut le savoir déjà pour… ¦ ? 6 et 10 / 59 / 61 ¦ La récurrence simple te donne seulement 59, et ça n'aide pas du tout.
+| 60 ¦ Alors on suppose la propriété vraie pour **tous** les nombres d'avant, d'un coup. C'est la récurrence **forte**.
+~ Image directe, réciproque ¦ fleches
+| 3,0 ¦ Des points à gauche, des points à droite, et $f$ envoie chacun quelque part.
+| 3,1 ¦ On prend une partie $A$ à gauche, en orange. Ses arrivées forment $f(A)$. Combien de points dans $f(A)$ ici ? ¦ ? 1 / 2 / 3 ¦ Les deux points arrivent au même endroit.
+| 3,2 ¦ Dans l'autre sens : on choisit une cible, et on cherche **tous ceux qui y arrivent**. C'est $f^{-1}(B)$.
+| 3,0 ¦ Si la cible est le point que personne ne touche, $f^{-1}(B)$ est… ¦ ? Vide / Impossible à écrire ¦ Un ensemble vide, c'est permis. $f^{-1}(B)$ existe toujours, même si $f$ n'a pas de fonction réciproque.
+~ Injection, surjection, bijection ¦ fleches
+| 0,0 ¦ Des gens (à gauche) et des chaises (à droite). Ici, jamais deux personnes sur la même chaise : c'est une **injection**.
+| 0,0 ¦ Est-ce que toutes les chaises sont prises ? ¦ ? Non / Oui ¦ L'injection s'en moque. Elle interdit seulement les doublons.
+| 1,0 ¦ Ici, toutes les chaises sont prises, même s'il y a deux personnes sur l'une. C'est une… ¦ ? Surjection / Injection ¦ Chaque arrivée a **au moins** un départ.
+| 2,0 ¦ Une personne sur chaque chaise, exactement. Les deux à la fois : **bijection**.
+| 2,0 ¦ $f(x)=x^2$ de $\mathbb R$ dans $\mathbb R$ ? ¦ ? Ni l'une ni l'autre / Injective / Surjective ¦ $2$ et $-2$ donnent tous les deux 4, et personne ne donne $-1$.
+~ Composées ¦ compo
+| 0 ¦ On enchaîne $f$ puis $g$. Trois points partent, trois points **différents** arrivent : $g\circ f$ est injective.
+| 1 ¦ Et si $f$ met déjà deux points ensemble ? Est-ce que $g$ peut les séparer après ? ¦ ? Non, jamais / Oui, si elle est bien choisie ¦ Ils sont devenus le même point. $g$ ne voit plus la différence.
+| 1 ¦ Donc : si $g\circ f$ est injective, c'est que $f$ l'était. C'est la **première** fonction qui compte.
+| 2 ¦ À l'arrivée maintenant. $g$ ne touche jamais le point orange. $g\circ f$ peut-elle le toucher ? ¦ ? Non / Oui ¦ C'est $g$ qui arrive en dernier. Donc $g\circ f$ surjective oblige $g$ à l'être.
+~ Équivalence ¦ classesm
+| 3 ¦ On range les entiers selon leur **reste** quand on divise par 3. Sur une ligne, ils se ressemblent.
+| 3 ¦ 7 est dans la même ligne que… ¦ ? 13 / 8 / 9 ¦ 7 et 13 ont le même reste : 1.
+| 3 ¦ « Être sur la même ligne » a trois propriétés évidentes : avec soi-même, dans les deux sens, et ça se transmet. C'est une **relation d'équivalence**.
+| 3 ¦ Mets 5 classes. ¦ ! 0,Diviseur,2,5,1,>,5 ¦ À chaque fois, tout le monde est rangé, et personne n'est dans deux lignes : c'est une **partition**.
+~ Ordre ¦ hasse
+| 0 ¦ Toutes les parties de $\{a,b,c\}$. Un trait qui monte veut dire « est inclus dans ».
+| 1 ¦ En suivant les traits orange, chacune est dans la suivante. Ça se range comme des nombres.
+| 2 ¦ Et $\{a\}$ avec $\{b,c\}$ : lequel est dans l'autre ? ¦ ? Aucun / Le premier / Le second ¦ On ne peut pas les comparer.
+| 2 ¦ C'est donc un ordre **partiel**. Pour les nombres, $\leq$ compare toujours deux éléments : on dit que l'ordre est… ¦ ? Total / Partiel ¦ Entre deux réels, il y en a toujours un plus petit ou égal à l'autre.
+* La première ¦ On veut montrer que $f$ est injective. On part donc de deux points qui ont la même image par $f$, et on montre que c'est le même point. ¦ Si $f(x)$ et $f(x')$ sont le même nombre, $g$ leur fait forcément la même chose. ¦ $g\circ f$ ne confond jamais deux points différents : donc $x$ et $x'$ sont le même.
+= Négations ¦ Pour nier, on lit de gauche à droite : chaque « pour tout » devient « il existe », et l'inverse. À la fin, on nie la phrase. ¦ $\neg$ :: le contraire de ¦ $\forall x$ :: pour tous les $x$ ¦ $\exists y$ :: il existe au moins un $y$ ¦ ex: « Chaque élève a un livre » a pour contraire « il existe un élève qui n'a aucun livre ». ¦ !: Le contraire d'une flèche n'est jamais une flèche.
+= Image directe, réciproque ¦ $f(A)$ : où arrivent les points de $A$. $f^{-1}(B)$ : d'où viennent les points de $B$. ¦ $f(A)$ :: toutes les arrivées de $A$ ¦ $f^{-1}(B)$ :: tous les $x$ dont l'image est dans $B$ ¦ ex: Avec $f(x)=x^2$ : $f^{-1}(\{4\})=\{-2,2\}$. ¦ !: Ici, $f^{-1}$ n'est pas une fonction réciproque, c'est juste une notation.
 @cours
 ## Raisonner
 :prop Négations ¦ $\neg(P\Rightarrow Q)$ est « $P$ et non $Q$ ». $\neg(\forall x,\exists y,P)$ est « $\exists x,\forall y,\neg P$ ».

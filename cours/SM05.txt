@@ -1,5 +1,43 @@
 @intro
 Primitives : là, il faut du flair. Équations différentielles linéaires : là, il suffit d'une méthode. Ce chapitre est l'outil quotidien de la physique, alors autant le rendre automatique dès octobre.
+@zero
+~ Intégration par parties ¦ rectuv
+| 0 ¦ Un rectangle de côtés $u$ et $v$, coupé en deux par une courbe. Chaque morceau est une intégrale.
+| 1 ¦ On cherche un morceau, et il est difficile. On calcule le rectangle entier, et on enlève… ¦ ? L'autre morceau / La moitié ¦ $\int u'v=[uv]-\int uv'$. On échange un calcul contre un autre, plus facile.
+| 1 ¦ $\int x\,e^xdx$ : on dérive $x$ (il devient 1) et on intègre $e^x$ (il ne change pas). Il reste $\int e^xdx$.
+| 1 ¦ Pour $\int\ln x\,dx$, on dérive… ¦ ? $\ln x$ / $1$ ¦ $\ln$ devient $\frac1x$, qui se simplifie avec le $x$. Résultat : $x\ln x-x$.
+~ Changement de variable ¦ chvar
+| 1 ¦ À gauche, $\int2t\cos(t^2)dt$. À droite, $\int\cos x\,dx$ : beaucoup plus simple. Et les deux aires sont **égales**.
+| 1 ¦ Bouge la borne et vérifie. ¦ ! 0,Borne,0.3,1.2,0.05,>,1.2 ¦ Toujours la même aire.
+| 1 ¦ On a posé $x=t^2$. Alors $dx=\ldots$ ¦ ? $2t\,dt$ / $t^2dt$ / $dt$ ¦ C'est le morceau qui était déjà là, devant le cosinus.
+| 1.1 ¦ Et les bornes ? Si $t$ va de 0 à 3, $x$ va de 0 à… ¦ ? 9 / 3 / 6 ¦ On change les **bornes**, le $dx$ et la fonction : les trois. En oublier un est l'erreur classique.
+~ $\int\frac{dx}{ax^2+bx+c}$ ¦ fracq
+| -1 ¦ $\frac1{x^2-1}$ : deux racines, donc deux murs verticaux. On coupe la fraction en deux morceaux simples.
+| -1 ¦ Chaque morceau ressemble à $\frac1{x-1}$. Sa primitive est… ¦ ? $\ln|x-1|$ / $-\frac1{(x-1)^2}$ / $\arctan x$ ¦ Avec la valeur absolue !
+| -1 ¦ Monte $c$ jusqu'à faire disparaître les murs. ¦ ! 0,c,-2,1.5,0.1,>,1 ¦ Plus de racine : une bosse tranquille. Sa primitive est un $\arctan$.
+| 0 ¦ Entre les deux, $\frac1{x^2}$ : un seul mur. Primitive ? ¦ ? $-\frac1x$ / $\ln x^2$ / $\arctan x$ ¦ Trois cas, trois formules. On regarde $\Delta$ en premier.
+~ $y'+a(x)y=0$ ¦ pentesde
+| -0.5,0,4 ¦ $y'=-0{,}5\,y$ : plus $y$ est grand, plus il descend vite. En chaque point, le petit trait donne la pente à suivre.
+| -0.5,0,4 ¦ Change le point de départ. ¦ ! 2,Départ,0.5,4.5,0.5,<,1 ¦ Une solution par départ, toutes de la même forme : $\lambda e^{-0{,}5x}$.
+| -0.5,0,2 ¦ Et si $a$ n'est pas constant ? On remplace $0{,}5x$ par une **primitive** $A(x)$. Pour $y'+2xy=0$, on trouve $y=\ldots$ ¦ ? $\lambda e^{-x^2}$ / $\lambda e^{-2x}$ / $\lambda e^{x^2}$ ¦ Une primitive de $2x$ est $x^2$. N'oublie pas le signe moins.
+~ Avec second membre ¦ tabl
+| 2,1 ¦ Une équation avec un second membre : $e^{-x}$.
+| 2,2 ¦ D'abord, on le remplace par 0. C'est l'équation **homogène**, et on sait la résoudre.
+| 2,3 ¦ Ensuite, il faut **une** solution de la vraie équation. L'idée géniale : la constante $\lambda$ devient une fonction.
+| 2,4 ¦ On remplace dans l'équation. Les termes en $\lambda$ s'annulent toujours. Il reste… ¦ ? Seulement $\lambda'$ / Seulement $\lambda$ ¦ Si ton $\lambda$ ne disparaît pas, il y a une erreur de calcul.
+| 2,6 ¦ On intègre $\lambda'$ et c'est fini. La constante $C$ donne toutes les solutions d'un coup.
+~ $ay''+by'+cy=0$ ¦ ordre2
+| -0.8,3 ¦ À gauche, les racines de $ar^2+br+c=0$. À droite, la solution. Racines complexes : ça oscille.
+| -0.8,3 ¦ C'est un amortisseur de voiture. Fais descendre $\omega$ sous 0 : les racines deviennent réelles. ¦ ! 1,ω,-0.6,3,0.2,<,-0.4 ¦ Plus aucune oscillation. (En dessous de 0, le curseur écarte deux racines réelles.)
+| -0.8,2 ¦ Racines $-0{,}8\pm2i$. La partie réelle est négative, donc la solution… ¦ ? S'éteint / Explose / Garde la même hauteur ¦ $e^{-0{,}8x}$ écrase les oscillations.
+| -0.8,2 ¦ Alors on écrit : $e^{-0{,}8x}(\lambda\cos2x+\mu\sin2x)$. La partie réelle va dans… ¦ ? L'exponentielle / Le cosinus ¦ Et la partie imaginaire donne la vitesse d'oscillation.
+~ Second membre $P\text e^{mx}$ ¦ tabl
+| 3,1 ¦ Le second membre est $e^x$. On cherche une solution qui lui ressemble.
+| 3,2 ¦ Mais ici, 1 est déjà racine : $e^x$ est solution de l'équation **sans** second membre. Si on essaie $y=ae^x$, on trouve à gauche… ¦ ? 0 / $ae^x$ ¦ Jamais $e^x$ ! L'essai est voué à l'échec.
+| 3,3 ¦ Le remède : on multiplie par $x$. (Et par $x^2$ si la racine est double.)
+| 3,5 ¦ On dérive, on remplace, on trouve $a=-1$.
+| 3,6 ¦ Toutes les solutions : l'homogène + celle qu'on vient de trouver.
+= $ay''+by'+cy=0$ ¦ On cherche des solutions $e^{rx}$. En remplaçant, tout devient une équation du second degré en $r$. ¦ $r_1,r_2$ :: les racines ¦ $\lambda,\mu$ :: deux constantes libres, fixées par le départ ¦ $\alpha$ :: la partie réelle : ça monte ou ça s'éteint ¦ $\omega$ :: la partie imaginaire : ça oscille ¦ ex: $y''+4y=0$ : $r=\pm2i$, donc $y=\lambda\cos2x+\mu\sin2x$. ¦ !: Racine double : n'oublie pas le $x$ devant.
 @cours
 ## Primitives
 :prop Intégration par parties ¦ $\int_a^bu'v=[uv]_a^b-\int_a^buv'$. On dérive de préférence $\ln$, $\arctan$, puis les polynômes.

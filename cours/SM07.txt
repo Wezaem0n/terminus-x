@@ -1,5 +1,34 @@
 @intro
 « Tracer sans lever le crayon », c'est l'idée. Mais il existe une fonction continue en chaque irrationnel et discontinue en chaque rationnel. Là, le crayon ne sert plus : il faut des $\varepsilon$.
+@zero
+~ Limite ¦ epsd
+| 0.8,0 ¦ En $a=2$, la courbe passe au point orange. Tu imposes une bande horizontale autour (orange). Je réponds avec une bande verticale (bleue) où la courbe reste dedans.
+| 0.8,0 ¦ Sois plus exigeant : $\varepsilon=0{,}3$. ¦ ! 0,ε,0.2,1.2,0.05,<,0.3 ¦ J'ai encore une réponse, plus fine. Et j'en aurai toujours une : c'est ça, la limite.
+| 0.4,1 ¦ Et ici, avec un saut ? ¦ ? Aucune bande bleue ne convient / Il suffit d'une bande très fine ¦ Juste à droite de 2, la courbe est déjà ailleurs. Pas de limite.
+| 0.8,0 ¦ Dans la phrase, $\eta$ est choisi… ¦ ? Après ε / Avant ε ¦ Il a le droit de dépendre de $\varepsilon$.
+~ Caractérisation séquentielle ¦ sininv
+| 1.5,0 ¦ $\sin\frac1x$ près de 0. Zoome. ¦ ! 0,Zoom,1.5,12,0.5,>,10 ¦ Plus on approche, plus elle s'affole. A-t-elle une limite ? On sent bien que non. Mais comment le prouver ?
+| 6,1 ¦ On descend vers 0 en ne marchant que sur les points verts : la valeur est toujours 0. Sur les points orange, elle est toujours… ¦ ? 1 / 0 / $-1$ ¦ Deux chemins vers 0, deux réponses différentes.
+| 6,1 ¦ S'il y avait une limite, tous les chemins donneraient la même. Donc pour nier une limite : **deux suites, deux limites**.
+~ Prolongement ¦ troup
+| 0.2 ¦ $\frac{\sin x}x$ : en 0, on ne peut pas diviser. Il y a un trou dans la courbe.
+| 0.2 ¦ Place le point pour boucher le trou. ¦ ! 0,Hauteur,0,1,0.05,>,1 ¦ À la hauteur 1, parce que $\frac{\sin x}x\to1$.
+| 1 ¦ On pose donc $f(0)=1$ et la fonction devient continue. Peut-on faire pareil avec $\frac1x$ en 0 ? ¦ ? Non / Oui ¦ La limite doit être un **nombre**, pas l'infini.
+~ TVI ¦ tvi
+| 2.5,1 ¦ Une courbe continue, d'un bout à l'autre. On demande la hauteur 2,5 : on la trouve.
+| 2.5,1 ¦ Essaie d'autres hauteurs. ¦ ! 0,Hauteur,1.2,4,0.1,>,3.8 ¦ Aucune n'est sautée entre le départ et l'arrivée.
+| 2.5,2 ¦ Avec un saut, certaines hauteurs sont… ¦ ? Oubliées / Atteintes deux fois ¦ L'image a un trou : ce n'est plus un intervalle.
+| 2.5,1 ¦ D'où la version courte : l'image d'un intervalle, par une fonction continue, est un intervalle. Elle ne dit pas combien il y a de solutions.
+~ Bornes atteintes ¦ borneatt
+| 0 ¦ Une fonction continue sur un segment $[a;b]$, **bords compris**. Elle a un point le plus haut, et un point le plus bas.
+| 1 ¦ On enlève un bord : $\frac1x$ sur $]0;4]$. A-t-elle un maximum ? ¦ ? Non, elle monte sans fin / Oui, au bord ¦ Elle s'échappe par le trou.
+| 0 ¦ Donc il faut les deux : **continue** et sur un **segment**. Et l'image est alors tout le segment entre… ¦ ? Le min et le max / $f(a)$ et $f(b)$ ¦ Regarde le dessin : le min et le max ne sont pas aux bords.
+~ Bijection ¦ recipq
+| 0,0.3 ¦ $e^x$ est continue et monte strictement. Chaque hauteur est atteinte une fois, et une seule.
+| 0,0.3 ¦ On peut donc revenir en arrière : c'est $\ln$, en orange. Elle est… ¦ ? Croissante aussi / Décroissante ¦ Le miroir garde le sens de variation.
+| 0,0.3 ¦ $x^3+x$ est-elle une bijection de $\mathbb R$ sur $\mathbb R$ ? ¦ ? Oui / Non ¦ Elle est continue, strictement croissante, et va de $-\infty$ à $+\infty$. Tout est rempli.
+* Le maximum est atteint ¦ On suit un chemin de points de plus en plus hauts, et on montre qu'il mène à un vrai point du segment. ¦ $M$ est la plus grande hauteur possible. On prend des points $x_n$ dont la hauteur s'en approche autant qu'on veut. ¦ Ces points restent dans $[a;b]$, donc une partie d'entre eux converge vers un $c$, qui est encore dans $[a;b]$ car les bords sont compris. ¦ $f$ est continue : la hauteur en $c$ est la limite des hauteurs, c'est $M$. Et comme $f(c)$ est un vrai nombre, $M$ n'est pas infini.
+= Limite ¦ Aussi près que tu veux de $\ell$, il suffit de rester assez près de $a$. ¦ $\varepsilon$ :: la précision demandée en hauteur ¦ $\eta$ :: ma réponse : la distance permise autour de $a$ ¦ $|x-a|\leq\eta$ :: $x$ est tout près de $a$ ¦ $|f(x)-\ell|\leq\varepsilon$ :: $f(x)$ est tout près de $\ell$ ¦ ex: $f(x)=3x$ en 0 : pour $\varepsilon=0{,}3$, $\eta=0{,}1$ convient. ¦ !: $\eta$ dépend de $\varepsilon$, et peut aussi dépendre de $a$.
 @cours
 ## Limite et continuité
 :def Limite ¦ $f\to\ell$ en $a$ : $\forall\varepsilon>0,\exists\eta>0,\forall x\in I,|x-a|\leq\eta\Rightarrow|f(x)-\ell|\leq\varepsilon$.

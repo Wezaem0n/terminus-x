@@ -1,5 +1,47 @@
 @intro
 Entre deux rationnels, il y en a toujours un troisième. Pourtant, la droite des rationnels est pleine de trous : $\sqrt2$ manque. $\mathbb R$ les bouche tous, grâce à une seule propriété : la **borne supérieure**. Toute l'analyse en découle.
+@zero
+~ Axiome ¦ supa
+| 1.4 ¦ En bleu, l'ensemble $A$ des nombres $0,\frac12,\frac23,\frac34\dots$ En orange, un majorant : il est au-dessus de tout le monde.
+| 1.4 ¦ Descends-le le plus bas possible, sans passer sous un point bleu. ¦ ! 0,Majorant,1,1.5,0.01,<,1 ¦ On bute sur 1. C'est le **plus petit des majorants** : $\sup A=1$.
+| 1 ¦ Est-ce que 1 est dans $A$ ? ¦ ? Non / Oui ¦ Aucun $1-\frac1n$ ne vaut 1. Un sup n'est pas toujours un maximum.
+| 1 ¦ Dans $\mathbb R$, ce sup existe toujours, si $A$ n'est pas vide et a au moins un majorant. C'est un **axiome** : on l'accepte.
+~ Caractérisation ¦ supa
+| 1 ¦ Comment **prouver** que 1 est le sup ? Il faut deux choses. La première : 1 est au-dessus de tous.
+| 1 ¦ La seconde : dès qu'on descend un peu, ça rate. Descends à 0,9. ¦ ! 0,Barre,0.5,1,0.01,<,0.9 ¦ Un point bleu dépasse aussitôt.
+| 0.95 ¦ Avec $1-\varepsilon$, il y a toujours un élément de $A$ qui dépasse, même si $\varepsilon$ est… ¦ ? Minuscule / Assez grand seulement ¦ C'est tout le sens de « pour tout $\varepsilon>0$ ».
+~ Limite ¦ bande
+| 0,0.4 ¦ La suite oscille autour de 1. On trace une bande de largeur $\varepsilon$ autour de la limite. En bleu, à partir de quand elle n'en sort plus.
+| 0,0.4 ¦ Serre la bande jusqu'à 0,2. ¦ ! 1,ε,0.1,0.8,0.02,<,0.2 ¦ La suite finit encore par y entrer. Il faut juste attendre plus longtemps.
+| 0,0.2 ¦ Voilà la définition : tu choisis la bande, aussi fine que tu veux, et je te réponds avec un rang $N$. Qui choisit en premier ? ¦ ? ε / N ¦ $N$ **dépend** de $\varepsilon$. C'est pour ça que $\forall\varepsilon$ est écrit avant $\exists N$.
+| 0,0.2 ¦ Une suite entre dans la bande, puis en ressort sans arrêt. A-t-elle cette limite ? ¦ ? Non / Oui ¦ Elle doit y rester **pour toujours**.
+~ Limite monotone ¦ bande
+| 1,0.3 ¦ Une suite qui monte, sous un plafond.
+| 1,0.3 ¦ Peut-elle partir à l'infini ? ¦ ? Non / Oui ¦ Elle est majorée. Et comme elle ne redescend jamais, elle est obligée de se tasser.
+| 1,0.3 ¦ Elle converge vers son **sup**, qu'on n'a même pas besoin de connaître. Serre la bande à 0,1. ¦ ! 1,ε,0.08,0.5,0.02,<,0.1 ¦ Dès qu'un seul terme est dedans, tous les suivants y sont aussi.
+~ Suites adjacentes ¦ bande
+| 2,0.4 ¦ L'une monte, l'autre descend, et l'écart tend vers 0. Elles se referment comme une mâchoire.
+| 2,0.4 ¦ Elles ont donc… ¦ ? La même limite / Deux limites différentes / Peut-être aucune limite ¦ Il n'y a plus de place entre les deux.
+| 2,0.4 ¦ À vérifier en exercice, trois choses : $u$ croît, $v$ décroît, et $v-u\to0$. Suffit-il que $u\leq v$ pour la troisième ? ¦ ? Non / Oui ¦ L'écart pourrait rester à 2 pour toujours.
+~ Bolzano-Weierstrass ¦ bolz
+| 0 ¦ Une suite qui saute partout, mais bornée. Elle ne converge pas. Pourtant, une infinité de points est enfermée dans un segment.
+| 1 ¦ On coupe en deux. L'une des moitiés au moins contient… ¦ ? Une infinité de termes / Au plus la moitié des termes ¦ Sinon il n'y aurait qu'un nombre fini de termes en tout. On garde cette moitié.
+| 1 ¦ Continue de couper. ¦ ! 0,Coupes,0,5,1,>,5 ¦ Les segments se resserrent vers **un** point.
+| 5 ¦ En choisissant un terme dans chaque segment, on fabrique une **sous-suite** qui converge. Pour $(-1)^n$, par exemple : ¦ ? Les termes pairs / Aucune sous-suite ¦ Ils valent tous 1.
+~ Ordre 2 ¦ geo2
+| 1.5,0.6 ¦ $1{,}5^n+0{,}6^n$. Une suite d'ordre 2 est presque toujours un mélange de deux suites géométriques.
+| 1.5,0.6 ¦ Quand $n$ est grand, c'est lequel qui commande ? ¦ ? $1{,}5^n$ / $0{,}6^n$ / Les deux ¦ L'autre s'éteint.
+| 1.5,-1.2 ¦ Pour trouver ces deux nombres : $u_{n+2}=au_{n+1}+bu_n$ devient $r^2=ar+b$. Avec $u_{n+2}=5u_{n+1}-6u_n$ : ¦ ? $r=2$ et $r=3$ / $r=5$ et $r=-6$ / $r=1$ et $r=6$ ¦ $r^2-5r+6=0$. Donc $u_n=\lambda2^n+\mu3^n$, et les deux premiers termes donnent $\lambda$ et $\mu$.
+| 1.5,-1.2 ¦ Si la racine est double, on met $(\lambda n+\mu)r^n$. Comme pour les équations différentielles.
+~ $u_{n+1}=f(u_n)$ ¦ toile
+| 0 ¦ On part de $u_0=0$ et on applique toujours la même fonction. La courbe donne le suivant, la diagonale le ramène sur l'axe.
+| 0 ¦ Fais 5 étapes. ¦ ! 0,Étapes,0,6,1,>,5 ¦ L'escalier se coince là où la courbe **croise** la diagonale.
+| 5 ¦ À cet endroit, $f(\ell)=\ell$ : un **point fixe**. Est-ce que tout point fixe est la limite ? ¦ ? Non / Oui ¦ Ce sont seulement les **candidats**. Il faut encore prouver que la suite converge.
+| 5 ¦ Le plus rapide, si $|f'|\leq k<1$ : à chaque étape, l'écart à $\ell$ est multiplié par au plus $k$. Avec $k=\frac12$, après 10 étapes, l'écart est divisé par… ¦ ? 1024 / 20 / 10 ¦ $2^{10}$. D'où $|u_n-\ell|\leq k^n|u_0-\ell|$.
+* Démonstration ¦ On montre qu'à partir d'un rang, tous les termes sont coincés entre $s-\varepsilon$ et $s$. ¦ Descendre un peu sous le sup, c'est toujours raté : un terme $u_N$ dépasse. ¦ La suite monte : les termes suivants sont encore plus hauts. Et ils restent sous $s$. Ils sont donc dans la bande.
+* Dichotomie ¦ On fabrique la limite en l'enfermant dans des segments de plus en plus petits. ¦ Une infinité de termes rangés dans deux moitiés : l'une des deux en a une infinité. ¦ Le bord gauche monte, le bord droit descend, et l'écart est divisé par 2 à chaque fois. ¦ Dans chaque segment, on prend un terme, plus loin que le précédent : c'est possible car il y en a une infinité. Il est coincé entre deux suites qui ont la même limite.
+= Limite ¦ Aussi près que tu veux de $\ell$, la suite finit par y être et n'en sort plus. ¦ $\varepsilon$ :: la précision que **tu** exiges, aussi petite que tu veux ¦ $N$ :: le rang que **je** réponds ¦ $n\geq N$ :: tous les termes à partir de là ¦ $|u_n-\ell|\leq\varepsilon$ :: l'écart entre $u_n$ et $\ell$ est plus petit que la précision ¦ ex: $u_n=\frac1n$, $\ell=0$, $\varepsilon=0{,}01$ : $N=100$ convient. ¦ !: $N$ dépend de $\varepsilon$ : on ne peut pas échanger $\forall\varepsilon$ et $\exists N$.
+= Caractérisation ¦ $s$ est au-dessus de tout le monde, et rien de plus petit ne l'est. ¦ $s-\varepsilon$ :: un nombre juste en dessous de $s$ ¦ $a>s-\varepsilon$ :: un élément de $A$ qui dépasse ce nombre ¦ ex: $A=[0;1[$ : $\sup A=1$, car $1-\varepsilon$ est dépassé. ¦ !: Le sup n'est pas forcément dans $A$.
 @cours
 ## Borne supérieure
 :prop Axiome ¦ Toute partie non vide et majorée de $\mathbb R$ a un plus petit majorant, $\sup A$.
