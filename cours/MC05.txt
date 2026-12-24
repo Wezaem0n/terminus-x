@@ -1,5 +1,37 @@
 @intro
 La batterie de ton téléphone vieillit, chauffe, et tient moins bien par temps froid. Une voiture électrique récupère de l'énergie en descendant. Tout se lit sur deux courbes intensité-potentiel qu'on fait glisser l'une vers l'autre, ou qu'on écarte.
+@zero
+~ Résultat ¦ pileu
+| 0.2 ¦ Une pile de 1,5 V. Dès qu'on lui demande du courant, sa tension baisse.
+| 0.2 ¦ Demande plus. ¦ ! 0,Courant (A),0,3,0.1,>,2.5 ¦ En orange, ce que coûte la lenteur des réactions. En bleu, la résistance interne.
+| 1 ¦ $U=e-|\eta_a|-|\eta_c|-rI$. Où part l'énergie perdue ? ¦ ? En chaleur / En lumière ¦ Ton téléphone chauffe quand il travaille.
+| 0 ¦ Pour tirer le plus d'énergie d'une pile, il faut un courant… ¦ ? Très faible / Très fort ¦ Au mieux $nFe$ par mole.
+~ Capacité ¦ massebat
+| 0 ¦ La batterie d'une voiture électrique : 50 kWh. Combien pèse-t-elle ?
+| 0 ¦ Change de technologie. ¦ ! 0,Type,0,2,1,>,2 ¦ Le lithium est très léger et donne une forte tension : 200 kg au lieu de 1250.
+| 2 ¦ Un téléphone de 4 Ah qui consomme 0,2 A tient… ¦ ? 20 h / 0,8 h ¦ Capacité divisée par courant.
+| 2 ¦ 1 Ah, c'est… ¦ ? 3 600 C / 96 500 C ¦ 1 A pendant 3 600 s.
+~ Résultat#2 ¦ electrolu
+| 1 ¦ Casser l'eau avec du courant : on force la réaction à **remonter** la pente. 1 V ne suffit pas.
+| 1 ¦ Monte la tension. ¦ ! 0,Tension (V),0.5,2.5,0.05,>,2 ¦ Il faut 1,23 V pour l'énergie, et encore un peu pour vaincre la lenteur.
+| 1.5 ¦ À 1,5 V, c'est permis mais rien ne bulle. À cause… ¦ ? Du surpotentiel / De la gravité ¦ La réaction est trop lente.
+| 2 ¦ Une électrolyse, par rapport à une pile, est… ¦ ? L'inverse : elle consomme de l'énergie / La même chose ¦ On transforme du courant en énergie chimique.
+~ Qui réagit ? ¦ zinch
+| 0 ¦ À la cathode, deux candidats : $\text H^+$ et $\text{Zn}^{2+}$. Le plus **haut** passe en premier. Normalement, c'est $\text H^+$.
+| 0 ¦ Prends une électrode lente pour H₂. ¦ ! 0,Surpotentiel de H₂,0,1.1,0.05,>,0.9 ¦ $\text H^+$ recule et le zinc passe devant ! C'est ainsi qu'on fabrique presque tout le zinc du monde.
+| 0.9 ¦ Ici, c'est… qui a changé l'ordre. ¦ ? La cinétique / La thermodynamique ¦ L'énergie disait $\text H^+$, la vitesse dit zinc.
+| 0 ¦ À l'**anode**, qui passe en premier ? ¦ ? Le plus bas potentiel / Le plus haut potentiel ¦ Le réducteur le plus fort.
+~ Rendement faradique ¦ faradr
+| 1 ¦ Dans l'idéal, chaque électron sert à fabriquer du zinc.
+| 1 ¦ Laisse une partie faire du gaz. ¦ ! 0,Rendement,0.3,1,0.05,<,0.6 ¦ Les électrons orange sont perdus pour le zinc : il s'en forme moins.
+| 0.9 ¦ $m=\eta_F\frac{MIt}{nF}$. Pour deux fois plus de métal, on peut… ¦ ? Doubler la durée / Doubler $n$ ¦ Ou doubler le courant.
+| 0.9 ¦ $It$, c'est… ¦ ? La charge totale / La puissance ¦ Divisée par $F$, elle donne les moles d'électrons.
+~ Résultat#3 ¦ liion
+| 0 ¦ La batterie de ton téléphone. Le lithium habite d'un côté, puis de l'autre.
+| 0 ¦ Charge-la. ¦ ! 0,Charge,0,1,0.05,>,1 ¦ Les $\text{Li}^+$ traversent et se rangent dans le graphite. À la décharge, ils reviennent.
+| 0.5 ¦ En passant de la décharge à la charge, l'anode… ¦ ? Devient la cathode / Reste l'anode ¦ L'anode, c'est là où a lieu l'oxydation. Le courant s'inverse, donc les noms aussi.
+| 0.5 ¦ Une pile jetable ne se recharge pas, car… ¦ ? Ses réactions ne se renversent pas bien / Elle est trop petite ¦ Les produits doivent rester en place.
+= Résultat ¦ Une pile perd de la tension dès qu'elle travaille. ¦ $e$ :: tension à vide ¦ $\eta_a$, $\eta_c$ :: coût de la lenteur aux deux électrodes ¦ $rI$ :: coût de la résistance interne ¦ ex: $e=1{,}5$ V, pertes 0,2 V, $rI=0{,}1$ V : il reste 1,2 V. ¦ !: Pour une électrolyse, les mêmes termes s'**ajoutent** à la tension à fournir.
 @cours
 ## Pile
 :prop Résultat ¦ Tension à vide $e=E_c-E_a$. En débit : $U=e-|\eta_a|-|\eta_c|-rI$. La réaction spontanée libère au plus $nFe$ par mole.

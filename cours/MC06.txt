@@ -1,5 +1,32 @@
 @intro
 Toutes les secondes, plusieurs tonnes d'acier disparaissent en rouille dans le monde : environ $3\,\%$ de la richesse mondiale chaque année. La tour Eiffel est repeinte tous les sept ans environ. La corrosion est une pile qu'on n'a pas voulue, et on la combat avec d'autres piles.
+@zero
+~ Résultat ¦ mixtec
+| 0.4 ¦ Un clou dans l'acide. Le métal perd des électrons (en orange), et $\text H^+$ les prend (en bleu), **au même endroit**.
+| 0.1 ¦ Ralentis la réaction de H⁺. ¦ ! 0,Surpotentiel de H₂,0.05,0.7,0.05,>,0.6 ¦ Les électrons ne trouvent plus preneur : le métal ne se dissout presque plus.
+| 0.3 ¦ Pourquoi les deux courants sont-ils opposés ? ¦ ? Les électrons cédés sont tous repris / Par hasard ¦ Aucun fil ne les emmène ailleurs : $i_a+i_c=0$.
+| 0.3 ¦ Ce point commun s'appelle… ¦ ? Le potentiel mixte / Le potentiel standard ¦ Il fixe la vitesse de corrosion.
+~ Domaines ($E$-pH, concentration $10^{-6}$ mol/L) ¦ domcor
+| 5,0 ¦ La carte du fer. Trois pays : il se dissout, il se protège, ou il ne risque rien.
+| 5,0 ¦ Rends l'eau plus basique. ¦ ! 0,pH,0,14,1,>,11 ¦ Un oxyde se forme et recouvre le fer : c'est la **passivation**. Voilà pourquoi l'acier dans le béton tient bien.
+| 2,-0.9 ¦ Tout en bas, le fer est immunisé. Pour l'y amener, on lui… ¦ ? Donne des électrons / Retire des électrons ¦ On abaisse son potentiel.
+| 11,0.2 ¦ L'oxyde protège seulement s'il est… ¦ ? Compact et bien accroché / Épais et poreux ¦ L'alumine, oui. La rouille, non : elle s'effrite.
+~ Deux métaux ¦ contactm
+| 1 ¦ Un morceau de fer dans l'eau salée. Seul, il rouille doucement.
+| 1 ¦ Colle-lui du cuivre. ¦ ! 0,Voisin,0,2,1,>,2 ¦ C'est pire : le fer donne ses électrons au cuivre, et se dissout plus vite.
+| 0 ¦ Et avec du zinc ? ¦ ? Le zinc se dissout à sa place / Le fer se dissout ¦ Le **moins noble** paie toujours.
+| 2 ¦ Vis en fer sur une grande plaque de cuivre, en bord de mer : ¦ ? Catastrophe / Très solide ¦ Petite anode, grande cathode : la vis est rongée très vite.
+~ Un seul métal ¦ goutter
+| 0 ¦ Une goutte d'eau sur du fer. Au bord, l'oxygène de l'air arrive facilement. Au centre, presque pas.
+| 0 ¦ Laisse passer le temps. ¦ ! 0,Temps,0,1,0.05,>,0.9 ¦ Surprise : c'est le **centre** qui se creuse. La rouille se dépose vers le bord.
+| 1 ¦ La zone pauvre en oxygène joue le rôle… ¦ ? D'anode / De cathode ¦ C'est là que le métal s'oxyde.
+| 1 ¦ C'est pour ça qu'on se méfie… ¦ ? Des fissures et des recoins / Des surfaces bien aérées ¦ La corrosion y travaille, cachée.
+~ Méthode ¦ protecf
+| 0 ¦ Comment sauver un pont ou un bateau ? Quatre idées.
+| 0 ¦ Regarde trois d'entre elles. ¦ ! 0,Protection,0,3,1,>,3 ¦ Couvrir, sacrifier un autre métal, ou envoyer des électrons avec un générateur.
+| 2 ¦ Le bloc de zinc sur une coque de bateau, il faut… ¦ ? Le remplacer régulièrement / Le peindre ¦ Il se dissout : c'est son travail. Peint, il ne servirait plus.
+| 1 ¦ La quatrième idée, l'inox : du fer avec du chrome, qui forme… ¦ ? Une fine couche d'oxyde protectrice / De la rouille ¦ Rayée, elle se reforme toute seule.
+= Résultat ¦ Le métal donne des électrons, un oxydant les prend, à la même vitesse. ¦ $i_a$ :: courant d'oxydation du métal ¦ $i_c$ :: courant de réduction de l'oxydant ¦ $E_{corr}$ :: le potentiel où les deux se compensent ¦ ex: Du zinc très pur dans l'acide bulle à peine : $\text H_2$ se forme mal dessus. ¦ !: Freiner **une seule** des deux réactions suffit à freiner la corrosion.
 @cours
 ## Corrosion uniforme
 :prop Résultat ¦ Un métal s'oxyde pendant qu'un oxydant (H⁺, O₂ dissous) se réduit **sur lui**. Sans courant extérieur : $i_a+i_c=0$ fixe le **potentiel mixte** $E_{corr}$ et le courant $i_{corr}$.

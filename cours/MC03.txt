@@ -1,5 +1,28 @@
 @intro
 Une pile de lampe torche affiche $1{,}5$ V. Ce nombre est une **énergie chimique** déguisée. Entre les volts de l'électricien et les joules du chimiste, il y a une formule courte, et un nombre d'électrons.
+@zero
+~ Résultat ¦ chutee
+| 0.6 ¦ Des électrons tombent d'un réducteur vers un oxydant, comme de l'eau dans un barrage. La hauteur de chute, c'est la tension.
+| 0.6 ¦ Augmente la chute. ¦ ! 0,Écart (V),0,1.5,0.05,>,1.1 ¦ Plus de tension, plus d'énergie : $\Delta_rG=-nF(E_1-E_2)$.
+| 1.1 ¦ La pile zinc-cuivre : 1,1 V et 2 électrons. $\Delta_rG^0=\ldots$ ¦ ? $-212$ kJ/mol / $+212$ kJ/mol ¦ $-2\times96\,500\times1{,}1$.
+| 1.1 ¦ La réaction est spontanée si… ¦ ? $E_1>E_2$ / $E_1<E_2$ ¦ L'oxydant qui a le plus grand potentiel gagne.
+~ Demi-équation ¦ frostf
+| 0 ¦ Le fer a trois formes. On les place avec $n\times E^0$ en hauteur. Le potentiel, c'est la **pente**.
+| 0 ¦ Compare les trois pentes. ¦ ! 0,Couple,0,2,1,>,2 ¦ La pente totale n'est pas la moyenne des deux, ni leur somme.
+| 2 ¦ Ce qui s'additionne, ce sont… ¦ ? Les $\Delta G^0$, donc les $nE^0$ / Les $E^0$ ¦ Une énergie s'ajoute, une tension non.
+| 2 ¦ $E^0(\text{Fe}^{3+}/\text{Fe})=\ldots$ ¦ ? $\frac{1\times0{,}77+2\times(-0{,}44)}3$ / $0{,}77-0{,}44$ ¦ On obtient $-0{,}04$ V.
+~ Résultat#2 ¦ pilet
+| 298 ¦ Une pile, un voltmètre, un thermomètre. Ça suffit pour mesurer une **entropie** !
+| 298 ¦ Chauffe la pile. ¦ ! 0,Température (K),285,358,1,>,340 ¦ La tension baisse un tout petit peu. La pente vaut $\frac{\Delta_rS^0}{nF}$.
+| 298 ¦ Ici la tension baisse quand on chauffe. $\Delta_rS^0$ est donc… ¦ ? Négative / Positive ¦ Elle a le signe de la pente.
+| 298 ¦ $e=1{,}5$ V, $n=2$. $\Delta_rG=\ldots$ ¦ ? $-nFe$ / $+nFe$ ¦ Une pile qui débite libère de l'énergie.
+~ Diagrammes ¦ latimd
+| 0.2 ¦ Une espèce M au milieu : elle peut gagner des électrons (à droite) ou en perdre (à gauche).
+| 0.2 ¦ Augmente le potentiel de droite. ¦ ! 0,Droite (V),0.1,1.2,0.05,>,0.8 ¦ Quand la droite dépasse la gauche, M réagit… avec lui-même ! C'est la **dismutation**.
+| 0.2 ¦ $\text{Cu}^+$ : gauche 0,16 V, droite 0,52 V. En solution, il… ¦ ? Se dismute / Est stable ¦ Il donne $\text{Cu}^{2+}$ et du cuivre.
+| 0.2 ¦ $\text{Fe}^{2+}$ : gauche 0,77 V, droite −0,44 V. Il… ¦ ? Est stable / Se dismute ¦ La droite est plus petite.
+* Démonstration ¦ On fait fonctionner la pile infiniment lentement, sans rien gaspiller. ¦ Dans ce cas, toute la baisse de $G$ devient du travail électrique. ¦ Pour un avancement $d\xi$, il passe $nFd\xi$ de charge. On simplifie.
+= Résultat ¦ L'énergie chimique, c'est la charge qui tombe multipliée par la hauteur de chute. ¦ $n$ :: électrons échangés ¦ $F$ :: charge d'une mole d'électrons, 96 500 C ¦ $E_1-E_2$ :: la tension ¦ ex: 1 V et 1 électron : 96,5 kJ/mol. ¦ !: $n$ doit correspondre à l'équation écrite.
 @cours
 ## Le lien
 :prop Résultat ¦ Pour $\alpha\,\text{Ox}_1+\beta\,\text{Red}_2=\dots$ échangeant $n$ électrons : $\Delta_rG=-nF(E_1-E_2)$, $\Delta_rG^0=-nF(E_1^0-E_2^0)$, $F=96\,500$ C/mol.

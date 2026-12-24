@@ -1,5 +1,38 @@
 @intro
 Combien de chaleur dégage un litre d'essence ? On pourrait le brûler et mesurer. Mais pour une réaction trop lente, trop dangereuse, ou jamais tentée ? On la calcule, en passant par un autre chemin. Hess l'a compris en 1840 : l'enthalpie se moque du trajet.
+@zero
+~ État standard ¦ etatst
+| 2 ¦ Pour comparer des réactions, tout le monde doit partir des mêmes conditions. C'est l'**état standard**.
+| 2 ¦ Règle la pression. ¦ ! 0,Pression (bar),0.5,2.5,0.1,<,1 ¦ 1 bar : on y est. La température, elle, est libre.
+| 1 ¦ L'état standard impose… ¦ ? $P^0=1$ bar / $T=25$ °C ¦ L'erreur classique ! Il y a un état standard à chaque température.
+| 1 ¦ Le petit rond dans $H^0$ veut dire… ¦ ? Dans l'état standard / À zéro degré ¦ Rien à voir avec la température.
+~ Enthalpie standard de réaction ¦ niveauh
+| -240,0 ¦ Une chaufferette : la réaction descend d'un étage, et l'énergie sort en **chaleur**.
+| -240,0 ¦ Remonte les produits. ¦ ! 0,ΔH (kJ/mol),-400,300,20,>,120 ¦ Les produits sont plus haut : il faut fournir de la chaleur. C'est **endothermique**.
+| -240,0 ¦ $\Delta_rH^0<0$ : la réaction est… ¦ ? Exothermique / Endothermique ¦ Le système perd de l'énergie, l'extérieur la reçoit.
+| -240,0 ¦ On écrit la réaction avec des coefficients doublés. $\Delta_rH^0$ est… ¦ ? Doublé / Inchangé ¦ Toujours donner l'équation avec la valeur.
+~ Formation ¦ formah
+| 2 ¦ Pour chaque molécule, on mesure l'énergie de sa **fabrication** à partir des corps simples. On range ça dans une table.
+| 1 ¦ Parcours la table. ¦ ! 0,Molécule,0,4,1,>,4 ¦ La plupart sont négatives. L'acétylène est positif : il est plein d'énergie, d'où sa flamme si chaude.
+| 0 ¦ Pour $\text O_2$, c'est 0. Pourquoi ? ¦ ? Rien à fabriquer, c'est un corps simple / Il n'a pas d'énergie ¦ Pareil pour $\text N_2$, $\text H_2$ et le graphite.
+| 3 ¦ La réaction de formation de $\text{CO}_2$ : ¦ ? C + O₂ → CO₂ / CO + ½ O₂ → CO₂ ¦ On part toujours des corps **simples**.
+~ Loi de Hess ¦ hessc
+| 0 ¦ Brûler du méthane : on ne sait pas calculer directement. On fait un **détour** par les corps simples.
+| 0 ¦ Suis le détour. ¦ ! 0,Étape,0,3,1,>,3 ¦ Même départ, même arrivée : même total. Le chemin ne compte pas.
+| 3 ¦ En formule : ¦ ? Produits moins réactifs / Réactifs moins produits ¦ Casser les réactifs, c'est l'inverse de les former : d'où le signe moins.
+| 3 ¦ Pourquoi le chemin ne compte-t-il pas ? ¦ ? $H$ est une fonction d'état / Par approximation ¦ Comme l'altitude : elle ne dépend pas du sentier.
+~ Isotherme, monobare ¦ niveauh
+| -240,1 ¦ À température et pression fixes, la chaleur échangée est simplement $\Delta_rH^0$ multipliée par l'avancement.
+| -240,1 ¦ Fais réagir plus. ¦ ! 1,Avancement (mol),0.1,3,0.1,>,2.5 ¦ Deux fois plus de moles, deux fois plus de chaleur : $Q=\xi\,\Delta_rH^0$.
+| -240,0.5 ¦ $Q$ est négatif. La chaleur est… ¦ ? Donnée à l'extérieur / Reçue ¦ Point de vue du système, toujours.
+| -240,0.5 ¦ 0,5 mol, $\Delta_rH^0=-890$ kJ/mol. $Q=\ldots$ ¦ ? $-445$ kJ / $-1780$ kJ ¦ $0{,}5\times(-890)$.
+~ Température de flamme ¦ flammet
+| 0 ¦ Du méthane brûle dans l'oxygène pur. Toute la chaleur reste dans les gaz produits : ils deviennent brûlants.
+| 0 ¦ Remplace l'oxygène par de l'air. ¦ ! 0,N₂ (mol),0,7.5,0.5,>,7.5 ¦ Il faut aussi chauffer l'azote, qui ne brûle pas. La flamme est bien moins chaude.
+| 7.5 ¦ Le calcul : la chaleur de la réaction sert à chauffer… ¦ ? Tout ce qui est présent à la fin / Seulement le méthane ¦ Sans oublier l'azote et l'excès de réactif.
+| 7.5 ¦ En vrai, la flamme est… que ce calcul. ¦ ? Moins chaude / Plus chaude ¦ Un peu de chaleur s'échappe, et des molécules se cassent.
+* Démonstration ¦ On passe par les corps simples, car l'enthalpie ne dépend pas du chemin. ¦ Défaire coûte l'opposé de la formation. Refaire coûte la formation. ¦ Il y a autant d'atomes avant et après : les corps simples servent juste d'étape.
+= Loi de Hess ¦ Ce que coûte la fabrication des produits, moins ce que coûtait celle des réactifs. ¦ $\nu_i$ :: coefficient, positif pour un produit, négatif pour un réactif ¦ $\Delta_fH^0_i$ :: valeur de la table ¦ ex: $\text{CH}_4+2\,\text O_2$ : $-393+2\times(-286)-(-75)=-890$ kJ/mol. ¦ !: Vérifie l'état : eau liquide $-286$, vapeur $-242$.
 @cours
 ## Grandeurs de réaction
 :def État standard ¦ Corps pur ou soluté idéal à $P^0=1$ bar, à la température $T$.

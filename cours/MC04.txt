@@ -1,5 +1,37 @@
 @intro
 Thermodynamiquement, ta voiture devrait être un tas de rouille, et l'eau devrait se décomposer dès $1{,}23$ V. En pratique, il faut $1{,}8$ V. Entre « possible » et « ça se passe », il y a une courbe : le courant en fonction du potentiel.
+@zero
+~ Définition ¦ courbei
+| 0,0 ¦ On règle le potentiel d'une électrode, et on lit le courant. Le courant dit à quelle **vitesse** ça réagit.
+| 0,0 ¦ Monte le potentiel. ¦ ! 0,Potentiel,-0.4,0.4,0.05,>,0.3 ¦ $i>0$ : des électrons sont arrachés à l'espèce. C'est une oxydation.
+| -0.35,0 ¦ $i<0$ : c'est une… ¦ ? Réduction / Oxydation ¦ L'électrode donne des électrons.
+| 0.3,0 ¦ $v=\frac i{nF}$. Courant doublé, la vitesse est… ¦ ? Doublée / Divisée par 2 ¦ Un ampèremètre qui mesure une vitesse de réaction !
+~ Rapide ou lent ¦ courbei
+| 0,0 ¦ Un système **rapide** : dès qu'on s'écarte du potentiel d'équilibre, ça réagit.
+| 0.3,0 ¦ Rends-le lent. ¦ ! 1,Surpotentiel η,0,0.7,0.05,>,0.5 ¦ La courbe reste plate : il faut pousser plus fort avant que ça démarre. C'est le **surpotentiel**.
+| 0.3,0.5 ¦ Le surpotentiel dépend surtout… ¦ ? Du métal de l'électrode / De la couleur de la solution ¦ Pour $\text H_2$ : presque nul sur platine, très grand sur zinc ou plomb.
+| 0.3,0.5 ¦ Un point sur la partie plate : la réaction est permise mais… ¦ ? Bloquée par la lenteur / Interdite par l'énergie ¦ C'est la cinétique qui décide.
+~ Courant limite ¦ palierd
+| 0.4 ¦ On pousse le potentiel, le courant monte… puis plafonne. Les molécules n'arrivent plus assez vite à l'électrode.
+| 0.4 ¦ Concentre la solution. ¦ ! 0,Concentration,0.1,1,0.05,>,0.8 ¦ Le **palier** monte avec elle. On peut donc doser une solution.
+| 0.4 ¦ Comme une caisse de magasin : le débit est limité par… ¦ ? L'arrivée des clients / La caissière ¦ C'est la **diffusion**.
+| 0.4 ¦ Pas de palier quand on oxyde le métal de l'électrode, car… ¦ ? Il est déjà sur place / Il est solide et froid ¦ Rien à faire venir. Pareil pour l'eau, qui est partout.
+~ Plusieurs espèces ¦ vaguesi
+| 0.1 ¦ Deux espèces dans la solution. La plus facile à oxyder commence.
+| 0.1 ¦ Monte le potentiel. ¦ ! 0,Potentiel,0,1.4,0.05,>,1.1 ¦ La seconde s'ajoute à la première : deux vagues, deux paliers.
+| 0.6 ¦ Entre les deux vagues, le courant vient… ¦ ? De la première seulement / Des deux ¦ On peut trier.
+| 1.2 ¦ La hauteur de chaque marche donne… ¦ ? La concentration de l'espèce / Sa masse molaire ¦ Et sa position dit laquelle c'est.
+~ Solvant ¦ mursd
+| 0 ¦ L'eau elle-même finit par réagir : trop haut, elle donne $\text O_2$, trop bas, $\text H_2$. Ce sont les deux **murs**.
+| 0 ¦ Prends une électrode où l'eau réagit lentement. ¦ ! 0,Surpotentiel,0,0.8,0.05,>,0.6 ¦ Les murs s'écartent : on peut observer plus de choses.
+| 0 ¦ Sans surpotentiel, la fenêtre de l'eau mesure… ¦ ? 1,23 V / 0,6 V ¦ La tension minimale pour casser l'eau.
+| 0.4 ¦ Une espèce s'oxyde à 3 V. Dans l'eau, on… ¦ ? Ne la voit pas / La voit très bien ¦ L'eau réagit avant et cache tout.
+~ Trois électrodes ¦ troisel
+| 2 ¦ On veut étudier une seule électrode. Il en faut pourtant **trois**, chacune avec son rôle.
+| 2 ¦ Fais passer du courant. ¦ ! 0,Courant,0,6,1,>,5 ¦ Il circule entre travail et contre-électrode. La référence reste tranquille.
+| 3 ¦ La référence sert à… ¦ ? Connaître le potentiel / Fermer le circuit ¦ Comme le niveau de la mer pour mesurer une altitude.
+| 3 ¦ Pourquoi ne pas y faire passer de courant ? ¦ ? Son potentiel changerait / Elle fondrait ¦ Une référence qui bouge ne sert plus à rien.
+= Définition ¦ Le courant compte les électrons par seconde, donc les réactions par seconde. ¦ $i>0$ :: oxydation ¦ $i<0$ :: réduction ¦ $v=\frac i{nF}$ :: moles qui réagissent par seconde ¦ ex: 1 A avec $n=2$ : $5{,}2\times10^{-6}$ mol/s. ¦ !: $i=0$ ne veut pas dire qu'il n'y a rien : il peut y avoir équilibre, ou blocage.
 @cours
 ## Courbes $i$-$E$
 :def Définition ¦ Courant $i>0$ pour l'**oxydation**, $<0$ pour la réduction : il mesure la **vitesse** de réaction, $v=\frac{i}{nF}$. Une électrode au repos : $i=0$.

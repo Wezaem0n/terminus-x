@@ -1,5 +1,42 @@
 @intro
 Pourquoi le sel se dissout-il alors que cela refroidit l'eau ? Pourquoi la rouille est-elle inévitable ? Une réaction arbitre entre deux envies : perdre de l'énergie et gagner du désordre. La température tient la balance. L'arbitre s'appelle $G$.
+@zero
+~ Définition ¦ mupot
+| 1 ¦ Le **potentiel chimique** $\mu$, c'est l'envie d'une espèce de partir ou de réagir. Plus elle est concentrée, plus il est grand.
+| 1 ¦ Dilue-la. ¦ ! 0,Activité,0.05,2,0.05,<,0.2 ¦ $\mu$ baisse, et même très vite quand il n'en reste presque plus.
+| 1 ¦ $\mu=\mu^0+RT\ln a$. Quand $a=1$ : ¦ ? $\mu=\mu^0$ / $\mu=0$ ¦ L'état standard.
+| 1 ¦ Une goutte de sirop dans l'eau s'étale : le sucre va vers… ¦ ? Le plus petit $\mu$ / Le plus grand $\mu$ ¦ Là où il est moins concentré.
+~ Évolution ¦ gvallee
+| 0.15 ¦ L'enthalpie libre $G$ dessine une vallée. La réaction, c'est une bille : elle descend toujours.
+| 0.15 ¦ Amène-la au fond. ¦ ! 0,Avancement,0.05,0.95,0.05,>,0.65 ¦ Au fond : $\Delta_rG=0$. C'est l'**équilibre**.
+| 0.9 ¦ On part avec beaucoup de produits. La réaction va… ¦ ? En arrière / En avant ¦ Elle descend, de ce côté aussi.
+| 0.15 ¦ $\Delta_rG$, sur ce dessin, c'est… ¦ ? La pente / La hauteur ¦ Pente négative : on avance.
+~ Résultat ¦ qkjauge
+| -2 ¦ $Q$ dit où on en est, $K$ dit où est l'équilibre. Il suffit de les comparer.
+| -2 ¦ Déplace $Q$ jusqu'à l'équilibre. ¦ ! 0,Log de Q sur K,-4,4,0.5,>,0 ¦ $\Delta_rG=RT\ln\frac{Q_r}{K^0}$ : nul quand $Q=K$.
+| 2 ¦ $Q>K$ : la réaction va dans le sens… ¦ ? Inverse / Direct ¦ $\ln>0$, donc $\Delta_rG>0$.
+| -2 ¦ Seulement des réactifs au départ : $Q=0$. La réaction part… ¦ ? Toujours en avant / Ça dépend de $K$ ¦ $0<K$, quoi qu'il arrive.
+~ Résultat#2 ¦ droiteg
+| 500 ¦ Du calcaire qu'on chauffe donne de la chaux et du $\text{CO}_2$. À froid, rien ne se passe.
+| 500 ¦ Chauffe. ¦ ! 0,Température (K),300,1500,20,>,1200 ¦ $\Delta_rG^0=\Delta_rH^0-T\Delta_rS^0$ finit par passer sous zéro : la réaction devient favorable.
+| 500 ¦ Pourquoi $\Delta_rS^0>0$ ici ? ¦ ? On crée un gaz / On crée un solide ¦ Un gaz, c'est beaucoup de désordre. On regarde le nombre de moles de gaz.
+| 1112 ¦ La température où $K^0=1$ : ¦ ? $\frac{\Delta_rH^0}{\Delta_rS^0}$ / $\Delta_rH^0\times\Delta_rS^0$ ¦ $\frac{178\,000}{160}\approx1100$ K. Attention aux kJ et aux J !
+~ Van 't Hoff ¦ bruns
+| 298,1 ¦ Un gaz incolore qui se transforme en gaz brun. La réaction **prend** de la chaleur.
+| 298,1 ¦ Chauffe la seringue. ¦ ! 0,Température (K),260,380,5,>,360 ¦ Elle brunit : chauffer favorise le sens qui absorbe la chaleur.
+| 298,1 ¦ Dans l'eau glacée, elle devient… ¦ ? Plus claire / Plus brune ¦ Le retour, qui dégage de la chaleur, est favorisé.
+| 298,1 ¦ Pour une réaction **exothermique**, chauffer fait… $K^0$. ¦ ? Diminuer / Augmenter ¦ $\frac{d\ln K^0}{dT}$ a le signe de $\Delta_rH^0$.
+~ Résultat#3 ¦ bruns
+| 310,1 ¦ $\text N_2\text O_4\to2\,\text{NO}_2$ : une molécule de gaz en donne deux. Que fait la pression ?
+| 310,1 ¦ Appuie sur le piston. ¦ ! 1,Pression (bar),0.5,5,0.1,>,4 ¦ Le système va vers le côté qui prend le **moins de place** : une seule molécule.
+| 310,1 ¦ $\text N_2+3\,\text H_2\to2\,\text{NH}_3$ : une forte pression favorise… ¦ ? L'ammoniac / Les réactifs ¦ 4 moles de gaz d'un côté, 2 de l'autre.
+| 310,1 ¦ On retire un produit au fur et à mesure. La réaction… ¦ ? Continue d'avancer / S'arrête ¦ $Q$ reste sous $K$.
+~ Méthode ¦ haberc
+| 250 ¦ L'ammoniac des engrais. À froid, bon rendement, mais la réaction dort.
+| 250 ¦ Cherche la meilleure température. ¦ ! 0,Température (°C),200,700,10,>,450 ¦ Vers 450 °C, un compromis entre rendement et vitesse.
+| 470 ¦ Que change un **catalyseur** ? ¦ ? La vitesse seulement / Le rendement à l'équilibre ¦ Il permet de travailler moins chaud, donc avec un meilleur rendement.
+| 470 ¦ Et l'azote qui n'a pas réagi ? ¦ ? On le recycle / On le jette ¦ Le rendement total dépasse alors 95 %.
+= Évolution ¦ À $T$ et $P$ fixées, $G$ descend jusqu'au fond de sa vallée. ¦ $G$ :: l'altitude de la bille ¦ $\Delta_rG$ :: la pente ¦ $d\xi$ :: un petit pas en avant ¦ ex: $\Delta_rG=-20$ kJ/mol : la réaction avance. ¦ !: $\Delta_rG$ change en cours de route, $\Delta_rG^0$ non.
 @cours
 ## Enthalpie libre
 :def Définition ¦ $G=H-TS$, $dG=-SdT+VdP+\sum\mu_idn_i$. **Potentiel chimique** $\mu_i=\mu_i^0(T)+RT\ln a_i$. $G=\sum n_i\mu_i$.
