@@ -1,5 +1,32 @@
 @intro
 Une mouche vole dans une pièce : sa position est une fonction du temps à valeurs dans l'espace. On dérive, on intègre coordonnée par coordonnée. Presque tout passe de $\mathbb R$ à $\mathbb R^n$. Presque : le théorème de Rolle, lui, reste à la porte.
+@zero
+~ Résultat ¦ vitcoord
+| 0.6,0 ¦ Un point se promène sur une courbe. Son ombre sur chaque axe se promène aussi.
+| 0.6,0 ¦ Avance dans le temps. ¦ ! 0,Temps,0,6.2,0.1,>,4 ¦ La vitesse (en bleu) a pour coordonnées les vitesses des deux ombres. On dérive donc **chaque coordonnée**.
+| 0.8,1 ¦ Sur un cercle, la longueur $\|f\|$ est constante. En dérivant $\|f\|^2=(f|f)$, on trouve $2(f|f')=0$ : la vitesse est… ¦ ? Perpendiculaire à la position / Nulle ¦ Exactement ce qu'on voit.
+| 0.6,0 ¦ La dérivée d'un produit reste la même, même pour des matrices : $(AB)'=\ldots$ ¦ ? $A'B+AB'$ / $A'B+B'A$ ¦ Attention à garder l'ordre !
+~ Résultat#2 ¦ zigzag
+| 0.4 ¦ On marche 8 pas, en changeant de direction. En orange, la distance à vol d'oiseau.
+| 0.4 ¦ Zigzague plus. ¦ ! 0,Zigzag,0,1.5,0.1,>,1.2 ¦ On marche toujours 8 pas, mais on avance moins. C'est $\left\|\int f\right\|\leq\int\|f\|$.
+| 0 ¦ Quand y a-t-il égalité ? ¦ ? Si on va toujours dans le même sens / Jamais ¦ Pas de détour.
+| 0.4 ¦ Et pour calculer $\int f$ quand $f$ est un vecteur ou une matrice ? ¦ ? Coordonnée par coordonnée / C'est impossible ¦ Comme pour la dérivée.
+~ Primitive ¦ airsous
+| 1.5 ¦ L'aire sous la courbe, de 0 jusqu'à $x$. C'est une fonction de $x$.
+| 1.5 ¦ Avance. ¦ ! 0,x,0.2,6,0.1,>,4.5 ¦ Quand la courbe est basse, l'aire grandit lentement. Sa vitesse de croissance, c'est la **hauteur** (trait orange).
+| 1.5 ¦ Donc $\frac d{dx}\int_a^xf=\ldots$ ¦ ? $f(x)$ / $f'(x)$ / $f(x)-f(a)$ ¦ Dériver et intégrer s'annulent.
+| 1.5 ¦ Et $\frac d{dx}\int_0^{x^2}f$ ? ¦ ? $2xf(x^2)$ / $f(x^2)$ ¦ Une fonction composée : on multiplie par la dérivée de $x^2$.
+~ Accroissements finis ¦ conek
+| 1 ¦ Si la vitesse ne dépasse jamais $k$, on ne peut pas aller loin : la courbe reste dans un cône.
+| 1 ¦ Resserre le cône. ¦ ! 0,Vitesse max k,0.4,1.4,0.1,<,0.7 ¦ Trop étroit : la courbe en sort, car sa pente atteint 1.
+| 1 ¦ $\|f(b)-f(a)\|\leq k|b-a|$. À 90 km/h maximum, en 2 heures, on a fait au plus… ¦ ? 180 km / 45 km ¦ C'est tout le théorème.
+| 1 ¦ Pour un vecteur, l'**égalité** $f(b)-f(a)=f'(c)(b-a)$ est… ¦ ? Fausse en général / Toujours vraie ¦ Un tour de cercle complet : $f(b)=f(a)$, mais la vitesse n'est jamais nulle.
+~ Taylor ¦ taylor
+| 1,1 ¦ Un sinus, et sa tangente en 0. Elle colle près de 0, puis s'éloigne.
+| 1,1 ¦ Ajoute des termes. ¦ ! 1,Degré,1,9,1,>,7 ¦ Elle colle de plus en plus loin.
+| 1,3 ¦ Trois formules, un seul polynôme. Elles diffèrent par ce qu'elles disent de l'**erreur**. Pour une limite, il suffit de… ¦ ? Taylor-Young / Le reste intégral ¦ Un petit $o$, valable tout près du point.
+| 1,3 ¦ Et pour majorer l'erreur sur tout un intervalle ? ¦ ? Taylor-Lagrange / Taylor-Young ¦ $\frac{M|x|^{n+1}}{(n+1)!}$ : un vrai nombre.
+= Résultat ¦ Dériver un vecteur, c'est dériver chacune de ses coordonnées. ¦ $L$ linéaire :: elle traverse la dérivée sans rien changer ¦ $B$ bilinéaire :: un « produit » : scalaire, matriciel, déterminant… ¦ $B(f',g)+B(f,g')$ :: on dérive l'un, puis l'autre ¦ ex: $(f|g)'=(f'|g)+(f|g')$. ¦ !: Dans un produit de matrices, l'ordre ne change jamais.
 @cours
 ## Dériver
 :prop Résultat ¦ $f:I\to E$ dérivable $\iff$ ses coordonnées le sont. $L$ linéaire : $(L\circ f)'=L\circ f'$. $B$ bilinéaire : $B(f,g)'=B(f',g)+B(f,g')$.

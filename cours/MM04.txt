@@ -1,5 +1,48 @@
 @intro
 Toutes les matrices ne se diagonalisent pas. Mais **toutes** vérifient une équation polynomiale, et cette équation dit presque tout d'elles. Au lieu de chercher des vecteurs, on factorise un polynôme : bienvenue dans l'outil préféré des oraux de l'X.
+@zero
+~ Définition ¦ tabl
+| 17,1 ¦ On peut mettre une matrice à la place de $X$ dans un polynôme. On connaît $A$ et $A^2$.
+| 17,3 ¦ Avec $P=X^2-4X+3$. Le 3 tout seul devient… ¦ ? $3I$ / $3$ ¦ On ne peut pas ajouter un nombre à une matrice.
+| 17,5 ¦ Tout s'annule ! On dit que $P$ **annule** $A$. Le plus petit polynôme qui fait ça (avec coefficient 1 devant) s'appelle le polynôme… ¦ ? Minimal / Caractéristique ¦ Tous les autres annulateurs en sont des multiples.
+| 17,5 ¦ De $A^2=4A-3I$, on tire $A\times\frac{4I-A}3=I$. Donc… ¦ ? $A$ est inversible / $A=0$ ¦ Et on connaît son inverse, sans aucun calcul de pivot.
+~ Annulateur ¦ racann
+| 0 ¦ Un polynôme qui annule $A$ donne une liste de suspects : ses racines. Les valeurs propres sont **parmi** elles.
+| 1 ¦ On ajoute un facteur $(X+1)$. Il annule toujours $A$. Est-ce que −1 est valeur propre ? ¦ ? Pas forcément / Oui ¦ C'est un suspect, il faut vérifier.
+| 1 ¦ $A^2=A$. Donc $X^2-X$ annule $A$, et ses valeurs propres sont parmi… ¦ ? 0 et 1 / 1 et −1 ¦ C'est une projection.
+| 0 ¦ Les racines du polynôme **minimal**, elles, sont exactement les valeurs propres. Aucune en trop, aucune en moins.
+~ Lemme des noyaux ¦ noysep
+| 0 ¦ $P=P_1P_2$, sans racine commune. Alors tout vecteur de $\ker P(f)$ se coupe en deux bouts, un dans chaque noyau.
+| 0 ¦ Applique $P_1(f)$. ¦ ! 0,Outil,0,2,1,>,1 ¦ Il efface son noyau. L'autre bout survit.
+| 0 ¦ Exemple : $f^2=\text{id}$, donc $(X-1)(X+1)$ annule $f$. L'espace est la somme de… ¦ ? $\ker(f-\text{id})$ et $\ker(f+\text{id})$ / $\ker f$ et $\text{Im}f$ ¦ C'est une symétrie : ce qui ne bouge pas, et ce qui se retourne.
+| 0 ¦ L'hypothèse importante : $P_1$ et $P_2$ doivent être… ¦ ? Premiers entre eux / De même degré ¦ Sinon les noyaux se chevauchent.
+~ Diagonalisabilité ¦ multip
+| 1 ¦ Le meilleur critère : $f$ est diagonalisable quand un annulateur n'a que des racines **simples**. La courbe traverse franchement.
+| 2 ¦ Ici, racine double. Si c'est le polynôme minimal, $f$ est… ¦ ? Pas diagonalisable / Diagonalisable ¦ Il reste un morceau nilpotent.
+| 1 ¦ $A^3=A$. $X^3-X=X(X-1)(X+1)$ : ¦ ? Diagonalisable / On ne sait pas ¦ Trois racines simples. Fini, sans rien calculer !
+| 1 ¦ $A^2=0$ et $A\neq0$. Le minimal est $X^2$ : ¦ ? Pas diagonalisable / Diagonalisable ¦ Sinon $A$ serait semblable à la matrice nulle.
+~ Cayley-Hamilton ¦ tabl
+| 17,2 ¦ $X^2-4X+3$, c'est le polynôme **caractéristique** de $A$. Si on y met $A$…
+| 17,5 ¦ … on trouve 0. Et c'est vrai pour **toutes** les matrices ! Donc le minimal… le caractéristique. ¦ ? Divise / Est toujours égal à ¦ Pour $I_3$ : minimal $X-1$, caractéristique $(X-1)^3$.
+| 17,5 ¦ Le piège : « $\det(XI-A)$ avec $X=A$ donne $\det0=0$ ». Cette preuve est… ¦ ? Fausse / Correcte ¦ On doit remplacer dans le polynôme développé, pas dans le déterminant.
+| 17,5 ¦ À quoi ça sert ? À écrire $A^n$ avec seulement $I$ et $A$ : on divise $X^n$ par… ¦ ? $\chi$ / $X-1$ ¦ Le reste suffit.
+~ Résultat ¦ forme
+| 2 ¦ Diagonale : le rêve. Mais ce n'est pas toujours possible.
+| 3 ¦ Triangulaire : presque aussi bien. Et sur $\mathbb C$, c'est… ¦ ? Toujours possible / Rarement possible ¦ Tout polynôme y est scindé.
+| 3 ¦ Dans une matrice triangulaire, les valeurs propres se lisent… ¦ ? Sur la diagonale / En haut à droite ¦ Donc la trace est leur somme, et le déterminant leur produit.
+| 3 ¦ Sur $\mathbb R$, une rotation de 90° est-elle trigonalisable ? ¦ ? Non / Oui ¦ $\chi=X^2+1$ n'a pas de racine réelle.
+~ Nilpotents ¦ nilp
+| 1 ¦ Une matrice dont une puissance est nulle. Regarde la diagonale de 1.
+| 1 ¦ Élève à la puissance. ¦ ! 0,Puissance,1,4,1,>,4 ¦ Elle monte d'un cran à chaque fois, puis sort. $N^4=0$.
+| 2 ¦ La seule valeur propre possible : ¦ ? 0 / 1 ¦ $\lambda^k=0$.
+| 2 ¦ En taille 3, l'indice est au plus… ¦ ? 3 / 9 / Aussi grand qu'on veut ¦ Il n'y a que 3 crans.
+~ Sous-espaces caractéristiques ¦ blocm
+| 3,2 ¦ Quand on ne peut pas diagonaliser, on fait presque aussi bien : un bloc par valeur propre.
+| 3,2 ¦ Change la multiplicité de $\lambda$. ¦ ! 0,Taille du bloc λ,1,4,1,<,2 ¦ La taille de chaque bloc est la **multiplicité** dans $\chi$.
+| 3,2 ¦ Chaque bloc est $\lambda I+N$, avec $N$ nilpotente. Pour sa puissance, on utilise… ¦ ? Le binôme de Newton / Un pivot ¦ $\lambda I$ commute avec tout, et $N^k$ s'annule très vite.
+| 3,2 ¦ $F_\lambda=\ker(f-\lambda\text{id})^{m_\lambda}$ contient l'espace propre. Ils sont égaux quand… ¦ ? $f$ est diagonalisable / Jamais ¦ Alors $N=0$.
+* Deux facteurs ¦ Bézout fabrique la découpe de $x$. ¦ Les polynômes sont premiers entre eux, donc Bézout. On remplace $X$ par $f$, on applique à $x$ : $x$ est une somme de deux bouts. ¦ Le premier bout contient $P_1(f)$. Si on lui applique $P_2(f)$, on a tout $P(f)$, donc 0. ¦ Unicité : un vecteur dans les deux noyaux vaut 0, d'après la même formule.
+= Définition ¦ On remplace $X$ par une transformation. ¦ $f^k$ :: $f$ appliquée $k$ fois ¦ $f^0$ :: l'identité ¦ $\pi_f$ :: le plus petit polynôme unitaire qui donne 0 ¦ ex: Projection : $f^2=f$, donc $\pi_f=X^2-X$. ¦ !: La constante $a_0$ devient $a_0\,\text{id}$.
 @cours
 ## Polynômes d'endomorphismes
 :def Définition ¦ $P(f)=\sum a_kf^k$. $PQ(f)=P(f)\circ Q(f)$. **Polynôme minimal** $\pi_f$ : générateur unitaire de l'idéal annulateur. Ses racines sont exactement les valeurs propres.

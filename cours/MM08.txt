@@ -1,5 +1,42 @@
 @intro
 La trompette de Gabriel a un volume fini et une surface infinie : on peut la remplir de peinture, mais pas la peindre. Intégrer jusqu'à l'infini réserve ce genre de surprises. Il faut savoir quand l'aire est finie.
+@zero
+~ Définition ¦ airinf
+| 2,3 ¦ Une aire qui s'étend à l'infini. Peut-elle être finie ?
+| 2,3 ¦ Va loin à droite. ¦ ! 1,Jusqu'à x,2,20,1,>,18 ¦ L'aire grandit de moins en moins, et ne dépassera jamais 1. L'intégrale **converge**.
+| 1,18 ¦ Sous $\frac1t$, plus haute, l'aire vaut $\ln x$. Elle… ¦ ? Va vers l'infini / S'arrête à 3 ¦ Très lentement, mais sans limite.
+| 2,3 ¦ On écrit donc toujours une borne $x$, on calcule, puis on prend la limite. Jamais « $\infty$ » directement dans une primitive.
+~ Références ¦ airinf
+| 1.5,10 ¦ $\frac1{t^a}$ : qui gagne, la descente ou la longueur ?
+| 1.5,10 ¦ Baisse $a$. ¦ ! 0,Puissance a,0.6,3,0.1,<,1 ¦ À partir de $a=1$, l'aire est infinie. La frontière : il faut $a>1$ à l'infini.
+| 2,10 ¦ Près de **0**, c'est l'inverse. $\int_0^1\frac{dt}{\sqrt t}$ : ¦ ? Converge / Diverge ¦ $a=\frac12<1$. La colonne est infiniment haute, mais très fine.
+| 2,10 ¦ Et $\int_0^{+\infty}\text e^{-2t}dt=\ldots$ ¦ ? $\frac12$ / $2$ ¦ $\frac1a$. L'exponentielle bat toutes les puissances.
+~ Intégrable ¦ sincard
+| 6,0 ¦ $\frac{\sin t}t$ : des bosses au-dessus, des creux en dessous, de plus en plus petits. Ils se compensent.
+| 6,0 ¦ Va plus loin. ¦ ! 0,Jusqu'à x,1,26,1,>,24 ¦ Le total se calme vers 1,57, c'est-à-dire $\frac\pi2$. L'intégrale converge.
+| 24,1 ¦ Mais si on compte tout en positif, sans compensation, l'aire… ¦ ? Est infinie / Est finie aussi ¦ La fonction n'est pas **intégrable**. Elle converge seulement grâce aux signes.
+| 24,1 ¦ Dans l'autre sens : si $\int|f|$ converge, alors $\int f$… ¦ ? Converge toujours / On ne sait pas ¦ C'est le chemin le plus sûr.
+~ Comparaison ¦ sousg
+| 0 ¦ $\text e^{-t^2}$ n'a pas de primitive simple. Mais à partir de 1, elle est **sous** $\text e^{-t}$, dont l'aire est finie.
+| 0 ¦ Compare. ¦ ! 0,Remplir,0,1,1,>,1 ¦ Une aire positive, coincée sous une aire finie, est finie.
+| 1 ¦ Le réflexe : regarder $t^2f(t)$. S'il tend vers 0, alors $f$ est plus petite que… ¦ ? $\frac1{t^2}$, intégrable / $\frac1t$, intégrable ¦ Ça règle la moitié des exercices.
+| 1 ¦ Pour utiliser un équivalent, la fonction de référence doit… ¦ ? Garder un signe constant / Être décroissante ¦ Sinon les compensations faussent tout.
+~ Changement de variable ¦ chvar
+| 0.8 ¦ On change de variable : on étire l'axe d'un côté, et la hauteur s'adapte. Les deux aires sont égales.
+| 0.8 ¦ Agrandis. ¦ ! 0,Borne,0.3,1.25,0.05,>,1.1 ¦ Toujours égales.
+| 0.8 ¦ Sur un intervalle infini, il faut un changement… ¦ ? Strictement monotone / Quelconque ¦ Pour ne pas repasser deux fois au même endroit. Alors les deux intégrales ont la même nature.
+| 0.8 ¦ Un classique : $u=\frac1t$. Il échange… ¦ ? 0 et l'infini / 1 et −1 ¦ Un problème en 0 devient un problème à l'infini.
+~ IPP ¦ ippr
+| 0.3 ¦ Un rectangle coupé en deux par une courbe. Aire bleue plus aire orange égale $u\times v$. C'est toute l'intégration par parties.
+| 0.3 ¦ Agrandis-le. ¦ ! 0,Avancement,0.1,1,0.05,>,0.9 ¦ La somme est toujours exactement $u\times v$.
+| 0.6 ¦ Si $uv$ a une limite finie au bout, les deux intégrales… ¦ ? Convergent ensemble, ou divergent ensemble / Sont égales ¦ On vérifie le crochet d'abord.
+| 0.6 ¦ $\int_0^{+\infty}t\,\text e^{-t}dt$ : on dérive $t$, on intègre l'exponentielle. Résultat : ¦ ? 1 / 0 / $\infty$ ¦ Le crochet vaut 0, il reste $\int\text e^{-t}=1$.
+~ Comparaisons intégrées ¦ compsom
+| 1 ¦ Comme pour les séries. $\frac1t$ n'est pas intégrable à l'infini : tout se passe donc dans la partie **du début au milieu**.
+| 1 ¦ Va loin. ¦ ! 0,Puissance de 10,0.5,6,0.5,>,6 ¦ Les deux courbes ont un rapport qui tend vers 1.
+| 3 ¦ $f\sim g$, avec $g$ positive et non intégrable. Donc… ¦ ? $\int_a^xf\sim\int_a^xg$ / $\int_x^bf\sim\int_x^bg$ ¦ Le second n'existe même pas.
+| 3 ¦ Si $g$ est intégrable, on compare… ¦ ? Les restes / Les débuts ¦ Exactement comme pour les séries.
+= Intégrable ¦ L'aire totale, comptée en positif, est finie. ¦ $\int|f|$ :: les creux comptent comme des bosses ¦ converge :: a une limite finie ¦ ex: $\frac{\sin t}{t^2}$ est intégrable à l'infini : elle est sous $\frac1{t^2}$. ¦ !: Pour une fonction positive, converger et être intégrable, c'est la même chose.
 @cours
 ## Convergence
 :def Définition ¦ $\int_a^bf$ ($f$ continue par morceaux sur $[a;b[$) converge si $\int_a^xf$ a une limite finie en $b$.

@@ -1,5 +1,37 @@
 @intro
 Sur un segment, une fonction continue atteint son maximum. En dimension $n$, qu'est-ce qui remplace le segment ? Les **compacts**. Et qu'est-ce qui remplace le TVI ? La **connexité**. Deux mots, et la moitié des preuves d'existence des maths.
+@zero
+~ Séquentielle ¦ epsd
+| 1,0 ¦ Continue en 2 : si $x$ est près de 2, $f(x)$ est près de $f(2)$. On choisit une bande orange, et on trouve une bande bleue qui marche.
+| 1,0 ¦ Sois plus exigeant. ¦ ! 0,Précision ε,0.2,1.5,0.1,<,0.3 ¦ Il y a toujours une bande bleue, juste plus fine.
+| 1,1 ¦ Ici, il y a un saut. Une suite qui arrive par la droite a ses images qui… ¦ ? Ne vont pas vers $f(2)$ / Vont vers $f(2)$ ¦ C'est la version « suites » : très pratique pour prouver qu'une fonction n'est **pas** continue.
+| 1,0 ¦ $\{x\ |\ f(x)>0\}$ avec $f$ continue est toujours… ¦ ? Ouvert / Fermé ¦ Image réciproque de $]0;+\infty[$. C'est comme ça qu'on montre que $GL_n$ est ouvert, avec le déterminant.
+~ Applications linéaires ¦ normop
+| 90 ¦ Une matrice transforme le cercle en ellipse. Chaque vecteur de longueur 1 est plus ou moins étiré.
+| 90 ¦ Cherche le plus grand étirement. ¦ ! 0,Angle,0,180,2,<,24 ¦ C'est la **norme d'opérateur** $|||u|||$ : le pire des cas.
+| 24 ¦ Pour tout $x$ : $\|u(x)\|\leq|||u|||\times\|x\|$. Donc de petites erreurs au départ donnent… ¦ ? De petites erreurs à l'arrivée / N'importe quoi ¦ C'est la continuité.
+| 24 ¦ Étirer par $v$ puis par $u$ : au pire, on multiplie les deux normes. $|||uv|||\ldots|||u|||\,|||v|||$ ¦ ? $\leq$ / $\geq$ / $=$ toujours ¦ Les deux pires directions ne tombent pas forcément ensemble.
+~ Définition ¦ bolz
+| 0 ¦ Un sac borné, avec une infinité de points dedans. On le coupe en deux : une moitié en contient encore une infinité.
+| 0 ¦ Coupe encore. ¦ ! 0,Coupes,0,6,1,>,5 ¦ La boîte se resserre sur un point : on a **extrait** une suite qui converge.
+| 6 ¦ Un ensemble est **compact** si, de toute suite, on peut extraire une suite qui converge… ¦ ? Dans l'ensemble / N'importe où ¦ La limite ne doit pas s'échapper.
+~ Résultat ¦ compactk
+| 0 ¦ $[0;1]$ : borné, et avec ses bords. Toute suite s'accumule quelque part, dedans. **Compact**.
+| 1 ¦ $]0;1]$ : la suite $\frac1n$ va vers 0… qui manque. ¦ ? Pas compact / Compact ¦ Il faut être **fermé**.
+| 2 ¦ $\mathbb R$ tout entier : la suite 0, 1, 2, 3… s'enfuit. Il faut aussi être… ¦ ? Borné / Ouvert ¦ Fermé et borné : ça suffit, en dimension finie.
+| 0 ¦ Et en dimension infinie ? ¦ ? Ça ne suffit plus / Ça suffit aussi ¦ Il y a trop de directions où se cacher.
+~ Image ¦ borneatt
+| 0 ¦ Une fonction continue sur un segment. Elle a un maximum et un minimum, et elle les **atteint**.
+| 1 ¦ Sur $]0;4]$, elle peut… ¦ ? Partir à l'infini / Rien de spécial ¦ Le point manquant laisse une fuite.
+| 0 ¦ C'est vrai en général : l'image d'un compact par une fonction continue est… ¦ ? Compacte / Ouverte ¦ Très utile : sur la sphère unité, compacte, une fonction continue a un minimum.
+| 0 ¦ **Heine** ajoute : sur un compact, une fonction continue l'est « partout pareil ». On dit… ¦ ? Uniformément continue / Dérivable ¦ La même largeur de bande marche en tous les points.
+~ Définition#2 ¦ cheminc
+| 0,0 ¦ Peut-on aller d'un point à l'autre sans sortir de la zone, ni lever le crayon ?
+| 0,0 ¦ Fais le chemin. ¦ ! 1,Avancement,0,1,0.05,>,1 ¦ Oui, pour toute paire de points : la zone est **connexe par arcs**.
+| 1,1 ¦ Et avec un trou ? ¦ ? Toujours connexe / Plus connexe ¦ On fait le tour.
+| 2,1 ¦ $\mathbb R$ sans 0 est en deux morceaux. Une fonction continue sur un connexe, qui prend les valeurs −1 et 2, passe par… ¦ ? 0 / Peut-être pas 0 ¦ C'est le théorème des valeurs intermédiaires, version générale.
+* Image ¦ On prend une suite dans l'image, et on doit en extraire une qui converge. ¦ Chaque $y_n$ vient d'un $x_n$ du compact. ¦ Dans le compact, on sait extraire. ¦ La continuité transporte la limite : $f(x)$ est bien dans l'image.
+= Définition ¦ Un ensemble dont aucune suite ne peut s'échapper. ¦ suite de $K$ :: n'importe laquelle, même très désordonnée ¦ extraire :: ne garder que certains rangs ¦ dans $K$ :: la limite aussi est dedans ¦ ex: $[0;1]$ est compact. $]0;1]$ et $\mathbb N$ ne le sont pas. ¦ !: On demande seulement qu'**une** suite extraite converge, pas toute la suite.
 @cours
 ## Continuité
 :prop Séquentielle ¦ $f$ continue en $a$ $\iff$ $x_n\to a\Rightarrow f(x_n)\to f(a)$. L'image **réciproque** d'un ouvert (fermé) par une fonction continue est un ouvert (fermé).

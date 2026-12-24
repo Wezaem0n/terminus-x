@@ -1,5 +1,37 @@
 @intro
 Quand dit-on que deux signaux, deux images ou deux fonctions sont « proches » ? Il faut une **norme**. Mais selon le choix, deux fonctions peuvent être voisines ou très éloignées. En dimension finie, miracle : le choix ne compte plus.
+@zero
+~ Définition ¦ bouleu
+| 2 ¦ Tous les points à distance 1 au plus du centre. Avec la distance habituelle, c'est un disque.
+| 2 ¦ Mais on peut mesurer autrement ! ¦ ! 0,p,1,9,0.5,>,9 ¦ Un carré : ici, la « distance » est la plus grande des deux coordonnées. C'est la norme **infinie**.
+| 1 ¦ Un losange : $|x|+|y|$. C'est la distance d'un taxi dans une ville quadrillée. Pour $(3,4)$, elle vaut… ¦ ? 7 / 5 / 4 ¦ Norme 2 : 5. Norme infinie : 4.
+| 2 ¦ Une norme doit respecter trois règles, dont l'inégalité triangulaire : passer par un point en plus… ¦ ? Ne raccourcit jamais / Peut raccourcir ¦ $N(x+y)\leq N(x)+N(y)$.
+~ Équivalence ¦ pics
+| 2 ¦ Pour une fonction, on peut mesurer sa **hauteur** maximale, ou son **aire**.
+| 2 ¦ Rends le pic plus fin. ¦ ! 0,n,1,30,1,>,28 ¦ L'aire tend vers 0, mais la hauteur reste 1. Pour l'aire, ces fonctions vont vers 0. Pour la hauteur, pas du tout !
+| 28 ¦ Ces deux normes ne sont donc pas **équivalentes**. En dimension finie, ça… ¦ ? N'arrive jamais / Arrive souvent ¦ Toutes les normes y donnent les mêmes limites. On prend la plus pratique.
+| 28 ¦ Pour prouver que deux normes ne sont pas équivalentes, on cherche une suite dont le rapport des normes… ¦ ? Tend vers l'infini / Est constant ¦ Ici, $\frac1{1/2n}=2n$.
+~ Ouvert, fermé ¦ ouvertd
+| 0.3 ¦ Un disque sans son bord. Prends un point dedans : il y a une petite boule autour de lui, entièrement dans le disque.
+| 0.3 ¦ Approche du bord. ¦ ! 0,Distance au centre,0,1,0.05,>,0.9 ¦ La boule devient minuscule, mais elle existe encore. L'ensemble est **ouvert**.
+| 1 ¦ Avec son bord, le disque n'est plus ouvert. Il est… ¦ ? Fermé / Ni l'un ni l'autre ¦ Une suite de points dedans ne peut pas s'en échapper à la limite.
+| 0.3 ¦ $[0;1[$ est… ¦ ? Ni ouvert, ni fermé / Ouvert et fermé ¦ Ce ne sont pas des contraires ! Une porte peut être entrouverte.
+~ Opérations ¦ interb
+| 2 ¦ Des intervalles ouverts autour de 0, de plus en plus petits. On garde ce qu'ils ont **tous** en commun.
+| 2 ¦ Continue. ¦ ! 0,Intervalles,1,9,1,>,9 ¦ À l'infini, il ne reste que $\{0\}$, qui n'est pas ouvert ! Voilà pourquoi l'intersection doit être **finie**.
+| 9 ¦ Une **réunion** d'ouverts, même infinie, est ouverte. Pour les fermés, c'est… ¦ ? L'inverse / Pareil ¦ Intersection quelconque, réunion finie.
+~ Adhérence, intérieur, densité ¦ approxr
+| 0 ¦ $\sqrt2$ n'est pas une fraction. Mais on peut s'en approcher avec des décimaux.
+| 0 ¦ Zoome. ¦ ! 0,Chiffres,0,6,1,>,5 ¦ Aussi près qu'on veut ! $\sqrt2$ est une **limite** de fractions : il est dans l'adhérence de $\mathbb Q$.
+| 3 ¦ Tout réel est limite de fractions. On dit que $\mathbb Q$ est… dans $\mathbb R$. ¦ ? Dense / Fermé ¦ Pratique : deux fonctions continues égales sur $\mathbb Q$ sont égales partout.
+| 3 ¦ L'**intérieur** de $\mathbb Q$ est vide, parce qu'autour de chaque fraction, il y a… ¦ ? Des irrationnels / Rien ¦ Aucune boule ne tient dedans.
+~ Valeur d'adhérence ¦ extraite
+| 0 ¦ Cette suite saute de haut en bas. Elle n'a pas de limite.
+| 0 ¦ Ne garde que certains rangs. ¦ ! 0,Rangs gardés,0,2,1,>,1 ¦ Les rangs pairs vont vers 1. 1 est une **valeur d'adhérence**.
+| 2 ¦ Et les impairs vont vers… ¦ ? −1 / 0 ¦ Deux valeurs d'adhérence différentes prouvent que la suite diverge.
+| 1 ¦ Une suite convergente en a exactement… ¦ ? Une / Zéro ¦ Toute suite extraite suit le mouvement.
+* $GL_n(\mathbb K)$ est dense ¦ On montre qu'une matrice quelconque est tout près d'une matrice inversible. ¦ On la bouge un tout petit peu, le long de l'identité. Elle n'est pas inversible seulement si on tombe pile sur une valeur propre. ¦ Il y en a au plus $n$ : on finit par les dépasser.
+= Définition ¦ Une façon de mesurer la taille d'un vecteur. ¦ $N(x)=0\Rightarrow x=0$ :: seul le vecteur nul a une taille nulle ¦ $|\lambda|N(x)$ :: deux fois plus long, taille double ¦ $N(x+y)$ :: un détour n'est jamais plus court ¦ ex: $x=(3,-4)$ : normes 7, 5 et 4. ¦ !: Les valeurs absolues comptent : $N(-x)=N(x)$.
 @cours
 ## Normes
 :def Définition ¦ $N(x)=0\Rightarrow x=0$, $N(\lambda x)=|\lambda|N(x)$, $N(x+y)\leq N(x)+N(y)$. $\|\cdot\|_1,\|\cdot\|_2,\|\cdot\|_\infty$ ; pour les fonctions : $\int|f|$, $\sqrt{\int f^2}$, $\sup|f|$.
