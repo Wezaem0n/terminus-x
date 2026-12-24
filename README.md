@@ -13,6 +13,8 @@ La progression reste sur l'appareil. Pour la passer sur un autre : menu en haut 
 - `cours/<id>.txt` : un fichier par chapitre (`@intro`, `@cours`, `@app`, `@pb`, `@plus`, ou `@cas`). Les champs sont séparés par `¦`, les formules s'écrivent entre `$`.
 - `programme.js` : la liste des chapitres. `w` vaut 2 (chapitre complet), 1 (cours court), 3 (banque de cas), 0 (à écrire).
 - `figures.js` : les illustrations interactives.
+- `culture.js`, `savoir.js`, `parcours.js` : la Culture G. Les cartes sont dans les deux premiers ; `parcours.js` les met dans l'ordre et ajoute la leçon de chaque étape.
+- `tac.js` : les questions rapides du « tac au tac » (ajouter à la fin).
 - `theme.js` : les ambiances matin, jour, soir et nuit, leurs horaires et la traduction des couleurs des figures sur fond clair.
 - Après une modification, changer la version `V` en tête de `sw.js`, sinon les téléphones gardent l'ancienne copie.
 
