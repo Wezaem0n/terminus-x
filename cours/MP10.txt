@@ -1,5 +1,28 @@
 @intro
 Un appareil conçu en 1881 pour détecter l'éther a donné… rien. Ce « rien » est l'un des résultats les plus importants de la physique. Aujourd'hui, le même appareil, agrandi à quatre kilomètres, écoute les trous noirs. Deux miroirs, une lame, c'est tout.
+@zero
+~ Résultat ¦ michel
+| 0 ¦ Une lame spéciale partage la lumière en deux. Chaque moitié va voir son miroir, revient, et elles se retrouvent en bas.
+| 0 ¦ Recule un miroir. ¦ ! 0,Recul e,0,3,0.1,>,2.5 ¦ Le trajet bleu ne change pas. Le vert s'allonge deux fois : à l'aller **et** au retour.
+| 1.5 ¦ Miroir reculé de 1 µm. Retard : ¦ ? 2 µm / 1 µm ¦ Aller-retour.
+| 1.5 ¦ En pointillés, l'image de l'autre miroir. L'appareil se comporte comme… ¦ ? Une fine lame d'air d'épaisseur e / Une lentille ¦ Tout le chapitre tient là-dedans.
+~ Résultat#2 ¦ anneaum
+| 40 ¦ Miroirs bien perpendiculaires. On voit des **anneaux**, comme sur une cible.
+| 40 ¦ Écarte plus les miroirs. ¦ ! 0,e (µm),20,60,1,>,55 ¦ Les anneaux sont plus nombreux et plus serrés.
+| 40 ¦ $\delta=2e\cos i$. Un anneau, ce sont tous les rayons qui ont… ¦ ? Le même angle $i$ / La même couleur ¦ On parle d'**égale inclinaison**.
+| 40 ¦ Les rayons sortent parallèles. Pour voir les anneaux, on met l'écran… ¦ ? Au foyer d'une lentille / Contre les miroirs ¦ Ils se forment à l'infini.
+~ Méthode ¦ anneaum
+| 50 ¦ Comment trouver le réglage $e=0$ ? On suit les anneaux.
+| 50 ¦ Rapproche les miroirs. ¦ ! 0,e (µm),0,50,0.5,<,0.5 ¦ Les anneaux rentrent au centre, deviennent rares et gros, puis tout devient uniforme : c'est la **teinte plate**.
+| 30 ¦ Les anneaux sortent du centre et se resserrent. L'écart $e$… ¦ ? Augmente / Diminue ¦ Il faut tourner la vis dans l'autre sens.
+| 30 ¦ Au centre, à chaque anneau avalé, $e$ varie de… ¦ ? $\frac\lambda2$ / $\lambda$ ¦ $2e$ varie de $\lambda$. On mesure ainsi des distances minuscules.
+~ Résultat#3 ¦ coinair
+| 0.3 ¦ On incline un tout petit peu un miroir. L'épaisseur d'air change le long du miroir.
+| 0.3 ¦ Incline plus. ¦ ! 0,Angle (mrad),0.1,1,0.05,>,0.8 ¦ Des franges droites, de plus en plus serrées : $i=\frac\lambda{2\alpha}$.
+| 0.3 ¦ Une frange relie les points où… est la même. ¦ ? L'épaisseur / La couleur ¦ **Égale épaisseur**. Comme les couleurs d'une bulle de savon.
+| 0.3 ¦ Où faut-il regarder pour les voir nettes ? ¦ ? Sur les miroirs / À l'infini ¦ On projette l'image des miroirs avec une lentille.
+* Démonstration ¦ On compte la différence de chemin entre les deux rayons réfléchis par la lame. ¦ Les deux rayons sortent parallèles : on les compare sur un plan perpendiculaire. ¦ On calcule les longueurs avec un peu de trigonométrie, et tout se simplifie.
+= Résultat#2 ¦ Le retard dépend seulement de l'écart et de l'angle du rayon. ¦ $e$ :: écart entre un miroir et l'image de l'autre ¦ $i$ :: angle du rayon ¦ ex: Au centre, $i=0$ : le retard est maximal, $2e$. ¦ !: L'ordre est donc maximal au centre, et diminue vers l'extérieur.
 @cours
 ## L'appareil
 :prop Résultat ¦ Une **séparatrice** divise la lumière vers deux miroirs. Équivalent à une lame d'air entre un miroir et l'image de l'autre. Une compensatrice égalise les trajets dans le verre.

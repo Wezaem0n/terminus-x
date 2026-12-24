@@ -1,5 +1,33 @@
 @intro
 Combien de temps pour cuire un œuf d'autruche ? Pourquoi une cave garde-t-elle la même température toute l'année, avec six mois de retard ? La chaleur ne court pas : elle **diffuse**, comme une rumeur, d'autant plus lentement qu'elle va loin.
+@zero
+~ Fourier ¦ parois
+| 20,0 ¦ La chaleur va du chaud vers le froid, à travers le mur. Plus la température chute vite, plus il en passe.
+| 5,1 ¦ Épaissis l'isolant. ¦ ! 0,Épaisseur (cm),5,40,1,>,30 ¦ La même chute, étalée sur plus long : moins de flux.
+| 20,0 ¦ $\vec j=-\lambda\,\overrightarrow{\text{grad}}T$. À quoi sert le signe moins ? ¦ ? À aller vers le froid / À refroidir le mur ¦ Le gradient pointe vers le chaud.
+| 20,1 ¦ Une double vitre isole grâce à… ¦ ? La lame d'air / L'épaisseur du verre ¦ L'air conduit 40 fois moins que le verre.
+~ Équation de la diffusion ¦ diffus
+| 0 ¦ On chauffe un point d'une barre. Un pic de température, très étroit.
+| 0 ¦ Attends. ¦ ! 0,Temps,0,5,0.1,>,4 ¦ Le pic baisse et s'étale. L'énergie totale, elle, ne change pas.
+| 1 ¦ $\frac{\partial T}{\partial t}=D\frac{\partial^2T}{\partial x^2}$. Au sommet du pic, la courbe est en bosse, donc $T$… ¦ ? Diminue / Augmente ¦ La dérivée seconde est négative.
+| 1 ¦ Dans un creux, au contraire, $T$ augmente. La diffusion… ¦ ? Efface les différences / Les creuse ¦ Comme une goutte de sirop dans l'eau.
+~ Ordre de grandeur ¦ tempsdif
+| 1 ¦ Combien de temps pour cuire à cœur ? La chaleur met 12 minutes à faire 1 cm dans la viande.
+| 1 ¦ Prends plus épais. ¦ ! 0,Épaisseur (cm),0.5,5,0.1,>,4 ¦ Quatre fois plus loin : **seize** fois plus long !
+| 2 ¦ $L\sim\sqrt{D\tau}$. Pour aller 3 fois plus loin, il faut un temps… ¦ ? 9 fois plus long / 3 fois plus long ¦ Le carré.
+| 2 ¦ Si on change $t$ en $-t$, l'équation… ¦ ? N'est plus la même / Reste la même ¦ Un film de diffusion à l'envers se remarque : c'est **irréversible**.
+~ Résultat ¦ murrth
+| 4 ¦ Quand plus rien ne change dans le temps, la température descend en **ligne droite** dans chaque matériau.
+| 0 ¦ Ajoute de l'isolant. ¦ ! 0,Isolant (cm),0,12,0.5,>,10 ¦ Presque toute la chute se fait dans l'isolant : c'est lui qui résiste.
+| 4 ¦ Un mur et un isolant, l'un après l'autre. Les résistances… ¦ ? S'ajoutent / Se multiplient ¦ En série, comme en électricité.
+| 4 ¦ $R_{th}=\frac L{\lambda S}$. Ici la tension est remplacée par… ¦ ? L'écart de température / Le flux ¦ Et le courant, par le flux : $\Delta T=R_{th}\Phi$.
+~ Newton ¦ newtoni
+| 5 ¦ Au contact du mur, l'air fait une couche tiède. Il y a un **saut** entre la surface et l'air loin du mur.
+| 5 ¦ Fais souffler le vent. ¦ ! 0,Coefficient h,3,40,1,>,30 ¦ La couche s'amincit, la surface se refroidit, et la perte augmente.
+| 10 ¦ $j=h(T_s-T_f)$. Souffler sur sa soupe, c'est augmenter… ¦ ? $h$ / $T_s$ ¦ L'air chaud est remplacé.
+| 10 ¦ Un grand $h$ donne une résistance de contact… ¦ ? Petite / Grande ¦ $R_c=\frac1{hS}$.
+* 1D ¦ On compte ce qui entre et ce qui sort d'une tranche très fine. ¦ Ce qui entre à gauche moins ce qui sort à droite réchauffe la tranche. ¦ La différence $j(x)-j(x+dx)$ est une dérivée. On remplace $j$ par la loi de Fourier.
+= Équation de la diffusion ¦ Là où la courbe est bombée, ça refroidit. Là où elle est creuse, ça chauffe. ¦ $D$ :: rapidité de la diffusion, en m²/s ¦ $\Delta T$ :: la courbure ¦ $p_v$ :: chaleur produite sur place ¦ ex: Acier : $D\approx10^{-5}$ m²/s, environ 10 s pour 1 cm. ¦ !: Température stationnaire ne veut pas dire flux nul.
 @cours
 ## Lois
 :prop Fourier ¦ $\vec j_Q=-\lambda\,\overrightarrow{\text{grad}}T$ (W/m²). Cuivre $400$, verre $1$, bois $0{,}15$, air $0{,}026$ W·m⁻¹·K⁻¹.

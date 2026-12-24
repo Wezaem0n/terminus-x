@@ -1,5 +1,42 @@
 @intro
 Une onde radio rebondit sur la haute atmosphère et fait le tour du monde ; la télévision par satellite la traverse. Tes lunettes de soleil éteignent les reflets de la mer. Ton micro-ondes a une grille pleine de trous. Un seul chapitre pour tout expliquer.
+@zero
+~ Onde plane progressive harmonique ¦ ondeem
+| 0 ¦ Une onde de lumière : $\vec E$ en orange, $\vec B$ en bleu, et l'onde avance vers la droite.
+| 0 ¦ Laisse-la avancer. ¦ ! 0,Temps,0,2,0.05,>,1.5 ¦ Les deux montent et descendent **ensemble**, à angle droit.
+| 0.2 ¦ Le champ $B$ vaut… ¦ ? $\frac Ec$ / $cE$ ¦ $\vec B=\frac{\vec u\wedge\vec E}c$.
+| 0.2 ¦ Transverse, cela veut dire que les champs sont… au sens de l'avancée. ¦ ? Perpendiculaires / Parallèles ¦ Comme une corde qu'on secoue.
+~ Polarisation ¦ malusp
+| 30 ¦ Des lunettes polarisées ne laissent passer que la vibration dans **leur** direction : le reste est arrêté.
+| 30 ¦ Tourne la lumière. ¦ ! 0,Angle,0,90,1,>,88 ¦ À 90°, plus rien : noir. C'est ainsi qu'elles coupent les reflets sur l'eau.
+| 45 ¦ À 45°, il passe… de la lumière. ¦ ? La moitié / Un quart ¦ $I=I_0\cos^2\theta$ : la loi de **Malus**.
+| 60 ¦ Et à 60° ? ¦ ? Un quart / La moitié ¦ $\cos60°=\frac12$, au carré.
+~ Relation ¦ groupev
+| 0 ¦ Un paquet de vagues. L'enveloppe verte et les crêtes n'avancent pas forcément à la même vitesse.
+| 0 ¦ Suis les deux points. ¦ ! 0,Temps,0,1,0.02,>,0.9 ¦ La crête bleue va deux fois plus vite : elle naît derrière, traverse, et disparaît devant.
+| 0.5 ¦ L'énergie et l'information voyagent avec… ¦ ? Le groupe / La crête ¦ $v_g=\frac{d\omega}{dk'}$, alors que $v_\varphi=\frac\omega{k'}$.
+| 0.5 ¦ Si $k=k'-jk''$, la partie $k''$ décrit… ¦ ? L'absorption / La vitesse ¦ L'amplitude diminue en $\text e^{-k''x}$.
+~ Plasma ¦ marcheq
+| 0.6,1 ¦ Une onde radio arrive sur un **plasma**, un gaz d'électrons libres, comme en haute atmosphère. Trop lente : elle est renvoyée.
+| 0.6,1 ¦ Monte la fréquence. ¦ ! 0,ω sur ωₚ,0.3,2.5,0.05,>,2 ¦ Au-dessus de $\omega_p$, ça passe.
+| 0.6,1 ¦ Les grandes ondes radio font le tour de la Terre. Pourquoi ? ¦ ? Elles rebondissent sur l'ionosphère / Elles traversent la Terre ¦ $\omega<\omega_p$ : réflexion totale.
+| 2,1 ¦ $v_\varphi>c$ dans le plasma. Est-ce interdit ? ¦ ? Non, car $v_g<c$ / Oui ¦ $v_\varphi v_g=c^2$. Seul le groupe porte l'information.
+~ Conducteur ¦ peauc
+| 1.7 ¦ Une onde entre dans du cuivre. Elle s'éteint vite : elle ne vit que dans une fine **peau**.
+| 1.7 ¦ Monte la fréquence. ¦ ! 0,Puissance de 10,1.7,9,0.1,>,6 ¦ À haute fréquence, tout se passe à la surface. $\delta=\sqrt{\frac2{\mu_0\gamma\omega}}$.
+| 1.7 ¦ Fréquence ×4 : l'épaisseur de peau est… ¦ ? Divisée par 2 / Divisée par 4 ¦ La racine carrée.
+| 6 ¦ Pourquoi une cage en métal protège-t-elle des ondes ? ¦ ? L'onde meurt dans la peau du métal / Le métal est lourd ¦ Quelques δ d'épaisseur suffisent.
+~ Conducteur parfait ¦ stationp
+| 0.25 ¦ L'onde frappe un métal parfait et repart en arrière. L'aller et le retour se mélangent.
+| 0.25 ¦ Laisse passer le temps. ¦ ! 0,Temps,0,1,0.02,>,0.9 ¦ Plus rien n'avance : elle vibre **sur place**. Certains points ne bougent jamais.
+| 0.25 ¦ Sur le métal, le champ électrique est… ¦ ? Nul / Maximal ¦ C'est pour ça que $r=-1$.
+| 0.25 ¦ Un micro-ondes a des points froids tous les 6 cm. Sa longueur d'onde : ¦ ? 12 cm / 6 cm / 3 cm ¦ Un nœud tous les $\frac\lambda2$. D'où le plateau tournant.
+~ Cavité ¦ cavitm
+| 1 ¦ Deux miroirs face à face. L'onde doit être nulle sur les deux.
+| 1 ¦ Cherche les autres modes. ¦ ! 0,n,1,5,0.25,>,4 ¦ Seules certaines fréquences tiennent, comme pour une corde de guitare.
+| 2 ¦ La condition : ¦ ? $L=n\frac\lambda2$ / $L=n\lambda$ ¦ Un nombre entier de demi-ondes.
+| 2 ¦ Cavité deux fois plus longue : les fréquences sont… ¦ ? Deux fois plus basses / Deux fois plus hautes ¦ $\nu_n=\frac{nc}{2L}$. Une grande corde sonne grave.
+= Relation ¦ Le lien entre $\omega$ et $k$ dit comment l'onde voyage dans la matière. ¦ $k'$ :: combien de vagues par mètre ¦ $k''$ :: à quelle vitesse elle s'éteint ¦ $v_g$ :: vitesse du paquet, donc de l'énergie ¦ ex: Dans le vide, $\omega=kc$ : les deux vitesses valent $c$. ¦ !: Si $v_\varphi$ dépend de $\omega$, les paquets s'étalent.
 @cours
 ## Dans le vide
 :prop Onde plane progressive harmonique ¦ $\underline{\vec E}=\vec E_0\text e^{j(\omega t-\vec k\cdot\vec r)}$, $\omega=kc$, $\vec B=\frac{\vec u\wedge\vec E}c$ : transverse, en phase.

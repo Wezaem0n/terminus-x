@@ -1,5 +1,33 @@
 @intro
 Un gaz traverse une turbine, un compresseur, un détendeur : il entre d'un côté, sort de l'autre. Impossible de suivre « un système fermé » ? Si, à condition de choisir astucieusement. Le résultat est l'équation de base de tous les ingénieurs de l'énergie.
+@zero
+~ Résultat ¦ gazbar
+| 60,20 ¦ Un gaz reçoit de la chaleur ($TdS$) et pousse un piston ($PdV$). La différence reste dedans : c'est $dU$.
+| 60,20 ¦ Laisse-le pousser plus. ¦ ! 1,Travail donné,0,90,5,>,75 ¦ Il donne plus qu'il ne reçoit : son énergie baisse, il refroidit.
+| 60,20 ¦ $dU=TdS-PdV$. Et pour $H=U+PV$ : ¦ ? $dH=TdS+VdP$ / $dH=TdS-VdP$ ¦ On ajoute $d(PV)=PdV+VdP$.
+| 60,20 ¦ Cette identité est vraie… ¦ ? Même si la transformation est irréversible / Seulement si réversible ¦ Elle ne relie que des grandeurs d'état.
+~ En déduire une entropie ¦ entrov
+| 1,300 ¦ L'entropie d'un gaz augmente quand il a plus de place, ou quand il est plus chaud.
+| 1,300 ¦ Donne-lui de la place. ¦ ! 0,Volume,1,3,0.1,>,2.5 ¦ $+nR\ln\frac{V_f}{V_i}$.
+| 1,300 ¦ De $dU=TdS-PdV$, on tire $dS=\ldots$ ¦ ? $\frac{dU}T+\frac PTdV$ / $\frac{dU}T-\frac PTdV$ ¦ Puis $dU=C_VdT$ et $\frac PT=\frac{nR}V$.
+| 1,300 ¦ On intègre $\frac{dT}T$ : ¦ ? $\ln\frac{T_f}{T_i}$ / $T_f-T_i$ ¦ D'où $\Delta S=C_V\ln\frac{T_f}{T_i}+nR\ln\frac{V_f}{V_i}$.
+~ Premier principe ¦ ouvertm
+| 100,0 ¦ Un fluide traverse une machine sans s'arrêter. On compare 1 kg qui sort à 1 kg qui entre.
+| 0,0 ¦ Fais travailler la machine sur lui. ¦ ! 0,Travail utile,-200,200,10,>,150 ¦ Son énergie $h$ augmente d'autant.
+| 100,50 ¦ Pourquoi $h$ et pas $u$ ? Car pour entrer et sortir, il faut… ¦ ? Pousser le fluide / Chauffer le fluide ¦ Ce travail de pression $Pv$ est déjà compté dans $h=u+Pv$.
+| 100,0 ¦ 2 kg/s, $w_u=100$ kJ/kg. Puissance : ¦ ? 200 kW / 50 kW ¦ Débit × travail par kilo.
+~ Deuxième principe ¦ bilans
+| 3,2 ¦ L'entropie du fluide change pour deux raisons : la chaleur échangée, et ce qui est **créé** par les défauts.
+| 3,2 ¦ Change l'échange. ¦ ! 1,Échangée,-2,3,0.2,<,-1 ¦ La créée comble la différence. Elle n'est jamais négative.
+| 0,0 ¦ Machine sans échange de chaleur, et sans défaut : $\Delta s=\ldots$ ¦ ? 0 / $s_c>0$ ¦ **Isentropique** : le cas idéal d'une turbine.
+| 1,0 ¦ Une vraie turbine, bien isolée : l'entropie du fluide… ¦ ? Augmente / Diminue ¦ Il y a toujours des frottements.
+~ Organes ¦ organe
+| 0 ¦ Un compresseur, comme dans un frigo : il reçoit du travail, la pression monte.
+| 0 ¦ Passe en revue les cinq organes. ¦ ! 0,Organe,0,4,1,>,4 ¦ Pour chacun, demande-toi : du travail ? de la chaleur ? Ce qui manque vaut 0.
+| 3 ¦ Le détendeur, simple passage étroit : ni travail, ni chaleur. Donc… ¦ ? $\Delta h=0$ / $\Delta T=0$ ¦ On dit **isenthalpique**.
+| 4 ¦ Une tuyère de fusée : la vitesse vient… ¦ ? De la baisse de $h$ / D'un moteur dans la tuyère ¦ $\frac12\Delta c^2=-\Delta h$ : le gaz se refroidit et accélère.
+* Démonstration ¦ Le premier principe parle d'une matière fixe : on en fabrique une. ¦ On suit le fluide dans la machine, plus la petite masse prête à entrer. Plus tard, c'est la même matière, avec une masse prête à sortir. ¦ Le fluide derrière pousse, celui de devant résiste. ¦ On range $Pv$ avec $u$ : l'enthalpie apparaît toute seule.
+= Premier principe ¦ Ce que chaque kilo gagne vient du travail et de la chaleur reçus. ¦ $h$ :: énergie, pression comprise ¦ $\frac12c^2$ :: énergie de mouvement ¦ $w_u$ :: travail donné par les pièces mobiles ¦ ex: Turbine isolée : $h$ passe de 3200 à 2400 kJ/kg : elle fournit 800 kJ par kilo. ¦ !: Régime stationnaire : ce qui entre ressort, rien ne s'accumule.
 @cours
 ## Forme différentielle
 :prop Résultat ¦ $dU=\delta W+\delta Q$, $dS=\frac{\delta Q}{T_e}+\delta S_c$. **Identité thermodynamique** : $dU=TdS-PdV$, $dH=TdS+VdP$.

@@ -1,5 +1,37 @@
 @intro
 L'air se raréfie en montagne, une réaction s'accélère à chaud, un aimant se démagnétise, une protéine se déplie. Une seule formule derrière tout cela : la probabilité d'un état d'énergie $E$ est proportionnelle à $\text e^{-E/k_BT}$. C'est peut-être la ligne la plus utile de toute la physique.
+@zero
+~ Atmosphère isotherme ¦ atmosi
+| 2 ¦ L'air est lourd : il se tasse en bas. Plus on monte, moins il y a de molécules.
+| 2 ¦ Monte. ¦ ! 0,Altitude (km),0,28,0.2,>,8.8 ¦ Au sommet de l'Everest, il reste un tiers de l'air.
+| 8 ¦ $P=P_0\text e^{-z/H}$ avec $H\approx8$ km. À 16 km, il reste… ¦ ? $\text e^{-2}\approx14\,\%$ / 0 ¦ Jamais exactement 0.
+| 8 ¦ $\text e^{-m^*gz/k_BT}$ : c'est un combat entre… ¦ ? Le poids et l'agitation thermique / Deux gaz ¦ Énergie pour monter, comparée à $k_BT$.
+~ Boltzmann ¦ boltzn
+| 0.5 ¦ Des niveaux d'énergie, comme les marches d'un escalier. La température donne l'élan pour monter. En bas, c'est toujours plus peuplé.
+| 0.5 ¦ Chauffe. ¦ ! 0,kT sur ΔE,0.1,4,0.1,>,2 ¦ Les marches du haut se remplissent.
+| 1 ¦ D'une marche à la suivante, la population est multipliée par… ¦ ? $\text e^{-\Delta E/k_BT}$ / $\frac12$ ¦ Toujours le même facteur.
+| 1 ¦ À quoi sert $Z$ ? ¦ ? À ce que le total fasse 1 / À mesurer la température ¦ On divise par la somme de tous les facteurs.
+~ Comparer ¦ boltzn
+| 1 ¦ Le réflexe : comparer la hauteur de la marche $\Delta E$ à l'élan disponible, $k_BT$.
+| 1 ¦ Refroidis. ¦ ! 0,kT sur ΔE,0.1,3,0.1,<,0.2 ¦ Plus personne ne monte : le degré de liberté est **gelé**.
+| 4 ¦ $k_BT$ bien plus grand que $\Delta E$ : les niveaux sont… ¦ ? Presque également peuplés / Vides ¦ La marche ne se remarque plus.
+| 0.2 ¦ À 300 K, $k_BT\approx0{,}025$ eV. Une marche de 1 eV est… ¦ ? Gelée / Très peuplée ¦ $\text e^{-40}$ : personne.
+~ Résultat ¦ fluctn
+| 1 ¦ L'énergie de quelques particules saute dans tous les sens. Pourtant, celle d'un verre d'eau paraît fixe.
+| 1 ¦ Mets plus de particules. ¦ ! 0,Puissance de 10,0.5,5,0.1,>,4 ¦ Les écarts se compensent. L'agitation relative est en $\frac1{\sqrt N}$.
+| 2 ¦ 100 fois plus de particules : l'agitation relative est… ¦ ? 10 fois plus petite / 100 fois plus petite ¦ La racine carrée.
+| 2 ¦ $\langle E\rangle=-\frac{d\ln Z}{d\beta}$ : il suffit donc de calculer… ¦ ? $Z$ / Chaque particule ¦ $Z$ contient tout.
+~ Deux niveaux ¦ deuxniv
+| 0.5 ¦ Le cas le plus simple : deux niveaux, $-\varepsilon$ et $+\varepsilon$. En bleu l'énergie moyenne, en orange la capacité.
+| 0.3 ¦ Chauffe. ¦ ! 0,kT sur ε,0.1,4,0.1,>,3 ¦ L'énergie monte de $-\varepsilon$ vers 0. La capacité fait une **bosse**.
+| 3 ¦ Très chaud, l'énergie moyenne tend vers… ¦ ? 0 / $+\varepsilon$ ¦ Moitié en haut, moitié en bas. Jamais plus en haut qu'en bas.
+| 0.2 ¦ Très froid, la capacité est nulle, car… ¦ ? Personne ne peut monter / Tout le monde est en haut ¦ L'énergie ne change plus : c'est gelé.
+~ Résultat#2 ¦ equip
+| 0 ¦ Un atome seul se déplace dans 3 directions. Chacune reçoit $\frac12k_BT$ en moyenne.
+| 0 ¦ Passe au gaz diatomique, puis au solide. ¦ ! 0,Matière,0,2,1,>,2 ¦ On **compte** les carrés de l'énergie : vitesse, rotation, ressort. Chacun reçoit sa part.
+| 2 ¦ Un solide : 3 vitesses et 3 ressorts, donc $3k_BT$ par atome. Par mole : ¦ ? $C=3R\approx25$ J/K / $C=\frac32R$ ¦ C'est la loi de Dulong et Petit.
+| 1 ¦ Un gaz diatomique à température ambiante : ¦ ? $\frac52k_BT$ / $\frac32k_BT$ ¦ 3 déplacements et 2 rotations. La vibration est encore gelée.
+= Boltzmann ¦ Plus un état coûte cher en énergie, moins il est occupé. ¦ $E_i$ :: le prix de l'état ¦ $k_BT$ :: l'argent de poche moyen ¦ $Z$ :: le total, pour que la somme fasse 1 ¦ ex: $\Delta E=k_BT$ : l'état du haut est $\text e^{-1}\approx37\,\%$ aussi peuplé que celui du bas. ¦ !: Il faut compter tous les états : plusieurs peuvent avoir la même énergie.
 @cours
 ## Facteur de Boltzmann
 :prop Atmosphère isotherme ¦ $dP=-\rho gdz$, $PM=\rho RT$ : $P=P_0\text e^{-Mgz/RT}=P_0\text e^{-m^*gz/k_BT}$. Échelle : $H=\frac{RT}{Mg}\approx8$ km.

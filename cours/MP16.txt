@@ -1,5 +1,33 @@
 @intro
 Lance une balle contre un mur : elle rebondit. Lance un milliard de milliards d'électrons : quelques-uns se retrouvent **de l'autre côté**, sans avoir cassé le mur. Grâce à cela, le Soleil brille, et les clés USB gardent tes photos.
+@zero
+~ Raccords ¦ raccor
+| 14 ¦ Le potentiel change au milieu. À gauche une fonction, à droite une autre. Comment les coller ?
+| 14 ¦ Supprime la cassure. ¦ ! 0,Cassure,0,14,0.5,<,0 ¦ Même hauteur **et** même pente. C'est ce qui fixe toutes les constantes.
+| 0 ¦ Contre un mur infini, $\varphi$ doit valoir… ¦ ? 0 / 1 ¦ Aucune chance d'être dans le mur.
+| 0 ¦ Contre un mur infini, la pente est-elle continue ? ¦ ? Non / Oui ¦ Seulement si $V$ reste fini. C'est l'exception.
+~ $E>V_0$ ¦ marcheq
+| 1.2,0 ¦ L'électron a assez d'énergie pour monter la marche. Une balle passerait à coup sûr. Lui, non : une partie **rebondit**.
+| 1.2,0 ¦ Donne-lui plus d'énergie. ¦ ! 0,Énergie sur V₀,1.05,4,0.05,>,3.5 ¦ La réflexion devient minuscule : on retrouve la balle.
+| 1.5,0 ¦ Après la marche, il va moins vite. Sa longueur d'onde est donc… ¦ ? Plus grande / Plus petite ¦ $k_2<k_1$.
+| 1.5,0 ¦ Et s'il **descend** une marche ? ¦ ? Il peut aussi rebondir / Il passe toujours ¦ Une onde rebondit dès que le milieu change. Comme la lumière sur une vitre.
+~ $E<V_0$ ¦ marcheq
+| 0.5,0 ¦ Pas assez d'énergie pour la marche. Il rebondit toujours, mais regarde : l'onde **entre** un peu.
+| 0.5,0 ¦ Approche-toi de $V_0$. ¦ ! 0,Énergie sur V₀,0.1,0.95,0.05,>,0.9 ¦ Elle pénètre de plus en plus loin : $\delta=\frac\hbar{\sqrt{2m(V_0-E)}}$.
+| 0.5,0 ¦ Dans la marche, l'onde est… ¦ ? Une exponentielle qui s'éteint / Une onde qui avance ¦ On dit **évanescente**.
+| 0.5,0 ¦ Une balle de tennis entre-t-elle dans le mur ? ¦ ? D'une distance ridiculement petite / Pareil ¦ La masse est sous la racine, au dénominateur.
+~ Résultat ¦ barrt
+| 0.2 ¦ Si le mur est très fin, l'onde n'a pas le temps de s'éteindre. De l'autre côté, il en reste : l'électron a **traversé** !
+| 0.2 ¦ Épaissis le mur. ¦ ! 0,Épaisseur (nm),0.1,1,0.05,>,0.9 ¦ Chaque dixième de nanomètre en plus divise les chances par presque 3.
+| 0.4 ¦ $T\approx T_0\text e^{-2a/\delta}$. Barrière deux fois plus épaisse : l'exponentielle est… ¦ ? Mise au carré / Divisée par 2 ¦ 1 chance sur 50 devient 1 sur 2500.
+| 0.4 ¦ Le microscope à effet tunnel voit les atomes. Pourquoi est-il si précis ? ¦ ? Le courant change énormément avec la distance / Il grossit la lumière ¦ Un dixième de nanomètre se voit tout de suite.
+~ Résultat#2 ¦ puitsn
+| 1,1 ¦ Un électron enfermé entre deux murs infinis. L'onde est nulle aux deux bords, comme une corde de guitare.
+| 1,1 ¦ Cherche les autres niveaux. ¦ ! 0,n,1,4,0.25,>,3 ¦ Seuls les nombres entiers marchent : l'énergie est **quantifiée**.
+| 2,1 ¦ $E_n$ est proportionnelle à $n^2$. $E_3=\ldots$ ¦ ? $9E_1$ / $3E_1$ ¦ Le carré.
+| 1,1 ¦ $E_1>0$ : l'électron ne peut pas être immobile. Dans une boîte deux fois plus petite, $E_1$ est… ¦ ? 4 fois plus grande / 2 fois plus grande ¦ C'est l'énergie de confinement : $\frac1{L^2}$.
+* Démonstration ¦ On résout dans la boîte, puis on impose les bords. ¦ Dans la boîte $V=0$ : sinus et cosinus. Le bord gauche élimine le cosinus. ¦ Le bord droit impose un nombre entier de demi-ondes. L'aire totale égale à 1 donne $A$.
+= $E>V_0$ ¦ Comme la lumière sur une vitre : une part passe, une part rebondit. ¦ $k_1$ :: nombre d'onde avant la marche ¦ $k_2$ :: après, plus petit ¦ $R$ :: chance de rebondir ¦ $T$ :: chance de passer ¦ ex: $E=\frac43V_0$ : $k_2=\frac{k_1}2$, donc $R=\left(\frac13\right)^2\approx11\,\%$. ¦ !: $T$ n'est pas l'amplitude au carré : les vitesses sont différentes des deux côtés.
 @cours
 ## Marche de potentiel
 :prop Raccords ¦ $\varphi$ et $\varphi'$ sont continues (si $V$ est fini). Mur infini : $\varphi=0$.

@@ -1,5 +1,33 @@
 @intro
 Pourquoi le ciel est-il bleu, et le Soleil couchant rouge ? Pourquoi la lumière du ciel est-elle polarisée, ce que les abeilles voient et pas toi ? Une charge qu'on secoue rayonne. Tout le reste en découle.
+@zero
+~ Zone de rayonnement ¦ dipray
+| 0.2 ¦ Une charge + et une charge − qui vont et viennent : c'est une petite antenne. Elle envoie des vagues tout autour.
+| 0.2 ¦ Laisse-la osciller. ¦ ! 0,Temps,0,3,0.05,>,2.5 ¦ Les vagues s'éloignent à la vitesse $c$. Loin d'elle, le champ baisse en $\frac1r$.
+| 0.2 ¦ $\ddot p\left(t-\frac rc\right)$ : le champ reçu dépend de ce que faisait l'antenne… ¦ ? Un peu avant / Maintenant ¦ Le temps du trajet. Voir le Soleil, c'est le voir 8 minutes avant.
+| 0.2 ¦ Une charge qui avance en ligne droite, à vitesse constante, rayonne-t-elle ? ¦ ? Non / Oui ¦ Il faut une **accélération** : c'est $\ddot p$ qui compte.
+~ Indicatrice ¦ indicat
+| 90 ¦ La courbe orange dit combien l'antenne envoie dans chaque direction. Loin sur la courbe : beaucoup.
+| 90 ¦ Tourne vers l'axe. ¦ ! 0,Angle,0,90,2,<,2 ¦ Dans l'axe, rien du tout. L'antenne rayonne sur les **côtés**.
+| 30 ¦ À 30° de l'axe, il part… du maximum. ¦ ? 25 % / 50 % ¦ $\sin^2 30°=\frac14$.
+| 90 ¦ Une antenne de radio est plantée à la verticale pour arroser… ¦ ? L'horizon / Le ciel ¦ Là où sont les gens.
+~ Puissance totale ¦ puiss4
+| 1 ¦ La puissance envoyée grimpe avec la fréquence. Et elle grimpe **très** vite.
+| 1 ¦ Va du rouge au violet. ¦ ! 0,Fréquence,1,2,0.05,>,1.9 ¦ Fréquence doublée : 16 fois plus. C'est la puissance quatre.
+| 1.5 ¦ Pourquoi 4 ? L'accélération est en $\omega^2$, et la puissance est… ¦ ? Le carré du champ / Le cube du champ ¦ $(\omega^2)^2$.
+| 1.5 ¦ Amplitude $p_0$ doublée : la puissance est… ¦ ? ×4 / ×2 / ×16 ¦ Seulement au carré.
+~ Électron élastiquement lié ¦ regimeo
+| -0.6,0 ¦ Dans un atome, l'électron est comme attaché par un ressort. La lumière le secoue. Il se met à osciller… et devient une antenne !
+| -0.6,0 ¦ Monte la fréquence. ¦ ! 0,Log de ω sur ω₀,-1,1,0.05,>,0 ¦ À sa fréquence propre, il s'emballe : résonance.
+| 0.6,0 ¦ Une lumière beaucoup trop rapide : l'électron… ¦ ? N'a pas le temps de suivre / Oscille très fort ¦ L'amplitude s'effondre.
+| -0.6,0 ¦ Le terme $\frac{\omega_0}Q\dot x$ représente… ¦ ? L'énergie perdue / Le ressort ¦ En rayonnant, l'électron perd de l'énergie.
+~ Trois régimes ¦ regimeo
+| -0.6,1 ¦ Cette fois, la **puissance** renvoyée. À gauche, la pente est raide : c'est Rayleigh, en $\omega^4$.
+| -0.6,1 ¦ Traverse les trois régimes. ¦ ! 0,Log de ω sur ω₀,-1,1,0.05,>,0.6 ¦ Une montée, un pic, un plateau. Le plateau, c'est Thomson.
+| -0.6,1 ¦ Le ciel est bleu, car les molécules de l'air renvoient surtout… ¦ ? Le bleu / Le rouge ¦ Fréquence plus haute, puissance quatre.
+| -0.6,1 ¦ Au coucher du Soleil, la lumière traverse beaucoup d'air. Il reste… ¦ ? Le rouge / Le bleu ¦ Le bleu a été dispersé en route.
+* Démonstration ¦ On additionne l'énergie qui part dans toutes les directions. ¦ La moyenne de $\cos^2$ donne le $\frac12$. ¦ Chaque anneau de la sphère a une surface en $\sin\theta$ : d'où le cube. On remarque que $r$ disparaît : l'énergie se conserve.
+= Zone de rayonnement ¦ Loin de l'antenne, on reçoit une onde presque plane, avec du retard. ¦ $\ddot p$ :: l'accélération des charges ¦ $t-\frac rc$ :: l'instant où l'onde est partie ¦ $\sin\theta$ :: rien dans l'axe ¦ ex: Deux fois plus loin : champ divisé par 2, puissance par m² divisée par 4. ¦ !: Cette formule est fausse tout près du dipôle.
 @cours
 ## Dipôle oscillant
 :prop Zone de rayonnement ¦ $r\gg\lambda\gg a$ : $\vec E=\frac{\mu_0\sin\theta}{4\pi r}\ddot p\left(t-\frac rc\right)\vec u_\theta$, $\vec B=\frac{\vec u_r\wedge\vec E}c$ (admis). Localement plane, en $\frac1r$, retardée.

@@ -1,5 +1,38 @@
 @intro
 Newton : donne-moi les forces, je te donne la trajectoire. Schrödinger, 1926 : donne-moi l'énergie potentielle, je te donne… une onde de probabilité. L'équation est parfaitement déterministe. Ce qu'elle décrit ne l'est pas.
+@zero
+~ Définition ¦ probac
+| 0 ¦ Un électron n'a pas de position précise. La courbe $|\psi|^2$ dit où on a **des chances** de le trouver.
+| 0 ¦ Cherche ailleurs. ¦ ! 0,Position,-2.5,2.4,0.1,>,2 ¦ Loin du centre, presque aucune chance. Les points bleus : 40 mesures.
+| 0 ¦ L'aire totale sous $|\psi|^2$ vaut… ¦ ? 1 / 0 / Ça dépend ¦ Il est forcément quelque part.
+| 0 ¦ $\psi$ est complexe. Ce qu'on peut mesurer, c'est… ¦ ? $|\psi|^2$ / $\psi$ directement ¦ La phase, seule, est invisible.
+~ Schrödinger ¦ statio
+| 0,1 ¦ L'équation de Schrödinger dit comment $\psi$ évolue, comme Newton pour une balle. Ici, un électron dans une boîte.
+| 0,1 ¦ Laisse passer le temps. ¦ ! 0,Temps,0,2,0.05,>,1.5 ¦ La probabilité se balance d'un côté à l'autre.
+| 0.25,1 ¦ L'équation est linéaire. Si $\psi_1$ et $\psi_2$ sont solutions, alors $\psi_1+\psi_2$… ¦ ? Aussi / Pas forcément ¦ C'est le principe de **superposition**.
+| 0.25,1 ¦ Le côté droit contient deux énergies : mouvement et… ¦ ? $V$, l'énergie potentielle / La chaleur ¦ $-\frac{\hbar^2}{2m}\psi''$, plus $V\psi$.
+~ États stationnaires ¦ statio
+| 0,0 ¦ Un état d'énergie bien précise. En bleu, $\psi$ oscille. En orange, la probabilité.
+| 0,0 ¦ Laisse passer le temps. ¦ ! 0,Temps,0,2,0.05,>,1.5 ¦ $\psi$ bat, mais la probabilité est **figée**. D'où le nom.
+| 0.2,0 ¦ Pourquoi ? Car $|\text e^{-iEt/\hbar}|=\ldots$ ¦ ? 1 / $E$ ¦ La phase tourne, le module ne bouge pas.
+| 0.2,0 ¦ Un électron d'un atome, dans un état stationnaire, rayonne-t-il ? ¦ ? Non / Oui ¦ Rien ne bouge : pas d'antenne. Il rayonne seulement en changeant de niveau.
+~ Résultat ¦ librep
+| 1 ¦ Une particule libre est une onde régulière. Sa longueur d'onde donne sa **vitesse**.
+| 1 ¦ Raccourcis l'onde. ¦ ! 0,Nombre d'onde k,1,4,0.1,>,3.5 ¦ Onde serrée = grande impulsion : $p=\hbar k$. L'énergie suit le carré.
+| 2 ¦ Vitesse triplée : la longueur d'onde est… ¦ ? Divisée par 3 / Multipliée par 3 ¦ $\lambda=\frac hp$ : de Broglie.
+| 2 ¦ Une onde plane s'étend partout, pareille. On ne peut pas la **normer**, car son aire est… ¦ ? Infinie / Nulle ¦ Une vraie particule est un paquet d'ondes.
+~ Paquet d'ondes ¦ paquetd
+| 2,1 ¦ On mélange plusieurs ondes : elles se renforcent à un endroit. Voilà une particule localisée.
+| 0,1 ¦ Laisse-la voyager. ¦ ! 0,Temps,0,9,0.5,>,8 ¦ Elle avance à $\frac pm$, sa vitesse habituelle, et elle **s'étale**.
+| 2,1 ¦ Un paquet très étroit demande beaucoup de $k$ différents. Donc sa vitesse est… ¦ ? Très incertaine / Très précise ¦ Heisenberg : $\Delta x\,\Delta p\geq\frac\hbar2$.
+| 2,1 ¦ Pourquoi une balle de tennis ne s'étale-t-elle pas ? ¦ ? Sa masse est énorme devant $\hbar$ / Elle est ronde ¦ Il faudrait bien plus que l'âge de l'Univers.
+~ Courant ¦ courantj
+| 1,1 ¦ Des particules qui passent. Combien traversent la ligne chaque seconde ?
+| 1,1 ¦ Accélère-les. ¦ ! 1,Vitesse,0.5,3,0.1,>,2.5 ¦ Densité × vitesse. C'est le **courant** $J$.
+| 1,1 ¦ Pour une onde plane, la densité est $|\psi|^2$ et la vitesse… ¦ ? $\frac{\hbar k}m$ / $\hbar k$ ¦ $p$ divisé par $m$.
+| 1,1 ¦ À quoi ça sert ? À calculer la part… par une marche ou une barrière. ¦ ? Réfléchie et transmise / Absorbée ¦ C'est le chapitre suivant.
+* Démonstration ¦ On cherche des solutions où l'espace et le temps sont séparés. ¦ On remplace, puis on divise par $\varphi f$. ¦ À gauche le temps, à droite l'espace, et c'est toujours égal : les deux côtés sont constants. Cette constante est l'énergie.
+= Schrödinger ¦ L'énergie totale fait tourner la fonction d'onde. ¦ $i\hbar\frac{\partial\psi}{\partial t}$ :: comment elle change ¦ $-\frac{\hbar^2}{2m}\frac{\partial^2\psi}{\partial x^2}$ :: énergie de mouvement ¦ $V\psi$ :: énergie potentielle ¦ ex: Particule libre : $V=0$, et $E=\frac{\hbar^2k^2}{2m}$. ¦ !: $\psi$ n'est pas une vague de matière : c'est un outil pour calculer des chances.
 @cours
 ## Fonction d'onde
 :def Définition ¦ $\psi(x,t)$ complexe. $|\psi|^2dx$ : probabilité d'être entre $x$ et $x+dx$. Normée : $\int|\psi|^2dx=1$.
