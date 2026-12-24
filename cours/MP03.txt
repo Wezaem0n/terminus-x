@@ -1,5 +1,42 @@
 @intro
 Une chanson sur ton téléphone n'est qu'une liste de nombres : $44\,100$ par seconde. Pourquoi celui-là ? Parce que ton oreille s'arrête à $20\,000$ Hz, et qu'un théorème exige un peu plus du double. En dessous, des sons fantômes apparaissent.
+@zero
+~ Résultat ¦ filtraie
+| 3 ¦ Une note de musique : des raies à $f$, $2f$, $3f$… Un filtre règle la hauteur de chacune.
+| 3 ¦ Baisse la coupure. ¦ ! 0,Coupure,0.5,8,0.5,<,1 ¦ Les raies aiguës sont écrasées : le son devient sourd.
+| 3 ¦ Chaque raie est multipliée par… ¦ ? $|\underline H|$ à sa fréquence / $|\underline H|$ à la fréquence $f$ ¦ Chacune son coefficient.
+| 3 ¦ Un filtre linéaire peut-il créer une nouvelle raie ? ¦ ? Non / Oui ¦ Il change des raies, il n'en invente pas.
+~ Définition ¦ echants
+| 8 ¦ Un ordinateur ne garde que des points. On **échantillonne** : une mesure tous les $T_e$.
+| 8 ¦ Prends moins de points. ¦ ! 0,fₑ sur f,1.1,10,0.1,<,3 ¦ Il en reste peu, mais encore assez ici.
+| 5 ¦ Un CD prend 44 100 points par seconde. $T_e$ vaut environ… ¦ ? 23 µs / 44 µs / 1 ms ¦ $\frac1{44\,100}$.
+| 5 ¦ Plus de points par seconde, c'est… ¦ ? Plus fidèle, mais plus lourd à stocker / Toujours inutile ¦ Combien faut-il au minimum ? C'est la suite.
+~ Spectre échantillonné ¦ specrep
+| 3 ¦ Échantillonner **recopie** le spectre (en orange) autour de chaque multiple de $f_e$ (en bleu).
+| 3 ¦ Baisse $f_e$. ¦ ! 0,fₑ sur fₘₐₓ,1.2,4,0.1,<,1.5 ¦ Les copies se rapprochent, et finissent par se mélanger.
+| 3 ¦ Un signal à 1 kHz, $f_e=10$ kHz. On voit aussi des raies à… ¦ ? 9 et 11 kHz / 2 et 3 kHz ¦ $|nf_e\pm f|$.
+| 3 ¦ Tant que les copies ne se touchent pas, on peut retrouver l'original avec… ¦ ? Un passe-bas / Un passe-haut ¦ On garde la copie du milieu.
+~ Nyquist-Shannon ¦ echants
+| 5 ¦ Au cinéma, une roue semble parfois tourner à l'envers. Il manque des images : on voit un **faux** mouvement.
+| 5 ¦ Baisse $f_e$. ¦ ! 0,fₑ sur f,1.1,6,0.1,<,1.3 ¦ Les points dessinent une onde lente qui n'existe pas. C'est le **repliement**.
+| 5 ¦ La règle pour l'éviter : ¦ ? $f_e>2f_{max}$ / $f_e>f_{max}$ ¦ Plus de deux points par période.
+| 1.2 ¦ $f=900$ Hz, $f_e=1000$ Hz. On croit voir… ¦ ? 100 Hz / 900 Hz ¦ $|900-1000|$.
+~ En pratique ¦ deuxraies
+| 0.6 ¦ Deux notes presque pareilles : 440 et 444 Hz. En écoutant longtemps, on les distingue.
+| 0.6 ¦ Écoute moins longtemps. ¦ ! 0,Durée (s),0.1,1.5,0.05,<,0.2 ¦ Elles se confondent. La finesse est $\Delta f=\frac1{T_a}$.
+| 0.6 ¦ Pour séparer deux raies à 0,1 Hz près, il faut mesurer pendant… ¦ ? 10 s / 0,1 s ¦ $\frac1{0{,}1}$.
+| 0.6 ¦ Et le filtre anti-repliement se place… ¦ ? Avant l'échantillonnage / Après ¦ Une fois replié, c'est mélangé : trop tard.
+~ Quantification ¦ quantb
+| 3 ¦ On arrondit aussi la **hauteur** de chaque point. Avec 3 bits, il n'y a que 8 marches possibles.
+| 3 ¦ Ajoute des bits. ¦ ! 0,Bits,1,8,1,>,6 ¦ Chaque bit double le nombre de marches : $2^N$.
+| 4 ¦ 10 V de plage, 8 bits. Le pas vaut… ¦ ? 39 mV / 1,25 V ¦ $\frac{10}{256}$.
+| 4 ¦ Un CD utilise 16 bits. Combien de niveaux ? ¦ ? 65 536 / 32 ¦ $2^{16}$.
+~ Méthode ¦ eulerf
+| 0.2 ¦ On remplace un circuit par un calcul, pas à pas. En orange, la sortie calculée.
+| 0.2 ¦ Fais de grands pas. ¦ ! 0,Tₑ sur τ,0.05,2.2,0.05,>,2.1 ¦ Le calcul s'emballe ! Il faut $T_e\ll\tau$.
+| 0.2 ¦ La dérivée $\dot s$ devient… ¦ ? $\frac{s_n-s_{n-1}}{T_e}$ / $s_n-s_{n-1}$ ¦ Une petite variation, divisée par le temps écoulé.
+| 0.2 ¦ L'avantage d'un filtre numérique : pour le changer, on modifie… ¦ ? Une ligne de code / Les composants ¦ C'est ce qui se passe dans ton téléphone.
+= Nyquist-Shannon ¦ Il faut plus de deux points par période, pour la fréquence la plus haute. ¦ $f_e$ :: points mesurés par seconde ¦ $f_{max}$ :: la fréquence la plus aiguë du signal ¦ ex: On entend jusqu'à 20 kHz : un CD prend 44,1 kHz. ¦ !: C'est la fréquence **maximale** du spectre qui compte, pas la fondamentale.
 @cours
 ## Spectres et filtres
 :prop Résultat ¦ Signal périodique : raies à $nf$. Un filtre linéaire multiplie chaque raie par $|\underline H(jn\omega)|$ et la déphase.

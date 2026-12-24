@@ -1,5 +1,43 @@
 @intro
 L'électrostatique avait une boule, un fil, un plan. Le magnétisme a un fil et un solénoïde, et ses lignes de champ tournent en rond au lieu de fuir. Un théorème, celui d'**Ampère**, fait tout le travail, si on lit bien les symétries.
+@zero
+~ Définition ¦ filsec
+| 0.6 ¦ Un fil qui se rétrécit, comme une rivière entre deux rochers. Le même courant passe partout.
+| 0.6 ¦ Serre plus. ¦ ! 0,Section étroite,0.2,1,0.05,<,0.25 ¦ La **densité** $j$ augmente : le courant est plus concentré.
+| 0.5 ¦ 10 A dans un fil de 2 mm². $j=\ldots$ ¦ ? 5 A/mm² / 20 A/mm² ¦ Courant divisé par section.
+| 0.5 ¦ $\vec j=\rho\vec v$. Des électrons (charge négative) vont à gauche. $\vec j$ va… ¦ ? À droite / À gauche ¦ $\rho$ est négatif : le sens s'inverse.
+~ Symétries ¦ symfb
+| 1.2,0 ¦ Deux fils vus de face, courants vers toi. Pour $\vec B$, les règles sont **inversées** : il est perpendiculaire au plan de symétrie.
+| 1.2,0 ¦ Déplace le point. ¦ ! 0,Hauteur,0.1,1.8,0.1,>,1.7 ¦ Toujours perpendiculaire.
+| 1.2,1 ¦ Un fil sort, l'autre rentre. $\vec B$ est cette fois… ¦ ? Dans le plan / Perpendiculaire au plan ¦ Plan d'antisymétrie.
+| 1.2,0 ¦ Le plan qui contient un fil droit est un plan de symétrie du courant. $\vec B$ y est donc… ¦ ? Perpendiculaire / Contenu ¦ C'est pourquoi $\vec B$ tourne autour du fil.
+~ Ampère ¦ amperec
+| 0 ¦ On fait un tour complet autour d'un fil, en additionnant $\vec B$ le long du chemin.
+| 0 ¦ Décale le chemin jusqu'à perdre le fil. ¦ ! 0,Décalage,0,1.8,0.1,>,1.1 ¦ Tant que le fil est dedans, le total est le même. Dehors : 0.
+| 0.5 ¦ Trois fils traversent le contour : 2 A et 5 A sortent, 3 A rentre. Courant enlacé : ¦ ? 4 A / 10 A ¦ On compte avec les signes.
+| 0.5 ¦ Et le flux de $\vec B$ à travers une surface **fermée** ? ¦ ? Toujours 0 / $\mu_0I$ ¦ Il n'existe pas de charge magnétique.
+~ Fil infini ¦ filinf
+| 1.5 ¦ Le champ tourne autour du fil, et faiblit quand on s'éloigne.
+| 1.5 ¦ Éloigne-toi. ¦ ! 0,Distance (cm),1,5,0.1,>,4 ¦ En $\frac1r$. Pour comparer : la Terre fait environ 50 µT.
+| 2 ¦ On prend un cercle de rayon $r$ : $B\times2\pi r=\mu_0I$. Donc $B=\ldots$ ¦ ? $\frac{\mu_0I}{2\pi r}$ / $\frac{\mu_0I}{4\pi r^2}$ ¦ Ampère en une ligne.
+| 2 ¦ Deux fois plus loin, $B$ est… ¦ ? 2 fois plus petit / 4 fois plus petit ¦ Pas le carré, car le fil est infini.
+~ Solénoïde infini ¦ solenb
+| 200,1 ¦ Un fil enroulé en longue bobine. Dedans, les champs de tous les tours s'ajoutent.
+| 200,1 ¦ Ajoute des tours. ¦ ! 0,Spires,40,400,20,>,380 ¦ $B=\mu_0nI$ : seul compte le nombre de tours **par mètre**.
+| 200,1 ¦ Une bobine infiniment longue : à l'extérieur, $B$ vaut… ¦ ? 0 / $\mu_0nI$ ¦ Et à l'intérieur il est le même partout, même près du bord.
+| 200,1 ¦ 1000 tours par mètre, 10 A : $B\approx\ldots$ ¦ ? 13 mT / 1,3 T ¦ $4\pi\times10^{-7}\times10^4$.
+~ Lignes ¦ dipoleb
+| 0 ¦ Un aimant et ses lignes de champ. Elles sortent d'un côté, rentrent de l'autre.
+| 0 ¦ Remplace l'aimant par une boucle de courant. ¦ ! 0,Aimant ou boucle,0,1,1,>,1 ¦ De loin, exactement les mêmes lignes.
+| 1 ¦ Une ligne de $\vec B$ a-t-elle un début ? ¦ ? Non, elle se referme / Oui, au nord ¦ Dans l'aimant, elle continue du sud vers le nord.
+| 0 ¦ On coupe un aimant en deux. On obtient… ¦ ? Deux aimants complets / Un nord et un sud séparés ¦ Pas de charge magnétique !
+~ Résultat ¦ aligne
+| 60 ¦ Une boucle de courant se comporte comme une petite boussole : c'est un **dipôle magnétique**.
+| 60 ¦ Laisse-la tourner. ¦ ! 0,Angle,0,180,5,<,2 ¦ $\vec\Gamma=\vec{\mathcal M}\wedge\vec B$ la ramène dans le sens du champ.
+| 60 ¦ Son moment, pour une boucle de surface $S$ : ¦ ? $\vec{\mathcal M}=I\vec S$ / $\vec{\mathcal M}=\frac{I}{\vec S}$ ¦ Plus de courant ou plus de surface : aimant plus fort.
+| 60 ¦ Pourquoi un aimant attire-t-il un trombone ? Le champ est… ¦ ? Plus fort près de l'aimant / Uniforme ¦ La force vient de la **variation** du champ. Dans un champ uniforme, pas de force.
+* Solénoïde ¦ On utilise les symétries, puis Ampère avec des rectangles bien choisis. ¦ Les symétries donnent la direction, les invariances suppriment les variables. ¦ Un rectangle entièrement dedans n'entoure aucun courant : les deux côtés portent le même $B$. ¦ Un rectangle à cheval sur le bord entoure $n\ell$ fils. Seul le côté intérieur compte.
+= Ampère ¦ Un tour complet le long de $\vec B$ compte les courants entourés. ¦ $\oint\vec B\cdot d\vec\ell$ :: total de $B$ le long du tour ¦ $I_{enl}$ :: courants qui traversent, avec leur signe ¦ ex: Autour d'un câble avec un aller et un retour : total 0. ¦ !: Le sens du tour donne le sens positif du courant : règle de la main droite.
 @cours
 ## Courants
 :def Définition ¦ $\vec j=\rho\vec v$ (A/m²), $I=\iint\vec j\cdot d\vec S$.

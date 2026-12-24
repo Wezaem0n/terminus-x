@@ -1,5 +1,42 @@
 @intro
 Pourquoi es-tu en sécurité dans une voiture frappée par la foudre ? Pourquoi un ballon frotté colle-t-il au plafond ? Les charges immobiles créent un champ, et une seule idée permet de le calculer presque sans intégrale : la **symétrie**.
+@zero
+~ Charge ponctuelle ¦ chargep
+| 1.5 ¦ Une charge pousse les autres. Le champ $E$ dit **combien** ça pousse, le potentiel $V$ dit à quelle « altitude » on est.
+| 1.5 ¦ Éloigne-toi. ¦ ! 0,Distance,1,4,0.1,>,3 ¦ $E$ baisse bien plus vite que $V$.
+| 2 ¦ Deux fois plus loin : $E$ est divisé par… ¦ ? 4 / 2 ¦ $\frac1{r^2}$. Et $V$ par 2.
+| 2 ¦ Avec plusieurs charges, on… ¦ ? Additionne les champs, en vecteurs / Garde le plus fort ¦ C'est la **superposition**.
+~ Symétries ¦ symch
+| 1.2,0 ¦ Deux charges pareilles, de chaque côté d'un plan. Chacune pousse de travers, mais la somme reste **dans** le plan.
+| 1.2,0 ¦ Déplace le point. ¦ ! 0,Hauteur,0,1.8,0.1,>,1.7 ¦ Les parties horizontales s'annulent toujours.
+| 1.2,1 ¦ Avec deux charges opposées, $\vec E$ devient… au plan. ¦ ? Perpendiculaire / Parallèle ¦ C'est un plan d'**antisymétrie**.
+| 1.2,0 ¦ Un fil infini : si on glisse le long du fil, rien ne change. $\vec E$ ne dépend donc pas de… ¦ ? $z$ / $r$ ¦ Une invariance, une variable en moins.
+~ Résultat ¦ gaussph
+| 0.4 ¦ Une charge envoie des lignes dans toutes les directions. On l'entoure d'une sphère bleue.
+| 0.4 ¦ Agrandis la sphère. ¦ ! 0,Rayon,0.3,0.95,0.05,>,0.9 ¦ Autant de lignes la traversent. Le **flux** ne dépend que de la charge à l'intérieur.
+| 0.6 ¦ Une charge placée **dehors** : son flux total à travers la surface est… ¦ ? Nul / Positif ¦ Ce qui entre d'un côté ressort de l'autre.
+| 0.6 ¦ Flux sortant $=\ldots$ ¦ ? $\frac{Q_{int}}{\varepsilon_0}$ / $\frac{Q_{totale}}{\varepsilon_0}$ ¦ C'est le théorème de **Gauss**.
+~ Méthode ¦ gaussb
+| 0.6 ¦ Une boule chargée partout. On cherche $E$ à la distance $r$, avec une sphère de Gauss (en bleu).
+| 0.6 ¦ Fais grandir la sphère. ¦ ! 0,r sur R,0.1,2.5,0.05,>,2 ¦ Dedans, on attrape de plus en plus de charge : $E$ monte. Dehors, plus rien à attraper : $E$ baisse.
+| 0.5 ¦ À $r=\frac R2$, quelle part de la charge est dans la sphère ? ¦ ? $\frac18$ / $\frac12$ / $\frac14$ ¦ Un volume : le cube.
+| 1.5 ¦ La bonne surface de Gauss est celle où $E$ est… ¦ ? Constant / Nul ¦ Alors le flux est juste $E\times$ surface. On la choisit grâce aux symétries.
+~ À connaître ¦ condop
+| 2 ¦ Un **condensateur** : deux plaques, l'une positive, l'autre négative. Entre les deux, un champ uniforme.
+| 2 ¦ Rapproche-les. ¦ ! 0,Écart (mm),0.5,5,0.5,<,1 ¦ Pour la même tension, le champ grandit : $E=\frac Ue$.
+| 2 ¦ $C=\frac{\varepsilon_0S}e$. Pour une grande capacité, il faut des plaques… ¦ ? Grandes et proches / Petites et éloignées ¦ On enroule de fines feuilles.
+| 2 ¦ L'énergie est dans le champ : $\frac12\varepsilon_0E^2$ par m³. Champ doublé, énergie… ¦ ? ×4 / ×2 ¦ Le carré.
+~ Lignes de champ ¦ lignech
+| 0.2 ¦ Les lignes partent des charges positives et arrivent aux négatives. La flèche verte est le champ.
+| 0.2 ¦ Suis une ligne. ¦ ! 0,Avancement,0.1,0.9,0.05,>,0.85 ¦ Le potentiel baisse tout le long, comme un ruisseau qui descend.
+| 0.5 ¦ Une ligne pourrait-elle se refermer sur elle-même ? ¦ ? Non / Oui ¦ Il faudrait descendre sans arrêt et revenir au même niveau.
+| 0.5 ¦ En pointillés, une équipotentielle. Elle est toujours… à la ligne. ¦ ? Perpendiculaire / Parallèle ¦ Comme les lignes de niveau et la pente.
+~ Résultat#2 ¦ dipchamp
+| 60 ¦ Un **dipôle** : une charge + et une charge −, collées ensemble. La molécule d'eau en est un.
+| 60 ¦ Laisse-le tourner. ¦ ! 0,Angle,0,180,5,<,0 ¦ Il s'aligne sur le champ : l'énergie $-\vec p\cdot\vec E$ est au minimum.
+| 60 ¦ Dans un champ uniforme, la force totale est… ¦ ? Nulle / Vers la droite ¦ Les deux forces s'annulent. Il ne reste qu'un couple.
+| 60 ¦ De loin, son champ diminue en… ¦ ? $\frac1{r^3}$ / $\frac1{r^2}$ ¦ Vu de loin, + et − se cachent presque : ça baisse plus vite qu'une charge seule.
+= Résultat ¦ Ce qui sort d'une surface fermée dit exactement quelle charge est dedans. ¦ $\vec E\cdot d\vec S$ :: ce qui traverse un petit morceau ¦ $Q_{int}$ :: la charge à l'intérieur ¦ $\varepsilon_0$ :: une constante du vide ¦ ex: Surface sans charge dedans : flux nul, même si le champ n'est pas nul. ¦ !: C'est toujours vrai, mais utile pour calculer $E$ seulement s'il y a des symétries.
 @cours
 ## Champ et potentiel
 :prop Charge ponctuelle ¦ $\vec E=\frac q{4\pi\varepsilon_0r^2}\vec u_r$, $V=\frac q{4\pi\varepsilon_0r}$. Superposition. $\vec E=-\overrightarrow{\text{grad}}V$, $E_p=qV$.

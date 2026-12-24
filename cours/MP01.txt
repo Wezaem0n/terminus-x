@@ -1,5 +1,32 @@
 @intro
 Dans un manège, une force invisible te pousse vers l'extérieur. Pour ton ami au sol, elle n'existe pas : tu vas juste tout droit. Qui a raison ? Les deux, à condition d'ajouter des **forces d'inertie** quand on calcule depuis le manège. La Terre aussi est un manège.
+@zero
+~ Vitesses ¦ tapisr
+| 1.5,1 ¦ Tu marches sur le tapis roulant d'un aéroport. Vu du sol, ta vitesse est la tienne **plus** celle du tapis.
+| 1.5,1 ¦ Accélère le tapis. ¦ ! 1,Vitesse du tapis,0,3,0.1,>,2.5 ¦ $\vec v_a=\vec v_r+\vec v_e$ : absolue = relative + entraînement.
+| 1.5,1 ¦ Sur un manège, la vitesse d'entraînement est celle du point du manège… ¦ ? Où tu te trouves / Au centre ¦ C'est le **point coïncident**. Plus tu es loin de l'axe, plus il va vite.
+| 1.5,1 ¦ Le manège tourne à $\Omega$, tu es à la distance $r$ de l'axe. Ce point va à… ¦ ? $r\Omega$ / $\Omega$ ¦ C'est la norme de $\vec\Omega\wedge\overrightarrow{OM}$.
+~ Accélérations ¦ manege
+| 1.2,0 ¦ On lance une balle depuis le centre d'un manège. Vu du sol, aucune force : elle va tout droit.
+| 0.2,1 ¦ Monte sur le manège, et lance. ¦ ! 0,Temps,0,2,0.05,>,1.8 ¦ Vue d'ici, elle dévie ! Pour l'expliquer, il faut des accélérations en plus.
+| 1.8,1 ¦ Celle qui n'existe que si l'objet **bouge** sur le manège s'appelle… ¦ ? Coriolis / L'entraînement ¦ $\vec a_c=2\vec\Omega\wedge\vec v_r$. Si $\vec v_r=\vec 0$, elle est nulle.
+| 1.8,1 ¦ Et pour un objet posé, immobile sur le manège ? ¦ ? Seulement $\vec a_e=-\Omega^2\overrightarrow{HM}$ / Aucune accélération ¦ Il tourne avec le manège : c'est l'accélération d'un cercle.
+~ Résultat ¦ chaises
+| 8 ¦ Des chaises volantes. Assis dessus, on se sent tiré vers l'extérieur : c'est la **force centrifuge**.
+| 8 ¦ Accélère. ¦ ! 0,Tours par minute,0,16,1,>,13 ¦ Le câble s'incline : il compense le poids et la force centrifuge ensemble.
+| 12 ¦ Vu du sol, cette force existe-t-elle ? ¦ ? Non / Oui ¦ Vu du sol, le câble te tire vers l'intérieur, et tu tournes. Les forces d'inertie n'existent que dans le référentiel qui tourne.
+| 12 ¦ Deux fois plus vite : la force centrifuge est multipliée par… ¦ ? 4 / 2 ¦ $m\Omega^2\overrightarrow{HM}$ : le carré de $\Omega$.
+~ Énergie ¦ centpot
+| 0 ¦ Une perle sur une tige qui tourne. La force centrifuge a une énergie potentielle, comme le poids. C'est une colline.
+| 0.3 ¦ Pousse la perle. ¦ ! 0,Distance à l'axe,0.3,3,0.1,>,2.5 ¦ $E_p=-\frac12m\Omega^2r^2$ : plus elle est loin, plus la pente est forte.
+| 0 ¦ Et Coriolis ? Sa puissance est… ¦ ? Toujours nulle / Positive ¦ Elle est perpendiculaire à la vitesse : elle dévie, sans accélérer.
+| 2 ¦ La perle part de l'axe, presque arrêtée. En $r$, sa vitesse sur la tige est… ¦ ? $\Omega r$ / $\Omega^2r$ ¦ $\frac12mv^2=\frac12m\Omega^2r^2$.
+~ Pesanteur ¦ terrel
+| 45 ¦ La Terre tourne aussi : une petite force centrifuge s'ajoute à l'attraction. Le **poids** contient les deux.
+| 45 ¦ Va vers le pôle. ¦ ! 0,Latitude,0,90,5,>,80 ¦ Au pôle, on est sur l'axe : plus rien. À l'équateur, c'est le maximum.
+| 0 ¦ On pèse donc un peu moins… ¦ ? À l'équateur / Au pôle ¦ De 0,3 % : 200 g pour quelqu'un de 65 kg.
+| 45 ¦ Et le sens de rotation de l'eau dans un lavabo ? ¦ ? Coriolis n'y est pour rien / C'est Coriolis ¦ Trop petit, trop court. Il faut la taille d'un cyclone.
+= Résultat ¦ Dans un référentiel qui tourne, on ajoute deux forces, et on refait de la mécanique normale. ¦ $\vec F_{ie}$ :: centrifuge, vers l'extérieur ¦ $\vec F_{ic}$ :: Coriolis, seulement si ça bouge ¦ $\overrightarrow{HM}$ :: de l'axe vers le point ¦ ex: Dans une voiture qui tourne à gauche, tu te sens poussé à droite. ¦ !: Ces forces ne viennent d'aucun objet : pas d'action et réaction.
 @cours
 ## Changer de référentiel
 :prop Vitesses ¦ $\vec v_a=\vec v_r+\vec v_e$. Translation : $\vec v_e=\vec v(O')$. Rotation uniforme : $\vec v_e=\vec\Omega\wedge\overrightarrow{OM}$. Vitesse d'entraînement : celle du **point coïncident**.

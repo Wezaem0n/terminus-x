@@ -1,5 +1,47 @@
 @intro
 Pourquoi deux lampes ne font-elles jamais de franges, alors qu'un laser en fait partout ? Parce que la lumière ordinaire est faite de milliards de petits trains d'ondes désordonnés. Il faut diviser **chaque train** et le faire interférer avec lui-même.
+@zero
+~ Résultat ¦ chemopt
+| 1.5 ¦ Dans le verre, la lumière ralentit et ses vagues se **tassent**. Même distance, mais plus de vagues.
+| 1 ¦ Augmente l'indice. ¦ ! 0,Indice n,1,2.4,0.05,>,2.3 ¦ Le **chemin optique** $n\,d$ compte les vagues, comme si on était dans le vide.
+| 1.5 ¦ 1 cm de verre, $n=1{,}5$. Chemin optique : ¦ ? 1,5 cm / 0,67 cm ¦ $n\times d$.
+| 1.5 ¦ Un chemin plus long d'exactement une longueur d'onde donne un déphasage de… ¦ ? $2\pi$ / $\pi$ ¦ Un tour complet : tout redevient pareil.
+~ Malus ¦ surfonde
+| 0 ¦ Près d'une ampoule, les vagues sont des sphères. Les rayons les traversent toujours à angle droit.
+| 0 ¦ Laisse avancer. ¦ ! 0,Temps,0,3,0.05,>,2.5 ¦ La lentille transforme les vagues rondes en vagues plates : un faisceau parallèle.
+| 0 ¦ Pourquoi la lentille y arrive ? Les rayons du bord font plus de chemin dans l'air, mais… ¦ ? Moins dans le verre / Plus dans le verre ¦ Les chemins optiques sont égaux.
+| 0 ¦ Une étoile, très loin. Ses vagues arrivent sur Terre… ¦ ? Plates / Très courbées ¦ Une sphère immense paraît plate.
+~ Cohérence temporelle ¦ trainsd
+| 1,4 ¦ Un atome n'émet pas sans fin : il envoie de petits **trains** de vagues. Deux copies interfèrent si elles se chevauchent.
+| 1,4 ¦ Augmente le retard. ¦ ! 0,Retard,0,6,0.2,>,4.5 ¦ Plus rien en commun : plus d'interférences. La limite est la longueur $\ell_c$ du train.
+| 1,4 ¦ Un train très long, c'est une lumière… ¦ ? D'une couleur très pure / Blanche ¦ $\ell_c\sim\frac{\lambda^2}{\Delta\lambda}$.
+| 1,1.5 ¦ La plus grande longueur de cohérence : ¦ ? Un laser / Une ampoule / Le Soleil ¦ Des mètres, contre 1 µm pour la lumière blanche.
+~ Intensité ¦ capteurs
+| 0.2 ¦ La lumière oscille $5\times10^{14}$ fois par seconde. Aucun capteur ne suit.
+| 0.2 ¦ Ralentis le capteur. ¦ ! 0,Durée de mesure,0.1,2.5,0.05,>,2 ¦ Il ne voit plus que la **moyenne** : c'est l'intensité.
+| 2 ¦ L'œil a besoin de 0,1 s environ. Pendant ce temps, l'onde fait… ¦ ? $5\times10^{13}$ oscillations / 50 oscillations ¦ Tout est moyenné.
+| 2 ¦ $I\propto\langle s^2\rangle$. Pourquoi pas $\langle s\rangle$ ? ¦ ? Cette moyenne est nulle / Elle est trop grande ¦ Autant au-dessus qu'en dessous.
+~ Incohérentes ¦ contrai
+| 0.5,0 ¦ Deux ampoules éclairent un mur. Leurs vagues n'ont aucun lien entre elles.
+| 0.5,0 ¦ Monte la seconde. ¦ ! 0,Lampe 2,0,1,0.05,>,1 ¦ $I=I_1+I_2$ : deux lampes, deux fois plus clair. Pas de franges.
+| 1,0 ¦ Pourquoi pas de franges ? Leur décalage… ¦ ? Change au hasard, sans arrêt / Est toujours nul ¦ Les franges bougeraient des milliards de fois par seconde.
+| 1,0 ¦ Deux lasers différents, même couleur : on observe… ¦ ? Pas de franges / Des franges ¦ Il faut une **même** source, partagée en deux.
+~ Cohérentes ¦ contrai
+| 0.3,1 ¦ Une même lumière partagée en deux. Selon le décalage, ça s'ajoute ou ça s'annule : l'intensité ondule.
+| 0.3,1 ¦ Équilibre les deux ondes. ¦ ! 0,I₂ sur I₁,0.05,1,0.05,>,1 ¦ Noir complet et maximum **quatre** fois plus fort qu'une onde seule. Contraste 1.
+| 1,1 ¦ Pour voir de belles franges, les deux ondes doivent avoir… ¦ ? La même intensité / Des intensités très différentes ¦ $C=\frac{2\sqrt{I_1I_2}}{I_1+I_2}$.
+| 1,1 ¦ $I_{max}=4I_1$ : a-t-on créé de l'énergie ? ¦ ? Non, elle est juste déplacée / Oui ¦ Les zones noires compensent. La moyenne reste $2I_1$.
+~ Conditions ¦ trainsd
+| 1,3 ¦ Pour interférer : une seule source, partagée en deux, et un retard pas trop grand.
+| 1,0.8 ¦ Prends une source plus pure. ¦ ! 1,Longueur du train,0.5,6,0.1,>,4 ¦ Le chevauchement revient : les franges aussi.
+| 1,3 ¦ La condition s'écrit… ¦ ? $|\delta|<\ell_c$ / $|\delta|<\lambda$ ¦ Le retard, plus petit qu'un train.
+| 1,3 ¦ Deux polarisations perpendiculaires : ¦ ? Pas d'interférences / Franges plus nettes ¦ Deux vibrations à angle droit ne peuvent pas s'annuler.
+~ Résultat#2 ¦ reseaun
+| 2 ¦ Avec 2 fentes, les franges sont larges. Et si on en met beaucoup ?
+| 2 ¦ Ajoute des fentes. ¦ ! 0,Fentes,2,20,1,>,15 ¦ Des pics très fins, très brillants, aux mêmes endroits. C'est un **réseau**.
+| 10 ¦ $\sin\theta=k\frac\lambda a$ : la couleur la plus déviée est… ¦ ? Le rouge / Le bleu ¦ La plus grande longueur d'onde. C'est l'inverse d'un prisme.
+| 10 ¦ À quoi servent des pics fins ? ¦ ? À séparer deux couleurs proches / À éclairer plus ¦ C'est ainsi qu'on analyse la lumière des étoiles.
+= Cohérentes ¦ On additionne les ondes d'abord, on prend le carré ensuite. ¦ $I_1+I_2$ :: la moyenne ¦ $2\sqrt{I_1I_2}\cos\Delta\varphi$ :: le terme d'interférences ¦ $\Delta\varphi$ :: le décalage entre les deux ondes ¦ ex: $I_1=I_2$ et $\Delta\varphi=\pi$ : noir complet. ¦ !: Pour des sources sans lien, le terme en cosinus disparaît.
 @cours
 ## Décrire
 :prop Résultat ¦ Chemin optique $(SM)=\int n\,d\ell$, déphasage $\frac{2\pi}{\lambda_0}(SM)$. Une traversée de foyer ou une réflexion sur plus réfringent ajoute $\pi$.

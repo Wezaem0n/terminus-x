@@ -1,5 +1,42 @@
 @intro
 On déplace la lampe de quelques millimètres : les franges glissent. On élargit la fente : elles s'effacent. On met de la lumière blanche : elles se colorent, puis plus rien. Chaque disparition raconte quelque chose sur la source, et même sur la taille des étoiles.
+@zero
+~ Résultat ¦ youngt
+| 1,1.5 ¦ Une lumière passe par deux petits trous. Sur l'écran : des bandes claires et sombres.
+| 1,1.5 ¦ Recule l'écran. ¦ ! 1,Distance D,0.8,2.8,0.1,>,2.5 ¦ Les franges s'élargissent : $i=\frac{\lambda D}a$.
+| 1,1.5 ¦ Et si on **écarte** les trous ? ¦ ? Les franges se resserrent / Elles s'élargissent ¦ $a$ est au dénominateur.
+| 1,1.5 ¦ On avance l'écran à mi-chemin : voit-on encore des franges ? ¦ ? Oui, plus serrées / Non ¦ Elles existent **partout** dans la zone commune : on dit qu'elles ne sont pas localisées.
+~ Montage de Fraunhofer ¦ fraunho
+| 0.6 ¦ Une lentille après les trous, et l'écran à son foyer. Les rayons parallèles se rejoignent en un point.
+| 0.6 ¦ Prends une lentille moins forte. ¦ ! 0,Focale (m),0.4,1.1,0.05,>,1 ¦ Les franges grandissent : $i=\frac{\lambda f'}a$.
+| 0.6 ¦ C'est la même formule qu'avant, avec $D$ remplacé par… ¦ ? $f'$ / $a$ ¦ La lentille ramène l'infini à la distance $f'$.
+| 0.6 ¦ L'intérêt : les calculs sont exacts, car les rayons qui interfèrent sont… ¦ ? Parallèles / Perpendiculaires ¦ Et l'image est plus lumineuse.
+~ Ordre d'interférence ¦ ordrepi
+| 1 ¦ $p=\frac\delta\lambda$ : combien de longueurs d'onde de retard ? Avec un nombre **entier**, c'est brillant.
+| 1 ¦ Va sur une frange sombre, après 2. ¦ ! 0,Ordre p,0,4,0.1,>,2.5 ¦ Un demi-entier : les deux ondes sont opposées.
+| 1 ¦ $\delta=1{,}5$ µm, $\lambda=0{,}5$ µm. Au point : ¦ ? Brillant / Sombre ¦ $p=3$.
+| 1 ¦ D'une frange brillante à la suivante, $p$ varie de… ¦ ? 1 / $\frac12$ ¦ C'est la définition de l'interfrange.
+~ Source déplacée ¦ sourced
+| 0 ¦ La source est bien au milieu : la frange centrale aussi.
+| 0 ¦ Monte la source. ¦ ! 0,Position,-1,1,0.1,>,0.9 ¦ Les franges **descendent**, sans changer de largeur.
+| 0.6 ¦ Au centre des franges, les deux chemins complets sont… ¦ ? Égaux / Très différents ¦ Ce qu'on perd avant les trous, on le rattrape après.
+| 0.6 ¦ Deux sources ponctuelles indépendantes, un peu décalées : on voit… ¦ ? Deux systèmes de franges superposés / Rien du tout ¦ Et s'ils sont décalés d'une demi-frange, tout se brouille.
+~ Critère ¦ brouils
+| 0.2 ¦ Une vraie source est large. Son centre et son bord donnent des franges décalées. En bas, ce qu'on voit au total.
+| 0.2 ¦ Élargis-la. ¦ ! 0,Largeur,0,1.6,0.05,>,1 ¦ Quand le bord est décalé d'une **demi-frange**, tout se mélange : uniforme.
+| 0.5 ¦ Le critère : c'est brouillé si, entre le centre et le bord, $|\Delta p|>\ldots$ ¦ ? $\frac12$ / 1 ¦ Une demi-frange.
+| 0.5 ¦ Ce critère marche aussi pour… ¦ ? Une source avec plusieurs couleurs / Un laser parfait ¦ On compare le centre et le bord du spectre.
+~ Cohérence spatiale ¦ brouils
+| 0.3 ¦ Combien peut-on élargir la source ? Une unité correspond ici à $\frac{\lambda d}a$.
+| 0.3 ¦ Va jusqu'au brouillage. ¦ ! 0,Largeur,0,1.6,0.05,>,1 ¦ La limite : $b<\frac{\lambda d}a$.
+| 0.3 ¦ Pour utiliser une source plus large, on peut… ¦ ? L'éloigner / La rapprocher ¦ $d$ est au numérateur. Vue de loin, elle paraît petite.
+| 0.3 ¦ $\lambda=0{,}5$ µm, $d=1$ m, $a=1$ mm : largeur maximale… ¦ ? 0,5 mm / 5 cm ¦ C'est pour ça qu'on met une fente fine devant la lampe.
+~ Cohérence temporelle ¦ frangbl
+| 0 ¦ Lumière verte pure : des franges bien nettes partout.
+| 0 ¦ Ajoute des couleurs. ¦ ! 0,Largeur du spectre (nm),0,300,10,>,280 ¦ Chaque couleur a son interfrange. Au centre, toutes d'accord : clair. Plus loin, elles se mélangent.
+| 300 ¦ Pourquoi la frange centrale est-elle sans couleur ? ¦ ? Le retard y est nul pour toutes les couleurs / Par hasard ¦ $\delta=0$, quelle que soit $\lambda$.
+| 100 ¦ On voit des franges tant que… ¦ ? $|\delta|<\ell_c$ / $|\delta|>\ell_c$ ¦ $\ell_c\approx\frac{\lambda^2}{\Delta\lambda}$ : plus le spectre est large, moins on en voit.
+= Critère ¦ Franges visibles tant que le centre et le bord de la source sont presque d'accord. ¦ $p$ :: numéro de frange en un point ¦ $\Delta p$ :: désaccord entre le centre et le bord ¦ ex: Source de largeur $b$ : $\Delta p=\frac{a(b/2)}{\lambda d}$. ¦ !: On compare le **centre** et un bord, pas les deux bords.
 @cours
 ## Champ d'interférences
 :prop Résultat ¦ Source ponctuelle : franges **partout** dans la zone commune (non localisées). Écran parallèle aux trous : rectilignes, $i=\frac{\lambda D}a$.

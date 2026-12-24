@@ -1,5 +1,33 @@
 @intro
 Quand tu allumes une lampe, par où passe l'énergie ? Pas par le cuivre : les électrons avancent d'un millimètre par seconde. Elle voyage dans l'espace **autour** du fil. Un vecteur dit où elle va : celui de Poynting.
+@zero
+~ Résultat ¦ drudez
+| 1,0.6 ¦ Dans un fil, le champ pousse les électrons. Ils se cognent, zigzaguent, et **chauffent** la matière.
+| 0.2,1 ¦ Augmente le champ. ¦ ! 0,Champ,0,1.6,0.1,>,1.3 ¦ Ils dérivent plus vite. La puissance donnée par m³ est $\vec j\cdot\vec E$.
+| 1,1 ¦ Et le champ magnétique, quel travail fournit-il ? ¦ ? Aucun / Le même ¦ Sa force est toujours perpendiculaire à la vitesse.
+| 1,1 ¦ $\vec j\cdot\vec E>0$ : l'énergie va… ¦ ? Du champ vers la matière / De la matière vers le champ ¦ Dans une pile, c'est l'inverse.
+~ Ohm local ¦ cylres
+| 1.5,1 ¦ Un cylindre de métal. $\vec j=\gamma\vec E$ : plus $\gamma$ est grand, mieux il conduit.
+| 1.5,1 ¦ Allonge-le. ¦ ! 0,Longueur,0.5,3.5,0.1,>,3 ¦ Plus long, donc plus de résistance.
+| 2,2 ¦ $R=\frac\ell{\gamma S}$. Longueur double **et** section double : ¦ ? $R$ ne change pas / $R$ ×4 ¦ Les deux effets se compensent.
+| 2,2 ¦ $V=E\ell$ et $I=jS$. Donc $\frac VI=\ldots$ ¦ ? $\frac{\ell}{\gamma S}$ / $\gamma\ell S$ ¦ On retrouve $R$.
+~ Résultat#2 ¦ triedre
+| 1 ¦ Le champ contient de l'énergie, et il la transporte. La flèche verte $\vec\Pi$ dit **où** elle va, et combien.
+| 1 ¦ Augmente les champs. ¦ ! 0,Amplitude,0.5,1.9,0.1,>,1.7 ¦ $\vec E$ et $\vec B$ grandissent ensemble : l'énergie suit le carré.
+| 1 ¦ $\vec\Pi=\frac{\vec E\wedge\vec B}{\mu_0}$ s'exprime en… ¦ ? W/m² / J ¦ Le Soleil au sol : environ 1000 W/m².
+| 1 ¦ Si $\vec E$ est parallèle à $\vec B$, l'énergie transportée est… ¦ ? Nulle / Maximale ¦ Un produit vectoriel de deux vecteurs parallèles est nul.
+~ Bilan ¦ bilanpo
+| 60 ¦ De la lumière traverse une vitre teintée. Une partie ressort, le reste chauffe la vitre.
+| 60 ¦ Teinte la vitre. ¦ ! 0,Ce qui sort,0,100,5,<,10 ¦ Rien ne se perd : ce qui entre = ce qui sort + ce qui est absorbé.
+| 60 ¦ $\frac{\partial u}{\partial t}+\text{div}\vec\Pi=-\vec j\cdot\vec E$. C'est la même forme que la conservation… ¦ ? De la charge / De la masse d'un solide ¦ Ce qui sort d'une boîte, c'est ce qui y manque.
+| 60 ¦ Autour d'un fil qui chauffe, $\vec\Pi$ est dirigé… ¦ ? Vers le fil / Le long du fil ¦ L'énergie entre par les côtés, depuis le champ !
+~ Onde plane dans le vide ¦ tubelum
+| 0.3 ¦ Un rayon de lumière qui traverse une surface. Combien d'énergie passe chaque seconde ?
+| 0.3 ¦ Attends un peu. ¦ ! 0,Temps (µs),0.1,1,0.1,>,0.9 ¦ Tout ce qui était à moins de $ct$ est passé. Donc $\Pi=u\,c$.
+| 0.5 ¦ $E$ oscille : la moyenne de $\cos^2$ est $\frac12$. L'énergie moyenne transportée est… ¦ ? $\frac12\varepsilon_0cE_0^2$ / $\varepsilon_0cE_0^2$ ¦ $E_0$ est l'amplitude.
+| 0.5 ¦ Laser deux fois plus intense : le champ $E_0$ est multiplié par… ¦ ? $\sqrt2$ / 2 ¦ L'intensité suit le carré du champ.
+* Modèle de Drude ¦ Un électron poussé par le champ, et freiné par les chocs. ¦ Newton : force électrique, plus un frottement qui résume les chocs. $\tau$ est le temps entre deux chocs. ¦ La vitesse devient constante, comme une goutte de pluie. ¦ On multiplie par la charge et le nombre d'électrons : c'est la loi d'Ohm.
+= Résultat#2 ¦ Le champ a de l'énergie partout où il est, et une flèche dit où elle part. ¦ $u$ :: énergie par m³ ¦ $\vec\Pi$ :: énergie qui traverse 1 m² par seconde ¦ ex: Panneau de 2 m² sous 1000 W/m² : 2000 W reçus. ¦ !: Avec des complexes, on ne multiplie pas directement : c'est un produit, pas linéaire.
 @cours
 ## Céder de l'énergie à la matière
 :prop Résultat ¦ Puissance volumique $\vec j\cdot\vec E$. $\vec B$ ne travaille pas.

@@ -1,5 +1,34 @@
 @intro
 Quatre lignes. En 1864, Maxwell ajoute un terme à des équations connues, par souci de cohérence. Il en sort une onde qui avance à $3\times10^8$ m/s. C'est la vitesse de la lumière. « La lumière **est** une onde électromagnétique » : l'une des plus belles surprises de l'histoire.
+@zero
+~ Maxwell ¦ champdr
+| 0 ¦ Un champ peut **sortir** d'un point : c'est la divergence. Comme de l'eau d'une source.
+| 0 ¦ Regarde l'autre façon. ¦ ! 0,Source ou tourbillon,0,1,1,>,1 ¦ Il peut aussi **tourner** autour : c'est le rotationnel. Une petite roue placée là se mettrait à tourner.
+| 0 ¦ $\text{div}\vec E=\frac\rho{\varepsilon_0}$ dit : $\vec E$ sort… ¦ ? Des charges / Des courants ¦ Et $\text{div}\vec B=0$ : $\vec B$ ne sort de nulle part.
+| 1 ¦ $\overrightarrow{\text{rot}}\vec E=-\frac{\partial\vec B}{\partial t}$ dit : $\vec E$ tourne là où… ¦ ? $\vec B$ change / Il y a des charges ¦ C'est l'induction, celle des plaques et des chargeurs.
+~ Intégrales ¦ cellst
+| 1 ¦ On passe du point à la grande surface en découpant. Une case : un tourbillon, c'est un tour du bord.
+| 1 ¦ Découpe. ¦ ! 0,Découpage,1,6,1,>,5 ¦ Entre deux cases, les flèches s'opposent et s'annulent. Il ne reste que le **grand bord**.
+| 4 ¦ C'est le théorème de Stokes : la circulation sur le bord $=\ldots$ ¦ ? Le total du rotationnel dedans / Le total de la divergence ¦ $\oint\vec A\cdot d\vec\ell=\iint\overrightarrow{\text{rot}}\vec A\cdot d\vec S$.
+| 4 ¦ Même idée en volume : ce qui sort d'une boîte $=\ldots$ ¦ ? Le total de la divergence dedans / Le total du rotationnel ¦ C'est Ostrogradski, et ça donne Gauss.
+~ Conservation de la charge ¦ boitec
+| 0.3 ¦ Une boîte pleine de charges. Certaines sortent.
+| 0.3 ¦ Laisse passer le temps. ¦ ! 0,Temps,0,2.5,0.1,>,2 ¦ Ce qui manque dedans est exactement ce qui est sorti. Une charge ne disparaît jamais.
+| 1 ¦ $\text{div}\vec j+\frac{\partial\rho}{\partial t}=0$. Si le courant sort ($\text{div}\vec j>0$), alors $\rho$… ¦ ? Diminue / Augmente ¦ La boîte se vide.
+| 1 ¦ En régime stationnaire, $\text{div}\vec j=0$. En circuit, ça donne… ¦ ? La loi des nœuds / La loi des mailles ¦ Ce qui entre ressort.
+~ Dans le vide ¦ ondeem
+| 0 ¦ $\vec B$ change, donc il crée $\vec E$. $\vec E$ change, donc il crée $\vec B$. Les deux s'entretiennent et **avancent**.
+| 0 ¦ Laisse passer le temps. ¦ ! 0,Temps,0,2,0.05,>,1.5 ¦ C'est une onde : la lumière. Elle n'a besoin de rien pour voyager.
+| 0.2 ¦ Sa vitesse sort du calcul : ¦ ? $\frac1{\sqrt{\mu_0\varepsilon_0}}$ / $\mu_0\varepsilon_0$ ¦ $3\times10^8$ m/s. Maxwell a compris ainsi que la lumière est électromagnétique.
+| 0.2 ¦ Le terme ajouté par Maxwell, indispensable ici : ¦ ? $\mu_0\varepsilon_0\frac{\partial\vec E}{\partial t}$ / $\mu_0\vec j$ ¦ Dans le vide, il n'y a pas de courant.
+~ Statique ¦ potplaq
+| 0 ¦ Deux plaques, l'une à 1 V, l'autre à 0. Sans charge entre elles, le potentiel descend en ligne droite.
+| 0 ¦ Mets des charges positives. ¦ ! 0,Charges,0,1,0.05,>,0.9 ¦ La courbe se bombe : c'est l'équation de **Poisson**, $\Delta V=-\frac\rho{\varepsilon_0}$.
+| 0 ¦ Sans charge : $\Delta V=0$. En une dimension, $V''=0$, donc $V$ est… ¦ ? Une droite / Une parabole ¦ C'est l'équation de Laplace.
+| 0 ¦ $\vec E=-\overrightarrow{\text{grad}}V$. Ici, avec la droite, $E$ est… ¦ ? Le même partout / Nul ¦ La pente est constante.
+* Démonstration ¦ On prend la divergence de l'équation d'Ampère : un rotationnel a toujours une divergence nulle. ¦ On remplace $\text{div}\vec E$ grâce à Gauss, et on simplifie par $\mu_0$. ¦ C'est ce problème qui a poussé Maxwell à ajouter son terme.
+* Démonstration#2 ¦ On prend deux fois le rotationnel de $\vec E$, de deux façons. ¦ Dans le vide, pas de charge : $\text{div}\vec E=0$, un terme disparaît. ¦ On échange temps et espace, puis on utilise Ampère. Les deux résultats sont égaux : c'est l'équation d'onde.
+= Maxwell ¦ Quatre phrases qui disent d'où viennent les champs. ¦ $\text{div}$ :: ça sort d'ici ¦ $\overrightarrow{\text{rot}}$ :: ça tourne ici ¦ $\frac{\partial}{\partial t}$ :: ça change dans le temps ¦ ex: Un aimant qu'on agite ($\vec B$ change) crée un champ électrique, donc un courant. ¦ !: Le signe − de Faraday, c'est la loi de Lenz.
 @cours
 ## Les équations
 :prop Maxwell ¦ $\text{div}\vec E=\frac\rho{\varepsilon_0}$ (Gauss) ; $\text{div}\vec B=0$ ; $\overrightarrow{\text{rot}}\vec E=-\frac{\partial\vec B}{\partial t}$ (Faraday) ; $\overrightarrow{\text{rot}}\vec B=\mu_0\vec j+\mu_0\varepsilon_0\frac{\partial\vec E}{\partial t}$ (Ampère).
