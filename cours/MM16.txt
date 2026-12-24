@@ -1,5 +1,43 @@
 @intro
 Comment dériver une fonction qui prend une matrice et rend un nombre ? Oublie la pente : une dérivée, c'est **la meilleure approximation linéaire**. Avec cette idée, tout devient plus simple, et on sait trouver les sommets de paysages à mille dimensions.
+@zero
+~ Définition ¦ surf
+| 0,1,0.6,3 ¦ Avec une variable, on remplaçait la courbe par sa tangente. Ici, on remplace la surface par un **plan**.
+| 0,1,0.6,3 ¦ Promène le plan jusqu'au fond. ¦ ! 1,x,-1.4,1.4,0.1,<,0 ¦ En chaque point, un plan qui colle. La partie linéaire s'appelle la **différentielle** $df(a)$.
+| 0,1,0.6,3 ¦ $f(a+h)=f(a)+df(a)\cdot h+o(\|h\|)$. $df(a)$ mange un déplacement $h$ et rend… ¦ ? La variation approchée / La hauteur exacte ¦ L'erreur est négligeable devant $\|h\|$.
+| 0,1,0.6,3 ¦ $f(M)=M^2$ : on développe $(M+H)^2$, on garde ce qui est linéaire en $H$. ¦ ? $MH+HM$ / $2MH$ ¦ Les matrices ne commutent pas.
+~ Résultat ¦ gradn
+| 1.6,0.8,0 ¦ Vue de dessus, avec les lignes de même hauteur. La flèche est le **gradient** : la montée la plus raide.
+| 1.6,0.8,0 ¦ Déplace le point. ¦ ! 0,x,-2,2,0.1,<,-1 ¦ La flèche reste perpendiculaire à la ligne.
+| 1.6,0.8,0 ¦ $df(a)\cdot h=(\nabla f(a)|h)$. Si on marche le long de la ligne, ça vaut… ¦ ? 0 / Le maximum ¦ La hauteur ne change pas.
+| 1.6,0.8,0 ¦ Pour prouver que $f$ est $C^1$, on vérifie que ses dérivées partielles… ¦ ? Existent et sont continues / Existent ¦ Exister ne suffit pas.
+~ Chaîne ¦ randon
+| 0.4 ¦ Tu marches sur une montagne. Flèche verte : ta vitesse. Flèche orange : la pente la plus forte.
+| 0.4 ¦ Avance sur le chemin. ¦ ! 0,Temps,0.2,3,0.1,>,2.6 ¦ Ta vitesse de montée combine les deux : c'est leur produit scalaire.
+| 1 ¦ $d(g\circ f)(a)=dg(f(a))\circ df(a)$. En matrices, on… les jacobiennes. ¦ ? Multiplie / Additionne ¦ D'abord $f$, puis $g$ : le produit s'écrit $J_g\times J_f$.
+| 1 ¦ $f(\cos t,\sin t)$ a pour dérivée… ¦ ? $-\sin t\,\partial_xf+\cos t\,\partial_yf$ / $\partial_xf+\partial_yf$ ¦ Chaque pente, fois la vitesse de sa coordonnée.
+~ Connexe ¦ cheminc
+| 0,0.3 ¦ $df=0$ : sur chaque petit pas, la hauteur ne change pas. On peut aller partout dans la zone.
+| 0,0.3 ¦ Fais le chemin. ¦ ! 1,Avancement,0,1,0.05,>,1 ¦ La hauteur est la même à l'arrivée : $f$ est **constante**.
+| 2,0.3 ¦ Et si la zone est en deux morceaux ? ¦ ? Une constante sur chaque morceau / Toujours une seule constante ¦ Par exemple 1 à gauche, 5 à droite.
+| 0,0.3 ¦ L'hypothèse à ne pas oublier : ¦ ? $U$ connexe par arcs / $U$ borné ¦ Le plus souvent, $U$ est tout l'espace, ou convexe.
+~ Résultat#2 ¦ tangs
+| 30 ¦ Une courbe donnée par une équation $g=0$. En orange, le gradient de $g$. En vert, la tangente.
+| 30 ¦ Fais le tour. ¦ ! 0,Angle,0,360,5,>,300 ¦ Toujours perpendiculaires.
+| 30 ¦ Les vecteurs tangents sont donc ceux qui vérifient… ¦ ? $dg(x)\cdot h=0$ / $dg(x)\cdot h=1$ ¦ C'est le noyau de $dg(x)$.
+| 60 ¦ Pour la sphère $\|x\|=1$, le plan tangent en $x$ est… ¦ ? Perpendiculaire à $x$ / Parallèle à $x$ ¦ Comme le sol sous tes pieds, et le rayon de la Terre.
+~ Premier ordre ¦ lagrme
+| 80 ¦ On cherche le plus grand $x+y$, en restant **sur** la courbe bleue. La ligne orange est notre niveau actuel.
+| 80 ¦ Monte jusqu'au maximum. ¦ ! 0,Angle,10,90,1,<,33 ¦ Au sommet, la ligne frôle la courbe : les deux gradients sont **alignés**.
+| 33 ¦ C'est la condition de Lagrange : ¦ ? $\nabla f=\lambda\nabla g$ / $\nabla f=0$ ¦ $\lambda$ est le multiplicateur.
+| 33 ¦ Et sans contrainte, sur un ouvert ? ¦ ? $\nabla f=0$ / $f=0$ ¦ Au sommet d'une colline, le sol est plat.
+~ Second ordre ¦ surf
+| 0,0,0,3 ¦ Un point critique : le plan est à plat. Est-ce un creux, une bosse, un col ?
+| 0,0,0,3 ¦ Change de surface. ¦ ! 0,Surface,0,1,1,>,1 ¦ Un **col** : ça monte d'un côté, ça descend de l'autre.
+| 1,0,0,3 ¦ La **hessienne** décide. Un col, c'est… ¦ ? Une valeur propre positive et une négative / Deux positives ¦ Deux positives : un creux, donc un minimum.
+| 0,0,0,3 ¦ Hessienne $\begin{pmatrix}2&0\\0&5\end{pmatrix}$ en un point critique : ¦ ? Minimum local / Col / Maximum ¦ Les deux valeurs propres sont positives.
+* Suffisance ¦ On montre que la fonction monte dans toutes les directions autour du point. ¦ Le terme du second ordre est au moins $\lambda_{min}$ fois le carré de la distance (chapitre sur les matrices symétriques). ¦ Le petit $o$ ne peut pas gagner contre $\frac{\lambda_{min}}2$. Près du point, $f$ est donc plus grande.
+= Définition ¦ La meilleure approximation par quelque chose de linéaire. ¦ $h$ :: un petit déplacement ¦ $df(a)$ :: la machine linéaire ¦ $o(\|h\|)$ :: une erreur bien plus petite que $h$ ¦ ex: $f(x,y)=xy$ : $df(a,b)\cdot(h,k)=bh+ak$. ¦ !: Avoir des dérivées partielles ne suffit pas pour avoir une différentielle.
 @cours
 ## Différentielle
 :def Définition ¦ $f(a+h)=f(a)+df(a)\cdot h+o(\|h\|)$, $df(a)$ linéaire. $df(a)\cdot v$ est la dérivée selon $v$.

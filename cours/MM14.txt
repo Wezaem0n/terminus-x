@@ -1,5 +1,47 @@
 @intro
 On peut ranger toute la loi d'une variable dans une seule fonction, la **génératrice**. Additionner des variables devient multiplier des fonctions. Et une question qui a intrigué l'Angleterre victorienne devient facile : pourquoi les noms de famille s'éteignent-ils ?
+@zero
+~ Résultat ¦ espcou
+| 0 ¦ L'espérance est une aire. Colonne $n$ : largeur $P(X=n)$, hauteur $n$.
+| 0 ¦ Découpe la même aire en couches. ¦ ! 0,Colonnes ou couches,0,1,1,>,1 ¦ La couche du bas a pour largeur $P(X\geq1)$, la suivante $P(X\geq2)$… Le total est le même.
+| 1 ¦ Donc pour $X$ entière positive, $E(X)=\ldots$ ¦ ? $\sum_{n\geq1}P(X\geq n)$ / $\sum_{n\geq1}P(X=n)$ ¦ La seconde somme vaut au plus 1.
+| 1 ¦ Très pratique pour un maximum ou un minimum. Avec une infinité de valeurs, il faut vérifier que la somme… ¦ ? Converge / Est entière ¦ Sinon l'espérance n'existe pas.
+~ Transfert, linéarité ¦ tabl
+| 13,1 ¦ Pour $E(X^2)$, pas besoin de la loi de $X^2$.
+| 13,1 ¦ Déroule. ¦ ! 1,Ligne,1,4,1,>,4 ¦ On remplace chaque valeur, on garde les probabilités. Avec une infinité de valeurs, on vérifie en plus que ça converge.
+| 13,4 ¦ $E(X+Y)=E(X)+E(Y)$ est vrai… ¦ ? Toujours / Seulement si indépendantes ¦ La linéarité ne demande rien, à part que les espérances existent.
+| 13,4 ¦ $E(XY)=E(X)E(Y)$ est vrai… ¦ ? Si $X$ et $Y$ sont indépendantes / Toujours ¦ Sinon, il y a la covariance.
+~ $L^2$ ¦ nuage
+| 0.8,0 ¦ $\rho$ mesure à quel point deux variables montent ensemble.
+| 0.8,0 ¦ Renverse la tendance. ¦ ! 0,Corrélation,-0.95,0.95,0.05,<,-0.8 ¦ Elle va de −1 à 1, jamais plus.
+| 0.8,0 ¦ Pourquoi pas plus ? Grâce à… ¦ ? Cauchy-Schwarz / Pythagore ¦ $E(XY)^2\leq E(X^2)E(Y^2)$, comme pour un produit scalaire.
+| 0.8,0 ¦ Si $E(X^2)$ est finie, alors $E(X)$… ¦ ? Existe aussi / Peut être infinie ¦ $|x|\leq\frac{1+x^2}2$.
+~ Loi faible ¦ loifai
+| 0.05 ¦ On lance une pièce 400 fois et on suit la part de piles. Six essais, six courbes : toutes rentrent vers $\frac12$.
+| 0.05 ¦ Élargis la bande. ¦ ! 0,Marge ε,0.03,0.2,0.01,>,0.15 ¦ Plus on est tolérant, plus le risque d'en sortir est petit.
+| 0.05 ¦ Le risque est inférieur à $\frac{\sigma^2}{n\varepsilon^2}$. Avec 4 fois plus de lancers, cette borne est… ¦ ? 4 fois plus petite / 2 fois plus petite ¦ $n$ est au dénominateur.
+| 0.05 ¦ La preuve : Bienaymé-Tchebychev, avec $V\left(\frac{S_n}n\right)=\ldots$ ¦ ? $\frac{\sigma^2}n$ / $\sigma^2$ ¦ La moyenne réduit la dispersion.
+~ Définition ¦ gener
+| 1,0.5,0 ¦ On range toute une loi dans **une fonction** : la probabilité de $n$ est posée devant $t^n$. Ici, un dé.
+| 1,0.5,0 ¦ Va jusqu'à 1. ¦ ! 1,t,0,1.2,0.05,>,1 ¦ En $t=1$, on additionne toutes les probabilités : $G(1)=1$.
+| 0,0.5,0 ¦ Une pièce, avec 1 pour pile et 0 pour face : ¦ ? $G(t)=\frac12+\frac12t$ / $G(t)=\frac12t$ ¦ Le terme sans $t$, c'est $P(X=0)$.
+| 1,0.5,0 ¦ Deux variables ont la même fonction $G$. Elles ont donc… ¦ ? La même loi / La même valeur ¦ On relit les coefficients.
+~ Moments ¦ gener
+| 1,1,1 ¦ La tangente en 1 donne l'espérance. Pour un dé : 3,5.
+| 0,1,1 ¦ Change de loi. ¦ ! 0,Loi,0,3,1,>,3 ¦ La pente en 1 est toujours $E(X)$.
+| 3,1,1 ¦ Pourquoi ? En dérivant $\sum p_nt^n$, puis avec $t=1$ : ¦ ? $\sum np_n$ / $\sum p_n$ ¦ C'est exactement $E(X)$.
+| 3,1,1 ¦ $G''(1)$ donne $E(X(X-1))$. Donc $V(X)=\ldots$ ¦ ? $G''(1)+G'(1)-G'(1)^2$ / $G''(1)$ ¦ On retombe sur $E(X^2)-E(X)^2$.
+~ Somme ¦ tabl
+| 19,1 ¦ Additionner deux variables indépendantes, c'est **multiplier** leurs fonctions.
+| 19,1 ¦ Déroule. ¦ ! 1,Ligne,1,4,1,>,4 ¦ Le produit de polynômes compte tout seul les façons d'obtenir chaque total.
+| 19,4 ¦ La clé : si $X$ et $Y$ sont indépendantes, $E(t^{X+Y})=\ldots$ ¦ ? $E(t^X)\,E(t^Y)$ / $E(t^X)+E(t^Y)$ ¦ L'exposant d'une somme donne un produit.
+| 19,4 ¦ Poisson $\lambda$ plus Poisson $\mu$, indépendantes : ¦ ? Poisson $\lambda+\mu$ / Poisson $\lambda\mu$ ¦ $\text e^{\lambda(t-1)}\text e^{\mu(t-1)}$.
+~ À connaître ¦ tabl
+| 20,1 ¦ Trois fonctions à savoir retrouver.
+| 20,1 ¦ Déroule. ¦ ! 1,Ligne,1,4,1,>,4 ¦ La binomiale : $n$ pièces, donc un produit de $n$ facteurs.
+| 20,4 ¦ Le réflexe pour vérifier : ¦ ? $G(1)=1$ / $G(0)=1$ ¦ $(q+p)^n=1$, $\frac p{1-q}=1$, $\text e^0=1$.
+| 20,4 ¦ $G(t)=\text e^{5(t-1)}$. L'espérance vaut… ¦ ? 5 / $\text e^5$ ¦ C'est Poisson de paramètre 5.
+= Définition ¦ Une loi entière rangée dans une seule fonction. ¦ $t^n$ :: l'étiquette de la valeur $n$ ¦ $P(X=n)$ :: le coefficient devant ¦ ex: Un dé : $\frac16(t+t^2+\ldots+t^6)$. ¦ !: Seulement pour des variables à valeurs entières, positives ou nulles.
 @cours
 ## Moments
 :prop Résultat ¦ $X$ d'espérance finie si $(xP(X=x))$ est sommable. $X$ à valeurs dans $\mathbb N$ : $E(X)=\sum_{n\geq1}P(X\geq n)$.

@@ -1,5 +1,38 @@
 @intro
 Une matrice symétrique, c'est un étirement dans des directions **perpendiculaires**. Rien d'autre. Ce théorème, dit spectral, explique les axes d'une ellipse, les modes propres d'un pont, la compression d'images et les mesures quantiques.
+@zero
+~ Définition ¦ adjointr
+| 0 ¦ $u$ tourne de 40°. On tourne $x$ (bleu), puis on regarde l'angle avec $y$ (orange) : 50°.
+| 0 ¦ Passe la rotation de l'autre côté. ¦ ! 0,De x vers y,0,1,1,>,1 ¦ Tourner $y$ à l'envers donne le même angle. Cette rotation à l'envers est l'**adjoint** $u^*$.
+| 1 ¦ $(u(x)|y)=(x|u^*(y))$. En base orthonormée, la matrice de $u^*$ est… ¦ ? $A^T$ / $-A$ ¦ On transpose, simplement.
+| 1 ¦ $(uv)^*=\ldots$ ¦ ? $v^*u^*$ / $u^*v^*$ ¦ Comme la transposée : l'ordre s'inverse.
+~ Résultat ¦ isomp
+| 40,0 ¦ Une **isométrie** garde les longueurs. Le petit drapeau bouge sans se déformer.
+| 40,0 ¦ Tourne-le. ¦ ! 0,Angle,0,180,5,>,120 ¦ Aucune longueur ne change.
+| 40,0 ¦ Une base orthonormée est envoyée sur… ¦ ? Une base orthonormée / N'importe quelle base ¦ Longueurs et angles droits sont gardés.
+| 40,1 ¦ En matrice, $A^TA=I$. Donc $\det A$ vaut… ¦ ? 1 ou −1 / Toujours 1 ¦ $\det(A)^2=1$.
+~ Plan ¦ isomp
+| 40,1 ¦ Dans le plan, il n'y a que deux sortes d'isométries. Voici une réflexion : le drapeau est retourné.
+| 40,1 ¦ Tourne l'axe. ¦ ! 0,Angle,0,180,5,>,120 ¦ Il reste retourné : $\det=-1$.
+| 40,0 ¦ Et celle-ci ? ¦ ? Une rotation, $\det=1$ / Une réflexion, $\det=-1$ ¦ Le drapeau n'est pas retourné.
+| 40,0 ¦ Deux réflexions à la suite donnent… ¦ ? Une rotation / Une réflexion ¦ $(-1)\times(-1)=1$.
+~ Réduction ¦ rot3d
+| 60 ¦ Une rotation dans l'espace : un **axe** et un **angle**. Comme une porte sur ses gonds.
+| 60 ¦ Tourne. ¦ ! 0,Angle,0,180,5,>,170 ¦ L'axe ne bouge jamais. La trace donne l'angle.
+| 90 ¦ Une matrice de $SO(3)$ a pour trace 2. Son angle : ¦ ? 60° / 90° ¦ $1+2\cos\theta=2$, donc $\cos\theta=\frac12$.
+| 90 ¦ Pour trouver l'axe, on résout… ¦ ? $AX=X$ / $AX=0$ ¦ Les vecteurs qui ne bougent pas.
+~ Résultat#2 ¦ spectr
+| 10 ¦ Une matrice **symétrique**. En bleu, deux axes perpendiculaires. En orange, leurs images : l'angle droit est cassé.
+| 10 ¦ Tourne les axes jusqu'à garder l'angle droit. ¦ ! 0,Angle,10,90,1,>,45 ¦ À 45°, les images sont juste étirées. Ce sont des vecteurs propres **perpendiculaires**.
+| 45 ¦ Une matrice symétrique réelle est donc diagonalisable en base… ¦ ? Orthonormée / Quelconque seulement ¦ C'est le **théorème spectral**.
+| 45 ¦ $A=PDP^T$ : pourquoi $P^T$ et pas $P^{-1}$ ? ¦ ? Parce que $P^{-1}=P^T$ / C'est une erreur ¦ $P$ est orthogonale : rien à inverser.
+~ Positifs ¦ quadru
+| 10 ¦ On calcule $(Ax|x)$ pour chaque direction $x$ de longueur 1, avec les valeurs propres 1 et 3.
+| 10 ¦ Fais le tour. ¦ ! 0,Direction,0,180,5,>,130 ¦ Toujours entre la plus petite et la plus grande valeur propre.
+| 45 ¦ Le maximum 3 est atteint… ¦ ? Dans la direction propre / Nulle part ¦ À 45°, comme sur le dessin d'avant.
+| 45 ¦ $(Ax|x)\geq0$ pour tout $x$, exactement quand les valeurs propres sont… ¦ ? Positives ou nulles / Entières ¦ Très utile pour les minimums à deux variables.
+* Étapes ¦ On trouve un vecteur propre, puis on recommence dans l'espace perpendiculaire. ¦ On calcule la même quantité de deux façons : elle est réelle, donc $\lambda$ aussi. ¦ Le polynôme caractéristique a toujours une racine complexe. Elle est réelle, d'après l'étape 1. ¦ Une dimension de moins : on continue jusqu'au bout.
+= Définition ¦ L'adjoint, c'est la même action, passée de l'autre côté du produit scalaire. ¦ $(\cdot|\cdot)$ :: produit scalaire ¦ $u^*$ :: transposée en base orthonormée ¦ $F^\perp$ :: tout ce qui est perpendiculaire à $F$ ¦ ex: L'adjoint d'une rotation de 40° est la rotation de −40°. ¦ !: La transposée ne marche que dans une base **orthonormée**.
 @cours
 ## Adjoint
 :def Définition ¦ $(u(x)|y)=(x|u^*(y))$. Base orthonormée : matrice transposée. $(uv)^*=v^*u^*$. $F$ stable par $u\iff F^\perp$ stable par $u^*$.

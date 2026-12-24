@@ -1,5 +1,43 @@
 @intro
 Lancer une pièce jusqu'au premier pile : il faut un univers infini. Et là, « de probabilité nulle » ne veut plus dire impossible. Il faut redéfinir proprement ce qu'on a le droit de mesurer : c'est ce qu'a fait Kolmogorov en 1933.
+@zero
+~ Dénombrable ¦ zigfr
+| 4 ¦ **Dénombrable** : on peut tout numéroter, 1, 2, 3… Les fractions remplissent un tableau infini. Comment les numéroter ?
+| 4 ¦ Suis le zigzag. ¦ ! 0,Numéro,1,22,1,>,20 ¦ Ligne par ligne, on ne finirait jamais la première. En diagonale, chaque fraction finit par avoir son numéro.
+| 12 ¦ $\mathbb N$, $\mathbb Z$ et $\mathbb Q$ sont dénombrables. Et $\mathbb R$ ? ¦ ? Non / Oui ¦ Quelle que soit la liste, on fabrique un nombre qui n'y est pas.
+| 12 ¦ Une réunion dénombrable d'ensembles dénombrables est… ¦ ? Dénombrable / Trop grande ¦ Un tableau : une ligne par ensemble. Même zigzag.
+~ Espace probabilisé ¦ demib
+| 1 ¦ On lance une pièce jusqu'à obtenir pile. Au 1er lancer : $\frac12$. Au 2e : $\frac14$. Et ainsi de suite, sans fin.
+| 1 ¦ Ajoute des lancers. ¦ ! 0,Lancers,1,10,1,>,8 ¦ Une **infinité** de cas, et le total remplit toute la barre : il vaut 1.
+| 3 ¦ C'est la règle nouvelle : pour des événements incompatibles, même une infinité dénombrable, les probabilités… ¦ ? S'additionnent / Se multiplient ¦ On dit que $P$ est $\sigma$-additive.
+| 3 ¦ La **tribu**, c'est la liste des événements autorisés. Elle est stable par complémentaire et par… ¦ ? Réunion dénombrable / Réunion quelconque ¦ Dénombrable, jamais plus.
+~ Continuité monotone ¦ demib
+| 1 ¦ $A_n$ : « pile est sorti en $n$ lancers au plus ». Ces événements grossissent.
+| 1 ¦ Fais grossir $A_n$. ¦ ! 0,n,1,10,1,>,8 ¦ $P(A_n)=1-\frac1{2^n}$ tend vers 1.
+| 6 ¦ La probabilité de voir pile **un jour** vaut donc… ¦ ? $\lim P(A_n)=1$ / $\sum P(A_n)$ ¦ C'est la réunion des $A_n$.
+| 6 ¦ Pour des événements qui rétrécissent, on obtient la probabilité de… ¦ ? Leur intersection / Leur réunion ¦ La version miroir.
+~ Presque sûr ¦ demib
+| 2 ¦ N'avoir **jamais** pile : c'est possible sur le papier. Mais avec quelle probabilité ?
+| 2 ¦ Regarde ce qui reste à droite. ¦ ! 0,Lancers,1,10,1,>,9 ¦ Il ne reste rien : probabilité 0.
+| 9 ¦ Obtenir pile un jour est donc un événement… ¦ ? Presque sûr / Impossible ¦ Probabilité 1, même si on peut imaginer le contraire.
+| 9 ¦ Une réunion dénombrable d'événements de probabilité 0 a pour probabilité… ¦ ? 0 / Ça dépend ¦ C'est la sous-additivité : $0+0+\ldots=0$.
+~ Géométrique ¦ geomp
+| 0.2,0 ¦ On lance un dé truqué qui gagne une fois sur cinq. Les barres : à quel essai arrive le **premier** succès ?
+| 0.2,0 ¦ Imagine déjà des échecs. ¦ ! 1,Échecs,0,6,1,>,4 ¦ La suite a exactement la même forme : le dé n'a **pas de mémoire**.
+| 0.2,0 ¦ $p=\frac15$. En moyenne, il faut combien d'essais ? ¦ ? 5 / 2,5 / 10 ¦ $E(X)=\frac1p$.
+| 0.2,0 ¦ $P(X=3)=\ldots$ ¦ ? $q^2p$ / $qp^2$ ¦ Deux échecs, puis un succès.
+~ Poisson ¦ poissb
+| 6,3 ¦ Un standard reçoit 3 appels par heure en moyenne. On découpe l'heure en petits morceaux : dans chacun, un appel est rare.
+| 6,3 ¦ Découpe plus fin. ¦ ! 0,Morceaux,6,300,6,>,200 ¦ Les barres se posent sur les points : la loi binomiale devient la **loi de Poisson**.
+| 200,3 ¦ La probabilité de n'avoir aucun appel : ¦ ? $\text e^{-3}\approx0{,}05$ / $\frac13$ ¦ $\text e^{-\lambda}\frac{\lambda^0}{0!}$.
+| 200,3 ¦ Sa particularité : espérance et variance sont… ¦ ? Égales à $\lambda$ / Nulles ¦ Facile à retenir.
+~ Coalitions ¦ paqvar
+| 0 ¦ Cinq variables indépendantes. On fabrique un nombre avec les deux premières, un autre avec les trois dernières.
+| 0 ¦ Fais chevaucher les paquets. ¦ ! 0,Chevauchement,0,1,1,>,1 ¦ Une variable sert aux deux : l'indépendance n'est plus garantie.
+| 0 ¦ $X_1+X_2$ et $X_3X_4$ sont… ¦ ? Indépendantes / Dépendantes ¦ Aucune variable en commun.
+| 1 ¦ $X_1+X_2$ et $X_2X_3$ : ¦ ? On ne peut pas conclure / Indépendantes ¦ $X_2$ est dans les deux.
+* Limite ¦ On part de la binomiale, et on fait tendre $n$ vers l'infini avec $k$ fixé. ¦ Avec $k$ fixé, $\binom nk\sim\frac{n^k}{k!}$. On regroupe pour voir $np_n$. ¦ $np_n\to\lambda$, et $n\ln(1-p_n)\to-\lambda$. On lit la loi de Poisson.
+= Espace probabilisé ¦ Une liste d'événements, et une probabilité qui sait additionner une infinité de morceaux. ¦ $\mathcal A$ :: les événements autorisés ¦ $\sigma$-additive :: additionne une infinité dénombrable de cas séparés ¦ ex: $\frac12+\frac14+\frac18+\ldots=1$ pour le premier pile. ¦ !: Probabilité 0 ne veut pas dire impossible.
 @cours
 ## Cadre
 :prop Dénombrable ¦ $\mathbb N,\mathbb Z,\mathbb Q$, produit fini, réunion dénombrable de dénombrables. Pas $\mathbb R$, ni $\{0,1\}^{\mathbb N}$.

@@ -1,5 +1,48 @@
 @intro
 $x^n$ sur $[0;1]$ : chaque fonction est continue, chaque point a une limite, et pourtant la limite est cassée en $1$. Cauchy lui-même s'est trompé là-dessus. Le remède : ne pas regarder point par point, mais **tout le monde à la fois**.
+@zero
+~ Définition ¦ xpuis
+| 4,1 ¦ $x^n$ sur $[0\,;1]$. Pour chaque $x<1$, ça tend vers 0. C'est la **convergence simple** : point par point.
+| 4,0.9 ¦ On s'arrête à 0,9. Augmente $n$. ¦ ! 0,n,1,40,1,>,30 ¦ L'écart maximal fond. Toute la courbe s'écrase d'un coup : c'est la **convergence uniforme**.
+| 30,1 ¦ Et si on va jusqu'à 1 ? ¦ ? L'écart maximal reste à 1 / L'écart fond aussi ¦ Près de 1, il y a toujours un point en retard. Pas uniforme.
+| 30,0.9 ¦ Le nombre à regarder est donc… ¦ ? $\sup_x|f_n(x)-f(x)|$ / $|f_n(1)-f(1)|$ ¦ Le pire écart sur tout l'intervalle.
+~ Pratique ¦ ecartsup
+| 1 ¦ $f_n(x)=nx\,\text e^{-nx}$. Pour chaque $x$ fixé, ça tend vers 0. Est-ce uniforme ?
+| 1 ¦ Augmente $n$. ¦ ! 0,n,1,20,1,>,15 ¦ La bosse se serre vers 0, mais garde la même hauteur. Ce n'est **pas uniforme**.
+| 4 ¦ Où est le sommet ? On dérive : ¦ ? $x=\frac1n$ / $x=n$ ¦ $f_n(\frac1n)=\frac1{\text e}$, qui ne bouge pas.
+| 4 ¦ Pour prouver que ce n'est pas uniforme, il suffit de… ¦ ? Trouver des $x_n$ où l'écart ne tend pas vers 0 / Trouver un $x$ fixé ¦ Ici $x_n=\frac1n$.
+~ Continuité ¦ xpuis
+| 3,1 ¦ Chaque $x^n$ est continue. Mais la limite vaut 0 avant 1, et 1 en 1 : elle saute.
+| 3,1 ¦ Regarde le saut se former. ¦ ! 0,n,1,60,1,>,50 ¦ La limite n'est pas continue. La convergence ne pouvait donc pas être uniforme.
+| 50,0.9 ¦ La règle : limite **uniforme** de fonctions continues… ¦ ? Continue / Dérivable ¦ Pour la dérivée, il faut une autre condition.
+| 50,0.9 ¦ Faut-il l'uniforme sur tout l'intervalle ? ¦ ? Non : sur chaque segment, ça suffit / Oui ¦ La continuité se regarde près d'un point.
+~ Intégration sur un segment ¦ triangn
+| 2,0 ¦ Un triangle de plus en plus pointu. Sa hauteur monte, sa base rétrécit : son aire vaut toujours 1.
+| 2,0 ¦ Augmente $n$. ¦ ! 0,n,2,8,1,>,8 ¦ En chaque point, la limite est 0. Mais l'aire reste 1 ! On ne peut pas échanger limite et intégrale.
+| 6,1 ¦ Si la hauteur était de 1, l'aire tendrait vers… ¦ ? 0 / 1 ¦ Elle vaut $\frac1n$.
+| 6,1 ¦ La convergence **uniforme** sur un segment suffit pour écrire… ¦ ? $\int f_n\to\int f$ / $f_n'\to f'$ ¦ L'écart d'aire est plus petit que largeur × pire écart.
+~ Dérivation ¦ ridesn
+| 1 ¦ $\frac{\sin(n^2x)}n$. En orange, sa tangente en 0.
+| 1 ¦ Augmente $n$. ¦ ! 0,n,1,6,1,>,6 ¦ La courbe s'aplatit vers 0, mais ses pentes explosent. Une petite ride peut être très raide.
+| 5 ¦ Donc pour dériver la limite, c'est la suite… qui doit converger uniformément. ¦ ? des dérivées / des fonctions ¦ C'est la condition du théorème.
+| 2 ¦ On demande : $f_n\to f$ simplement, et $f_n'\to g$ uniformément sur tout segment. Alors… ¦ ? $f'=g$ / $f=g$ ¦ Et $f$ est $C^1$.
+~ Convergence normale ¦ normalec
+| 1 ¦ $\sum\frac{\cos(kx)}{k^2}$. En bleu la somme de quelques termes, en orange la limite, et une marge d'erreur autour.
+| 1 ¦ Ajoute des termes. ¦ ! 0,Termes,1,12,1,>,10 ¦ La marge est la même pour **tous** les $x$, et elle fond. C'est uniforme.
+| 4 ¦ D'où vient la marge ? De $\left|\frac{\cos(kx)}{k^2}\right|\leq\ldots$ ¦ ? $\frac1{k^2}$ / $\frac1k$ ¦ Un nombre sans $x$, et $\sum\frac1{k^2}$ converge.
+| 4 ¦ C'est la convergence **normale** : une série de nombres qui converge, au-dessus de tout. Elle donne… ¦ ? L'uniforme et l'absolue / Seulement la simple ¦ Le réflexe pour toute série de fonctions.
+~ Double limite ¦ normalec
+| 2 ¦ Quand $x\to0$, chaque $\frac{\cos(kx)}{k^2}$ tend vers $\frac1{k^2}$. Et la somme entière ?
+| 2 ¦ Ajoute des termes, regarde en 0. ¦ ! 0,Termes,1,12,1,>,10 ¦ Avec l'uniforme, on a le droit de passer à la limite dans la somme.
+| 8 ¦ La limite en 0 de la somme vaut donc… ¦ ? $\sum\frac1{k^2}=\frac{\pi^2}6$ / 0 ¦ On échange $\lim$ et $\sum$.
+| 8 ¦ La condition à vérifier : ¦ ? Convergence uniforme près du point / Convergence simple ¦ Le point peut aussi être l'infini.
+~ Weierstrass ¦ bernst
+| 2 ¦ Une courbe avec un coin, en orange. Un polynôme, lui, est toujours lisse. Peut-il lui ressembler ?
+| 2 ¦ Monte le degré. ¦ ! 0,Degré,2,60,2,>,50 ¦ Il s'approche partout à la fois, aussi près qu'on veut.
+| 20 ¦ C'est vrai pour toute fonction… ¦ ? Continue sur un segment / Continue sur $\mathbb R$ ¦ Sur $\mathbb R$, un polynôme non constant part à l'infini : impossible de suivre un sinus.
+| 20 ¦ À quoi ça sert ? À prouver une propriété… ¦ ? Pour les polynômes, puis à la limite pour toutes / Seulement pour les polynômes ¦ Une méthode classique d'écrit.
+* Démonstration ¦ On veut $f(x)$ proche de $f(a)$. On passe par $f_n$, en trois petits sauts. ¦ De $f(x)$ à $f_n(x)$, puis à $f_n(a)$, puis à $f(a)$. ¦ On choisit d'abord $n$ (convergence uniforme), ensuite seulement on approche $x$ de $a$.
+= Définition ¦ Simple : chaque point finit par arriver. Uniforme : tous arrivent ensemble. ¦ $\sup_x$ :: le pire point ¦ $\to0$ :: même le pire point finit par être bon ¦ ex: $x^n$ sur $[0\,;0{,}9]$ est uniforme : le pire écart est $0{,}9^n$. ¦ !: Uniforme donne simple. L'inverse est faux.
 @cours
 ## Deux convergences
 :def Définition ¦ **Simple** : $f_n(x)\to f(x)$ pour chaque $x$. **Uniforme** : $\sup_x|f_n(x)-f(x)|\to0$.

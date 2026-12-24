@@ -1,5 +1,32 @@
 @intro
 Peut-on échanger une limite et une intégrale ? Parfois non : une bosse peut s'enfuir à l'infini en gardant son aire. Le théorème de **convergence dominée** donne une condition simple : mettre toutes les fonctions sous un même toit d'aire finie.
+@zero
+~ Résultat ¦ domine
+| 1 ¦ Des courbes bleues qui changent avec $n$, mais restent toujours sous un plafond orange $\varphi$, d'aire finie.
+| 1 ¦ Augmente $n$. ¦ ! 0,n,1,40,1,>,30 ¦ La courbe tend vers 0, et son aire aussi. Le plafond l'empêche de s'échapper : c'est la **convergence dominée**.
+| 10 ¦ Le plafond $\varphi$ doit être intégrable, et… ¦ ? Ne pas dépendre de $n$ / Dépendre de $n$ ¦ Un seul plafond pour toutes les courbes.
+| 10 ¦ Alors on a le droit d'écrire… ¦ ? $\lim\int f_n=\int\lim f_n$ / $\lim f_n=\int f_n$ ¦ Même sur un intervalle infini.
+~ Rédiger ¦ glisseb
+| 2 ¦ Une bosse d'aire 1 qui part vers la droite. Que devient la limite en un point fixe ?
+| 2 ¦ Fais-la partir. ¦ ! 0,n,2,10,0.5,>,8 ¦ En chaque point, ça finit à 0. Mais l'aire reste 1 : elle s'est enfuie à l'infini.
+| 6 ¦ Quelle étape a échoué ? ¦ ? La domination / La limite simple ¦ Pour couvrir toutes les bosses, il faudrait un plafond de hauteur 1 sans fin : aire infinie.
+| 6 ¦ Sur ta copie, trois lignes : limite simple, régularité, puis… ¦ ? $|f_n(t)|\leq\varphi(t)$ avec $\varphi$ intégrable / « il est clair que » ¦ C'est là que sont les points.
+~ Terme à terme ¦ cumul
+| 0,3 ¦ Échanger une somme et une intégrale, c'est additionner des aires. Il faut que le total des aires soit fini.
+| 0,3 ¦ Ajoute des aires. ¦ ! 1,Termes,1,10,1,>,8 ¦ Ici le total se stabilise : on peut échanger.
+| 0,8 ¦ La condition : $\sum\int|f_n|$… ¦ ? Est finie / Est positive ¦ Attention aux valeurs absolues.
+| 0,8 ¦ Et si toutes les $f_n$ sont positives ? ¦ ? L'échange est toujours vrai / Il est interdit ¦ Le résultat peut être l'infini, des deux côtés.
+~ Continuité ¦ paramx
+| 0,0 ¦ À gauche, la courbe $\text e^{-t}\cos(xt)$ pour un réglage $x$. Son aire, positive moins négative, donne **un** point à droite.
+| 0,0 ¦ Tourne le réglage. ¦ ! 0,x,0,4,0.1,>,3 ¦ Quand $x$ bouge un peu, l'aire bouge un peu : $g$ est continue.
+| 1,0 ¦ Le plafond, valable pour tous les $x$ : ¦ ? $\text e^{-t}$ / $\cos(xt)$ ¦ $|\cos|\leq1$. Et $\text e^{-t}$ est intégrable, sans $x$.
+| 1,0 ¦ Si un seul plafond ne marche pas partout, on se place sur… ¦ ? Un segment $[a\,;b]$ de $x$ / Un seul $x$ ¦ La continuité est locale : ça suffit.
+~ Dérivation ¦ paramx
+| 0.5,1 ¦ La même fonction $g$, avec sa tangente. Comment dériver une intégrale ?
+| 0.5,1 ¦ Déplace-toi. ¦ ! 0,x,0,4,0.1,>,2 ¦ Pour avoir la pente, on dérive **sous** l'intégrale, par rapport à $x$.
+| 1,1 ¦ $\frac{\partial}{\partial x}\text e^{-t}\cos(xt)=\ldots$ ¦ ? $-t\,\text e^{-t}\sin(xt)$ / $-x\,\text e^{-t}\sin(xt)$ ¦ C'est $x$ qui varie, $t$ est fixe.
+| 1,1 ¦ Cette fois, il faut dominer… ¦ ? La dérivée partielle / Seulement $f$ ¦ Ici par $t\,\text e^{-t}$, qui est intégrable.
+= Résultat ¦ Si un même plafond d'aire finie couvre toutes les courbes, on échange limite et intégrale. ¦ $\varphi$ :: le plafond, sans $n$ ¦ intégrable :: aire totale finie ¦ ex: $\frac{\sin(nt)}n\text e^{-t}$ est sous $\text e^{-t}$ : l'intégrale tend vers 0. ¦ !: Un plafond qui contient $n$ ne vaut rien.
 @cours
 ## Convergence dominée
 :prop Résultat ¦ $f_n\to f$ simplement (continues par morceaux) et $|f_n|\leq\varphi$, $\varphi$ **intégrable et indépendante de $n$** : $\int f_n\to\int f$.

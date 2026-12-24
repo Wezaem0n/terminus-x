@@ -1,5 +1,43 @@
 @intro
 Un polynôme de degré infini : voilà une série entière. Elle se dérive et s'intègre comme un polynôme, tant qu'on reste dans son disque. Elle résout des équations différentielles, compte des arbres, et cache des suites entières dans une fonction.
+@zero
+~ Abel ¦ disquer
+| 0.7 ¦ Une série entière $\sum a_nz^n$ : un polynôme infini. À droite, la taille des termes.
+| 0.7 ¦ Rapproche-toi du centre. ¦ ! 0,Distance |z|,0.2,1.3,0.05,<,0.4 ¦ Plus on est près du centre, plus les termes fondent vite.
+| 0.8 ¦ Si les termes restent **bornés** en $z_0$, alors plus près du centre… ¦ ? Ça converge absolument / On ne sait pas ¦ C'est le lemme d'Abel.
+| 0.8 ¦ L'idée : comparer à la suite… ¦ ? $\left|\frac z{z_0}\right|^n$, géométrique / $\frac1n$ ¦ La raison est plus petite que 1.
+~ Rayon ¦ disquer
+| 0.7 ¦ Il existe une frontière : un cercle de rayon $R$.
+| 0.7 ¦ Traverse-la. ¦ ! 0,Distance |z|,0.2,1.3,0.05,>,1.2 ¦ Dedans, ça converge. Dehors, les termes ne tendent même pas vers 0.
+| 1 ¦ Pile sur le cercle ? ¦ ? Ça dépend de la série / Ça converge toujours ¦ $\sum\frac{z^n}n$ : diverge en 1, converge en −1.
+| 0.7 ¦ $\sum\frac{z^n}{n!}$ converge partout. Son rayon est… ¦ ? $+\infty$ / 1 ¦ La factorielle écrase tout.
+~ Le trouver ¦ rapport
+| 0.6 ¦ On regarde le quotient d'un terme par le précédent. S'il finit sous 1, ça converge.
+| 0.6 ¦ Augmente-le. ¦ ! 0,Quotient limite,0.5,1.4,0.05,>,1.1 ¦ Au-dessus de 1, les termes grandissent : ça diverge.
+| 0.6 ¦ $\sum2^nz^n$ : le quotient vaut $2|z|$. Donc $R=\ldots$ ¦ ? $\frac12$ / 2 ¦ $2|z|<1$ quand $|z|<\frac12$.
+| 0.6 ¦ $\sum n\,2^nz^n$ ? ¦ ? Même rayon $\frac12$ / Un rayon plus petit ¦ Multiplier par $n$ ne change pas le rayon.
+~ Résultat ¦ taylor
+| 4,1 ¦ $\frac1{1-x}=1+x+x^2+\ldots$. À l'intérieur du rayon, la somme se manipule comme un polynôme.
+| 4,1 ¦ Ajoute des termes. ¦ ! 1,Degré,1,9,1,>,7 ¦ Ça colle entre −1 et 1. Dehors, aucun espoir.
+| 4,5 ¦ On dérive terme à terme : $\frac1{(1-x)^2}=\ldots$ ¦ ? $1+2x+3x^2+\ldots$ / $1+x^2+x^4+\ldots$ ¦ Même rayon.
+| 4,5 ¦ Deux séries donnent la même fonction près de 0. Leurs coefficients sont… ¦ ? Égaux / Parfois différents ¦ $a_n=\frac{f^{(n)}(0)}{n!}$ : c'est l'**unicité**, très utile.
+~ Abel radial ¦ cumul
+| 3,3 ¦ $1-\frac12+\frac13-\ldots$ : on est **sur** le bord du disque de $\ln(1+x)$, en $x=1$.
+| 3,3 ¦ Ajoute des termes. ¦ ! 1,Termes,1,14,1,>,12 ¦ Les sauts se resserrent : la série converge.
+| 3,12 ¦ Abel dit : si ça converge au bord, la somme est continue jusqu'au bord. Le total vaut donc… ¦ ? $\ln2$ / $1$ ¦ C'est $\ln(1+x)$ quand $x\to1$.
+| 3,12 ¦ Et pour $\sum x^n$ en 1 ? ¦ ? Le théorème ne s'applique pas / La somme vaut $\frac12$ ¦ La série diverge en 1.
+~ Usuels ¦ taylor
+| 3,1 ¦ $\ln(1+x)=x-\frac{x^2}2+\frac{x^3}3-\ldots$
+| 3,1 ¦ Ajoute des termes. ¦ ! 1,Degré,1,9,1,>,7 ¦ Après 1, ça s'échappe : le rayon est 1.
+| 3,5 ¦ $\text e^x$, $\cos$ et $\sin$ ont pour rayon… ¦ ? $+\infty$ / 1 ¦ Une factorielle au dénominateur.
+| 3,5 ¦ $\arctan x$ s'obtient en intégrant… ¦ ? $\frac1{1+x^2}=1-x^2+x^4-\ldots$ / $\frac1{1-x}$ ¦ Donc $x-\frac{x^3}3+\frac{x^5}5-\ldots$
+~ Méthode ¦ tabl
+| 18,1 ¦ On cherche la fonction telle que $y'=y$ et $y(0)=1$, sous forme de série.
+| 18,1 ¦ Déroule. ¦ ! 1,Ligne,1,5,1,>,5 ¦ On identifie les coefficients : on trouve l'exponentielle.
+| 18,5 ¦ Pourquoi a-t-on le droit d'identifier ? ¦ ? Unicité des coefficients / Par chance ¦ Deux séries égales ont les mêmes coefficients.
+| 18,5 ¦ À la fin, il reste à… ¦ ? Calculer le rayon / Dériver encore ¦ Sans rayon non nul, la série ne définit rien.
+* Démonstration ¦ On compare à une suite géométrique, la seule série qu'on sait toujours sommer. ¦ Les termes en $z_0$ sont bornés par $M$. On fait apparaître $\left|\frac z{z_0}\right|<1$.
+= Rayon ¦ La distance au centre jusqu'où la série marche. ¦ $(a_nr^n)$ bornée :: les termes n'explosent pas ¦ $\sup$ :: le plus loin possible ¦ ex: $\sum\frac{z^n}{3^n}$ : $R=3$. ¦ !: Sur le cercle $|z|=R$, tout peut arriver.
 @cours
 ## Rayon
 :prop Abel ¦ Si $(a_nz_0^n)$ est bornée, $\sum a_nz^n$ converge absolument pour $|z|<|z_0|$.
