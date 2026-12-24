@@ -1,5 +1,37 @@
 @intro
 Assis dans le train, tu ne bouges pas. Vu du quai, tu files à $300$ km/h. Vu du Soleil, à $107\,000$. Avant de demander « pourquoi ça bouge ? », il faut dire : par rapport à **qui**, et avec quelles coordonnées.
+@zero
+~ Référentiel ¦ wagon
+| 1,0 ¦ Dans un train qui roule, tu lâches une balle. Pour toi, elle tombe tout droit.
+| 1,1 ¦ Quelqu'un sur le quai filme la même balle. Il voit… ¦ ? Une parabole / Une droite verticale ¦ Pendant la chute, la balle avançait avec le train.
+| 1,1 ¦ Qui a raison ? ¦ ? Les deux / Celui du quai / Celui du train ¦ Un mouvement n'existe que **par rapport à** quelque chose. Donc on commence toujours par dire : « dans le référentiel… »
+~ Cartésiennes ¦ lancer2
+| 0,0 ¦ Une balle lancée. On suit son ombre au sol et son ombre sur un mur.
+| 0,0 ¦ Avance dans le temps. ¦ ! 0,Temps,0,1,0.05,>,0.5 ¦ L'ombre au sol avance régulièrement, l'ombre du mur monte et redescend. Deux mouvements simples.
+| 0.5,0 ¦ Les flèches $\vec u_x$, $\vec u_y$ sont… ¦ ? Fixes / Accrochées au point ¦ Donc on dérive simplement chaque coordonnée : $\vec v=\dot x\vec u_x+\dot y\vec u_y$.
+~ Cylindriques ¦ basecyl
+| 0.5,0 ¦ Un point qui tourne en s'éloignant. On lui accroche deux flèches : $\vec u_r$ vers l'extérieur, $\vec u_\theta$ dans le sens de la rotation.
+| 0.5,0 ¦ Fais-le avancer. ¦ ! 0,Angle,0.2,2.4,0.1,>,2 ¦ Les flèches **tournent avec lui**. C'est là toute la difficulté.
+| 0.5,1 ¦ Sa vitesse a deux morceaux : s'éloigner ($\dot r$) et tourner. Tourner d'un angle $d\theta$ à la distance $r$, c'est avancer de… ¦ ? $r\,d\theta$ / $d\theta$ / $\dot r$ ¦ Donc $\vec v=\dot r\vec u_r+r\dot\theta\vec u_\theta$.
+| 0.5,2 ¦ Et dans l'accélération, le terme à ne jamais oublier : $-r\dot\theta^2$. Il pointe… ¦ ? Vers le centre / Vers l'extérieur ¦ Même à vitesse constante, tourner demande d'accélérer vers le centre.
+~ Circulaire ¦ piste
+| 1 ¦ Un vélo sur une piste ronde. Sa vitesse est toujours tangente à la piste : $v=R\omega$.
+| 2 ¦ Et son accélération, s'il roule à vitesse constante ? ¦ ? Vers le centre / Nulle / Vers l'avant ¦ Sa **direction** change sans arrêt. Valeur : $R\omega^2=\frac{v^2}R$.
+| 2 ¦ S'il freine en plus, il y a un deuxième morceau, le long de la piste : $R\dot\omega$. Deux fois plus vite sur la même piste : l'accélération vers le centre est… ¦ ? × 4 / × 2 ¦ À cause du carré.
+~ Accélération constante ¦ rectil
+| 2,0 ¦ Une voiture qui accélère de 2 m/s² : chaque seconde, 2 m/s de plus. Les écarts entre les positions grandissent.
+| 2,0 ¦ On lit $v=at+v_0$ et $x=\frac12at^2+v_0t$. Après 5 s, départ arrêté, elle a parcouru… ¦ ? 25 m / 10 m / 50 m ¦ $\frac12\times2\times25$.
+| -2,8 ¦ Un freinage. Sans parler du temps : $v^2-v_0^2=2a\Delta x$. Si on roule deux fois plus vite, la distance de freinage est… ¦ ? × 4 / × 2 ¦ Voilà pourquoi 130 est bien plus dangereux que 90.
+~ Frenet ¦ virage2
+| 10,0,16 ¦ Un virage. L'accélération pointe vers l'intérieur : $\frac{v^2}R$.
+| 10,0,16 ¦ Accélère en plus dans le virage. ¦ ! 1,Gain de vitesse,0,4,0.5,>,3 ¦ Un morceau vers l'avant s'ajoute : $\dot v\,\vec t$. Il change la **valeur** de la vitesse. L'autre change sa direction.
+| 10,0,16 ¦ $R$ est le rayon du cercle qui épouse la courbe à cet endroit. En ligne droite, $R$ est… ¦ ? Infini / Nul ¦ Donc $\frac{v^2}R=0$ : pas d'accélération sur le côté.
+~ Choisir ¦ basecyl
+| 1,0 ¦ Le premier choix d'un exercice : les bonnes coordonnées. Quelque chose tourne autour d'un point ? Cylindriques.
+| 1,0 ¦ Un pendule au bout d'un fil : ¦ ? Cylindriques / Cartésiennes ¦ La distance au point d'attache est constante : $\dot r=0$, tout se simplifie.
+| 1,0 ¦ Une balle dans le champ de pesanteur : ¦ ? Cartésiennes / Cylindriques ¦ La force a une direction fixe : autant avoir des axes fixes.
+* Vitesse ¦ On dérive $r\vec u_r$, en se rappelant que $\vec u_r$ bouge. ¦ Quand $\theta$ augmente, le bout de $\vec u_r$ avance dans la direction de $\vec u_\theta$. ¦ Dérivée d'un produit : $\dot r\vec u_r+r\dot{\vec u_r}$, et on remplace.
+= Cylindriques ¦ On repère un point par sa distance à un axe et son angle. ¦ $r$ :: la distance à l'axe ¦ $\dot\theta$ :: la vitesse de rotation ¦ $\vec u_r,\vec u_\theta$ :: les flèches qui tournent avec le point ¦ $r\dot\theta$ :: la vitesse due à la rotation ¦ $-r\dot\theta^2$ :: l'accélération vers le centre ¦ ex: Cercle à vitesse constante : $\vec a=-r\dot\theta^2\vec u_r$. ¦ !: $\vec u_r$ n'est pas constante : on la dérive aussi.
 @cours
 ## Repérage
 :def Référentiel ¦ Un solide de référence et une horloge. Position, vitesse et trajectoire en dépendent.

@@ -1,5 +1,40 @@
 @intro
 Trois phrases écrites en 1687 envoient encore des sondes vers Jupiter. La recette ne change jamais : un système, un référentiel, des forces, $\vec F=m\vec a$. Ce qui change, c'est ton habileté à **projeter** et à négliger.
+@zero
+~ Quantité de mouvement ¦ patins
+| 1,1 ¦ Deux patineurs arrêtés se repoussent. Ils partent chacun de leur côté.
+| 1,1 ¦ Avant, tout était immobile : la quantité de mouvement totale $\sum m\vec v$ valait 0. Après ? ¦ ? Toujours 0 / Le double de chacune ¦ $m\vec v$ d'un côté compense $m\vec v$ de l'autre.
+| 1,2 ¦ L'un est deux fois plus lourd. Il part… ¦ ? Deux fois moins vite / Aussi vite / Deux fois plus vite ¦ Même $mv$ des deux côtés.
+| 1,2 ¦ Pour tout un système, on additionne : $\vec p=M\vec v_G$. Comme si toute la masse était au centre.
+~ Newton ¦ palet
+| 0 ¦ Sans aucune force, un palet continue tout droit, à vitesse constante. C'est vrai dans certains référentiels seulement : on les appelle **galiléens**.
+| 0.5 ¦ Une force change la quantité de mouvement : $\frac{d\vec p}{dt}=\sum\vec F_{ext}$. Si la masse est constante, c'est… ¦ ? $m\vec a=\sum\vec F$ / $m\vec v=\sum\vec F$ ¦ Une force ne donne pas une vitesse, elle **change** la vitesse.
+| 0.5 ¦ Un camion percute un moucheron. Qui subit la plus grande force ? ¦ ? Les deux, exactement la même / Le moucheron / Le camion ¦ $\vec F_{1\to2}=-\vec F_{2\to1}$. Mais la même force ne fait pas le même effet sur une petite masse.
+~ Linéaire ¦ vlim
+| 0,0 ¦ Une bille lâchée dans l'huile. Au départ, seul le poids agit.
+| 0,0 ¦ Avance dans le temps. ¦ ! 0,Temps (en τ),0,5,0.1,>,4 ¦ Plus elle va vite, plus le liquide freine. À la fin, les deux forces se compensent : vitesse constante.
+| 4,0 ¦ À ce moment, $mg=\alpha v_{lim}$. Donc $v_{lim}=\ldots$ ¦ ? $\frac{mg}\alpha$ / $\frac\alpha{mg}$ ¦ On la trouve sans résoudre aucune équation.
+| 1,0 ¦ $\tau=\frac m\alpha$ est la durée qu'il faut pour y arriver. Une bille plus lourde (même taille) met… ¦ ? Plus longtemps / Moins longtemps ¦ Et elle tombe plus vite à la fin.
+~ Quadratique ¦ vlim
+| 0,1 ¦ Dans l'air, pour un parachutiste, le frottement grandit comme $v^2$.
+| 0.55,1 ¦ À la moitié de la vitesse limite, le frottement ne vaut encore que… du poids. ¦ ? Le quart / La moitié ¦ $\left(\frac12\right)^2$.
+| 3,1 ¦ $kv_{lim}^2=mg$, donc $v_{lim}=\sqrt{\frac{mg}k}$. En ouvrant le parachute, $k$ est multiplié par 100 : la vitesse limite est divisée par… ¦ ? 10 / 100 ¦ De 200 km/h à 20 km/h.
+| 3,1 ¦ L'équation $m\frac{dv}{dt}=mg-kv^2$ n'est pas linéaire. On met tous les $v$ d'un côté et le temps de l'autre : c'est la **séparation des variables**.
+~ Adimensionner ¦ adim
+| 0 ¦ Trois billes différentes, trois courbes. Faut-il résoudre trois fois ?
+| 0 ¦ Mesure chaque vitesse en « fraction de sa vitesse limite », et chaque temps en « nombre de $\tau$ ». ¦ ! 0,Changer d'unités,0,1,0.1,>,1 ¦ Les trois courbes n'en font plus qu'une !
+| 1 ¦ On pose $u=\frac v{v_{lim}}$ et $s=\frac t\tau$. L'équation devient $\frac{du}{ds}=1-u$. Combien de paramètres reste-t-il ? ¦ ? Aucun / Deux ¦ On la résout une fois pour toutes. $u$ et $s$ n'ont pas d'unité.
+~ Équation ¦ pendu
+| 35,0 ¦ Un pendule. Deux forces : le poids vers le bas, la tension le long du fil.
+| 35,1 ¦ Le long du mouvement, seul un morceau du poids agit : $mg\sin\theta$. Il ramène vers le bas. Relâche le pendule. ¦ ! 0,Angle,0,60,5,<,5 ¦ Plus l'angle est petit, plus la force de rappel est faible.
+| 35,1 ¦ On obtient $\ddot\theta+\frac g\ell\sin\theta=0$. Pour de petits angles, $\sin\theta\approx\ldots$ ¦ ? $\theta$ / $1$ / $\cos\theta$ ¦ Et on retrouve l'oscillateur harmonique, $\omega_0=\sqrt{\frac g\ell}$.
+| 35,1 ¦ La masse a disparu. Un pendule deux fois plus lourd bat donc… ¦ ? Au même rythme / Deux fois plus lentement ¦ Seule la longueur compte. Un pendule de 1 m : 2 secondes.
+~ Trouver une force de liaison ¦ loopi
+| 3 ¦ Une bille descend et fait un looping. En haut, la piste la pousse encore vers le bas (en bleu).
+| 3 ¦ Pars de moins haut. ¦ ! 0,Hauteur (en rayons),2.1,3.5,0.1,<,2.4 ¦ En dessous de 2,5 rayons, $N$ deviendrait négative : la piste devrait **tirer** la bille. Impossible, donc elle décolle.
+| 2.8 ¦ La méthode : on projette la loi de Newton sur la direction de la force cherchée. Ici, vers le centre : $m\frac{v^2}R=\ldots$ ¦ ? $N+mg$ / $N-mg$ ¦ En haut, les deux pointent vers le centre.
+| 2.8 ¦ Puis on impose la condition : contact, $N>0$. Et pour un fil : ¦ ? T > 0 / T < 0 ¦ Un fil ne sait que tirer.
+* Démonstration ¦ On projette sur la direction du mouvement : la tension disparaît. ¦ $r=\ell$ est constant, donc les termes en $\dot r$ sont nuls. ¦ La tension est le long du fil. Le poids a pour composante $-mg\sin\theta$ sur $\vec u_\theta$. On simplifie par $m\ell$.
 @cours
 ## Les lois
 :def Quantité de mouvement ¦ $\vec p=m\vec v$, pour un système $\vec p=M\vec v_G$.

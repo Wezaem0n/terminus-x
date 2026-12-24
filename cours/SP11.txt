@@ -1,5 +1,30 @@
 @intro
 Une patineuse ramène les bras et tourne trois fois plus vite, sans que personne ne la pousse. Un chat lâché sur le dos retombe sur ses pattes. Une grandeur se conserve en cachette : le **moment cinétique**.
+@zero
+~ Moment cinétique ¦ filr
+| 1.5,0.6 ¦ Une balle qui tourne au bout d'un fil. Son **moment cinétique** mesure « combien ça tourne » : distance × masse × vitesse.
+| 1.5,0.6 ¦ Tire sur le fil. ¦ ! 0,Rayon,0.6,2,0.1,<,0.8 ¦ Elle va plus vite ! $r\times v$ garde toujours la même valeur.
+| 1,0.6 ¦ Sur un cercle, $v=r\dot\theta$, donc $L=mr^2\dot\theta$. Une patineuse replie ses bras : elle… ¦ ? Tourne plus vite / Ralentit ¦ $r$ diminue, $\dot\theta$ augmente.
+| 1,0.6 ¦ En vecteurs : $\vec L_O=\overrightarrow{OM}\wedge m\vec v$. Si la vitesse pointe droit vers $O$, $\vec L_O=\ldots$ ¦ ? $\vec0$ / Maximal ¦ On va vers $O$, on ne tourne pas autour.
+~ Moment d'une force ¦ leviert
+| 25,20,90 ¦ Une clé et un écrou. On pousse avec 20 N, à 25 cm de l'axe.
+| 25,20,90 ¦ Rapproche ta main de l'écrou. ¦ ! 0,Distance (cm),5,30,1,<,8 ¦ Beaucoup moins efficace. C'est pour ça que les poignées de porte sont loin des gonds.
+| 25,20,40 ¦ Si on pousse de travers, seul compte le **bras de levier** : la distance entre l'axe et… ¦ ? La droite de la force / Le point où on pousse ¦ En pointillé, on prolonge la force.
+| 25,20,0 ¦ Une force dirigée vers l'axe a un moment… ¦ ? Nul / Maximal ¦ Bras de levier zéro. On tire sur la porte dans le sens des gonds : rien.
+~ TMC ¦ leviert
+| 20,20,90 ¦ Une force change la vitesse. Un **moment** change la rotation : $\frac{d\vec L_O}{dt}=\sum\vec{\mathcal M}_O$. C'est la même loi, version rotation.
+| 20,20,90 ¦ À gauche, on dérive le moment cinétique. À droite, on additionne les moments des forces. Si la somme des moments est nulle… ¦ ? La rotation ne change pas / Tout s'arrête ¦ Ce n'est pas « pas de rotation ».
+| 20,20,90 ¦ Le point $O$ doit être… ¦ ? Fixe dans un référentiel galiléen / Le centre de la Terre ¦ À écrire avant d'appliquer le théorème.
+~ Conservation ¦ kepler
+| 0 ¦ Une planète. La force du Soleil pointe toujours **vers** le Soleil. Son moment par rapport au Soleil est donc… ¦ ? Nul / Constant et non nul ¦ Le bras de levier est nul.
+| 1 ¦ Le moment cinétique est constant. Conséquence visible : les surfaces balayées en un mois sont égales.
+| 1 ¦ Quand la planète est plus près du Soleil, elle va donc… ¦ ? Plus vite / Moins vite ¦ Comme la patineuse.
+~ Quand l'utiliser ¦ pendu
+| 35,0 ¦ Un pendule. On cherche son équation, et la tension du fil nous gêne : on ne la connaît pas.
+| 35,0 ¦ Par rapport au point d'attache, le moment de la tension est… ¦ ? Nul / Égal à celui du poids ¦ Elle passe par ce point. Elle disparaît du calcul.
+| 35,1 ¦ Il reste le poids : $m\ell^2\ddot\theta=-mg\ell\sin\theta$. Une ligne !
+| 35,1 ¦ Le réflexe : une force **inconnue** passe toujours par un point fixe ? On prend les moments… ¦ ? Par rapport à ce point / Par rapport au sol ¦ Fil, pivot, force centrale : ça marche à chaque fois.
+* Démonstration ¦ On dérive le produit $\overrightarrow{OM}\wedge m\vec v$. ¦ Deux morceaux, comme pour un produit ordinaire. La dérivée de $\overrightarrow{OM}$ est $\vec v$, car $O$ est fixe. ¦ $\vec v\wedge\vec v=\vec0$. Et $m\vec a$ est la somme des forces : on reconnaît la somme des moments.
 @cours
 ## Définitions
 :def Moment cinétique ¦ $\vec L_O=\overrightarrow{OM}\wedge m\vec v$. Par rapport à un axe $\Delta$ : $L_\Delta=\vec L_O\cdot\vec u_\Delta$. Cercle : $mr^2\dot\theta$.

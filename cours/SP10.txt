@@ -1,5 +1,24 @@
 @intro
 Le même principe fait tourner les protons au CERN, dessinait les images des vieilles télés et sépare les isotopes de l'uranium. Un champ électrique accélère, un champ magnétique courbe. Jamais l'inverse.
+@zero
+~ Résultat ¦ tourq
+| 1,1,0.8 ¦ Des points : un champ $\vec B$ qui sort de l'écran. Une charge positive avance (en orange). La force magnétique (en bleu) est… à la vitesse. ¦ ? Perpendiculaire / Parallèle ¦ C'est le produit vectoriel $q\vec v\wedge\vec B$.
+| 1,1,0.8 ¦ Si la charge est arrêtée, la force magnétique est… ¦ ? Nulle / Maximale ¦ $v=0$. La force électrique $q\vec E$, elle, agit même à l'arrêt.
+| 1,1,0.8 ¦ Et le poids de l'électron ? Dix milliards de fois plus petit que la force électrique ordinaire. On le néglige, en le disant.
+~ Puissance ¦ tourq
+| 1,1,0 ¦ Suis la charge. ¦ ! 2,Temps,0,6,0.2,>,5 ¦ Elle tourne, mais la flèche orange garde toujours la même longueur.
+| 1,1,2 ¦ La force magnétique est perpendiculaire au mouvement, donc son travail est… ¦ ? Nul / Positif / Négatif ¦ Elle dévie, mais n'accélère jamais.
+| 1,1,2 ¦ Pour gagner de la vitesse, il faut donc un champ… ¦ ? Électrique / Magnétique ¦ $\mathcal P=q\vec E\cdot\vec v$, et c'est tout.
+~ Résultat#2 ¦ deviee
+| -1,200 ¦ Un électron entre entre deux plaques. La force est constante, comme le poids pour une balle. Trajectoire : ¦ ? Une parabole / Un cercle / Une droite ¦ $\vec a=\frac{q\vec E}m$, constante.
+| -1,200 ¦ Augmente la tension. ¦ ! 1,Tension (V),0,400,20,>,340 ¦ Il est plus dévié. C'est ainsi que marchaient les vieux écrans.
+| -1,200 ¦ Pour l'accélérer tout droit sous une tension $U$ : $\frac12mv^2=|q|U$. Avec $4U$, la vitesse est… ¦ ? × 2 / × 4 ¦ C'est l'énergie qui est × 4.
+~ Trajectoire circulaire ¦ tourq
+| 1,1,1 ¦ La force pousse toujours vers le côté, avec la même valeur : la charge tourne en rond.
+| 1,1,1 ¦ Renforce le champ. ¦ ! 1,Champ B,0.6,2.5,0.1,>,2 ¦ Le cercle se resserre : $R=\frac{mv}{|q|B}$.
+| 1.6,1,1 ¦ Si la charge va plus vite, le cercle est plus grand. Et la durée d'un tour ? ¦ ? La même / Plus longue / Plus courte ¦ Plus de chemin, mais plus vite : ça se compense exactement. $T=\frac{2\pi m}{|q|B}$.
+| 1.6,1,1 ¦ C'est ce qui fait marcher le **cyclotron** : on donne un coup électrique à chaque demi-tour, toujours au même rythme. La charge décrit alors… ¦ ? Une spirale / Un cercle ¦ Elle va de plus en plus vite, donc $R$ grandit.
+* Rayon ¦ On écrit la loi de Newton vers le centre du cercle. ¦ La force ne travaille pas : l'énergie cinétique, donc la vitesse, ne change pas. ¦ Accélération vers le centre $\frac{v^2}R$, force $|q|vB$. On isole $R$.
 @cours
 ## Force de Lorentz
 :prop Résultat ¦ $\vec F=q(\vec E+\vec v\wedge\vec B)$. Poids négligeable : pour un électron dans $1$ V/m, rapport $\sim10^{10}$.

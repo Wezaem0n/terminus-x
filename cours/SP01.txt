@@ -1,5 +1,43 @@
 @intro
 Un poisson voit le monde entier dans un disque au-dessus de sa tête. Une vidéo traverse l'Atlantique dans un fil de verre plus fin qu'un cheveu. Même loi, trois siècles et demi d'âge : Snell-Descartes.
+@zero
+~ Indice ¦ refrac
+| 40,1,1 ¦ Un rayon dans l'air. Il va tout droit, à 300 000 km par seconde.
+| 40,1,1 ¦ Remplis le bas avec une matière de plus en plus dense. ¦ ! 2,Indice du bas,1,2.4,0.1,>,1.5 ¦ Le rayon tourne. L'indice $n$ dit combien de fois la lumière est **ralentie** : $v=\frac cn$.
+| 40,1,1.5 ¦ Dans du verre ($n=1{,}5$), la lumière va à… ¦ ? 200 000 km/s / 450 000 km/s / 300 000 km/s ¦ $300\,000\div1{,}5$.
+| 40,1,1.5 ¦ Elle ralentit, donc les vagues se tassent : $\lambda=\frac{\lambda_0}n$. Et la fréquence, donc la couleur ? ¦ ? Ne change pas / Diminue aussi ¦ Autant de vagues arrivent et repartent chaque seconde.
+~ Snell-Descartes ¦ refrac
+| 40,1,1.5 ¦ Les angles se mesurent avec la **normale**, le trait pointillé. Pas avec la surface !
+| 40,1,1.5 ¦ Couche le rayon. ¦ ! 0,Angle i,0,85,5,>,75 ¦ $r$ grandit aussi, mais reste plus petit que $i$.
+| 40,1,1.5 ¦ $n_1\sin i_1=n_2\sin i_2$. Du plus petit indice vers le plus grand, le rayon… la normale. ¦ ? Se rapproche de / S'éloigne de ¦ Et dans l'autre sens, il s'en éloigne.
+| 0,1,1.5 ¦ Et tout droit, à $i=0$ ? ¦ ? Il n'est pas dévié / Il revient ¦ $\sin0=0$ des deux côtés.
+~ Réflexion totale ¦ refrac
+| 25,1.5,1 ¦ On sort du verre vers l'air. Le rayon s'éloigne de la normale.
+| 25,1.5,1 ¦ Penche-le petit à petit. ¦ ! 0,Angle i,20,70,1,>,43 ¦ À partir de $42°$, plus rien ne sort ! La surface devient un miroir parfait.
+| 30,1.5,1 ¦ À la limite, le rayon sort en rasant : $r=90°$. Donc $\sin i_{lim}=\ldots$ ¦ ? $\frac{n_2}{n_1}$ / $\frac{n_1}{n_2}$ ¦ Un sinus est plus petit que 1 : c'est le petit indice sur le grand.
+| 60,1,1.5 ¦ En entrant de l'air dans le verre, peut-on avoir une réflexion totale ? ¦ ? Non, jamais / Oui, si on penche assez ¦ Il faut aller vers l'indice le plus **petit**.
+~ Fibre à saut d'indice ¦ fibre
+| 15 ¦ Une fibre optique : un cœur d'indice 1,5 et une gaine d'indice 1,4. Le rayon rebondit par réflexion totale.
+| 15 ¦ Entre de plus en plus penché. ¦ ! 0,Angle d'entrée,0,50,1,>,36 ¦ Au-delà de $33°$ environ, il tape la gaine trop droit, et il s'échappe.
+| 20 ¦ Plus on entre penché, plus le rayon frappe la gaine… ¦ ? Près de la normale / En rasant ¦ C'est pour ça qu'il y a un angle à ne pas dépasser. C'est l'**ouverture numérique**.
+| 20 ¦ $\sqrt{1{,}5^2-1{,}4^2}\approx0{,}54$. Pour guider plus de lumière, il faut des indices… ¦ ? Plus éloignés / Plus proches ¦ Mais alors les trajets sont plus différents, et les signaux s'étalent.
+~ Gauss ¦ gaussl
+| 0.25 ¦ Des rayons près de l'axe : ils passent tous par le même point. L'image est nette.
+| 0.25 ¦ Écarte-les de l'axe. ¦ ! 0,Écart,0.15,1,0.05,>,0.9 ¦ Les rayons du bord coupent l'axe trop tôt : plus de point net.
+| 0.25 ¦ Pour avoir une image nette, on met donc… ¦ ? Un diaphragme / Une lentille plus large ¦ C'est ce que fait ton œil en plein soleil : la pupille se ferme.
+| 0.25 ¦ Conditions de Gauss : rayons **proches de l'axe** et **peu inclinés**. Tout le reste du chapitre les suppose.
+~ Conjugaison ¦ lent
+| 25,3 ¦ Une lentille de focale 10 cm, un objet à 25 cm. Trois rayons suffisent pour trouver l'image.
+| 25,3 ¦ Rapproche l'objet, sans dépasser 15 cm. ¦ ! 0,Distance de l'objet,14,35,1,<,15 ¦ L'image s'éloigne et grandit.
+| 20,3 ¦ Le calcul : $\frac1{OA'}=\frac1{f'}+\frac1{OA}$, avec $\overline{OA}$ **négatif**. Objet à 20 cm : $\frac1{10}-\frac1{20}=\frac1{20}$. Image à… ¦ ? 20 cm / 10 cm / 30 cm ¦ Objet et image à $2f'$ : même taille.
+| 20,3 ¦ $\gamma=\frac{\overline{OA'}}{\overline{OA}}=-1$. Le signe moins veut dire : ¦ ? Renversée / Plus petite / Virtuelle ¦ Et $|\gamma|$ donne la taille.
+~ Projeter ¦ bessel
+| 5,2 ¦ Un objet et un écran fixes, à 5 focales l'un de l'autre. On cherche où mettre la lentille.
+| 5,2 ¦ Déplace-la jusqu'à avoir une image nette. ¦ ! 1,Position,1.1,4,0.02,>,3.62 ¦ Il y a **deux** positions : 1,38 et 3,62. L'une agrandit, l'autre rétrécit.
+| 3.5,1.75 ¦ On rapproche l'écran à 3,5 focales. Combien de positions ? ¦ ? Aucune / Une / Deux ¦ Il faut $D\geq4f'$.
+| 4,2 ¦ À $D=4f'$ exactement, une seule position, au milieu. On s'en sert pour mesurer… ¦ ? La focale / La taille de l'objet ¦ Méthode de Silbermann : $f'=\frac D4$.
+* Démonstration ¦ On part de la paroi, où il faut une réflexion totale, et on remonte jusqu'à l'entrée. ¦ Le rayon doit frapper la gaine avec un angle assez grand. ¦ À l'entrée, on écrit Descartes. Les angles $r$ et $i$ forment un triangle rectangle : $\sin r=\cos i$. Comme $\sin i$ est grand, $\cos i$ est petit, et $\sin\theta$ aussi.
+= Conjugaison ¦ Où est l'image, et de quelle taille. ¦ $\overline{OA}$ :: de la lentille à l'objet, négatif si l'objet est à gauche ¦ $\overline{OA'}$ :: de la lentille à l'image ¦ $f'$ :: la distance focale ¦ $\gamma$ :: combien de fois l'image est plus grande ¦ ex: Objet à 30 cm, $f'=10$ cm : image à 15 cm, deux fois plus petite. ¦ !: Le signe de $\overline{OA}$ est la première cause d'erreur.
 @cours
 ## Rayons
 :def Indice ¦ $n=\frac cv\geq1$. Dans le milieu, $\lambda=\frac{\lambda_0}n$, la fréquence ne change pas. Optique géométrique : valable si les obstacles sont grands devant $\lambda$.

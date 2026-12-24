@@ -1,5 +1,36 @@
 @intro
 Dans un stade, la ola fait le tour sans que personne ne quitte sa place. Une onde transporte un **signal**, pas de la matière. Et quand deux ondes se croisent, elles s'additionnent, parfois jusqu'au silence.
+@zero
+~ Onde progressive ¦ pulse
+| 0,0 ¦ Une secousse sur une corde.
+| 0,0 ¦ Laisse-la avancer. ¦ ! 0,Chemin (m),0,4,0.2,>,3 ¦ La bosse se déplace, mais la corde reste sur place : elle monte et descend seulement.
+| 2,0 ¦ À 2 m/s, un point situé à 6 m fait la même chose que le départ, mais… ¦ ? 3 s plus tard / 3 s plus tôt / 12 s plus tard ¦ Un retard $\frac xc$. D'où $s(x,t)=f\left(t-\frac xc\right)$.
+| 2,0 ¦ Avec $f\left(t+\frac xc\right)$, l'onde va… ¦ ? Vers les x négatifs / Vers les x positifs ¦ Signe opposé entre $x$ et $t$ : vers la droite.
+~ Sinusoïdale ¦ sinu
+| 2,0,1 ¦ L'onde photographiée à un instant. Le motif se répète tous les $\lambda$.
+| 2,1,1 ¦ Un point filmé au cours du temps. Le motif se répète toutes les… ¦ ? T / λ ¦ Et pendant une période, l'onde avance d'une longueur d'onde : $\lambda=cT$.
+| 2,0,1 ¦ $k=\frac{2\pi}\lambda$ : de combien on tourne par mètre. Deux points distants de $\frac\lambda2$ sont décalés de… ¦ ? $\pi$ / $2\pi$ / $\frac\pi2$ ¦ $\Delta\varphi=k\Delta x$ : l'un en haut, l'autre en bas.
+~ Dispersif ¦ paquetd
+| 0,0 ¦ Un petit groupe de vagues. Fais-le voyager. ¦ ! 0,Temps,0,9,0.5,>,8 ¦ Toutes les fréquences vont à la même vitesse : il arrive intact.
+| 0,1 ¦ Maintenant, chaque fréquence a sa vitesse à elle. ¦ ! 0,Temps,0,9,0.5,>,8 ¦ Les rapides partent devant, les lentes traînent : le groupe s'étale. Le milieu est **dispersif**.
+| 6,1 ¦ Un prisme sépare les couleurs parce que le verre est… ¦ ? Dispersif / Transparent ¦ Chaque couleur a son indice, donc sa vitesse.
+| 6,1 ¦ Une sinusoïde **pure** se déforme-t-elle dans un milieu dispersif ? ¦ ? Non / Oui ¦ Elle n'a qu'une seule fréquence.
+~ Amplitude résultante ¦ somme2
+| 0,0 ¦ Deux ondes identiques arrivent ensemble, en phase : elles s'ajoutent.
+| 0,0 ¦ Décale la seconde d'une demi-longueur d'onde. ¦ ! 0,Décalage (en λ),0,1,0.05,>,0.5 ¦ Elles s'annulent. Du son plus du son égale silence !
+| 0,0 ¦ Deux lumières d'intensité $I_0$, en phase : $I=2I_0(1+\cos0)=\ldots$ ¦ ? $4I_0$ / $2I_0$ ¦ L'amplitude double, donc l'intensité fait ×4. Ailleurs il y a 0 : en moyenne, bien $2I_0$.
+| 0,1 ¦ Deux lampes ordinaires ne font pas ça : leurs phases sautent au hasard. Il faut des ondes… ¦ ? Synchrones et cohérentes / Très intenses ¦ On les obtient en coupant **une** source en deux.
+~ Conditions ¦ somme2
+| 0,0 ¦ $\delta$ est la différence de chemin entre les deux ondes. Si elle vaut $0,\lambda,2\lambda\dots$, les ondes arrivent… ¦ ? En phase / Opposées ¦ Constructives : $\delta=k\lambda$.
+| 0.5,0 ¦ Si elle vaut $\frac\lambda2$, $\frac{3\lambda}2\dots$ ¦ ? Destructives / Constructives ¦ $\delta=\left(k+\frac12\right)\lambda$.
+| 0.5,0 ¦ Deux haut-parleurs, $\lambda=1$ m. Je suis à 5 m de l'un et à 7 m de l'autre. ¦ ? J'entends fort / Je n'entends presque rien ¦ $\delta=2$ m $=2\lambda$.
+~ Trous d'Young ¦ franges
+| 0.3,633,2 ¦ Une lumière passe par deux petits trous. Sur l'écran, des bandes claires et sombres.
+| 0.3,633,2 ¦ Écarte les trous. ¦ ! 0,Écart (mm),0.1,1,0.05,>,0.8 ¦ Les franges se resserrent. $i=\frac{\lambda D}a$ : l'écart $a$ est en bas.
+| 0.3,633,2 ¦ Pour des franges plus larges, on peut… ¦ ? Éloigner l'écran / Prendre de la lumière bleue ¦ $D$ est en haut. Le bleu a un $\lambda$ plus petit.
+| 0.3,633,2 ¦ On plonge tout dans l'eau, $n=1{,}33$. Les franges… ¦ ? Se resserrent / S'élargissent ¦ $i=\frac{\lambda_0D}{na}$ : la lumière a une longueur d'onde plus courte dans l'eau.
+* Démonstration ¦ On compare les deux trajets avec Pythagore. ¦ On développe les carrés : tout se simplifie, sauf le double produit. ¦ $A^2-B^2=(A-B)(A+B)$. L'écran est loin, donc $A+B\approx2D$. On divise.
+= Sinusoïdale ¦ Une onde qui se répète dans l'espace et dans le temps. ¦ $A$ :: la hauteur maximale ¦ $\omega$ :: la rapidité de l'oscillation dans le temps ¦ $k$ :: la rapidité de l'oscillation dans l'espace ¦ $\varphi$ :: le décalage au départ ¦ ex: $\lambda=2$ m, $T=0{,}5$ s : $c=4$ m/s. ¦ !: $\omega t-kx$ : vers la droite. $\omega t+kx$ : vers la gauche.
 @cours
 ## Propagation
 :prop Onde progressive ¦ Sans déformation, vers $+x$ : $s(x,t)=f\left(t-\frac xc\right)$ ou $g(x-ct)$.

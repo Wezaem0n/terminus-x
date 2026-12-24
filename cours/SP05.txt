@@ -1,5 +1,42 @@
 @intro
 Baisse les basses, monte les aigus, enlève le bourdonnement à $50$ Hz : tu filtres. Tout signal périodique est une somme de sinus, et un filtre décide du sort de chacun. Savoir lire un diagramme de Bode, c'est entendre avec les yeux.
+@zero
+~ Fourier ¦ fourierc
+| 1 ¦ On veut fabriquer un signal carré, en gris. On commence par une seule sinusoïde.
+| 1 ¦ Ajoute des sinusoïdes, de plus en plus rapides et de plus en plus petites. ¦ ! 0,Nombre,1,6,1,>,5 ¦ La somme se rapproche du carré ! À droite, les ingrédients : c'est le **spectre**.
+| 3 ¦ Tout signal périodique est une telle recette. Les fréquences utilisées sont des multiples de… ¦ ? La fréquence du signal / 50 Hz ¦ $f$, $2f$, $3f$… le fondamental et les harmoniques.
+| 3 ¦ Le terme $S_0$, tout seul, est la valeur… ¦ ? Moyenne / Maximale ¦ Une fréquence nulle : une constante.
+~ Valeur efficace ¦ effic
+| 0,0 ¦ Une tension alternative. Sa moyenne est nulle. Pourtant, le radiateur chauffe !
+| 1,0 ¦ C'est que la puissance dépend du **carré** : $\frac{u^2}R$. Et le carré est toujours positif.
+| 2,0 ¦ Sa moyenne vaut $\frac12$ (pour un maximum de 1). On prend la racine : $S_{eff}=\ldots$ ¦ ? $\frac{S_m}{\sqrt2}$ / $\frac{S_m}2$ / $S_m$ ¦ La tension continue qui chaufferait pareil.
+| 2,0 ¦ La prise fait 230 V efficaces. Son maximum est donc… ¦ ? 325 V / 230 V / 163 V ¦ $230\times1{,}41$.
+~ Définition ¦ filtrew
+| 0.3 ¦ En bleu, ce qui entre dans un filtre. En orange, ce qui en sort. Ici, presque rien n'a changé.
+| 0.3 ¦ Monte la fréquence. ¦ ! 0,f sur fc,0.2,4,0.1,>,3 ¦ La sortie rétrécit et prend du retard. Rapport des tailles : le **gain**. Décalage : la **phase**.
+| 1 ¦ À la fréquence de coupure, la sortie est divisée par $\sqrt2$. En décibels, $20\log\frac1{\sqrt2}=\ldots$ ¦ ? $-3$ dB / $-2$ dB / $-20$ dB ¦ Et la puissance est divisée par 2.
+| 1 ¦ Un gain de $-20$ dB, c'est une amplitude divisée par… ¦ ? 10 / 20 / 2 ¦ $20\log\frac1{10}$.
+~ Ordre 1 ¦ bode
+| 0,-1,1 ¦ Le diagramme de Bode : la fréquence avance par multiplications (×10 à chaque trait), et le gain est en décibels.
+| 0,-1,1 ¦ Va vers les hautes fréquences. ¦ ! 1,Position,-2,2,0.1,>,1.5 ¦ Après la coupure, ça descend tout droit : $-20$ dB à chaque ×10.
+| 0,1,1 ¦ Les graves passent, les aigus sont coupés. C'est un… ¦ ? Passe-bas / Passe-haut ¦ Il garde le bas.
+| 1,-1,1 ¦ Et celui-ci ? ¦ ? Passe-haut / Passe-bas ¦ Même courbe, retournée. $\frac{jx}{1+jx}$.
+~ Ordre 2 ¦ bode
+| 2,1,0.7 ¦ Un filtre d'ordre 2 coupe plus fort : après la coupure, $-40$ dB à chaque ×10.
+| 2,0,0.7 ¦ Augmente $Q$. ¦ ! 2,Q,0.3,6,0.1,>,4 ¦ Une bosse apparaît à la coupure : c'est la résonance.
+| 3,0,4 ¦ Et celui-là ne garde qu'une petite zone de fréquences : un… ¦ ? Passe-bande / Passe-haut ¦ Plus $Q$ est grand, plus la zone est étroite.
+| 2,2,0.7 ¦ À $100f_c$, un ordre 2 passe-bas divise l'amplitude par… ¦ ? 10 000 / 100 / 40 ¦ $-80$ dB. Un ordre 1 : seulement par 100.
+~ Prévoir le type ¦ equivc
+| 0 ¦ Avant tout calcul : on regarde les deux extrêmes. À très **basse** fréquence, un condensateur est comme un interrupteur ouvert.
+| 0 ¦ Aucun courant ne passe dans $R$, donc la sortie est… ¦ ? Égale à l'entrée / Nulle ¦ Les graves passent.
+| 1 ¦ À très **haute** fréquence, le condensateur devient un fil. La sortie est… ¦ ? Nulle / Égale à l'entrée ¦ On mesure la tension d'un fil. Donc : passe-bas.
+| 1 ¦ La bobine fait l'inverse : fil en basse fréquence, ouverte en haute. À la place de $C$, on aurait un… ¦ ? Passe-haut / Passe-bas ¦ Dix secondes, et tu peux vérifier ton calcul.
+~ Comportements ¦ carref
+| 0,0.2 ¦ Un signal carré entre dans un passe-bas. Il ressort presque pareil, avec des coins ronds.
+| 0,0.2 ¦ Monte bien au-dessus de la coupure. ¦ ! 1,f sur fc,0.1,8,0.1,>,5 ¦ Des **triangles** : une constante intégrée donne une droite. Le filtre est devenu un… intégrateur.
+| 1,0.1 ¦ Un passe-haut, bien en dessous de la coupure : il ne reste que des pics, là où le signal **change**. C'est un… ¦ ? Dérivateur / Intégrateur ¦ La dérivée d'une constante est nulle.
+| 0,8 ¦ Et si on ne veut que la valeur moyenne d'un signal ? Un passe-bas avec une coupure… ¦ ? Très inférieure à f / Très supérieure à f ¦ Tout ce qui bouge est écrasé, seule la constante passe.
+= Définition ¦ Ce que le filtre fait à une sinusoïde : il change sa taille et la décale. ¦ $\underline H$ :: sortie divisée par entrée, en complexes ¦ $|\underline H|$ :: de combien la taille est multipliée ¦ $\arg\underline H$ :: de combien c'est décalé ¦ $G_{dB}$ :: la taille, en décibels ¦ ex: $|\underline H|=0{,}1$ : $G=-20$ dB. ¦ !: $20\log$ pour une tension, $10\log$ pour une puissance.
 @cours
 ## Signaux
 :prop Fourier ¦ Périodique de fréquence $f$ : $s=S_0+\sum_{n\geq1}S_n\cos(2\pi nft+\varphi_n)$. $S_0$ : valeur moyenne.

@@ -1,5 +1,39 @@
 @intro
 Pourquoi les lumières baissent-elles un instant quand le frigo démarre ? Pourquoi un voltmètre fausse-t-il parfois ce qu'il mesure ? Deux lois, celles de Kirchhoff, et un modèle, celui de Thévenin, suffisent.
+@zero
+~ ARQS ¦ arqs
+| 4 ¦ Un circuit de 10 cm. La tension alterne, et cette alternance se propage le long du fil, très vite : $3\times10^8$ m/s.
+| 4 ¦ Monte la fréquence jusqu'à 3 GHz. ¦ ! 0,Puissance de 10,2,10,0.5,>,9.5 ¦ L'onde devient aussi courte que le fil : le courant n'est plus le même partout.
+| 4 ¦ À 50 Hz, $\lambda=6\,000$ km. Pour un circuit de laboratoire, on peut donc dire que l'intensité est… ¦ ? La même dans toute la branche / Différente en chaque point ¦ C'est l'**ARQS** : circuit petit devant $\lambda$.
+~ Kirchhoff ¦ noeudk
+| 2,1 ¦ Deux courants arrivent à un nœud, un seul repart. Les électrons ne s'accumulent pas.
+| 2,1 ¦ Augmente le premier. ¦ ! 0,Courant du haut,0,5,0.5,>,4 ¦ Le courant de sortie suit. C'est la loi des **nœuds**.
+| 2,1 ¦ 5 A entrent, 2 A sortent par une branche. Et par l'autre ? ¦ ? 3 A / 7 A / 2,5 A ¦ $5=2+3$.
+| 2,1 ¦ L'autre loi, celle des **mailles**, parle de tensions : quand on fait un tour complet, la somme vaut… ¦ ? 0 / La tension de la pile ¦ Comme une randonnée en boucle : on finit à l'altitude de départ.
+~ Dipôles (récepteur) ¦ reserve
+| 4,40 ¦ Un condensateur : une réserve de charges. Plus la tension est haute, plus il est plein.
+| 4,40 ¦ Le courant, c'est la vitesse à laquelle il se remplit : $i=C\frac{du}{dt}$. Si $u$ ne bouge plus, $i=\ldots$ ¦ ? 0 / $Cu$ / $\infty$ ¦ Plein, il laisse la porte fermée.
+| 8,40 ¦ Énergie : $\frac12Cu^2$. On passe de 4 V à 8 V : elle est multipliée par… ¦ ? 4 / 2 / 8 ¦ À cause du carré.
+| 8,40 ¦ La bobine fait l'inverse : $u=L\frac{di}{dt}$, elle s'oppose aux changements de **courant**. Énergie $\frac12Li^2$. Et la résistance $u=Ri$ ne garde rien : elle chauffe.
+~ Continuité ¦ sautc
+| 0 ¦ On ferme l'interrupteur. En haut, la tension du condensateur : elle démarre de 0 et monte, sans saut.
+| 0 ¦ Un saut voudrait dire remplir le condensateur en un temps nul, donc avec un courant… ¦ ? Infini / Nul ¦ Impossible. Mais le courant, lui, a le droit de sauter.
+| 1 ¦ Pour une bobine, c'est… qui ne peut pas sauter. ¦ ? Le courant / La tension ¦ $u=L\frac{di}{dt}$ serait infinie.
+| 0 ¦ C'est la clé de tous les exercices : juste après l'interrupteur, $u_C$ et $i_L$ ont la **même valeur** que juste avant.
+~ Thévenin ¦ usure
+| 0.2,1 ¦ Une vraie pile : 4,5 V marqués dessus, et une petite résistance cachée dedans. Elle garde un peu de tension pour elle.
+| 0.2,1 ¦ Demande plus de courant. ¦ ! 0,Intensité (A),0,2,0.1,>,1.5 ¦ La tension utile baisse : $u=E-ri$.
+| 1,1 ¦ Avec $E=4{,}5$ V, $r=1$ Ω et $i=1$ A : $u=\ldots$ ¦ ? 3,5 V / 4,5 V / 5,5 V ¦ C'est pour ça que les phares faiblissent quand on démarre la voiture.
+~ Associations ¦ assoc
+| 0,4,2 ¦ L'une derrière l'autre : le courant doit traverser les deux. Les résistances s'ajoutent.
+| 1,4,4 ¦ Côte à côte : le courant a deux chemins. La résistance totale est donc… ¦ ? Plus petite / Plus grande ¦ Deux caisses ouvertes au lieu d'une : ça passe mieux.
+| 1,4,4 ¦ Deux résistances égales en parallèle : la moitié. Baisse la seconde. ¦ ! 2,Seconde (Ω),0.5,6,0.5,<,1 ¦ Le total est toujours plus petit que la plus petite.
+| 1,6,3 ¦ 6 Ω et 3 Ω en parallèle : $\frac{6\times3}{6+3}=\ldots$ ¦ ? 2 Ω / 9 Ω / 4,5 Ω ¦ Produit sur somme, pour deux résistances seulement.
+~ Ponts diviseurs ¦ pontd
+| 2,4 ¦ 12 V à partager entre deux résistances en série. La plus grosse prend la plus grosse part.
+| 2,4 ¦ Augmente celle du bas. ¦ ! 1,Résistance du bas,1,12,0.5,>,10 ¦ Elle garde presque tout.
+| 3,3 ¦ Deux résistances égales : chacune a… ¦ ? 6 V / 12 V / 3 V ¦ $u_2=\frac{R_2}{R_1+R_2}u$.
+| 3,3 ¦ La formule demande que le **même courant** traverse les deux. Si on branche une lampe entre les deux, elle est… ¦ ? Fausse / Toujours vraie ¦ Une partie du courant s'en va par la lampe. L'erreur la plus fréquente.
 @cours
 ## Lois
 :def ARQS ¦ Circuit petit devant $\lambda=\frac cf$ : l'intensité est la même partout dans une branche. À $50$ Hz, $\lambda=6\,000$ km ; à $1$ GHz, $30$ cm.

@@ -1,5 +1,31 @@
 @intro
 Tu coupes un interrupteur : la lumière s'éteint, mais ton écran reste allumé une fraction de seconde. Quelque part, un condensateur se vide. Le régime transitoire, c'est ce moment entre deux équilibres.
+@zero
+~ Forme ¦ rcuit
+| 0,0,0,1 ¦ Un condensateur se charge. Il part vite, puis de plus en plus lentement.
+| 1,0,1,1 ¦ Sa vitesse dépend de ce qu'il **reste** à faire : loin du but, il fonce. Près du but, il ralentit. En équation : $\tau\frac{dx}{dt}=\ldots$ ¦ ? $x_\infty-x$ / $x$ ¦ C'est $\tau\frac{dx}{dt}+x=x_\infty$.
+| 0,0,0,1 ¦ Avance le temps. ¦ ! 0,Temps (en τ),0,5,0.1,>,3 ¦ La solution se lit : arrivée + (départ − arrivée) × $e^{-t/\tau}$.
+| 0,1,0,1 ¦ Une décharge, de 5 V vers 0 : $x=0+(5-0)e^{-t/\tau}$. Un café à 80° dans une pièce à 20° : ¦ ? $20+60e^{-t/\tau}$ / $80e^{-t/\tau}$ / $20+80e^{-t/\tau}$ ¦ Arrivée 20, écart au départ 60.
+~ Constantes ¦ rcuit
+| 1,0,0,1 ¦ Après un temps $\tau$, on a fait 63 % du chemin.
+| 1,0,0,1 ¦ Et après $3\tau$ ? ¦ ! 0,Temps (en τ),0,5,0.1,>,3 ¦ 95 %. Après $5\tau$, 99 % : on considère que c'est fini.
+| 1,0,1,1 ¦ Pour lire $\tau$ sur une courbe : la tangente au départ coupe la valeur finale en $t=\tau$. $R=10$ kΩ et $C=1$ µF : $\tau=RC=\ldots$ ¦ ? 10 ms / 10 s / 1 ms ¦ $10^4\times10^{-6}=10^{-2}$ s.
+| 1,0,1,1 ¦ Pour une bobine, $\tau=\frac LR$. Une grosse résistance rend donc la bobine… ¦ ? Plus rapide / Plus lente ¦ C'est l'inverse du condensateur.
+~ En quatre temps ¦ sautc
+| 0 ¦ Un circuit avec un interrupteur. Toujours les mêmes quatre temps. **1.** Juste avant : que valent $u_C$ ou $i_L$ ?
+| 0 ¦ **2.** Juste après : elles n'ont pas bougé. Ça donne la condition de départ. **3.** On écrit la maille, et on obtient l'équation.
+| 0 ¦ **4.** À la fin, plus rien ne bouge. $i=C\frac{du}{dt}=0$ : le condensateur se comporte comme… ¦ ? Un interrupteur ouvert / Un fil ¦ Aucun courant ne passe.
+| 1 ¦ Et la bobine, à la fin ? ¦ ? Un fil / Un interrupteur ouvert ¦ $u=L\frac{di}{dt}=0$. Avec le départ et l'arrivée, tu as presque toute la solution.
+~ Charge du RC ¦ moitiee
+| 4 ¦ On charge un condensateur. Le générateur donne 100, et le condensateur en garde seulement 50. Où est passé le reste ?
+| 4 ¦ Dans la résistance, en chaleur. On met donc une résistance plus petite ! ¦ ! 0,Résistance,1,9,1,<,2 ¦ La charge va plus vite, mais le bilan est exactement le même : moitié-moitié.
+| 4 ¦ Le générateur a déplacé la charge $CE$ sous la tension $E$ : il a fourni… ¦ ? $CE^2$ / $\frac12CE^2$ ¦ Et le condensateur stocke $\frac12CE^2$. La différence est perdue, quelle que soit $R$.
+~ Méthode ¦ eulerp
+| 0.3 ¦ L'ordinateur ne connaît pas l'exponentielle. Il avance par petits pas : « à cette vitesse, où serai-je dans $\Delta t$ ? »
+| 0.3 ¦ Fais des pas plus grands. ¦ ! 0,Pas (en τ),0.1,2.4,0.1,>,2.1 ¦ D'abord approximatif, puis il dépasse le but à chaque pas, et ça **explose**.
+| 1 ¦ Avec $\Delta t=\tau$, il atteint le but en un seul pas. Est-ce une bonne simulation ? ¦ ? Non, pas assez précise / Oui, parfaite ¦ Stable ne veut pas dire précis. On prend $\Delta t\approx\frac\tau{20}$ ou moins.
+* Démonstration ¦ On suit l'énergie. Pour ça, on multiplie les tensions par $i$. ¦ $Ei$ est la puissance donnée, $Ri^2$ la chaleur, et le dernier terme est l'énergie du condensateur qui grandit. ¦ On additionne sur toute la charge. La charge totale qui a traversé est $CE$.
+= Forme ¦ La vitesse est proportionnelle à ce qu'il reste à faire. ¦ $\tau$ :: la durée caractéristique ¦ $x_\infty$ :: la valeur finale ¦ $x_0$ :: la valeur de départ ¦ $\text e^{-t/\tau}$ :: la part du chemin qui reste ¦ ex: $x_0=0$, $x_\infty=5$ : $x=5(1-e^{-t/\tau})$. ¦ !: Vérifie toujours : à $t=0$ tu dois retrouver $x_0$.
 @cours
 ## Équation canonique
 :prop Forme ¦ $\tau\frac{dx}{dt}+x=x_\infty$, solution $x=x_\infty+(x_0-x_\infty)\text e^{-t/\tau}$.

@@ -1,5 +1,42 @@
 @intro
 Un skieur descend une piste compliquée. Trouver sa vitesse en bas avec Newton : cauchemar. Avec l'énergie : une ligne. L'énergie oublie les détails du chemin, et c'est exactement pour cela qu'elle est puissante.
+@zero
+~ Définition ¦ halage
+| 30 ¦ On tire une luge sur 10 m, avec une corde penchée. Seul le morceau de force dans le sens du mouvement travaille.
+| 30 ¦ Relève la corde. ¦ ! 0,Angle,0,90,5,>,90 ¦ À la verticale, la force ne fait plus avancer : travail nul.
+| 30 ¦ $\delta W=\vec F\cdot d\overrightarrow{OM}$ : un produit scalaire. La réaction du sol, perpendiculaire au mouvement, travaille… ¦ ? Jamais / Toujours ¦ Tout comme la tension du fil d'un pendule.
+| 30 ¦ La puissance, c'est le travail par seconde : $\mathcal P=\vec F\cdot\vec v$. Un cycliste pousse avec 20 N à 10 m/s : ¦ ? 200 W / 2 W / 30 W ¦ $20\times10$.
+~ Théorèmes ¦ cagnotte
+| 40,60,30 ¦ L'énergie cinétique est une cagnotte. Les forces motrices ajoutent, les frottements enlèvent.
+| 40,60,30 ¦ Augmente les frottements. ¦ ! 2,Pertes,0,90,5,>,80 ¦ Il reste moins à l'arrivée. $\Delta E_c=\sum W$ : rien d'autre à compter.
+| 40,60,30 ¦ Avec la puissance, $\frac{dE_c}{dt}=\sum\mathcal P$. Pour un pendule, ça donne l'équation du mouvement en une ligne. Qui a disparu tout seul ? ¦ ? La tension / Le poids ¦ Elle ne travaille pas. C'est le grand avantage de l'énergie.
+~ Force conservative ¦ sentier
+| 0,10 ¦ Un sac de 10 N, de $A$ à $B$, par trois chemins. Le travail du poids ?
+| 1,10 ¦ Change de chemin. ¦ ! 0,Chemin,0,2,1,>,2 ¦ Toujours le même ! Seule la différence de hauteur compte. Une telle force est **conservative**.
+| 1,10 ¦ On peut donc ranger ce travail dans une réserve qui ne dépend que de l'endroit : $E_p$. Pour les frottements, un chemin deux fois plus long… ¦ ? Coûte deux fois plus / Coûte pareil ¦ Pas conservatifs : pas d'énergie potentielle.
+| 1,10 ¦ $\vec F=-\overrightarrow{\text{grad}}E_p$ : la force pousse toujours vers… ¦ ? Les $E_p$ plus petites / Les $E_p$ plus grandes ¦ Comme une bille sur une pente.
+~ Énergie mécanique ¦ rampe
+| -1,0 ¦ Un skateur sur une rampe. En haut, tout est en énergie potentielle.
+| -1,0 ¦ Laisse-le descendre. ¦ ! 0,Position,-1,1,0.1,>,0 ¦ Au fond, tout est devenu vitesse. Le total n'a pas bougé.
+| 1,0.3 ¦ Avec des frottements, il remonte moins haut. $\Delta E_m=W_{nc}$, et ce travail est… ¦ ? Négatif / Positif ¦ L'énergie est partie en chaleur.
+| 1,0 ¦ Vitesse en bas d'une rampe de 5 m, sans frottement ? $\frac12mv^2=mgh$ : ¦ ? 10 m/s / 5 m/s / 50 m/s ¦ $v=\sqrt{2\times10\times5}$.
+~ Mouvement à une dimension ¦ puitse
+| -2 ¦ La courbe de l'énergie potentielle. Le trait orange : l'énergie totale. Le mobile ne peut aller que là où $E_p\leq E_m$, en bleu.
+| -2 ¦ Là où les deux se touchent, l'énergie cinétique est nulle : il… ¦ ? Fait demi-tour / S'arrête pour toujours ¦ Il est enfermé : c'est un **état lié**.
+| -2 ¦ Donne-lui de l'énergie. ¦ ! 0,Énergie,-3,2,0.1,>,0.2 ¦ Le mur de droite disparaît : il part à l'infini, état de **diffusion**.
+| -2 ¦ Une fusée qui n'a pas assez de vitesse pour quitter la Terre est dans un état… ¦ ? Lié / De diffusion ¦ Elle retombe, ou elle tourne.
+~ Équilibre ¦ reliefe
+| 1.5 ¦ Un relief et une bille. La force (en bleu) pousse toujours vers le bas de la pente.
+| 1.5 ¦ Pose-la au fond du creux. ¦ ! 0,Position,0.5,6,0.1,>,2.5 ¦ Plus de force : c'est un équilibre. Un petit écart la ramène : **stable**.
+| 5 ¦ Au sommet d'une bosse, la pente est nulle aussi. L'équilibre est… ¦ ? Instable / Stable ¦ Le moindre souffle la fait partir.
+| 2.5 ¦ En calcul : $E_p'(x_0)=0$ donne les équilibres. Stable si $E_p''(x_0)$ est… ¦ ? Positif / Négatif / Nul ¦ Un creux, c'est convexe.
+~ Petites oscillations ¦ parabz
+| 1 ¦ Un puits quelconque, en orange. En bleu, la parabole qui l'épouse au fond.
+| 1 ¦ Zoome. ¦ ! 0,Zoom,1,8,0.5,>,5 ¦ On ne voit plus la différence. Près d'un minimum, **tout** ressemble à une parabole.
+| 6 ¦ Or $E_p=\frac12kx^2$, c'est un… ¦ ? Ressort / Pendule cassé ¦ Donc tout système près d'un équilibre stable oscille comme un ressort.
+| 6 ¦ La « raideur » est $k=E_p''(x_0)$. Un puits plus creusé donne des oscillations… ¦ ? Plus rapides / Plus lentes ¦ $\omega_0=\sqrt{\frac{E_p''(x_0)}m}$.
+* Démonstration ¦ On remplace la courbe par sa parabole la plus proche. ¦ Au minimum, $E_p'(x_0)=0$ : le terme de degré 1 a disparu. ¦ On compare avec $\frac12k(x-x_0)^2$, l'énergie d'un ressort, et on lit $k$.
+= Force conservative ¦ Une force dont le travail ne dépend pas du chemin. ¦ $\delta W$ :: le petit travail sur un petit déplacement ¦ $-dE_p$ :: ce que la réserve perd ¦ $-\overrightarrow{\text{grad}}E_p$ :: la force va dans le sens où $E_p$ descend le plus vite ¦ ex: $E_p=mgz$ : la force vaut $-mg$, vers le bas. ¦ !: Attention au signe moins.
 @cours
 ## Travail et énergie cinétique
 :def Définition ¦ $\mathcal P=\vec F\cdot\vec v$, $\delta W=\vec F\cdot d\overrightarrow{OM}$.

@@ -1,5 +1,37 @@
 @intro
 Une balançoire, un pont, un atome, un quartz de montre, une corde de guitare : pousse-les un peu, ils oscillent. Pousse-les **au bon rythme**, et tout s'emballe. L'oscillateur est l'exercice que tu referas toute ta vie.
+@zero
+~ Harmonique ¦ ressortm
+| 0 ¦ Une masse au bout d'un ressort. Ici, elle est au plus loin, arrêtée : toute l'énergie est dans le ressort.
+| 0 ¦ Lâche-la jusqu'au milieu. ¦ ! 0,Temps (en périodes),0,1,0.05,>,0.25 ¦ Au centre, le ressort est détendu, et la vitesse est maximale. L'énergie a changé de forme.
+| 0.25 ¦ Elle va donc continuer, et ça ne s'arrête jamais. $\omega_0=\sqrt{\frac km}$ : si la masse est 4 fois plus grande, la période est… ¦ ? 2 fois plus longue / 4 fois plus longue / 2 fois plus courte ¦ $T=2\pi\sqrt{\frac mk}$.
+| 0.6 ¦ Un condensateur et une bobine font pareil : l'énergie passe de l'un à l'autre. La tension joue le rôle de la position, et le courant celui de… ¦ ? La vitesse / La masse ¦ $\omega_0=\frac1{\sqrt{LC}}$.
+~ Amorti ¦ amortq
+| 5 ¦ En vrai, il y a des frottements, ou une résistance. Les oscillations s'éteignent.
+| 5 ¦ Le facteur $Q$ mesure la **qualité** de l'oscillateur. Monte-le. ¦ ! 0,Q,0.6,20,0.2,>,12 ¦ Il oscille presque sans fin, comme un diapason.
+| 5 ¦ $Q$, c'est à peu près le nombre d'oscillations que tu vois. Ici… ¦ ? 5 / 50 / 1 ¦ Compte les bosses.
+| 5 ¦ Dans un RLC, $Q=\frac1R\sqrt{\frac LC}$. Pour qu'il oscille longtemps, il faut une résistance… ¦ ? Petite / Grande ¦ C'est elle qui mange l'énergie.
+~ Trois régimes ¦ amortq
+| 4 ¦ Une porte qui se referme avec un ressort. Trop peu freinée, elle bat : régime **pseudo-périodique**.
+| 0.2 ¦ Trop freinée : elle met une éternité. Régime **apériodique**.
+| 0.2 ¦ Trouve le bon réglage. ¦ ! 0,Q,0.1,0.9,0.1,>,0.5 ¦ $Q=\frac12$ : elle se ferme au plus vite, sans claquer. C'est le régime **critique**.
+| 4 ¦ La suspension d'une voiture doit avoir un $Q$ proche de… ¦ ? 0,5 / 10 / 0 ¦ Avec 10, tu rebondirais sur dix bosses.
+~ Complexes ¦ fresn
+| 40,0 ¦ Une flèche qui tourne. Sa hauteur projetée dessine un cosinus. C'est tout le secret des complexes en physique.
+| 40,1 ¦ En bleu, la **dérivée**. Elle tourne à la même vitesse, mais avec un quart de tour… ¦ ? D'avance / De retard ¦ Un quart de tour d'avance, c'est multiplier par $j$.
+| 40,1 ¦ Donc dériver = multiplier par… ¦ ? $j\omega$ / $\omega$ / $-j$ ¦ Une équation différentielle devient une simple équation.
+| 40,1 ¦ Pour la bobine, $u=L\frac{di}{dt}$ devient $\underline u=jL\omega\,\underline i$. Pour le condensateur, l'impédance est $\frac1{jC\omega}$. À très basse fréquence, elle est… ¦ ? Énorme / Presque nulle ¦ Le condensateur bloque le courant continu.
+~ Résonance en intensité ¦ resonq
+| 3,0.5,0 ¦ On pousse un circuit RLC à une fréquence choisie. L'intensité dépend de cette fréquence.
+| 3,0.5,0 ¦ Trouve la fréquence qui répond le mieux. ¦ ! 1,ω sur ω₀,0.2,2,0.05,>,1 ¦ Pile à $\omega_0$. Comme une balançoire, qu'il faut pousser au bon rythme.
+| 10,1,0 ¦ Avec $Q=10$, le pic est… ¦ ? Plus étroit / Plus large ¦ En bleu, la bande passante $\Delta\omega=\frac{\omega_0}Q$.
+| 10,1,0 ¦ Une radio veut capter **une** station et pas ses voisines. Il lui faut un $Q$… ¦ ? Grand / Petit ¦ Et pour lire $Q$ sur la courbe : $Q=\frac{\omega_0}{\Delta\omega}$, à la hauteur $\frac{I_{max}}{\sqrt2}$.
+~ Résonance en tension ou élongation ¦ resonq
+| 3,0.95,1 ¦ Cette fois on regarde la tension du condensateur, ou l'écart d'un ressort. Le pic monte à environ $Q$ fois l'excitation !
+| 3,0.95,1 ¦ Baisse $Q$. ¦ ! 0,Q,0.5,6,0.1,<,0.7 ¦ Sous $\frac1{\sqrt2}\approx0{,}71$, il n'y a plus de bosse du tout : plus de résonance.
+| 6,1,1 ¦ On met 2 V sur un circuit avec $Q=50$. À la résonance, aux bornes du condensateur : ¦ ? 100 V / 2 V / 25 V ¦ $QE$. Attention aux doigts, et aux composants.
+| 6,1,1 ¦ Et tout à gauche, à fréquence presque nulle, la réponse vaut… ¦ ? E / 0 ¦ Différence avec l'intensité, qui part de 0.
+= Trois régimes ¦ Tout dépend de $Q$, comparé à $\frac12$. ¦ $\text e^{-\omega_0t/2Q}$ :: l'enveloppe qui s'éteint ¦ $\omega$ :: la pulsation réelle, un peu plus petite que $\omega_0$ ¦ $Q$ :: grand : ça oscille longtemps ¦ ex: $Q=5$ : environ 5 oscillations visibles. ¦ !: Le plus rapide n'est pas le plus freiné, c'est le critique.
 @cours
 ## Libre
 :prop Harmonique ¦ $\ddot x+\omega_0^2x=0$ : $x=A\cos(\omega_0t+\varphi)$. Ressort : $\sqrt{\frac km}$. LC : $\frac1{\sqrt{LC}}$. Énergie constante, échangée entre deux formes.
