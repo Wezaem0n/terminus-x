@@ -9,6 +9,29 @@ fig phmetrie
 ? Pourquoi la conductivité baisse-t-elle quand on verse de la soude dans un acide fort ? ¦ Chaque $\text H_3\text O^+$, champion du courant, est remplacé par un $\text{Na}^+$, bien plus lent.
 # Le calcul n'a pas changé ¦ $c_A\times V_A=c_B\times V_E$ pour une réaction « 1 pour 1 ». ¦ 20 mL d'acide, soude à $0{,}10$ mol/L, équivalence à 15 mL : $c_A=\frac{0{,}10\times15}{20}=0{,}075$ mol/L.
 ? Avec un **indicateur coloré**, comment le choisir ? ¦ Il doit changer de couleur **pendant** le saut de pH. Ainsi, une seule goutte suffit à le faire virer.
+~ Titre massique et densité ¦ flacon
+| 37,1.19,36.5,0 ¦ Un flacon d'acide du commerce. Sur l'étiquette : « 37 %, densité 1,19 ».
+| 37,1.19,36.5,0 ¦ Densité 1,19 : un litre pèse 1 190 g, un peu plus que l'eau. Titre 37 % : 37 % de cette **masse** est de l'acide pur.
+| 20,1.1,36.5,0 ¦ 1 L de densité 1,1 et de titre 20 %. Masse d'acide ? ¦ ? 220 g / 200 g / 1 100 g ¦ $0{,}20\times1\,100$.
+~ Concentration d'une solution commerciale ¦ flacon
+| 37,1.19,36.5,0 ¦ Dans un litre, il y a 440 g d'acide. Il reste à passer en moles.
+| 37,1.19,36.5,1 ¦ On divise par la masse molaire. $c=\frac{w\,d\,\rho_{eau}}M=12$ mol/L. Très concentré, très dangereux !
+| 37,1.19,36.5,1 ¦ Et si le titre était de 10 % ? Descends. ¦ ! 0,Titre (%),5,60,1,<,10 ¦ La concentration suit le titre.
+| 63,1.4,63,1 ¦ Acide nitrique : 63 %, $d=1{,}4$, $M=63$ g/mol. $c$ ? ¦ ? 14 mol/L / 1,4 mol/L / 63 mol/L ¦ $\frac{0{,}63\times1\,400}{63}$.
+~ Équivalence ¦ jetons
+| 0,1 ¦ On cherche combien il y a de A. On verse du B, que l'on sait compter. Chaque B prend un A.
+| 0,1 ¦ Verse jusqu'à ce qu'il n'y ait plus de A, sans trop de B. ¦ ! 0,B versé,0,14,1,>,8 ¦ C'est l'**équivalence**. On a versé 8 B, donc il y avait 8 A.
+| 4,2 ¦ Ici chaque B prend **deux** A. Équivalence avec 4 B. Combien de A ? ¦ ? 8 / 4 / 2 ¦ Pour $2\text A+\text B\to\dots$ : $\frac{n_A}2=\frac{n_B}1$.
+| 11,1 ¦ Après l'équivalence, le B versé… ¦ ? S'accumule / Disparaît ¦ C'est ce changement qu'on repère sur les courbes.
+~ Suivi pH-métrique ¦ phsaut
+| 0,0 ¦ Un acide dans le bécher, on verse de la soude. Au début, le pH bouge à peine.
+| 0,0 ¦ Verse jusqu'au saut. ¦ ! 0,Volume (mL),0,20,0.1,>,10.5 ¦ Une goutte, et le pH bondit ! L'équivalence est au milieu du **saut**, à 10 mL.
+| 10,1 ¦ La pente de la courbe (orange) est maximale… ¦ ? À l'équivalence / Au début ¦ C'est la façon la plus précise de la repérer.
+| 10,2 ¦ Un indicateur convient si sa zone de couleur est dans le saut. Ici, le saut va d'environ 3 à 11 : la phénolphtaléine… ¦ ? Convient / Ne convient pas ¦ Elle vire en une goutte.
+~ Suivi conductimétrique ¦ conduv
+| 0,0 ¦ Même titrage, mais on mesure la conductivité. Au départ, beaucoup de $\text H_3\text O^+$, très mobiles.
+| 0,0 ¦ Verse. ¦ ! 0,Volume (mL),0,20,0.1,>,16 ¦ Ça descend, puis ça remonte. Regarde les barres : les ions rapides sont remplacés par des lents, puis $\text{HO}^-$ s'accumule.
+| 18,1 ¦ Pour trouver l'équivalence, on… ¦ ? Croise les deux droites / Cherche le pH 7 ¦ Pas besoin de mesurer pile au bon endroit.
 @cours
 ## Préparer
 :def Titre massique et densité ¦ Titre massique $w=\frac{m_s}{m_{tot}}$ (masse de soluté sur masse de solution) et densité $d=\frac{\rho}{\rho_{eau}}$.

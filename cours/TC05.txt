@@ -11,6 +11,34 @@ fig decroit
 # Dater un os ¦ Un être vivant renouvelle son carbone 14. À sa mort, plus rien n'entre, et le stock diminue de moitié tous les 5 730 ans. On mesure ce qui reste, on remonte le temps.
 ? Il reste un quart du carbone 14. Âge ? ¦ Deux demi-vies : environ 11 460 ans.
 * Démonstration ¦ Chaque noyau a toujours la même chance de se transformer. Plus il en reste, plus il y en a qui partent : on retrouve l'équation $y'=-\lambda y$.
+~ Diagramme (N, Z) ¦ valst
+| 8,8 ¦ Chaque noyau a sa place : ses protons $Z$ en bas, ses neutrons $N$ à gauche. En vert, la zone des noyaux **stables**.
+| 6,8 ¦ Pour les petits noyaux, il faut à peu près autant de neutrons que de protons.
+| 50,66 ¦ Ajoute des neutrons jusqu'à sortir de la zone. ¦ ! 1,Neutrons N,50,95,1,>,74 ¦ Trop de neutrons : un neutron devient proton. C'est $\beta^-$.
+| 92,146 ¦ L'uranium, avec ses 92 protons, est… ¦ ? Trop lourd / Stable ¦ Il perd un gros morceau : c'est $\alpha$.
+~ Radioactivités ¦ radio
+| 0 ¦ Un noyau trop lourd éjecte 2 protons et 2 neutrons ensemble : un noyau d'hélium. C'est **alpha**.
+| 1 ¦ **Bêta moins** : un neutron devient proton, et un électron est éjecté.
+| 2 ¦ **Bêta plus** : c'est l'inverse. Un proton devient… ¦ ? Un neutron / Un électron ¦ Et un positon, le jumeau positif de l'électron, s'en va.
+| 3 ¦ **Gamma** : le noyau est encore agité. Il se calme en envoyant de la lumière très énergétique.
+~ Lois de conservation ¦ consr
+| 0,0 ¦ L'uranium 238 devient du thorium 234. Quelle particule est partie ?
+| 0,2 ¦ Équilibre les nombres du haut. ¦ ! 0,A de la particule,0,8,1,>,4 ¦ $238=234+4$. Et en bas, $92=90+2$. C'est ${}^4_2\text{He}$ : une particule alpha.
+| 4,2 ¦ Le carbone 14 ($Z=6$) émet un électron ($Z=-1$). Le nouveau noyau a $Z=$… ¦ ? 7 / 5 / 6 ¦ $6=7+(-1)$. C'est de l'azote.
+~ Loi ¦ noyaux
+| 0 ¦ 64 noyaux radioactifs. Chacun peut se désintégrer à tout moment, au hasard. Impossible de prévoir lequel.
+| 0 ¦ Laisse passer le temps. ¦ ! 0,Temps (en demi-vies),0,5,0.1,>,4 ¦ Pris ensemble, ils suivent une courbe très régulière : $N=N_0\,\text e^{-\lambda t}$.
+| 1 ¦ L'**activité**, c'est le nombre de désintégrations par seconde. Quand il reste moins de noyaux, elle… ¦ ? Diminue aussi / Augmente ¦ $A=\lambda N$, en becquerels.
+~ Demi-vie ¦ noyaux
+| 1 ¦ Au bout d'une **demi-vie**, il reste la moitié : 32 noyaux.
+| 2 ¦ Après deux demi-vies, il en reste… ¦ ? 16 / 0 / 32 ¦ La moitié de la moitié. Pas zéro !
+| 1 ¦ Trouve quand il en reste 8. ¦ ! 0,Temps (en demi-vies),0,5,0.1,>,3 ¦ $64\div2^3=8$.
+| 3 ¦ Une demi-vie de 8 jours, départ à 800 noyaux. Après 24 jours ? ¦ ? 100 / 200 / 267 ¦ $24\div8=3$ demi-vies.
+~ Dater ¦ datec
+| 100 ¦ Un arbre vivant contient toujours la même part de carbone 14. Quand il meurt, le carbone 14 diminue. C'est une horloge.
+| 100 ¦ Remonte le temps. ¦ ! 0,Carbone 14 restant (%),5,100,1,<,50 ¦ 50 % : une demi-vie, soit 5 730 ans.
+| 25 ¦ Un os a 25 % du carbone 14 de départ. Il a environ… ¦ ? 11 500 ans / 5 700 ans / 23 000 ans ¦ Deux demi-vies.
+| 5 ¦ Pour dater un dinosaure (66 millions d'années), le carbone 14 est… ¦ ? Inutile, il n'en reste plus / Parfait ¦ On choisit un noyau dont la demi-vie est proche de l'âge cherché.
 @cours
 ## Noyaux instables
 :prop Diagramme (N, Z) ¦ Les noyaux stables sont près de $N=Z$ jusqu'à $Z\approx20$, puis demandent plus de neutrons. Les autres se transforment.

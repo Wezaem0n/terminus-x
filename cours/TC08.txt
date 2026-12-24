@@ -8,6 +8,24 @@ Recharger ton téléphone, c'est faire remonter l'eau en haut du barrage. La ré
 # Exemple ¦ 2 A pendant 965 s. $Q=1\,930$ C. $n(e^-)=\frac{1930}{96500}=0{,}02$ mol. ¦ Pour déposer du cuivre, $\text{Cu}^{2+}+2e^-\to\text{Cu}$ : il faut **2** électrons par atome, donc $0{,}01$ mol de cuivre, soit environ $0{,}64$ g.
 ? Et si c'était de l'argent ($\text{Ag}^++e^-$) ? ¦ 1 électron par atome : $0{,}02$ mol, le double d'atomes.
 # Stocker l'énergie ¦ L'électricité ne se garde pas facilement. On la transforme donc en énergie **chimique** : une batterie, ou du dihydrogène obtenu en cassant l'eau. Plus tard, on refait l'inverse. ¦ Les plantes font pareil depuis toujours : avec la lumière, elles remontent la pente et stockent du sucre. C'est la **photosynthèse**.
+~ Électrolyse ¦ electro
+| 0 ¦ De l'eau. Toute seule, elle ne se sépare jamais en deux gaz.
+| 1 ¦ On branche un générateur. Le courant **force** la réaction : des bulles apparaissent.
+| 1 ¦ Une pile, ça va tout seul. Une électrolyse, ça… ¦ ? Demande de l'énergie / Donne de l'énergie ¦ On va dans le sens **non spontané** : $Q_r$ s'éloigne de $K$.
+| 1 ¦ Il y a deux fois plus de bulles bleues. Ce gaz est… ¦ ? $\text H_2$ / $\text O_2$ ¦ $2\,\text H_2\text O\to2\,\text H_2+\text O_2$.
+~ Aux électrodes ¦ electro
+| 2 ¦ Le générateur aspire les électrons d'un côté et les pousse de l'autre.
+| 2 ¦ Du côté où l'eau perd des électrons, c'est… ¦ ? Une oxydation / Une réduction ¦ Oxydation = **anode**, toujours. Ici elle est reliée au $+$.
+| 2 ¦ Dans une pile, l'anode est le pôle $-$. En électrolyse, elle est reliée au $+$. Ce qui ne change jamais, c'est… ¦ ? Anode = oxydation / Anode = pôle + ¦ Retiens la réaction, pas le signe.
+~ Bilan ¦ depot
+| 2,0 ¦ On veut recouvrir une clé de cuivre. On la plonge dans une solution de $\text{Cu}^{2+}$ et on branche le courant.
+| 2,0 ¦ Laisse passer le courant. ¦ ! 1,Durée (min),0,60,1,>,40 ¦ Durée → charge → électrons → cuivre. Toujours dans cet ordre.
+| 2,40 ¦ Chaque $\text{Cu}^{2+}$ demande 2 électrons. Avec 50 mmol d'électrons, on dépose… ¦ ? 25 mmol / 50 mmol / 100 mmol ¦ $\text{Cu}^{2+}+2e^-\to\text{Cu}$.
+| 1,40 ¦ Courant divisé par 2, même durée. La masse de cuivre est… ¦ ? Divisée par 2 / Divisée par 4 ¦ $n(e^-)=\frac{I\Delta t}F$.
+~ Accumulateur ¦ accu
+| 0 ¦ Ton téléphone est allumé. Sa batterie se vide toute seule : elle marche comme une **pile**.
+| 1 ¦ Tu le branches. La prise renvoie les électrons dans l'autre sens : c'est une… ¦ ? Électrolyse / Combustion ¦ La réaction est refaite à l'envers.
+| 0 ¦ Une pile jetable et un **accumulateur** : la différence, c'est que l'accumulateur… ¦ ? Se recharge / Ne s'use jamais ¦ Pile à la décharge, électrolyseur à la charge.
 @cours
 ## Forcer une réaction
 :def Électrolyse ¦ Un générateur impose le passage du courant et oblige le système à évoluer dans le sens **non spontané** : $Q_r$ s'éloigne de $K$. L'énergie électrique devient énergie chimique.

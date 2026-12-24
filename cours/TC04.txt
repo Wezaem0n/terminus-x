@@ -11,6 +11,38 @@ fig decroit
 ? 80 mmol/L au départ, ordre 1, $t_{1/2}=10$ min. Après 30 min ? ¦ Trois moitiés : $80\to40\to20\to10$ mmol/L.
 # Le film au ralenti ¦ L'équation ne montre que le début et la fin. En vrai, tout se passe en plusieurs petites étapes : le **mécanisme**. Une flèche courbe y montre un doublet d'électrons qui part d'un endroit riche vers un endroit pauvre.
 * Démonstration ¦ La vitesse est proportionnelle à ce qui reste : c'est l'équation de l'exponentielle décroissante. On la résout, puis on cherche quand il reste la moitié.
+~ Facteurs cinétiques ¦ chocs2
+| 20,5 ¦ Pour réagir, deux molécules doivent se **cogner** (éclair jaune), et assez fort.
+| 20,5 ¦ Chauffe. ¦ ! 0,Température (°C),10,80,5,>,60 ¦ Elles vont plus vite : chocs plus nombreux, et plus violents.
+| 20,10 ¦ Température de départ, mais deux fois plus de molécules de chaque. La réaction est… ¦ ? Plus rapide / Plus lente ¦ **Concentrer** multiplie les rencontres.
+| 10,5 ¦ Pourquoi met-on les aliments au frigo ? ¦ ? Pour ralentir les réactions / Pour les arrêter totalement ¦ Au froid, tout va moins vite, mais rien ne s'arrête.
+~ Catalyseur ¦ cata
+| 0 ¦ Deux béchers identiques. À droite, on ajoute un peu de **catalyseur** (carrés jaunes).
+| 0 ¦ Laisse passer le temps. ¦ ! 0,Temps (min),0,100,1,>,6 ¦ À droite, c'est presque fini. À gauche, ça commence à peine.
+| 100 ¦ Après très longtemps, les deux béchers sont… ¦ ? Dans le même état / Très différents ¦ Il change la vitesse, pas le résultat.
+| 100 ¦ Et les carrés jaunes ? ¦ ? Ils sont toujours là / Ils ont disparu ¦ Le catalyseur est consommé, puis reformé. C'est pour ça qu'un peu suffit.
+~ Vitesses volumiques ¦ vit
+| 0,0 ¦ Un réactif qui disparaît. La **vitesse**, c'est la pente de la courbe (trait vert).
+| 0,0 ¦ Avance dans le temps. ¦ ! 0,Temps (min),0,35,1,>,25 ¦ La pente s'adoucit : il reste moins de réactif, donc la réaction ralentit.
+| 5,1 ¦ Pour un produit qui apparaît, la courbe monte et $v=\frac{d[\text P]}{dt}$. Pour le réactif, on met un moins, pour que $v$ soit… ¦ ? Positive / Négative ¦ $[\text R]$ diminue, sa dérivée est négative.
+~ Temps de demi-réaction ¦ demir
+| 0,10,10 ¦ On part de 10 mmol/L. Au bout de combien de temps en reste-t-il la moitié ?
+| 0,10,10 ¦ Cherche. ¦ ! 0,Temps (min),0,40,1,>,10 ¦ 5 mmol/L à 10 min. C'est $t_{1/2}$, le temps de **demi-réaction**.
+| 10,5,10 ¦ Une autre réaction a $t_{1/2}=5$ min. Elle est… ¦ ? Plus rapide / Plus lente ¦ Elle arrive à la moitié deux fois plus vite.
+~ Loi d'ordre 1 ¦ demir
+| 0,8,10 ¦ Une réaction d'**ordre 1** : la vitesse est proportionnelle à ce qui reste, $v=k[\text R]$. On obtient une exponentielle.
+| 0,8,10 ¦ Pars de moins de réactif, et regarde $t_{1/2}$. ¦ ! 2,Concentration de départ,2,10,1,<,5 ¦ Il ne bouge pas ! C'est la signature de l'ordre 1.
+| 16,8,8 ¦ $t_{1/2}=8$ min, départ 8 mmol/L. À 16 min, il reste… ¦ ? 2 mmol/L / 0 / 4 mmol/L ¦ Deux fois « la moitié ».
+| 0,8,10 ¦ $t_{1/2}=\frac{\ln2}k$. Si $k$ est grand, la réaction est… ¦ ? Rapide / Lente ¦ $k$ est en bas : $t_{1/2}$ est petit.
+~ Reconnaître un ordre 1 ¦ lnr
+| 0 ¦ Des mesures de $[\text R]$. Est-ce une exponentielle ? À l'œil, impossible à dire.
+| 0 ¦ Passe au logarithme. ¦ ! 0,Transformation,0,1,0.05,>,1 ¦ Les points s'alignent. $\ln[\text R]=\ln[\text R]_0-kt$ : c'est bien un ordre 1.
+| 1 ¦ La pente de la droite est $-0{,}05$ min⁻¹. $k$ vaut… ¦ ? 0,05 min⁻¹ / −0,05 min⁻¹ / 20 min⁻¹ ¦ $k$ est toujours positif.
+~ Mécanisme ¦ meca
+| 0 ¦ On veut remplacer Br par OH. Cela ne se fait pas d'un seul coup.
+| 0 ¦ Déroule les étapes. ¦ ! 0,Étape,0,4,1,>,4 ¦ Chaque étape est un **acte élémentaire**. L'ensemble est le **mécanisme**.
+| 3 ¦ La flèche verte montre un doublet d'électrons. Elle va… ¦ ? Du riche en électrons vers le pauvre / Du pauvre vers le riche ¦ De $\text{HO}^-$ vers $\text C^+$.
+| 2 ¦ $\text C^+$ est fabriqué puis consommé. C'est un… ¦ ? Intermédiaire / Catalyseur ¦ Le catalyseur, lui, est consommé puis reformé.
 @cours
 ## Accélérer
 :prop Facteurs cinétiques ¦ La réaction va plus vite si on augmente la **température** ou la **concentration** des réactifs.

@@ -8,6 +8,28 @@ Une piqûre d'ortie, un détartrant, un médicament contre les brûlures d'estom
 # L'eau joue sur les deux tableaux ¦ Face à un acide, elle prend un proton : elle devient $\text H_3\text O^+$. Face à une base, elle en donne un : il reste $\text{HO}^-$. Une espèce capable des deux est **amphotère**. ¦ $\text H_3\text O^+$ est l'ion oxonium : c'est lui qui rend une solution acide.
 ? Écris la réaction de $\text{NH}_3$ avec l'eau. ¦ L'ammoniac est une base, il prend : $\text{NH}_3+\text H_2\text O\rightleftharpoons\text{NH}_4^++\text{HO}^-$.
 # Quel H part ? ¦ Dans $\text{CH}_3\text{COOH}$, il y a 4 H, mais un seul s'en va : celui accroché à l'**oxygène**. L'oxygène tire si fort sur les électrons que cet H tient mal. Ceux accrochés au carbone ne bougent pas.
+~ Acide et base (Brønsted) ¦ proton
+| 0,0 ¦ Du vinaigre et de l'ammoniac. L'un porte un petit ion $\text H^+$ (en vert) qu'il peut lâcher.
+| 0,0 ¦ Fais passer le $\text H^+$. ¦ ! 0,Passage,0,1,0.05,>,1 ¦ Celui qui **donne** est l'acide. Celui qui **prend** est la base.
+| 0,3 ¦ Ici, l'eau reçoit le $\text H^+$ du vinaigre. L'eau est… ¦ ? La base / L'acide ¦ Elle le capte, et devient $\text H_3\text O^+$.
+~ Couple ¦ couplab
+| 0,0 ¦ L'acide du vinaigre, avec son $\text H^+$.
+| 0,0 ¦ Enlève-lui son $\text H^+$. ¦ ! 1,H⁺ qui s'éloigne,0,1,0.1,>,1 ¦ Il devient une base. Les deux forment un **couple** : même molécule, à un $\text H^+$ près.
+| 1,0 ¦ Dans le couple de $\text{NH}_4^+$, la base est… ¦ ? $\text{NH}_3$ / $\text{NH}_5$ / $\text{NH}_2^-$ ¦ On retire un H et une charge $+$.
+| 2,1 ¦ On écrit toujours l'acide en premier : $\text H_3\text O^+/\text H_2\text O$.
+~ Réaction acide-base ¦ proton
+| 0,0 ¦ Il faut toujours deux couples : un acide qui donne, une base qui prend.
+| 1,0 ¦ Écris le résultat. L'acide est $\text{NH}_4^+$, la base est $\text{HO}^-$. ¦ ? $\text{NH}_3+\text H_2\text O$ / $\text{NH}_5+\text O$ ¦ L'un perd $\text H^+$, l'autre le gagne.
+| 0,1 ¦ Vérifie en faisant glisser. ¦ ! 0,Passage,0,1,0.05,>,1 ¦ Chacun devient l'autre moitié de son couple. Aucun $\text H^+$ ne reste tout seul.
+~ Amphotère ¦ proton
+| 1,3 ¦ Avec le vinaigre, l'eau **prend** un $\text H^+$ : c'est une base.
+| 1,2 ¦ Avec l'ammoniac, l'eau **donne** un $\text H^+$. Elle est… ¦ ? Un acide / Une base ¦ L'eau joue les deux rôles. On dit qu'elle est **amphotère**.
+| 1,2 ¦ $\text{HCO}_3^-$ peut donner $\text{CO}_3^{2-}$ ou devenir $\text H_2\text{CO}_3$. Il est… ¦ ? Amphotère / Seulement acide ¦ Il peut perdre ou gagner un $\text H^+$.
+~ Familles ¦ famac
+| 0 ¦ Au bout de cette molécule, un H accroché à un O. L'oxygène tire les électrons, la liaison casse facilement : c'est un **acide carboxylique**.
+| 1 ¦ L'azote porte un H de trop et une charge $+$. Il le lâche volontiers : **ion ammonium**, un acide.
+| 2 ¦ Le même acide sans son $\text H^+$. C'est donc… ¦ ? Une base / Un acide ¦ Un ion **carboxylate**.
+| 3 ¦ L'**amine** a un doublet libre (trait vert). À quoi sert-il ? ¦ ? À attraper un H⁺ / À donner un H⁺ ¦ C'est une base. Comme $\text{HO}^-$.
 @cours
 ## Donner et recevoir
 :def Acide et base (Brønsted) ¦ Un **acide** peut céder un ion $\text H^+$. Une **base** peut en capter un.

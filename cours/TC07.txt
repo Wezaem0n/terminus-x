@@ -10,6 +10,34 @@ fig predom
 ? Le vinaigre ($\text pK_a=4{,}8$) dans ton sang (pH $7{,}4$) : quelle forme ? ¦ $7{,}4>4{,}8$ : la forme basique, l'éthanoate, à plus de 99 %.
 # La solution tampon ¦ Mélange un acide faible et sa base en quantités proches. On ajoute de l'acide ? La base l'avale. De la base ? L'acide la neutralise. Le pH ne bouge presque pas. Ton sang en dépend : quelques dixièmes de pH de trop et la vie est en danger.
 * Démonstration ¦ On isole $[\text H_3\text O^+]$ dans la constante, puis on prend le logarithme pour faire apparaître le pH.
+~ Acide fort, acide faible ¦ forta
+| 4 ¦ Un acide dans l'eau. Seules quelques molécules ont lâché leur $\text H^+$ : c'est un acide **faible**.
+| 4 ¦ Casse-les toutes. ¦ ! 0,Molécules cassées (%),1,100,1,>,100 ¦ Un acide **fort** : réaction totale. Plus de $\text H^+$ libres, donc un pH plus bas.
+| 100 ¦ Acide fort à $c=10^{-2}$ mol/L. pH ? ¦ ? 2 / 12 / 0,01 ¦ Tout est cassé : $[\text H_3\text O^+]=c$.
+| 4 ¦ Acide faible, même concentration. Son pH est… ¦ ? Plus grand que 2 / Plus petit que 2 ¦ Moins de $\text H_3\text O^+$, donc moins acide.
+~ Constante d'acidité ¦ kaq
+| 4.8 ¦ L'acide du vinaigre a un p$K_a$ de 4,8. Ce nombre dit à quel point il lâche son $\text H^+$.
+| 4.8 ¦ Rends l'acide plus fort. ¦ ! 0,pKa,1.5,9,0.1,<,2.5 ¦ Petit p$K_a$ : acide **plus fort**.
+| 9 ¦ Deux acides : p$K_a=3{,}2$ et p$K_a=9{,}2$. Le plus fort est… ¦ ? 3,2 / 9,2 ¦ Un million de fois plus : 6 unités, donc $10^6$ sur $K_a$.
+| 4.8 ¦ $\text pK_a=-\log K_a$. Si $K_a=10^{-5}$, alors p$K_a=$… ¦ ? 5 / −5 / 9 ¦ Comme pour le pH : c'est l'exposant.
+~ Produit ionique ¦ bascul
+| 7 ¦ Dans l'eau, il y a toujours des $\text H_3\text O^+$ **et** des $\text{HO}^-$. À pH 7, autant des deux : la balance est droite.
+| 7 ¦ Va vers le basique. ¦ ! 0,pH,0,14,0.5,>,12 ¦ Quand l'un monte, l'autre descend. Le produit reste $10^{-14}$.
+| 3 ¦ À pH 3, $[\text{HO}^-]$ vaut… ¦ ? $10^{-11}$ / $10^{-3}$ / 0 ¦ $3+11=14$. Jamais zéro !
+| 12 ¦ Soude (base forte) à $10^{-2}$ mol/L. pH ? ¦ ? 12 / 2 / 7 ¦ $14+\log(10^{-2})=14-2$.
+~ Relation de Henderson ¦ hender
+| 0,4.8 ¦ Autant d'acide que de base. Le rapport vaut 1, son log vaut 0. Donc $\text{pH}=\text pK_a$.
+| 0,4.8 ¦ Mets 10 fois plus de base que d'acide. ¦ ! 0,log du rapport,-2,2,0.1,>,1 ¦ $\log10=1$ : le pH est monté d'**une** unité.
+| -2,4.8 ¦ 100 fois plus d'acide que de base. Le pH est… ¦ ? pKa − 2 / pKa + 2 / pKa ÷ 100 ¦ $\log\frac1{100}=-2$.
+~ Diagramme ¦ predom
+| 2,4.8 ¦ L'acide du vinaigre, à pH 2. Il y a plein de $\text H^+$ partout : la molécule garde le sien. AH domine.
+| 2,4.8 ¦ Monte le pH. ¦ ! 0,pH,0,14,0.1,>,7 ¦ On a dépassé le p$K_a$ : c'est la base $\text A^-$ qui domine.
+| 4.8,4.8 ¦ Pile au p$K_a$ : 50 % de chaque.
+| 7.4,9.2 ¦ $\text{NH}_4^+/\text{NH}_3$ a un p$K_a$ de 9,2. Dans le sang (pH 7,4), on trouve surtout… ¦ ? $\text{NH}_4^+$ / $\text{NH}_3$ ¦ $7{,}4<9{,}2$ : l'acide domine.
+~ Solution tampon ¦ tampo
+| 0 ¦ À gauche, de l'eau. À droite, un mélange d'un acide faible et de sa base, en quantités égales : un **tampon**.
+| 0 ¦ Verse de l'acide dans les deux. ¦ ! 0,Acide versé (mmol),0,5,0.1,>,4 ¦ L'eau s'effondre vers pH 1,4. Le tampon bouge à peine.
+| 2 ¦ Pourquoi résiste-t-il ? ¦ ? Sa base capte les H⁺ ajoutés / Il contient plus d'eau ¦ Et si on ajoute une base, c'est l'acide qui répond. Ton sang fait ça en permanence.
 @cours
 ## Force
 :def Acide fort, acide faible ¦ **Fort** : réaction totale avec l'eau, $\text{pH}=-\log\frac c{c^0}$ (si $c$ n'est pas trop petite). **Faible** : réaction limitée, le pH est plus élevé. Même idée pour les bases.

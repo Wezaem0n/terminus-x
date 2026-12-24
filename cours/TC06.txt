@@ -9,6 +9,35 @@ fig equil
 ? $K=4$ et $Q_r=10$. Que se passe-t-il ? ¦ $Q_r$ est trop grand : la réaction va dans le sens inverse, des produits disparaissent.
 # La pile : une réaction qu'on détourne ¦ Du zinc et des ions cuivre échangent des électrons. Si on les mélange, ça chauffe, c'est perdu. Si on les **sépare**, les électrons sont obligés de passer par un fil : on a du **courant**. ¦ Le **pont salin** laisse passer des ions pour que les charges restent équilibrées. Sans lui, plus rien ne circule.
 ? Quand une pile est-elle « morte » ? ¦ Quand $Q_r=K$ : la réaction est à l'équilibre, plus aucune raison de bouger.
+~ Réaction non totale ¦ sensdbl
+| 0 ¦ Les réactifs (orange) donnent des produits (bleu). Mais les produits peuvent aussi redonner des réactifs.
+| 0 ¦ Laisse passer le temps. ¦ ! 0,Temps,0,10,0.5,>,8 ¦ Les deux vitesses deviennent égales : c'est l'**équilibre**.
+| 10 ¦ À l'équilibre, les molécules… ¦ ? Réagissent toujours, dans les deux sens / Ne réagissent plus ¦ Autant d'allers que de retours : vu de loin, rien ne bouge.
+| 10 ¦ Ici 60 % des réactifs ont été transformés. Le **taux d'avancement** $\tau$ vaut… ¦ ? 0,6 / 1 / 0,4 ¦ $\tau=\frac{x_f}{x_{max}}$. Une réaction totale a $\tau=1$.
+~ Quotient de réaction ¦ quot
+| 1,1,2,2 ¦ $\text A+\text B\rightleftharpoons\text C+\text D$. Où en est-on ? On compare produits et réactifs avec un seul nombre, $Q_r$.
+| 1,1,2,2 ¦ Ajoute du produit C. ¦ ! 0,[C],0.5,6,0.5,>,4 ¦ $Q_r$ grandit quand il y a plus de produits.
+| 0,0,2,2 ¦ Au tout début, sans aucun produit, $Q_r$ vaut… ¦ ? 0 / 1 / 4 ¦ Le haut de la fraction est nul.
+| 3,3,1,1 ¦ Et si l'équation est $\text A+\text B\rightleftharpoons2\,\text C$ ? On met… ¦ ? $[\text C]^2$ en haut / $2[\text C]$ en haut ¦ Le nombre devant devient un **exposant**. L'eau (solvant) et les solides comptent pour 1.
+~ Constante d'équilibre ¦ memeK
+| 0,2 ¦ On part de réactifs seuls. À la fin, on calcule $Q_r$ : on trouve 4.
+| 0,2 ¦ Change le départ : mets déjà des produits. ¦ ! 0,Produits au départ,0,2,0.1,>,1.5 ¦ Les barres finales changent, mais $Q_r$ final vaut toujours 4. C'est $K$.
+| 1,2 ¦ $K$ change si on change… ¦ ? La température / Les quantités de départ ¦ Et rien d'autre.
+| 0,9 ¦ Ici $K=81$. Une grande constante veut dire… ¦ ? Beaucoup de produits à la fin / Peu de produits à la fin ¦ Au-delà de $10^4$, on dit que la réaction est totale.
+~ Sens d'évolution ¦ sensq
+| -3,1 ¦ $Q_r$ est l'endroit où l'on est. $K$ est l'endroit où l'on va.
+| -3,1 ¦ Amène $Q_r$ jusqu'à $K$. ¦ ! 0,log Q,-4,4,0.1,>,1 ¦ Tant que $Q_r<K$, la réaction avance dans le **sens direct**. À $K$, elle s'arrête.
+| 3,1 ¦ $Q_r=1\,000$ et $K=10$. La réaction va… ¦ ? Dans le sens inverse / Dans le sens direct ¦ Trop de produits : ils redonnent des réactifs.
+~ Pile ¦ daniell
+| 0 ¦ Du zinc et du cuivre, chacun dans son bécher. Le zinc veut donner des électrons, mais il est trop loin.
+| 1 ¦ On les relie par un fil. Les électrons passent par la lampe : c'est une **pile**.
+| 2 ¦ Le zinc perd des électrons : c'est une oxydation, à l'**anode**. À la cathode, il y a… ¦ ? Une réduction / Une oxydation ¦ Les ions cuivre reçoivent ces électrons.
+| 1 ¦ On enlève le pont salin. La lampe… ¦ ? S'éteint / Brille plus ¦ Il laisse passer des ions pour fermer le circuit.
+~ Capacité ¦ debite
+| 1,0.5 ¦ Une pile débite 1 A pendant une demi-heure. La **charge** qui est passée : $Q=I\times\Delta t$, en coulombs.
+| 1,0.5 ¦ Vide la pile. ¦ ! 1,Durée (h),0.5,4,0.1,>,4 ¦ 14 400 C. Quand la pile est usée, on est à l'équilibre : $Q_r=K$.
+| 1,2.7 ¦ Une mole d'électrons porte 96 500 C. Une charge de 9 650 C, c'est… ¦ ? 0,1 mol / 10 mol / 1 mol ¦ $n(e^-)=\frac QF$.
+| 2,1 ¦ Dans la formule, le temps est toujours en… ¦ ? Secondes / Heures ¦ 1 h = 3 600 s. C'est l'oubli classique.
 @cours
 ## Équilibre
 :def Réaction non totale ¦ La réaction directe et la réaction inverse ont lieu en même temps : $\text{aA}+\text{bB}\rightleftharpoons\text{cC}+\text{dD}$. À l'équilibre, leurs vitesses sont égales. **Taux d'avancement** : $\tau=\frac{x_f}{x_{max}}$.

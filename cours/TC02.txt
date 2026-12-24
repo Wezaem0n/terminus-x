@@ -9,6 +9,34 @@ Combien de sucre dans ce sirop, de fer dans ce comprimé, d'ions dans cette eau 
 fig beer
 # Le courant ¦ Une solution qui contient des ions conduit l'électricité ; l'eau pure presque pas. Plus il y a d'ions, plus elle conduit. ¦ La **conductivité** $\sigma$ additionne la contribution de chaque ion : sa concentration × son talent personnel $\lambda$ (loi de Kohlrausch). $\text H_3\text O^+$ et $\text{HO}^-$ sont les champions, très loin devant.
 ? Pour les calculs, en quelle unité mettre la concentration dans la loi de Kohlrausch ? ¦ En mol/**m³** : on multiplie par 1 000 la valeur en mol/L.
+~ pH ¦ echph
+| 7 ¦ L'eau pure : pH 7. Ni acide, ni basique.
+| 7 ¦ Descends jusqu'au citron. ¦ ! 0,pH,0,14,1,<,2 ¦ $[\text H_3\text O^+]=10^{-2}$ mol/L. Le pH, c'est juste l'**exposant**, sans le moins.
+| 3 ¦ De pH 5 à pH 3, il y a… ¦ ? 100 fois plus de H₃O⁺ / 2 fois plus / 100 fois moins ¦ Une unité, c'est un facteur 10.
+| 4 ¦ $[\text H_3\text O^+]=10^{-4}$ mol/L. pH ? ¦ ? 4 / −4 / 10 ¦ $\text{pH}=-\log(10^{-4})$.
+~ Beer-Lambert ¦ cuve
+| 1,2 ¦ De la lumière traverse une solution colorée. Une partie est absorbée : c'est l'**absorbance** $A$.
+| 1,2 ¦ Concentre. ¦ ! 0,Concentration (mmol/L),0.5,5,0.1,>,4 ¦ Plus c'est concentré, plus ça absorbe. $A$ est **proportionnelle** à $c$.
+| 2,2 ¦ $c$ passe de 2 à 6 mmol/L. $A$ est… ¦ ? 3 fois plus grande / 4 fois plus grande ¦ Tout est dans $A=\varepsilon\ell c$.
+~ Kohlrausch ¦ conduc
+| 2,0 ¦ De l'eau salée entre deux plaques. Les ions bougent, et transportent le courant : la solution **conduit**.
+| 2,0 ¦ Ajoute du sel. ¦ ! 0,Concentration (mol/m³),1,10,0.5,>,8 ¦ Plus d'ions, plus de conductivité : $\sigma=kc$.
+| 5,1 ¦ On remplace le sel par de l'acide chlorhydrique. Même concentration, mais $\sigma$ est plus grande car $\text H_3\text O^+$ est… ¦ ? Plus mobile / Plus gros ¦ Chaque ion a son $\lambda$ : $\sigma=\sum\lambda_i[X_i]$.
+| 10,0 ¦ Piège : ici les concentrations sont en **mol/m³**. 0,01 mol/L, c'est… ¦ ? 10 mol/m³ / 0,00001 mol/m³ ¦ Il y a 1 000 L dans un m³.
+~ Dosage par étalonnage ¦ etalon
+| 5,0,0 ¦ On prépare 5 solutions de concentration **connue**. On mesure chaque absorbance.
+| 5,1,0 ¦ Les points sont alignés. On trace la droite.
+| 5,1,0.6 ¦ Mon inconnue donne $A=0{,}6$. On part de 0,6, on va jusqu'à la droite, on descend. $C$ vaut… ¦ ? 3 mmol/L / 0,6 mmol/L / 5 mmol/L ¦ On a lu la réponse sur l'axe.
+| 5,1,0 ¦ Une mesure donne $A=2{,}5$, bien au-dessus du graphique. On… ¦ ? Dilue, puis on recommence / Prolonge la droite ¦ Hors de la gamme, rien ne garantit que ça reste une droite.
+~ Gaz ¦ gazbal
+| 0 ¦ Une réaction dans un ballon fermé. Elle va produire un gaz.
+| 0 ¦ Laisse-la avancer. ¦ ! 0,Gaz produit (mmol),0,12,0.5,>,8 ¦ Plus de molécules, plus de **pression**. Lire la pression, c'est les compter.
+| 4 ¦ La pression en plus a doublé. La quantité de gaz produite a… ¦ ? Doublé / Été divisée par 2 ¦ $n=\frac{PV}{RT}$ : $n$ et $P$ sont proportionnels.
+~ Spectroscopies ¦ spir
+| 0,1,1 ¦ Un spectre **infrarouge**. Chaque creux trahit une liaison. Le grand creux large, vers 3 300 : une liaison $\text{O-H}$.
+| 1,2,0 ¦ Un creux fin et profond vers 1 700. C'est la liaison… ¦ ? $\text{C=O}$ / $\text{O-H}$ ¦ Le meilleur repère de tout le spectre.
+| 2,0,0 ¦ Un creux vers 1 700 **et** une large bande au-dessus de 2 500. La molécule est… ¦ ? Un acide carboxylique / Un alcool / Une cétone ¦ $\text{C=O}$ plus $\text{O-H}$.
+| 0,0,1 ¦ L'**UV-visible**, lui, sert surtout à doser les espèces colorées.
 @cours
 ## pH
 :def pH ¦ $\text{pH}=-\log\frac{[\text H_3\text O^+]}{c^0}$, avec $c^0=1$ mol/L. Donc $[\text H_3\text O^+]=c^010^{-\text{pH}}$.

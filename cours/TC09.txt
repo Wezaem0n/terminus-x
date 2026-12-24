@@ -9,6 +9,59 @@ Le taxol, un anticancéreux, venait de l'écorce d'un if centenaire : il fallait
 # Protéger ¦ Tu veux transformer un groupe, mais un autre, plus fragile, réagirait aussi. On lui met un **bouchon** (protection), on fait la réaction, puis on retire le bouchon (déprotection). Comme le ruban de masquage quand on peint un mur.
 # Des chaînes géantes ¦ Accroche des milliers de petites molécules identiques bout à bout : tu obtiens un **polymère**. La petite brique est le **monomère**. Plastique, nylon, mais aussi ADN et amidon.
 ? Une synthèse a trois étapes de rendement 80 % chacune. Rendement total ? ¦ $0{,}8^3=0{,}51$. On multiplie : la moitié est perdue. D'où l'intérêt d'une synthèse courte.
+~ Familles ¦ topo
+| 1,0,2 ¦ On reconnaît une famille à son petit groupe d'atomes. Ici $-\text{OH}$ : un **alcool**.
+| 3,0,2 ¦ Un $\text C=\text O$ au **bout** de la chaîne : un **aldéhyde**.
+| 4,0,2 ¦ Le même $\text C=\text O$, mais au milieu : une **cétone**.
+| 5,0,1 ¦ $\text C=\text O$ et $\text{OH}$ sur le même carbone ? ¦ ? Acide carboxylique / Alcool / Cétone ¦ Les deux ensemble forment $-\text{COOH}$.
+| 6,0,1 ¦ Et si le O relie deux morceaux de chaîne : $-\text{COO}-$ ? ¦ ? Ester / Amide / Aldéhyde ¦ Les esters sentent souvent bon les fruits.
+~ Isomérie de constitution ¦ isodeux
+| 1,2 ¦ Compte les atomes : 4 C, 10 H et 1 O dans les deux. Pourtant ce ne sont pas les mêmes molécules.
+| 1,2 ¦ Ce qui change, c'est… ¦ ? La place du OH / Le nombre d'atomes ¦ Même formule brute, enchaînement différent : des **isomères de constitution**.
+| 1,2 ¦ Elles ont la même masse molaire. Leurs propriétés sont… ¦ ? Différentes / Identiques ¦ Par exemple, elles ne bouillent pas à la même température.
+~ Polymère ¦ polym
+| 1 ¦ De petites molécules, avec une double liaison.
+| 1 ¦ Accroche-les. ¦ ! 0,Motifs accrochés,1,9,1,>,9 ¦ La double liaison s'ouvre et donne la main à la voisine. Une chaîne géante : un **polymère**.
+| 9 ¦ Le bout qui se répète s'appelle le… ¦ ? Motif / Monomère ¦ On note la chaîne $(\text{CH}_2-\text{CH}_2)_n$ : c'est le polyéthylène des sacs plastiques.
+~ Vitesse ou rendement ? ¦ vrend
+| 20,1 ¦ Une réaction limitée : elle monte, puis plafonne à 67 %.
+| 20,1 ¦ Chauffe. ¦ ! 0,Température (°C),20,80,5,>,60 ¦ On arrive **plus vite** au plafond. Mais le plafond n'a pas bougé.
+| 20,1 ¦ Mets un réactif en excès. ¦ ! 1,Excès,1,6,0.5,>,5 ¦ Cette fois, le **plafond** monte. On a gagné en rendement.
+| 20,1 ¦ Un catalyseur améliore… ¦ ? La vitesse / Le rendement ¦ Pour le rendement : excès, ou retirer un produit au fur et à mesure.
+~ Rendement ¦ etapesr
+| 1,80 ¦ Une étape qui réussit à 80 %. On garde 80 % de la matière.
+| 1,80 ¦ Enchaîne les étapes. ¦ ! 0,Nombre d'étapes,1,5,1,>,4 ¦ $0{,}8\times0{,}8\times0{,}8\times0{,}8=0{,}41$. On perd vite beaucoup !
+| 2,50 ¦ Deux étapes à 50 %. Rendement total ? ¦ ? 25 % / 100 % / 50 % ¦ On **multiplie** les rendements.
+~ Types de réaction ¦ typer
+| 0,0 ¦ Une double liaison, et une petite molécule HBr.
+| 0,0 ¦ Fais-les réagir. ¦ ! 1,Avancement,0,1,0.05,>,1 ¦ La double liaison s'ouvre, tout entre : c'est une **addition**.
+| 1,1 ¦ Ici, un morceau est parti et une double liaison s'est formée. C'est une… ¦ ? Élimination / Addition / Substitution ¦ L'inverse de l'addition.
+| 2,1 ¦ Et là, OH a pris la place de Br. C'est une… ¦ ? Substitution / Addition / Élimination ¦ Même nombre de morceaux avant et après.
+~ Protection ¦ protec
+| 0 ¦ Une molécule avec deux groupes fragiles, A et B. On veut transformer B, et garder A.
+| 1 ¦ Le problème : le réactif attaque les deux.
+| 1 ¦ Déroule la solution. ¦ ! 0,Étape,1,4,1,>,4 ¦ Capuchon, réaction, on retire le capuchon. A est intact.
+| 4 ¦ Combien d'étapes en plus cela coûte-t-il ? ¦ ? 2 / 1 / 0 ¦ **Protéger**, puis **déprotéger**. Le rendement baisse un peu.
+~ Chimie verte ¦ atomec
+| 60,140 ¦ Une réaction : tous les atomes de départ finissent soit dans le produit voulu, soit à la poubelle.
+| 60,140 ¦ Réduis les déchets. ¦ ! 1,Masse de déchets (g/mol),0,140,10,<,20 ¦ C'est l'**économie d'atomes**. Plus elle est proche de 100 %, mieux c'est.
+| 100,0 ¦ Quel type de réaction n'a aucun déchet ? ¦ ? L'addition / L'élimination ¦ Tout entre dans le produit : 100 %.
+| 100,0 ¦ La **chimie verte**, c'est aussi des solvants moins toxiques, moins d'énergie, et des catalyseurs.
+~ Formule topologique ¦ topo
+| 0,1,0 ¦ Une chaîne de 4 carbones, avec tous ses H. C'est long à dessiner.
+| 0,0,0 ¦ On n'écrit plus ni les C, ni leurs H. Il reste un **zigzag** : chaque bout et chaque coin est un carbone.
+| 0,0,0 ¦ Combien de carbones dans ce zigzag ? ¦ ? 4 / 3 / 2 ¦ 2 bouts et 2 coins.
+| 1,0,1 ¦ Les autres atomes, on les écrit : O, N, Cl… et les H qu'ils portent.
+| 1,1,0 ¦ Combien de H sur un coin ? On complète jusqu'à 4 liaisons. Un coin avec 2 traits a… ¦ ? 2 H / 3 H / 0 H ¦ $4-2$.
+~ Squelette carboné ¦ topo
+| 0,0,2 ¦ Que des liaisons simples, en ligne : squelette **saturé** et **linéaire**.
+| 10,0,2 ¦ Une double liaison (trait double) : il est… ¦ ? Insaturé / Saturé ¦ Il manque des H par rapport au maximum.
+| 11,0,2 ¦ Une branche sur le côté : squelette **ramifié**.
+| 12,0,2 ¦ Et celui-ci, qui se referme ? ¦ ? Cyclique / Ramifié ¦ Six carbones en rond, tous avec des liaisons simples : saturé et cyclique.
+~ Halogénoalcane, amine, amide ¦ topo
+| 9,0,2 ¦ Un chlore sur la chaîne : un **halogénoalcane**. On le nomme avec *chloro-*, et le numéro du carbone.
+| 7,0,2 ¦ Un azote $-\text{NH}_2$ : une **amine**. Le nom finit par *-amine*.
+| 8,0,1 ¦ Un $\text{NH}_2$ juste à côté d'un $\text C=\text O$ ? ¦ ? Un amide / Une amine ¦ Le nom finit par *-amide*. C'est la liaison qui forme les protéines.
 @cours
 ## Les molécules
 :prop Familles ¦ Alcool $-\text{OH}$, aldéhyde $-\text{CHO}$, cétone $\text C=\text O$, acide carboxylique $-\text{COOH}$, ester $-\text{COO}-$, amine $-\text{NH}_2$, amide $-\text{CO}-\text N-$, halogénoalcane $-\text X$.
