@@ -1,5 +1,31 @@
 @intro
 Une même transformation peut s'écrire avec mille matrices : tout dépend de la base choisie. Le bon choix peut transformer un calcul de deux heures en une ligne. Tout l'art de l'algèbre linéaire est là.
+@zero
+~ Matrice ¦ deforme
+| 1,0,0,1 ¦ Une maison, avec ses deux flèches de base, orange et verte.
+| 2,-1,0.5,1 ¦ On la déforme. La flèche orange est arrivée en $(2\,;0{,}5)$. Où est-ce écrit dans la matrice ? ¦ ? Première colonne / Première ligne ¦ La colonne $j$, c'est l'arrivée de $e_j$. Tout le reste s'en déduit.
+| 0,-1,1,0 ¦ Le quart de tour : $e_1$ arrive en $(0,1)$ et $e_2$ en $(-1,0)$. La matrice est donc… ¦ ? $\begin{pmatrix}0&-1\\1&0\end{pmatrix}$ / $\begin{pmatrix}0&1\\-1&0\end{pmatrix}$ ¦ On écrit les arrivées en **colonnes**.
+| 0,-1,1,0 ¦ Et enchaîner deux transformations, c'est multiplier leurs matrices : $\text{Mat}(g\circ f)=\text{Mat}(g)\,\text{Mat}(f)$.
+~ Rang ¦ mats
+| 8 ¦ Trois lignes. Mais la deuxième est le double de la première : elle n'apporte rien.
+| 9 ¦ Le pivot le révèle : une ligne devient nulle. Le rang est… ¦ ? 2 / 3 / 1 ¦ Le nombre de lignes vraiment utiles.
+| 9 ¦ Et si on compte les **colonnes** utiles ? ¦ ? 2 aussi / Peut-être 3 ¦ C'est toujours le même nombre. Tu peux donc choisir le côté le plus simple.
+~ Passage ¦ basep
+| 1.5,1,2 ¦ Le même vecteur orange, vu par deux personnes. L'une compte en $u$ et $v$, l'autre dans l'ancienne base.
+| 1.5,1,2 ¦ Change la coordonnée sur $u$. ¦ ! 0,Sur u,-2,2,0.5,<,0 ¦ Les deux descriptions changent ensemble. La matrice $P$ traduit l'une en l'autre.
+| 1,0,2 ¦ Avec les nouvelles coordonnées $(1,0)$, on obtient $u$ lui-même. Donc les colonnes de $P$ sont… ¦ ? u et v, dans l'ancienne base / L'ancienne base, vue par u et v ¦ $P$ avale du **nouveau** et rend de l'**ancien** : $X=PX'$.
+| 1.5,1,2 ¦ $A'=P^{-1}AP$, de droite à gauche : on traduit en ancien, on applique $A$, on retraduit en… ¦ ? Nouveau / Ancien ¦ Une phrase, et la formule est retenue.
+~ Semblables, équivalentes ¦ mats
+| 10 ¦ Le modèle $J_2$ : deux 1 et le reste à zéro.
+| 9 ¦ Toute matrice de rang 2 peut devenir $J_2$ avec des opérations sur les lignes **et** les colonnes. On dit qu'elles sont **équivalentes**.
+| 10 ¦ Deux matrices $3\times3$ de même rang sont donc… ¦ ? Équivalentes / Semblables ¦ Le rang dit tout pour l'équivalence.
+| 10 ¦ **Semblables** est bien plus fort : le même $P$ des deux côtés. C'est la même application, vue dans une autre base. $I$ et $2I$ ont le même rang. Sont-elles semblables ? ¦ ? Non / Oui ¦ $P^{-1}IP=I$ : la matrice $I$ n'est semblable qu'à elle-même.
+~ Trace ¦ mats
+| 11 ¦ La trace : on additionne la diagonale. Ici $2+7=9$.
+| 12 ¦ On échange l'ordre. La matrice change, mais la trace… ¦ ? Reste la même / Change aussi ¦ $\text{tr}(AB)=\text{tr}(BA)$, toujours.
+| 12 ¦ Donc $\text{tr}(P^{-1}AP)=\text{tr}(APP^{-1})=\text{tr}(A)$. Deux matrices semblables ont la même trace : c'est un bon test pour dire… ¦ ? « elles ne sont pas semblables » / « elles sont semblables » ¦ Même trace ne suffit pas à conclure oui.
+| 10 ¦ Cas à connaître : un projecteur de rang 2 ressemble à cette matrice, dans une bonne base. Sa trace vaut donc son rang.
+* $\text{tr}(AB)=\text{tr}(BA)$ ¦ On écrit la somme, et on échange l'ordre. ¦ Le coefficient $i,i$ de $AB$ est $\sum_ja_{ij}b_{ji}$. On les additionne tous. ¦ $a_{ij}b_{ji}=b_{ji}a_{ij}$ : ce sont des nombres, on peut les échanger. En sommant d'abord sur $i$, on lit le coefficient $j,j$ de $BA$.
 @cours
 ## Représenter
 :def Matrice ¦ La colonne $j$ de $\text{Mat}(f)$ contient les coordonnées de $f(e_j)$. $Y=AX$. Composer, c'est multiplier.

@@ -1,5 +1,48 @@
 @intro
 Les polynômes ressemblent aux entiers : on les divise, on cherche leur PGCD, ils ont leurs « nombres premiers ». Mais on peut aussi les dériver et regarder leurs racines. Deux mondes en un : c'est le terrain de jeu favori des oraux.
+@zero
+~ Degré ¦ tabl
+| 5,1 ¦ On multiplie deux polynômes. Le terme le plus haut vient des deux plus hauts : $x^2\times3x^3$.
+| 5,2 ¦ Les degrés… ¦ ? S'ajoutent / Se multiplient ¦ $2+3=5$. Comme pour les puissances.
+| 5,4 ¦ Pour une somme, les termes du haut peuvent s'annuler : le degré peut **chuter**. Il ne peut jamais monter.
+| 5,4 ¦ $P^2=X$, c'est possible ? ¦ ? Non / Oui ¦ $2\deg P=1$ : impossible. Un argument de degré règle beaucoup d'exercices.
+~ Division euclidienne ¦ tabl
+| 6,1 ¦ Comme la division posée du primaire, mais avec des $x$.
+| 6,2 ¦ Combien de fois $x$ dans $x^3$ ? ¦ ? $x^2$ fois / $x$ fois / 3 fois ¦ On multiplie et on enlève : $x^2(x-2)=x^3-2x^2$.
+| 6,4 ¦ On recommence avec ce qui reste : $2x$ fois.
+| 6,6 ¦ On s'arrête quand le reste est **plus petit en degré** que $x-2$ : ici, une constante, 9.
+| 6,6 ¦ Remplace $x$ par 2 dans $x^3-2x+5$. ¦ ? 9 / 0 / 5 ¦ $8-4+5$. C'est le reste ! Et ce n'est pas un hasard.
+~ Trouver un reste ¦ tabl
+| 7,1 ¦ Le reste de $X^n$ par $(X-1)(X-2)$. Impossible de poser la division, $n$ est inconnu. Mais on sait que le reste est $aX+b$.
+| 7,2 ¦ On met $X=1$. Pourquoi 1 ? ¦ ? Le gros morceau Q disparaît / C'est plus simple à calculer ¦ On choisit toujours les **racines** du diviseur.
+| 7,3 ¦ Puis $X=2$. Deux équations, deux inconnues.
+| 7,4 ¦ Et si le diviseur est $(X-1)^2$ ? On n'a qu'une racine. La deuxième équation vient de… ¦ ? La dérivée en 1 / La valeur en 0 ¦ En dérivant, $(X-1)^2Q$ s'annule encore en 1.
+~ Facteur ¦ racinesn
+| 1 ¦ Une racine, un facteur. Chaque fois que la courbe coupe l'axe en $a$, on peut sortir $(X-a)$.
+| 1 ¦ Mets 4 racines. ¦ ! 0,Racines,1,5,1,>,4 ¦ Quatre facteurs de degré 1 : le degré est au moins 4.
+| 3 ¦ Un polynôme de degré 3 qui s'annule en 4 points est donc… ¦ ? Nul partout / De degré 4 ¦ L'argument préféré des concours : « trop de racines ».
+| 3 ¦ Deux polynômes de degré $\leq3$ égaux en 4 points ? ¦ ? Ils sont égaux partout / On ne peut rien dire ¦ Leur différence a 4 racines, donc elle est nulle.
+~ Taylor ¦ multip
+| 1 ¦ Près d'une racine simple, la courbe traverse l'axe franchement.
+| 1 ¦ Augmente la multiplicité jusqu'à 4. ¦ ! 0,Multiplicité,1,4,1,>,4 ¦ Plus elle est grande, plus la courbe est écrasée contre l'axe.
+| 2 ¦ Ici la courbe touche l'axe et la tangente est plate : $P(a)=0$ et… ¦ ? $P'(a)=0$ / $P''(a)=0$ ¦ On continue à dériver jusqu'à la première dérivée **non nulle**. Son numéro est la multiplicité.
+| 2 ¦ La formule de Taylor réécrit $P$ avec des puissances de $(X-a)$. Les coefficients sont les dérivées en $a$, divisées par $k!$.
+~ Viète ¦ tabl
+| 8,1 ¦ On développe $(X-2)(X-3)$.
+| 8,3 ¦ La somme et le produit des racines sont écrits **dans** les coefficients. Sans calculer aucune racine !
+| 8,3 ¦ $X^2-7X+10$ : la somme des racines vaut… ¦ ? 7 / $-7$ / 10 ¦ Produit 10, somme 7 : c'est 2 et 5.
+| 8,4 ¦ Au degré $n$, les signes alternent. Pour le produit de toutes les racines : $(-1)^n\frac{a_0}{a_n}$. Au degré 3, pour $X^3-6X^2+11X-6$ : ¦ ? Produit 6 / Produit $-6$ ¦ Les racines sont 1, 2 et 3.
+~ D'Alembert-Gauss ¦ racines2
+| 0,0 ¦ Les racines de $z^2-2z+c$, en couleur. Pour l'instant elles sont sur l'axe réel.
+| 0,0 ¦ Augmente $c$. ¦ ! 0,c,-1,4,0.2,>,2 ¦ Elles se rencontrent, puis **quittent** l'axe. Elles ne disparaissent pas !
+| 2,0 ¦ Dans $\mathbb C$, un polynôme de degré $n$ se découpe donc toujours en $n$ facteurs de degré 1. Et dans $\mathbb R$ ? Les deux racines hors de l'axe sont… ¦ ? Conjuguées / Opposées ¦ On les regroupe : ça fait un degré 2 réel, avec $\Delta<0$.
+| 2,0 ¦ $X^4+1$ n'a pas de racine réelle. Peut-on le factoriser dans $\mathbb R[X]$ ? ¦ ? Oui / Non ¦ $(X^2+\sqrt2X+1)(X^2-\sqrt2X+1)$. « Pas de racine » ne veut pas dire « irréductible ».
+~ Lagrange ¦ lagr
+| 0,2.5 ¦ Trois points donnés. On veut un polynôme de degré $\leq2$ qui passe par les trois.
+| 1,2.5 ¦ L'idée : on fabrique d'abord une courbe qui vaut **1** au premier point et **0** aux autres. Pour avoir des zéros en 2 et en 4, on met… ¦ ? $(X-2)(X-4)$ / $(X+2)(X+4)$ ¦ Puis on divise pour que la valeur en 0 soit 1.
+| 2,2.5 ¦ Pareil pour le deuxième. On a trois briques $L_0,L_1,L_2$.
+| 4,2.5 ¦ On les additionne avec les bonnes hauteurs. Bouge le point du milieu. ¦ ! 1,Hauteur,0,3,0.25,<,1 ¦ Une seule courbe convient à chaque fois : deux solutions seraient égales en 3 points.
+= Lagrange ¦ Un polynôme qui passe par des points imposés, construit brique par brique. ¦ $L_i$ :: vaut 1 en $a_i$ et 0 aux autres points ¦ $\prod_{j\neq i}$ :: on multiplie pour tous les $j$, sauf $i$ ¦ $b_iL_i$ :: donne la bonne hauteur en $a_i$, sans toucher aux autres ¦ ex: Points (0 ; 1) et (2 ; 5) : $P=1\cdot\frac{X-2}{-2}+5\cdot\frac X2=2X+1$. ¦ !: $n+1$ points donnent un degré au plus $n$.
 @cours
 ## $\mathbb K[X]$
 :prop Degré ¦ $\deg(PQ)=\deg P+\deg Q$ ; $\deg(P+Q)\leq\max$. Anneau intègre.

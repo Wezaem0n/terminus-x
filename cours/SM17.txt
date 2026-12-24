@@ -1,5 +1,41 @@
 @intro
 Une photo que tu fais tourner, une ombre au sol, une dérivée : trois transformations qui respectent les additions. Pour les connaître entièrement, il suffit de savoir ce qu'elles font à une base. Et une égalité gouverne tout : le **théorème du rang**.
+@zero
+~ Définition ¦ projsym
+| 0 ¦ Six points du plan. On va leur appliquer une application linéaire qui les fait glisser parallèlement à $G$.
+| 0 ¦ Lance-la. ¦ ! 0,Avancement,0,1,0.05,>,1 ¦ Tout arrive sur la droite $F$ : c'est l'**image**.
+| 1 ¦ Et les points de la droite $G$ ? Ils arrivent tous en… ¦ ? 0 / Le même point, mais pas 0 ¦ Ce qui est envoyé sur 0, c'est le **noyau**.
+| 1 ¦ Si le noyau contient autre chose que 0, deux points différents ont la même image : $f$ n'est pas… ¦ ? Injective / Surjective ¦ Et inversement : $\ker f=\{0\}$ suffit pour être injective.
+~ Équations $f(x)=b$ ¦ affsol
+| 2,0 ¦ $f(x)=0$ : le noyau, une droite qui passe par 0.
+| 2,1.2 ¦ $f(x)=b$ : si on connaît **une** solution $x_0$, on a toutes les autres. Comment ? ¦ ? $x_0$ + un vecteur du noyau / $x_0$ fois un nombre ¦ $f(x_0+k)=f(x_0)+0=b$.
+| -2,1.2 ¦ Tu connais déjà ça : « solution particulière + solution homogène » pour les équations différentielles. C'est le même théorème.
+| -2,1.2 ¦ L'ensemble des solutions est-il un sous-espace ? ¦ ? Non, si b n'est pas nul / Oui ¦ Il ne contient pas 0.
+~ Théorème du rang ¦ rangj
+| 5,2 ¦ 5 directions au départ. $f$ en écrase 2 sur 0. Les 3 autres survivent : elles forment l'image.
+| 5,2 ¦ Écrase-en 4. ¦ ! 1,Écrasées,0,5,1,>,4 ¦ Ce qui est écrasé + ce qui survit = le départ. Toujours.
+| 5,2 ¦ $f:\mathbb R^5\to\mathbb R^3$. Son noyau est de dimension… ¦ ? Au moins 2 / Au plus 2 / 0 ¦ Le rang vaut au plus 3, donc $5-3=2$ directions au moins sont perdues.
+| 5,2 ¦ Attention, c'est la dimension de l'espace de **départ** qui compte.
+~ Conséquence ¦ rangj
+| 4,0 ¦ $f:E\to F$, avec la même dimension 4 des deux côtés. Rien n'est écrasé, donc 4 directions arrivent. Dans un espace de dimension 4 : ¦ ? Elles remplissent tout / Il reste de la place ¦ Injective donne surjective, gratuitement.
+| 4,1 ¦ Et si une direction est écrasée ? ¦ ? Ni injective, ni surjective / Encore surjective ¦ Il n'en arrive que 3.
+| 4,0 ¦ Pour prouver qu'une application est bijective, il suffit donc d'un seul côté, souvent $\ker f=\{0\}$. Mais il faut la **même dimension finie**. Dans $\mathbb R[X]$, $P\mapsto P'$ est… ¦ ? Surjective mais pas injective / Bijective ¦ En dimension infinie, la règle tombe.
+~ Projecteur ¦ projsym
+| 0.5 ¦ On fait glisser les points sur $F$, le long de $G$.
+| 1 ¦ On recommence une deuxième fois. Que se passe-t-il ? ¦ ? Plus rien ne bouge / Ils retournent en arrière ¦ Ils sont déjà sur $F$. Donc $p\circ p=p$.
+| 1 ¦ Les points qui ne bougent pas : $F=\ker(p-\text{id})$. Ceux qui tombent sur 0 : $G=\ker p$.
+| 1 ¦ Et chaque $x$ se découpe tout seul : $x=p(x)+\ldots$ ¦ ? $(x-p(x))$ / $p(p(x))$ ¦ Un morceau dans $F$, un morceau dans $G$. C'est l'astuce de toutes les preuves.
+~ Symétrie ¦ projsym
+| 1 ¦ On vient de projeter. Continue le mouvement, de la même distance. ¦ ! 0,Avancement,1,2,0.1,>,2 ¦ On arrive de l'autre côté de $F$ : c'est la symétrie.
+| 2 ¦ Le trajet est deux fois plus long : $s(x)=x+2(p(x)-x)$. Donc $s=\ldots$ ¦ ? $2p-\text{id}$ / $p-\text{id}$ / $2p$ ¦ On développe.
+| 2 ¦ Si on applique $s$ deux fois, on… ¦ ? Revient au départ / Va deux fois plus loin ¦ $s\circ s=\text{id}$. Et c'est comme ça qu'on reconnaît une symétrie.
+~ Hyperplan ¦ niveau
+| 2 ¦ Une forme linéaire : à chaque point, un nombre, ici $x+2y$. Sur la droite orange, ce nombre est toujours 2.
+| 2 ¦ Amène-la sur le noyau. ¦ ! 0,Valeur,-4,4,0.5,<,0 ¦ $x+2y=0$ : c'est l'**hyperplan**.
+| 0 ¦ Une seule équation, donc une seule dimension perdue. Dans $\mathbb R^3$, un hyperplan est… ¦ ? Un plan / Une droite ¦ Dimension $n-1$.
+| 0 ¦ Et $3x+6y=0$, c'est le même hyperplan ? ¦ ? Oui / Non ¦ Les deux équations sont proportionnelles.
+* Démonstration ¦ On sépare $E$ en deux : ce qui est écrasé, et le reste, où $f$ ne perd rien. ¦ Dans $S$, le seul vecteur envoyé sur 0 est 0. ¦ On découpe $x$ : le morceau du noyau donne 0. L'image ne vient donc que de $S$. ¦ $f$ est une bijection de $S$ sur l'image : même dimension. On ajoute la dimension du noyau.
+= Définition ¦ Le noyau : ce qui est écrasé sur 0. L'image : tout ce qu'on peut atteindre. ¦ $\ker f$ :: les $x$ du départ qui donnent 0 ¦ $\text{Im}f$ :: les valeurs à l'arrivée ¦ ex: $f(x,y)=x-y$ : le noyau est la droite $y=x$, l'image est $\mathbb R$. ¦ !: Le noyau est au départ, l'image est à l'arrivée.
 @cours
 ## Noyau et image
 :def Définition ¦ $\ker f=\{x,f(x)=0\}$, $\text{Im}f=f(E)$. $f$ injective $\iff\ker f=\{0\}$.

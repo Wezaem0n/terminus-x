@@ -1,5 +1,40 @@
 @intro
 Vecteurs du plan, polynômes, fonctions, suites, solutions d'une équation différentielle : ajoute-les, multiplie-les par un nombre, tu restes chez toi. Ce sont tous des **espaces vectoriels**. Une seule théorie, et une idée géniale : la dimension.
+@zero
+~ Sous-espace ¦ sev
+| 0,1,1.2 ¦ Une droite qui passe par 0. On ajoute deux vecteurs de la droite : on reste dessus. C'est un **sous-espace**.
+| 2,1,1 ¦ Une droite qui ne passe pas par 0 ? ¦ ? Ce n'en est pas un / C'en est un aussi ¦ La somme sort de la droite. Premier réflexe : vérifier que 0 est dedans.
+| 1,1.5,1.2 ¦ Deux droites **ensemble** : on prend un vecteur sur chacune. La somme… ¦ ? Sort des deux droites / Reste dessus ¦ La réunion n'est pas un sous-espace.
+| 0,1,1.2 ¦ L'**intersection**, elle, marche toujours : si on est stable dans $F$ et dans $G$, on l'est dans les deux.
+~ Libre, génératrice, base ¦ basep
+| 1.5,1,0 ¦ Avec deux flèches $u$ et $v$, on fabrique la flèche orange : 1,5 fois $u$, plus une fois $v$.
+| 1.5,1,0 ¦ Change le nombre devant $v$. ¦ ! 1,Nombre de v,-2,2,0.5,<,-1 ¦ On peut atteindre tout le plan : la famille est **génératrice**.
+| 1.5,1,1 ¦ Et si $v$ est aligné avec $u$ ? ¦ ? On ne quitte plus une droite / On atteint quand même tout ¦ $v$ n'apporte rien de nouveau : la famille est **liée**.
+| 1.5,1,0 ¦ **Libre** : aucun vecteur n'est de trop. **Génératrice** : il n'en manque aucun. Les deux : une… ¦ ? Base / Droite ¦ Alors chaque vecteur a une seule écriture : ses coordonnées.
+~ Somme directe ¦ basep
+| 1.5,1,0 ¦ La droite de $u$ et la droite de $v$. Chaque vecteur se découpe en un morceau sur l'une et un morceau sur l'autre, d'une **seule** façon.
+| 1.5,1,0 ¦ C'est vrai parce que les deux droites n'ont en commun que… ¦ ? 0 / u / Rien du tout ¦ $F\cap G=\{0\}$.
+| 1.5,1,0 ¦ Et comme elles remplissent tout le plan, elles sont **supplémentaires**. Une droite a-t-elle un seul supplémentaire dans le plan ? ¦ ? Non, une infinité / Oui, la perpendiculaire ¦ N'importe quelle autre droite passant par 0 convient.
+~ Théorème de la dimension ¦ engendre
+| 1,0 ¦ Un vecteur non nul : il engendre une droite.
+| 1,0 ¦ Ajoute des vecteurs, chacun dans une **nouvelle** direction. ¦ ! 0,Vecteurs,0,3,1,>,3 ¦ À trois, on a tout l'espace.
+| 3,1 ¦ On en ajoute un quatrième. Il est forcément… ¦ ? Combinaison des trois autres / Dans une nouvelle direction ¦ Il n'y a plus de place. La famille devient liée.
+| 3,0 ¦ Donc, dans un espace de dimension 3 : 3 vecteurs libres forment une base. Que reste-t-il à vérifier ? ¦ ? Rien / Qu'ils sont générateurs ¦ On économise la moitié du travail.
+~ Base incomplète ¦ engendre
+| 2,0 ¦ Deux vecteurs libres dans l'espace. Ils remplissent un plan, il manque quelque chose.
+| 3,0 ¦ On prend n'importe quel vecteur **hors** du plan. La famille est encore libre, et cette fois c'est une base.
+| 2,0 ¦ Le vecteur ajouté engendre une droite. Avec le plan, cette droite est… ¦ ? Un supplémentaire / Une base ¦ C'est ainsi qu'on prouve que tout sous-espace a un supplémentaire.
+~ Sous-espace#2 ¦ engendre
+| 2,0 ¦ Un plan dans l'espace : dimension 2, dans un espace de dimension 3. Un sous-espace ne peut pas être plus grand que l'espace.
+| 3,0 ¦ Et si $F$ est de dimension 3 **dans** un espace de dimension 3 ? ¦ ? $F=E$ / $F$ peut être plus petit que $E$ ¦ Une base de $F$, c'est 3 vecteurs libres de $E$, donc une base de $E$.
+| 3,0 ¦ Pour montrer $F=E$, on montre donc une inclusion, plus… ¦ ? L'égalité des dimensions / L'autre inclusion obligatoirement ¦ Presque toujours plus rapide.
+~ Grassmann ¦ deuxplans
+| 60 ¦ Deux plans dans l'espace. Ils se coupent selon une droite.
+| 60 ¦ $\dim(F+G)=2+2-\ldots$ Pourquoi enlever 1 ? ¦ ? La droite commune est comptée deux fois / Pour ne pas dépasser 3 ¦ Comme quand on compte des élèves inscrits à deux clubs.
+| 60 ¦ Referme les plans l'un sur l'autre. ¦ ! 0,Angle,0,90,5,<,0 ¦ $F=G$ : $2+2-2=2$.
+| 60 ¦ Deux plans de $\mathbb R^3$ peuvent-ils se couper seulement en 0 ? ¦ ? Non / Oui ¦ Il faudrait $2+2-0=4$ dimensions.
+* Démonstration ¦ On part des vecteurs communs, puis on complète de chaque côté. ¦ $r$ vecteurs communs, $p$ de plus pour $F$, $q$ de plus pour $G$. ¦ Tout vecteur de $F+G$ s'écrit avec ceux-là. ¦ Si une combinaison donne 0, on met la partie de $G$ seule d'un côté : elle est aussi dans $F$, donc dans $F\cap G$. Ses coefficients doivent être nuls, et les autres suivent. On a donc $r+p+q=(r+p)+(r+q)-r$.
+= Libre, génératrice, base ¦ Libre : personne n'est inutile. Génératrice : on peut tout fabriquer. ¦ $\sum\lambda_ix_i$ :: une combinaison : on prend un peu de chacun ¦ $=0\Rightarrow$ tous nuls :: la seule façon d'arriver à 0 est de ne rien prendre ¦ ex: Dans $\mathbb R^2$ : $(1,0)$ et $(0,1)$ forment une base. $(1,1)$ et $(2,2)$ sont liés. ¦ !: Deux vecteurs liés sont proportionnels. À trois, ce n'est plus vrai.
 @cours
 ## Espaces
 :def Sous-espace ¦ Contient $0$ et stable par combinaison linéaire. Une intersection en est un, une **réunion** en général non.

@@ -1,5 +1,36 @@
 @intro
 Les heures sur une horloge, les rotations d'un cube, les déplacements d'un Rubik's Cube, les entiers avec l'addition : des mondes différents, les **mêmes** règles. L'algèbre abstraite démontre une fois, et applique partout.
+@zero
+~ Groupe ¦ tabloi
+| 5,2,4,0 ¦ Une horloge à 5 heures : $2+4=6$, donc 1. Voici **toute** la table de cette addition.
+| 5,3,2,0 ¦ $3+2=0$. On dit que 2 est l'**inverse** de 3. Quel est l'inverse de 1 ? ¦ ? 4 / 1 / 0 ¦ $1+4=5$, donc 0.
+| 5,3,0,0 ¦ Le **neutre**, c'est celui qui ne change rien. Ici… ¦ ? 0 / 1 ¦ La ligne du 0 recopie les nombres dans l'ordre.
+| 5,2,4,0 ¦ Associative, un neutre, un inverse pour chacun : c'est un **groupe**. Conséquence visible : sur chaque ligne, toutes les couleurs, une seule fois.
+| 5,2,4,0 ¦ $(\mathbb N,+)$ est un groupe ? ¦ ? Non / Oui ¦ 3 n'a pas d'inverse : il faudrait $-3$.
+~ Sous-groupe ¦ sousgr
+| 12,3 ¦ Une horloge à 12 heures. On part de 0 et on avance toujours de 3 : on tombe sur 4 points, et on tourne en rond.
+| 12,3 ¦ Cherche un pas qui visite tout le monde. ¦ ! 1,Pas,2,5,1,>,5 ¦ Avec 5, tous les points sont touchés.
+| 12,4 ¦ Ces points restent entre eux quand on les additionne, et quand on prend les inverses. C'est un **sous-groupe**.
+| 12,4 ¦ Pour le prouver d'un coup : non vide, et si $x,y\in H$ alors… ¦ ? $xy^{-1}\in H$ / $xy\in G$ ¦ Un seul test qui contient les deux.
+~ Morphisme ¦ reglecalc
+| 2,3 ¦ Une règle à calcul. En haut on **ajoute** des longueurs, en bas on lit une **multiplication**.
+| 2,3 ¦ $\ln(2\times3)=\ln2+\ln3$. La fonction $\ln$ traduit un groupe dans un autre. Lesquels ? ¦ ? $(\mathbb R_+^*,\times)$ vers $(\mathbb R,+)$ / $(\mathbb R,+)$ vers $(\mathbb R,+)$ ¦ C'est ça, un **morphisme** : $f(xy)=f(x)f(y)$, chaque côté avec sa propre loi.
+| 1,4 ¦ Une bonne traduction envoie le neutre sur le neutre : $\ln1=\ldots$ ¦ ? 0 / 1 ¦ Le neutre de $\times$ est 1, celui de $+$ est 0.
+~ Injectivité ¦ fibres
+| 3 ¦ 12 points en haut, envoyés vers le bas par un morphisme. En orange, ceux qui arrivent sur le neutre $e$ : le **noyau**.
+| 3 ¦ Remarque : si 3 points vont sur $e$, alors chaque point du bas est touché par… ¦ ? 3 points / 1 point / On ne sait pas ¦ Un morphisme est très régulier. Tout le monde est logé pareil.
+| 3 ¦ Réduis le noyau à un seul point. ¦ ! 0,Noyau,1,4,1,<,1 ¦ Alors personne n'est confondu : $f$ est injectif.
+| 1 ¦ Pour savoir si un morphisme est injectif, il suffit donc de résoudre… ¦ ? $f(x)=e$ / $f(x)=f(y)$ pour tous les couples ¦ Un seul point à regarder, au lieu de tous.
+~ Anneau ¦ tabloi
+| 5,2,3,1 ¦ Deux lois maintenant : l'addition, et la **multiplication** (ici modulo 5). C'est un anneau.
+| 6,2,3,1 ¦ Modulo 6, surprise : $2\times3=0$, alors que ni 2 ni 3 n'est nul ! Cet anneau est… ¦ ? Non intègre / Intègre ¦ Les cases orange sont ces produits nuls. Alors « produit nul donc un facteur nul » devient faux.
+| 5,2,3,1 ¦ Modulo 5 : aucune case orange. Et chaque ligne contient un 1 : tout élément non nul a un inverse. C'est un… ¦ ? Corps / Groupe seulement ¦ Comme $\mathbb R$, $\mathbb Q$ ou $\mathbb C$. $\mathbb Z$, lui, est seulement un anneau intègre.
+~ Calcul ¦ tabl
+| 4,1 ¦ $(A+B)^2$ dans un anneau. Attention, l'ordre compte peut-être.
+| 4,3 ¦ On développe : $AB$ et $BA$ sont… ¦ ? Peut-être différents / Toujours égaux ¦ Pour des matrices, en général ils sont différents.
+| 4,4 ¦ Si $AB=BA$, alors on peut les regrouper en $2AB$. Le binôme et $a^n-b^n$ demandent donc que $a$ et $b$ **commutent**. Écris-le toujours sur ta copie.
+* Démonstration ¦ On montre les deux sens. ¦ $f(e)=e$ toujours. Si $f$ ne confond personne, aucun autre point n'arrive sur $e$. ¦ Si $x$ et $y$ ont la même image, alors $xy^{-1}$ s'envoie sur $e$. Le noyau n'a que $e$, donc $xy^{-1}=e$, soit $x=y$.
+= Groupe ¦ Un ensemble avec une opération où l'on peut toujours revenir en arrière. ¦ $*$ :: l'opération (addition, multiplication, composée…) ¦ $e$ :: le neutre, celui qui ne change rien ¦ $x^{-1}$ :: l'inverse, celui qui annule $x$ ¦ ex: $(\mathbb Z,+)$ : neutre 0, inverse de 5 : $-5$. ¦ !: Avec une addition, « inverse » veut dire « opposé ».
 @cours
 ## Groupes
 :def Groupe ¦ $(G,*)$ : loi associative, un neutre, chaque élément a un inverse. Abélien si commutatif. Exemples : $(\mathbb Z,+)$, $(\mathbb C^*,\times)$, $(\mathbb U,\times)$, $S_n$.
