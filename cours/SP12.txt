@@ -1,5 +1,36 @@
 @intro
 En 1705, Halley annonce qu'une comète reviendra en 1758. Il sera mort depuis seize ans, elle revient quand même. Une force en $\frac1{r^2}$, deux quantités conservées, et le ciel devient prévisible.
+@zero
+~ Moment cinétique ¦ kepler
+| 0 ¦ Une planète et le Soleil. La force pointe toujours vers le Soleil : elle ne fait jamais « tourner » plus ou moins. Le moment cinétique est constant.
+| 0 ¦ Sa **direction** ne change pas non plus. Le mouvement reste donc… ¦ ? Dans un plan / Dans une sphère ¦ Voilà pourquoi une orbite est plate.
+| 1 ¦ Sa **valeur** : $r^2\dot\theta=C$. Quand $r$ diminue, la planète tourne… ¦ ? Plus vite / Moins vite ¦ C'est la loi des aires : même durée, même surface balayée.
+~ Énergie ¦ effectif
+| -0.3,1 ¦ Une astuce : on ne regarde que la **distance** au Soleil. La rotation agit alors comme un mur, près du centre.
+| -0.3,1 ¦ Ce mur, c'est $\frac{mC^2}{2r^2}$. Avec l'attraction, il forme un puits : $E_{p,eff}(r)$. L'astre va et vient dans la zone bleue.
+| -0.3,1 ¦ Baisse l'énergie jusqu'au fond du puits. ¦ ! 0,Énergie,-0.5,0.3,0.05,<,-0.5 ¦ Une seule distance possible : l'orbite est un **cercle**.
+| -0.3,1 ¦ Pour deux variables $(r,\theta)$, on n'a plus qu'un problème à… ¦ ? Une variable / Trois variables ¦ C'est la conservation du moment cinétique qui a fait disparaître $\dot\theta$.
+~ Newtonien ¦ effectif
+| -0.3,1 ¦ Énergie négative : l'astre est coincé entre deux distances. Il est **lié**, et sa trajectoire est une ellipse.
+| -0.3,1 ¦ Donne-lui de l'énergie. ¦ ! 0,Énergie,-0.5,0.3,0.05,>,0.1 ¦ Plus rien ne l'arrête : il part pour toujours, sur une hyperbole.
+| 0,1 ¦ Pile $E_m=0$ : il part, mais arrive à l'infini avec une vitesse… ¦ ? Nulle / Maximale ¦ C'est la parabole, la limite entre les deux.
+| -0.3,1 ¦ Une comète qui revient tous les 76 ans a une énergie… ¦ ? Négative / Positive ¦ Elle revient, donc elle est liée.
+~ Circulaire ¦ orbiter
+| 1.5 ¦ Un satellite en cercle. L'attraction le fait tourner : $\frac{GMm}{r^2}=m\frac{v^2}r$, donc $v=\sqrt{\frac{GM}r}$.
+| 1.5 ¦ Monte plus haut. ¦ ! 0,Rayon (en rayons terrestres),1.1,6.6,0.1,>,6.5 ¦ Il va **moins** vite, et a plus de chemin : le tour devient très long. À 6,6 rayons, 24 heures : géostationnaire.
+| 3 ¦ La masse du satellite, elle… ¦ ? Ne change rien / Le ralentit ¦ $m$ s'est simplifiée. Une vis et une station tournent pareil.
+| 1.5 ¦ $E_c=\frac{GMm}{2r}$ et $E_p=-\frac{GMm}r$. Au total : ¦ ? $-\frac{GMm}{2r}$ / $\frac{GMm}{2r}$ / $0$ ¦ Négative : il est lié.
+~ Elliptique ¦ kep3
+| 2 ¦ Deux planètes. La plus lointaine traîne : plus de chemin, et moins vite.
+| 2 ¦ Mets-la 4 fois plus loin que la Terre. ¦ ! 0,Distance,1.2,5,0.1,>,4 ¦ Son année dure 8 ans ! Car $8^2=64=4^3$ : c'est $\frac{T^2}{a^3}$ constant.
+| 4 ¦ Pour une ellipse, on remplace le rayon $r$ par $a$, le **demi grand axe**. L'énergie devient… ¦ ? $-\frac{GMm}{2a}$ / $-\frac{GMm}{a^2}$ ¦ Deux orbites de même $a$ ont la même énergie et la même durée, même si l'une est très aplatie.
+| 4 ¦ La constante $\frac{4\pi^2}{GM}$ ne dépend que de l'astre central. En observant une lune, on peut donc… ¦ ? Peser sa planète / Peser la lune ¦ C'est ainsi qu'on connaît la masse de Jupiter.
+~ Vitesses cosmiques ¦ canonn
+| 7 ¦ L'idée de Newton : un canon en haut d'une montagne. L'obus retombe, mais la Terre est ronde…
+| 7 ¦ Tire plus fort. ¦ ! 0,Vitesse (km/s),4,12,0.1,>,11.2 ¦ Vers 7,9 km/s, il tombe tout autour sans jamais toucher. À 11,2, il ne revient plus.
+| 7.9 ¦ La première : rester en cercle au ras du sol, $m\frac{v^2}R=mg$. Donc $v=\ldots$ ¦ ? $\sqrt{gR}$ / $gR$ ¦ $\sqrt{9{,}8\times6{,}4\times10^6}\approx7\,900$ m/s.
+| 11.3 ¦ La seconde : partir avec une énergie totale nulle. Elle est plus grande d'un facteur… ¦ ? $\sqrt2$ / $2$ ¦ Il faut deux fois plus d'**énergie**, donc $\sqrt2$ fois plus de vitesse.
+= Énergie ¦ On cache la rotation dans l'énergie potentielle. ¦ $\frac12m\dot r^2$ :: l'énergie pour s'approcher ou s'éloigner ¦ $\frac{mC^2}{2r^2}$ :: l'énergie de rotation, qui joue le rôle d'un mur ¦ $E_p(r)$ :: l'attraction ¦ ex: Au fond du puits, $\dot r=0$ tout le temps : c'est un cercle. ¦ !: $E_{p,eff}$ n'est pas une vraie énergie potentielle : elle contient de l'énergie cinétique.
 @cours
 ## Deux conservations
 :prop Moment cinétique ¦ Mouvement **plan**, et $r^2\dot\theta=C$ : **loi des aires**.

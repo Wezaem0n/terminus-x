@@ -1,5 +1,37 @@
 @intro
 Une boîte de conserve et une bouteille d'eau dévalent une pente. Laquelle gagne ? La réponse ne dépend pas de la masse, mais de la façon dont elle est **répartie**. Bienvenue chez le solide.
+@zero
+~ Solide ¦ solidem
+| 0,1 ¦ Un solide : ses points gardent leurs distances. Ici il glisse, et toutes les flèches sont égales. C'est une **translation**.
+| 1,0.4 ¦ Ici, il tourne autour d'un axe. Fais-le tourner. ¦ ! 1,Angle (rad),0,6.2,0.2,>,3 ¦ Même angle pour tous, mais pas la même vitesse.
+| 1,0.4 ¦ Un point deux fois plus loin de l'axe va… ¦ ? Deux fois plus vite / À la même vitesse ¦ $v=r\omega$.
+| 1,0.4 ¦ Le mouvement d'une nacelle de grande roue, qui reste toujours droite, est… ¦ ? Une translation / Une rotation ¦ Elle décrit un cercle, mais ne tourne pas sur elle-même : une translation circulaire.
+~ Moment d'inertie ¦ halterej
+| 2 ¦ Deux masses de 1 kg sur une tige. Il est facile de la faire tourner.
+| 2 ¦ Écarte les masses. ¦ ! 0,Distance (dm),1,8,0.5,>,6 ¦ Même masse, mais beaucoup plus dur à lancer. $J$ mesure ça.
+| 3 ¦ $J=\sum m_ir_i^2$. Deux fois plus loin, $J$ est multiplié par… ¦ ? 4 / 2 ¦ La distance compte au carré.
+| 3 ¦ Un cerceau ($mR^2$) et un disque plein ($\frac12mR^2$), même masse, même rayon. Le plus dur à lancer : ¦ ? Le cerceau / Le disque ¦ Toute sa masse est au bord.
+~ TMC scalaire ¦ disquem
+| 1,1 ¦ On pousse une roue. Elle tourne de plus en plus vite.
+| 1,1 ¦ Pousse plus fort. ¦ ! 0,Moment M,0.5,3,0.1,>,2.5 ¦ Elle accélère plus : $J\ddot\theta=\mathcal M$.
+| 1,3 ¦ Une roue avec un $J$ trois fois plus grand accélère… ¦ ? Trois fois moins / Trois fois plus ¦ C'est $ma=F$, version rotation : $J$ joue le rôle de la masse.
+| 1,3 ¦ Si le moment total est nul, une roue lancée… ¦ ? Continue à la même vitesse / S'arrête ¦ C'est l'inertie.
+~ Couple, pivot ¦ couplev
+| 38 ¦ Deux mains sur un volant, deux forces opposées. Leur somme est nulle : le volant ne part pas. Mais il **tourne**.
+| 38 ¦ Prends un petit volant. ¦ ! 0,Diamètre (cm),15,45,1,<,20 ¦ Il faut forcer davantage pour le même effet. D'où les grands volants des vieux camions.
+| 38 ¦ Un tel ensemble s'appelle un **couple**. Son moment par rapport à n'importe quel point est… ¦ ? Le même / Différent ¦ Un seul nombre suffit : $\Gamma$.
+| 38 ¦ Un pivot **parfait** tient l'axe sans frotter. Son moment sur l'axe est donc… ¦ ? Nul / Maximal ¦ On l'oublie dans l'équation. C'est bien pratique.
+~ Énergie ¦ coursej
+| 0 ¦ Une boule, un disque et un cerceau en haut d'une pente. Même masse, même rayon. Qui gagne ?
+| 0 ¦ Lâche-les. ¦ ! 0,Temps,0,1,0.05,>,0.95 ¦ La boule ! Le cerceau est dernier.
+| 1 ¦ Tous reçoivent la même énergie. Mais une partie sert à **tourner** : $\frac12J\omega^2$. Le cerceau, qui a le plus grand $J$… ¦ ? En dépense plus pour tourner / En dépense moins ¦ Il lui en reste moins pour avancer.
+| 1 ¦ Une patineuse replie ses bras et accélère. Son énergie cinétique augmente. Qui l'a fournie ? ¦ ? Ses muscles / La glace ¦ Son corps se **déforme** : les forces intérieures travaillent. Dans un solide, jamais.
+~ Pendule pesant ¦ tigep
+| 0.4 ¦ Une règle d'un mètre, accrochée par un trou. Elle balance. Ce n'est plus une masse au bout d'un fil : il faut $J$.
+| 0.4 ¦ Rapproche l'axe du centre. ¦ ! 0,Axe à G (m),0.04,0.5,0.02,<,0.06 ¦ Elle devient très lente. Au centre exactement, elle ne balance plus du tout.
+| 0.3 ¦ Dans $T_0=2\pi\sqrt{\frac J{mgd}}$, $d$ est la distance entre l'axe et… ¦ ? Le centre de masse / Le bout de la règle ¦ C'est là que s'applique le poids.
+| 0.3 ¦ Vérifions avec une masse ponctuelle au bout d'un fil : $J=m\ell^2$, $d=\ell$. On trouve… ¦ ? $2\pi\sqrt{\frac\ell g}$ / $2\pi\sqrt{\frac g\ell}$ ¦ Le pendule simple est un cas particulier.
+= TMC scalaire ¦ Ce qui fait tourner, divisé par ce qui résiste. ¦ $L_\Delta$ :: la quantité de rotation autour de l'axe ¦ $J$ :: la difficulté à mettre en rotation ¦ $\ddot\theta$ :: l'accélération angulaire ¦ $\mathcal M_\Delta$ :: le moment d'une force : force × bras de levier ¦ ex: $J=2$ kg·m², $\mathcal M=6$ N·m : $\ddot\theta=3$ rad/s². ¦ !: Toujours choisir un sens positif avant d'écrire les signes.
 @cours
 ## Décrire
 :def Solide ¦ Distances constantes. **Translation** : tous les points ont la même vitesse. **Rotation** autour d'un axe fixe : $v=r\omega$.

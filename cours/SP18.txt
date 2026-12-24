@@ -1,5 +1,27 @@
 @intro
 En 1824, un ingénieur de $27$ ans se demande quelle est la meilleure machine à vapeur possible. Sa réponse ne dépend ni du métal, ni du fluide, ni de l'ingénieur : seulement de deux températures. Sadi Carnot était polytechnicien.
+@zero
+~ Bilan sur un cycle ¦ machinet
+| 0,100,35 ¦ Une machine qui tourne en boucle. Au bout d'un tour, elle est revenue au départ : elle n'a rien gardé.
+| 0,100,35 ¦ Donc ce qui entre est égal à ce qui sort. Elle prend 100 au chaud, donne 35 de travail. Au froid, elle rejette… ¦ ? 65 / 100 / 135 ¦ $W+Q_c+Q_f=0$.
+| 0,100,35 ¦ Augmente le travail. ¦ ! 2,Travail,10,60,5,>,55 ¦ L'énergie l'autoriserait. Mais **Clausius** met une limite : $\frac{Q_c}{T_c}+\frac{Q_f}{T_f}\leq0$.
+| 0,100,35 ¦ Peut-on se passer de source froide, et tout transformer en travail ? ¦ ? Non, jamais / Oui, avec un bon moteur ¦ Il faut évacuer l'entropie quelque part.
+~ Moteur ¦ machinet
+| 0,100,35 ¦ Un moteur de voiture. L'essence apporte 100, les roues reçoivent 35. Le reste part dans le radiateur et l'échappement.
+| 0,100,35 ¦ Le **rendement** : ce qu'on veut, divisé par ce qu'on paie. ¦ ? 35 % / 65 % ¦ $\eta=\frac{-W}{Q_c}$. Le moins, car $W$ est négatif : le moteur le donne.
+| 0,100,35 ¦ Trouve un rendement de 50 %. ¦ ! 2,Travail,10,60,5,>,50 ¦ La moitié de l'énergie devient du mouvement. Les plus gros moteurs de bateaux y arrivent.
+~ Récepteurs ¦ machinet
+| 1,100,30 ¦ Un frigo fait l'inverse : il prend au froid et rejette au chaud. Ça ne se fait pas tout seul, il faut payer du travail.
+| 1,100,30 ¦ Pour un **frigo**, on veut le froid : $e=\frac{70}{30}\approx2{,}3$. Pour une **pompe à chaleur**, on veut le chaud : ¦ ? $\frac{100}{30}\approx3{,}3$ / $\frac{70}{30}$ / $\frac{30}{100}$ ¦ Même machine, mais on ne regarde pas le même côté.
+| 1,100,30 ¦ Avec 1 kWh d'électricité, elle donne 3,3 kWh de chaleur. D'où vient le reste ? ¦ ? Du froid dehors / De nulle part ¦ Même à 0 °C, l'air contient de l'énergie.
+| 1,100,30 ¦ Un frigo ouvert dans une cuisine fermée… ¦ ? Réchauffe la cuisine / La rafraîchit ¦ Il rejette 100 et n'en prend que 70.
+~ Résultat ¦ carnotl
+| 0,600,300 ¦ Le meilleur moteur **possible**, entre deux températures. Aucun ingénieur ne fera mieux.
+| 0,600,300 ¦ Chauffe la source chaude. ¦ ! 1,Source chaude (K),400,900,20,>,860 ¦ Le rendement monte. C'est pour ça qu'on cherche des moteurs très chauds.
+| 0,600,300 ¦ $\eta_{max}=1-\frac{T_f}{T_c}$. Pour 100 %, il faudrait une source froide à… ¦ ? 0 K / 0 °C ¦ Impossible.
+| 1,320,280 ¦ Une pompe à chaleur, au mieux : $\frac{T_c}{T_c-T_f}$. S'il fait plus froid dehors, elle est… ¦ ? Moins efficace / Plus efficace ¦ L'écart grandit : plus dur à remonter.
+* Moteur ¦ On combine les deux principes. ¦ Le premier : $-W=Q_c+Q_f$. On divise par $Q_c$. ¦ Le second : $Q_f$ doit être assez négatif pour évacuer l'entropie. On remplace, et on trouve la limite.
+= Bilan sur un cycle ¦ Deux règles pour toutes les machines. ¦ $W$ :: le travail **reçu** par la machine (négatif pour un moteur) ¦ $Q_c$ :: la chaleur reçue de la source chaude ¦ $Q_f$ :: la chaleur reçue de la source froide ¦ $T_c,T_f$ :: leurs températures, en kelvins ¦ ex: Moteur : $Q_c=100$, $W=-35$, $Q_f=-65$. ¦ !: Tout est compté reçu par la machine. Les signes disent le sens.
 @cours
 ## Machines dithermes
 :prop Bilan sur un cycle ¦ $W+Q_c+Q_f=0$ et **Clausius** : $\frac{Q_c}{T_c}+\frac{Q_f}{T_f}\leq0$.

@@ -1,5 +1,41 @@
 @intro
 Dans un verre d'eau, il y a environ mille fois plus de molécules que d'étoiles dans tout l'Univers observable. Impossible de les suivre. Et inutile : trois nombres suffisent, $P$, $V$ et $T$. La thermodynamique est l'art de ne pas tout savoir.
+@zero
+~ Définition ¦ densl
+| 0.4 ¦ Quelle est la densité de l'air « en un point » ? On la mesure dans un petit cube. Trop petit, il contient une molécule, ou deux, ou zéro.
+| 0.4 ¦ Agrandis le cube. ¦ ! 0,Taille,0.2,4.5,0.1,>,2.5 ¦ La mesure se calme. Il y a assez de molécules pour faire une bonne moyenne.
+| 2.8 ¦ Cette échelle du milieu s'appelle… ¦ ? Mésoscopique / Microscopique / Macroscopique ¦ Petite pour nous, énorme pour une molécule. C'est là qu'on définit température et pression.
+~ Température cinétique ¦ vitesseg
+| 300,28 ¦ Les molécules de l'air autour de toi. Certaines sont lentes, d'autres très rapides. La moyenne quadratique : environ 500 m/s !
+| 300,28 ¦ Chauffe. ¦ ! 0,Température (K),100,1000,20,>,800 ¦ Tout se décale vers la droite. La température **est** l'agitation.
+| 300,28 ¦ $u=\sqrt{\frac{3RT}M}$. Pour doubler la vitesse, il faut une température… ¦ ? 4 fois plus grande / 2 fois plus grande ¦ À cause de la racine.
+| 300,28 ¦ À la même température, l'hydrogène, bien plus léger, va… ¦ ? Plus vite / Moins vite ¦ Même énergie, moins de masse. Il finit même par quitter la Terre.
+~ Équation d'état ¦ boite
+| 60,1,24,1 ¦ Une seringue bouchée, pleine d'air. $PV=nRT$ relie tout.
+| 60,1,24,1 ¦ Appuie. ¦ ! 0,Volume (mL),20,60,2,<,30 ¦ Moitié moins de volume, deux fois plus de pression.
+| 30,1,24,1 ¦ On met deux seringues identiques côte à côte. Le volume double. La pression… ¦ ? Ne change pas / Double ¦ $V$, $n$, $U$ s'additionnent : **extensives**. $P$ et $T$ ne s'additionnent pas : **intensives**.
+| 30,1,24,1 ¦ Dans $PV=nRT$, la température est toujours en… ¦ ? Kelvins / Degrés Celsius ¦ Et $P$ en pascals, $V$ en m³. L'erreur classique !
+~ Résultat ¦ degres
+| 0 ¦ Un atome seul, comme l'argon. Il peut se déplacer dans 3 directions. Chacune prend $\frac12RT$ par mole.
+| 1 ¦ Une molécule à deux atomes, comme $\text N_2$. Elle peut en plus… ¦ ? Tourner de deux façons / Changer de masse ¦ Donc $U=\frac52nRT$.
+| 1 ¦ Dans un gaz parfait, les molécules s'ignorent. Si on change le volume sans changer $T$, $U$… ¦ ? Ne change pas / Augmente ¦ $U$ ne dépend que de $T$.
+| 1 ¦ Pour chauffer 1 mole d'air de 1 °C à volume fixe, il faut $\frac52R\approx21$ J. C'est la **capacité thermique** $C_V$. Pour l'argon : ¦ ? Moins / Plus ¦ $\frac32R\approx12$ J.
+~ Diagramme $(P,T)$ ¦ phasept
+| 2,6 ¦ Une carte. Ta position dit la température et la pression, et la région te dit l'état.
+| 2,6 ¦ Chauffe à pression constante. ¦ ! 0,Température,1,9.5,0.1,>,8 ¦ Solide, puis liquide, puis vapeur. Tu traverses deux frontières.
+| 4,2 ¦ Ici, les trois existent ensemble : c'est le point… ¦ ? Triple / Critique ¦ Pour l'eau : 0,01 °C et 611 Pa.
+| 9,9.8 ¦ Et tout en haut, la frontière entre liquide et vapeur s'arrête : le point **critique**. Au-delà, il n'y a plus de différence.
+| 2,1.2 ¦ Très basse pression : en chauffant, un solide devient directement… ¦ ? Vapeur / Liquide ¦ La sublimation, comme la glace carbonique.
+~ Diagramme $(P,v)$ ¦ cloche
+| 8,0 ¦ De la vapeur dans un cylindre. On garde la température constante, et on appuie.
+| 8,0 ¦ Comprime. ¦ ! 0,Volume massique,1.1,8,0.1,<,3 ¦ Sous la cloche, la pression **ne monte plus** ! La vapeur se transforme en liquide.
+| 1.1,0 ¦ Tout est liquide. Si on appuie encore, la courbe grimpe d'un coup, car un liquide est… ¦ ? Presque incompressible / Très compressible ¦ C'est pour ça que la droite est presque verticale.
+| 3,0 ¦ Une bouteille de gaz butane : le niveau baisse, mais la pression reste la même, tant qu'il reste… ¦ ? Du liquide / De l'air ¦ Tu es sur le palier.
+~ Théorème des moments ¦ cloche
+| 3,1 ¦ Un mélange de liquide et de vapeur. Quelle part de vapeur ? On regarde où est le point sur le palier.
+| 3,1 ¦ Augmente le volume. ¦ ! 0,Volume massique,1.4,4.9,0.1,>,4.5 ¦ Plus on s'approche du bord droit, plus il y a de vapeur.
+| 2.26,1 ¦ $x=\frac{v-v_\ell}{v_v-v_\ell}$ : la partie bleue, sur toute la longueur. Au quart du palier, il y a… ¦ ? 25 % de vapeur / 75 % de vapeur ¦ 0 % au bord gauche, 100 % au bord droit.
+= Température cinétique ¦ La température mesure l'énergie de mouvement d'une molécule. ¦ $\frac12m^*u^2$ :: l'énergie cinétique moyenne d'une molécule ¦ $k_B$ :: la constante qui convertit des kelvins en joules ¦ $u$ :: la vitesse quadratique moyenne ¦ $M$ :: la masse d'une mole, en kg/mol ¦ ex: $\text N_2$ à 300 K : $u\approx517$ m/s. ¦ !: $M$ en **kilogrammes** par mole : 0,028, pas 28.
 @cours
 ## Trois échelles
 :def Définition ¦ **Microscopique** : molécules. **Mésoscopique** : petit volume contenant beaucoup de molécules. **Macroscopique**.
