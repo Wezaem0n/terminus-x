@@ -21,7 +21,7 @@ Bouche une pompe à vélo et appuie : elle chauffe. Tu n'as pas allumé de feu, 
 | 1 ¦ Une casserole : l'eau chaude monte, la froide descend. ¦ ? Convection / Rayonnement ¦ Le fluide se déplace et emporte la chaleur.
 | 2 ¦ Le Soleil nous chauffe à travers le vide. Par… ¦ ? Rayonnement / Conduction ¦ Le seul des trois qui n'a pas besoin de matière.
 | 1 ¦ Un lac où on jette un glaçon ne change pas de température. C'est un… ¦ ? Thermostat / Isolant ¦ Un réservoir si grand que rien ne le change.
-* Isotherme ¦ On additionne tous les petits travaux. ¦ La pression change pendant la détente. On l'écrit avec $V$, grâce au gaz parfait. ¦ $nRT$ est constant, il sort de l'intégrale. La primitive de $\frac1V$ est $\ln V$.
+* Isotherme ¦ On additionne tous les petits travaux. ¦ La pression change pendant la détente. On l'écrit avec $V$, grâce au gaz parfait. $nRT$ est constant, il sort de l'intégrale. La primitive de $\frac1V$ est $\ln V$.
 = Résultat ¦ Le travail reçu par un gaz quand son volume change. ¦ $P_{ext}$ :: la pression de l'extérieur sur le piston ¦ $dV$ :: la petite variation de volume ¦ le signe − :: si le gaz grossit, il donne du travail ¦ ex: Compression de 1 L sous 1 bar : $W=+100$ J. ¦ !: Remplacer $P_{ext}$ par $P$ demande une transformation quasi-statique.
 @cours
 ## Transformations
