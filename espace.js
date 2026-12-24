@@ -27,7 +27,7 @@ void main(){vec2 p=(gl_FragCoord.xy-.5*R)/min(R.x,R.y);vec2 q=p+c*.06;
   float fr=pow(1.-n.z,3.);o+=D*fr*smoothstep(-.35,.5,di)*.9;col=mix(col,o,smoothstep(1.,.992,d));}
  if(back<.5)col=mix(col,rc,ra);
  col=mix(mix(col*dim,mix(col,ciel,min(1.,(1.-dim)*1.35)),jour),ciel*.55+col*dim*.6,(1.-nuit)*(1.-jour)*(1.-dim));col=1.-exp(-col*1.35);col+=(h2(gl_FragCoord.xy+T)-.5)*.012;gl_FragColor=vec4(pow(col,vec3(.88)),1.);}`;
-if(!gl)return{set(){},go(){},on(){}};
+if(!gl){const r=()=>{};return{planete:r,go:r,met:r,on:r,cible:()=>({}),v:{x:0,y:0}}}
 const sh=(t,s)=>{const x=gl.createShader(t);gl.shaderSource(x,s);gl.compileShader(x);if(!gl.getShaderParameter(x,gl.COMPILE_STATUS))console.error(gl.getShaderInfoLog(x));return x};
 const pg=gl.createProgram();gl.attachShader(pg,sh(gl.VERTEX_SHADER,"attribute vec2 a;void main(){gl_Position=vec4(a,0,1);}"));gl.attachShader(pg,sh(gl.FRAGMENT_SHADER,FS));gl.linkProgram(pg);gl.useProgram(pg);
 gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);gl.enableVertexAttribArray(0);gl.bindAttribLocation(pg,0,"a");gl.vertexAttribPointer(gl.getAttribLocation(pg,"a"),2,gl.FLOAT,false,0,0);
@@ -46,5 +46,5 @@ function taille(){const k=Math.min(1.4,devicePixelRatio||1),W=Math.round(innerWi
 function f(t){requestAnimationFrame(f);if(!on||document.hidden)return;const calme=matchMedia("(prefers-reduced-motion:reduce)").matches;if(t-der<(Math.abs(w.r-v.r)+Math.abs(w.x-v.x)>.002?15:31))return;const dt=Math.min(.05,(t-der)/1000);der=t;taille();const e=saut||calme?1:1-Math.exp(-dt*6);saut=false;for(const k in v)v[k]+=(w[k]-v[k])*e;
  const c=PAL[P.m][P.v];gl.uniform2f(U.R,cv.width,cv.height);gl.uniform1f(U.T,calme?10:(t-t0)/1000);gl.uniform1f(U.r,v.r);gl.uniform1f(U.typ,TYP[P.m]);gl.uniform1f(U.lava,P.m==1?1:0);gl.uniform1f(U.sd,1.7+P.v*3.1+P.m*1.3);gl.uniform1f(U.ring,ANN[P.m+"-"+P.v]?1:0);gl.uniform1f(U.prog,v.prog);gl.uniform1f(U.bh,v.bh);gl.uniform1f(U.dim,v.dim);const a=THEME.ciel;gl.uniform1f(U.jour,a.clair);gl.uniform1f(U.nuit,a.haut?0:1);gl.uniform3fv(U.H,fond(a.haut||"#000000"));gl.uniform3fv(U.Z,fond(a.bas||"#000000"));gl.uniform2f(U.c,v.x,v.y);gl.uniform2f(U.b,v.bx,v.by);"ABCD".split("").forEach((n,i)=>gl.uniform3fv(U[n],hex(c[i])));gl.drawArrays(gl.TRIANGLES,0,3)}
 requestAnimationFrame(f);
-return{planete(m,n,prog){P={m,v:n};w.prog=prog;v.prog=prog;w.bh=m==6?.115:[.013,.022,.036,.06][n]},go(o){Object.assign(w,o)},met(o){Object.assign(v,o);Object.assign(w,o)},on(x){on=x},v}
+return{planete(m,n,prog){P={m,v:n};w.prog=prog;v.prog=prog;w.bh=m==6?.115:[.013,.022,.036,.06][n]},go(o){Object.assign(w,o)},met(o){Object.assign(v,o);Object.assign(w,o)},on(x){on=x},cible:()=>({...w}),v}
 })();

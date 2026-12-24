@@ -10,8 +10,8 @@ La progression reste sur l'appareil. Pour la passer sur un autre : bouton de ré
 
 ## Organisation
 
-- Quatre entrées dans la barre du bas : Aujourd'hui, Cours, S'entraîner, Culture G. La barre disparaît pendant une leçon, un exercice ou un jeu.
-- Un seul geste : sur le côté, on avance ou on recule dans ce qui est ouvert. De haut en bas, on fait défiler.
+- Quatre mondes, l'un sous l'autre dans l'espace : Aujourd'hui, Univers, S'entraîner, Culture G. Une barre flottante permet d'y sauter directement ; elle disparaît pendant une leçon, un exercice ou un jeu.
+- Deux gestes : de haut en bas, on voyage d'un monde à l'autre ; sur le côté, on avance ou on recule dans ce qui est ouvert. Une page qui défile garde son défilement.
 - Chaque écran a son adresse (`#1m05`, `#1m05-cours`, `#entrainer`…, liste en tête de la partie navigation d'`app.js`), et « retour » remonte d'un niveau.
 - Une question ratée, en cours ou en Culture G, revient après 2 jours, puis 7 (`S.g.Rcours` pour les cours).
 

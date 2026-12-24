@@ -127,14 +127,22 @@ function paquets(Z,blocs){const pages=[],t=el(`<div class="rl"><div class="rp"><
 // Quatre entrées dans la barre du bas : Aujourd'hui, Cours, S'entraîner, Culture G. Une adresse (#…) par écran, pour que le retour de l'iPhone marche partout.
 // #cours, #planete-v-m · #<chapitre> (sommaire), #<chapitre>-cours, -intro, -resume, -app, -type, -rech · #entrainer, #examen, #sprint, #revoir, #erreurs · #culture…
 let xa=null,vue="jour",niv=S.vu.v,mat=S.vu.m,chap=null,part=-1,mode=null;niv=Math.min(niv,NIVS[mat].length-1);
+// Les quatre mondes, l'un sous l'autre dans l'espace : de haut en bas on voyage de l'un à l'autre. astre : la planète affichée hors de l'univers.
+const MONDES=["jour","ciel","train","culture"],HM={jour:"",ciel:"cours",train:"entrainer",culture:"culture"};let astre={m:0,v:0},sens=0;
 const VUES=["jour","ciel","sol","livre","train","examen","sprint","culture"],ENTREE={jour:"jour",ciel:"ciel",sol:"ciel",livre:"ciel",train:"train",examen:"train",sprint:"train",culture:"culture"},PAGES=["intro","cours","app","type","rech","resume"];
 
 function montre(v){const av0=vue,neuve=montre.ok&&v!=av0;montre.ok=1;if(av0=="livre"&&v!="livre")retiens();vue=v;for(const k of VUES)$("#v-"+k).hidden=k!=v;
  $("#mb").hidden=v!="jour";document.body.dataset.m=v=="ciel"||v=="sol"?mat:v=="livre"?chap.m:0;if(v!="culture"){document.body.style.removeProperty("--hi");document.body.style.removeProperty("--t")}
  const plein=v=="livre"&&part>=0||v=="culture"&&!!cu||v=="examen"&&!!xa||sp.on;document.body.classList.toggle("nb",!plein);$("#barre").hidden=plein;const E=v=="culture"&&cu?.rev?"jour":ENTREE[v];$$("#barre button").forEach(b=>b.setAttribute("aria-current",b.dataset.v==E));
- ESPACE.on(v!="livre");if(neuve){recale();anime($("#v-"+v),ENTREE[v]==ENTREE[av0]?Math.sign(VUES.indexOf(v)-VUES.indexOf(av0))*32:0,ENTREE[v]==ENTREE[av0]?0:14,280)}
- if(v!="ciel")ESPACE.go(v=="sol"&&mat==6?{x:4,y:3,r:.3,bx:portrait()?.3:.7,by:portrait()?.86:.36,bh:.13,dim:.6}:v=="sol"?{x:portrait()?.2:.75,y:portrait()?1.02:.5,r:.62,bx:3,by:3,dim:.62}:{x:.5,y:-.9,r:.5,bx:3,by:3,dim:.35})}
+ ESPACE.on(v!="livre");if(neuve){recale();anime($("#v-"+v),ENTREE[v]==ENTREE[av0]?Math.sign(VUES.indexOf(v)-VUES.indexOf(av0))*32:0,ENTREE[v]==ENTREE[av0]?0:sens?sens*150:14,sens?420:280)}
+ if(v=="culture"&&!cu)astre={m:4,v:0};if(v=="jour"||v=="train"||v=="culture")ESPACE.planete(astre.m,astre.v,v=="jour"?avP(astre.v,astre.m):0);
+ if(v=="culture"&&!cu)ESPACE.go({x:portrait()?.3:.6,y:innerHeight/innerWidth/2-.2,r:.2,bx:3,by:3,dim:1});else if(!["ciel","jour","train"].includes(v))ESPACE.go(v=="sol"&&mat==6?{x:4,y:3,r:.3,bx:portrait()?.3:.7,by:portrait()?.86:.36,bh:.13,dim:.6}:v=="sol"?{x:portrait()?.2:.75,y:portrait()?1.02:.5,r:.62,bx:3,by:3,dim:.62}:{x:.5,y:-.9,r:.5,bx:3,by:3,dim:.35})}
 const portrait=()=>innerHeight>innerWidth;
+// place la planète dans l'espace libre laissé par l'écran
+function orbite(e,trou){const z=e.getBoundingClientRect(),m=Math.min(innerWidth,innerHeight),t=$("#v-"+vue).getBoundingClientRect().top,y=(innerHeight/2-z.top+t-z.height*.47)/m,r=Math.max(.08,Math.min(z.height*.4/m,.31));ESPACE.go(trou?{x:4,y:3,r:.3,bx:0,by:y,bh:r*.34,dim:1}:{x:0,y,r,bx:portrait()?.39:.45,by:y+r*.8,dim:1})}
+// d'un monde à l'autre : l'ancien part d'un côté, le nouveau arrive de l'autre
+function voyage(d){const i=MONDES.indexOf(ENTREE[vue])+d,k=MONDES[i];if(!k||passage)return;const X=$("#v-"+vue),h=HM[k],va=()=>{passage=0;X.style.transform="";sens=Math.sign(d);try{racine(h)}finally{sens=0}const c=ESPACE.cible();if(!calme()&&c.y!=null){ESPACE.met({...c,y:c.y-Math.sign(d)*1.7});ESPACE.go(c)}};note(d>0?240:300,.5,0,.05);
+ if(calme()||!X.animate||vue=="livre"){va();return}passage=1;ESPACE.go({y:ESPACE.v.y+Math.sign(d)*1.7});const w=X.animate([{transform:X.style.transform||"none",opacity:1},{transform:`translateY(${-Math.sign(d)*170}px)`,opacity:0}],{duration:190,easing:"ease-in",fill:"forwards"});w.onfinish=w.oncancel=()=>{va();w.onfinish=w.oncancel=null;w.cancel()}}
 // l'adresse de l'écran ouvert
 function adresse(){return vue=="livre"?chap.id.toLowerCase()+(part<0?"":"-"+PAGES[part==1&&mode=="net"?5:part]):vue=="culture"?!cu?"culture":cu.rev?cu.err?"erreurs":"revoir":"culture-"+cu.id+(cu.tac||ci<0?"":"-"+(ci+1)):vue=="examen"?xa?"examen-"+xa.id:"examen":vue=="sol"?"planete-"+niv+"-"+mat:vue=="ciel"?"cours":vue=="train"?"entrainer":vue=="jour"?"":vue}
 // deux écrans du même objet (étapes d'un parcours, matières) se remplacent ; les autres s'empilent
@@ -154,13 +162,13 @@ function ciel(){S.vu={v:niv,m:mat};montre("ciel");ESPACE.planete(mat,niv,avP(niv
  const L=liste(niv,mat),fini=L.filter(c=>av(c)>=.99).length,ec=L.filter(c=>av(c)>0&&av(c)<.99).length;$("#md").innerHTML=MAT.map((_,i)=>`<i class="${i==mat?"on":""}"></i>`).join("");$("#pm").textContent=MAT[mat];
  $("#pp").textContent=fini||ec?[ec?`${ec} chapitre${ec>1?"s":""} commencé${ec>1?"s":""}`:"",fini?`${fini} terminé${fini>1?"s":""}`:""].filter(Boolean).join(", ")+` sur ${L.length}`:mat==6?"Le concours et une banque de cas":`${L.length} chapitres`;
  // autour du premier chapitre pas fini
- const n=innerHeight<700?2:3,p=L.findIndex(c=>av(c)<.99),d=Math.max(0,Math.min(p<0?0:p,L.length-n)),G=$("#pc");G.innerHTML="";L.slice(d,d+n).forEach(c=>G.append(ligneC(c)));$("#att").textContent=`Voir les ${L.length} chapitres`;$("#att").hidden=L.length<=n;
- const z=$("#zone").getBoundingClientRect(),m=Math.min(innerWidth,innerHeight),y=(innerHeight/2-z.top-z.height*.47)/m,r=Math.max(.08,Math.min(z.height*.4/m,.31));ESPACE.go(mat==6?{x:4,y:3,r:.3,bx:0,by:y,bh:r*.34,dim:1}:{x:0,y,r,bx:portrait()?.39:.45,by:y+r*.8,dim:1});hist()}
+ const n=innerHeight<700?2:3,p=L.findIndex(c=>av(c)<.99),d=Math.max(0,Math.min(p<0?0:p,L.length-n)),G=$("#pc");G.innerHTML="";L.slice(d,d+n).forEach(c=>G.append(ligneC(c)));$("#att").textContent=`Atterrir, ${L.length} chapitres`;
+ orbite($("#zone"),mat==6);hist()}
 const ligneC=c=>{const b=el(`<button class="ch"><b></b>${c.w?jauge(c):""}</button>`);$("b",b).textContent=c.t;b.onclick=()=>ouvre(c);return b};
 function tourne(d){const m=(mat+d+NM)%NM;ESPACE.met({x:ESPACE.v.x});ESPACE.go({x:-d*1.1});note(300+m*60,.2,0,.04);setTimeout(()=>{if(vue!="ciel")return;mat=m;niv=Math.min(niv,NIVS[m].length-1);ESPACE.met({x:d*1.1});ciel();anime($(".bas"),d*60,0,260)},calme()?0:210)}
 {const z=$("#zone");let x0=null,y0=0,dx=0,tape=false;z.onclick=()=>{if(tape){tape=false;sol()}};z.onpointerdown=e=>{tape=false;x0=e.clientX;y0=e.clientY;dx=0;z.setPointerCapture(e.pointerId)};z.onpointermove=e=>{if(x0==null)return;dx=e.clientX-x0;ESPACE.met({x:dx/Math.min(innerWidth,innerHeight)})};z.onpointerup=z.onpointercancel=e=>{if(x0==null)return;x0=null;if(Math.abs(dx)>55)tourne(dx<0?1:-1);else{ESPACE.go({x:0});tape=Math.abs(dx)<8&&Math.abs(e.clientY-y0)<8&&e.type=="pointerup"}}}
 $("#att").onclick=()=>sol();
-addEventListener("keydown",e=>{if($("dialog[open]")||/^(INPUT|TEXTAREA)$/.test(e.target.tagName))return;const d=e.key=="ArrowRight"?1:e.key=="ArrowLeft"?-1:0;if(d&&vue=="ciel")tourne(d);else if(d&&vue=="livre"&&lec)d>0?lec.suite():lec.recule();if(e.key=="Escape"&&(vue=="livre"||vue=="sol"))vue=="sol"?retour("cours"):part>=0?retour(chap.id.toLowerCase()):$("#lr").click()});
+addEventListener("keydown",e=>{if($("dialog[open]")||/^(INPUT|TEXTAREA)$/.test(e.target.tagName))return;const d=e.key=="ArrowRight"?1:e.key=="ArrowLeft"?-1:0;if((e.key=="ArrowDown"||e.key=="ArrowUp")&&MONDES.includes(vue)&&!(vue=="culture"&&cu))voyage(e.key=="ArrowDown"?1:-1);else if(d&&vue=="ciel")tourne(d);else if(d&&vue=="livre"&&lec)d>0?lec.suite():lec.recule();if(e.key=="Escape"&&(vue=="livre"||vue=="sol"))vue=="sol"?retour("cours"):part>=0?retour(chap.id.toLowerCase()):$("#lr").click()});
 
 const jauge=c=>`<span class="jg" aria-label="${Math.round(av(c)*100)} % fait">${parts(c).map(p=>`<i style="--p:${p*100}%"></i>`).join("")}</span>`;
 // parties d'une planète : les longues listes sont rangées par thème
@@ -169,7 +177,7 @@ const PARTIES={"1-0":{"Analyse":"TM02 TM03 TM04 TM06 TM10 TM11 TM13 TM14","Géom
 "3-0":{"Algèbre":"MM01 MM03 MM04 MM12","Analyse":"MM02 MM05 MM06 MM07 MM08 MM09 MM10 MM11 MM15 MM16","Probabilités":"MM13 MM14"},
 "2-1":{"Ondes et signaux":"SP01 SP02 SP03 SP04 SP05 SP06","Mécanique":"SP07 SP08 SP09 SP10 SP11 SP12 SP13","Thermodynamique":"SP14 SP15 SP16 SP17 SP18","Induction et quantique":"SP19 SP20 SP21"},
 "3-1":{"Mécanique et signal":"MP01 MP02 MP03","Électromagnétisme":"MP04 MP05 MP06 MP07 MP11 MP12","Optique":"MP08 MP09 MP10","Thermodynamique":"MP13 MP14 MP17","Quantique":"MP15 MP16"}};
-function sol(){if(vue!="livre"&&vue!="sol")delete posR["sol"+niv+mat];montre("sol");ESPACE.planete(mat,niv,avP(niv,mat));const L=liste(niv,mat),Z=$("#v-sol"),G=PARTIES[niv+"-"+mat],B=[];Z.innerHTML=`<div class="ecr"><div class="tet"><button class="ret">Cours</button><h1>${MAT[mat]}</h1><p class="sous">${mat==6?"Des situations à avoir rencontrées avant le jour J.":`${NIVS[mat][niv]}, planète ${NOM[mat][niv]}`}</p></div></div>`;
+function sol(){if(vue!="livre"&&vue!="sol")delete posR["sol"+niv+mat];montre("sol");ESPACE.planete(mat,niv,avP(niv,mat));const L=liste(niv,mat),Z=$("#v-sol"),G=PARTIES[niv+"-"+mat],B=[];Z.innerHTML=`<div class="ecr"><div class="tet"><button class="ret">Univers</button><h1>${MAT[mat]}</h1><p class="sous">${mat==6?"Des situations à avoir rencontrées avant le jour J.":`${NIVS[mat][niv]}, planète ${NOM[mat][niv]}`}</p></div></div>`;
  const pris=new Set();for(const g in G||{})for(const id of G[g].split(" ")){const c=L.find(c=>c.id==id);if(c){pris.add(c);B.push([g,ligneC(c)])}}let g="";for(const c of L)if(!pris.has(c)){if(c.g)g=c.g;B.push([g,ligneC(c)])}
  $(".ret",Z).onclick=()=>retour("cours");haut(Z);rail($(".ecr",Z),paquets($(".ecr",Z),B),{k:"sol"+niv+mat});hist()}
 // recherche dans tous les chapitres
@@ -326,21 +334,24 @@ function carteRev(){const{id,n,dom,q,T,k,ch,s,j,X}=TREV.c[ci],N=TREV.c.length,P=
   A.innerHTML=`${tete?`<p class="tete">${tete}</p>`:""}<p class="lead">${ok?e==1?"Retenue : elle ne reviendra plus.":"Elle reviendra une dernière fois dans 7 jours.":"Elle reviendra dans 2 jours."}</p>${ch?"":`<p>${md(q.r)}</p>`}`;if(!ok&&(T||ch)){const z=el(`<button class="mini">${ch?"Revoir le cours":"Relire la leçon"}</button>`);z.onclick=()=>{if(ch){niv=ch.v;mat=ch.m;ouvre(ch)}else theme(T,k)};A.append(z)}
   const g=el(`<button class="go">${ici+1<N?"Suivante":"Terminer"}</button>`);g.onclick=()=>passe(1);A.append(g);setTimeout(()=>defile(A,"nearest"),60)};
  if(!ch)jeu(q,$(".jeu",P),fin);else $(".jeu",P).append(s=="a"?exo(q,j,{a:{}},ok=>fin(ok)):sousq(q,j,{},()=>{},ch.id,s,v=>fin(v)))}
-// un seul geste dans toute l'app : sur le côté, on avance ou on recule dans ce qui est ouvert. De haut en bas, on fait défiler, rien d'autre.
+// deux gestes : de haut en bas, on voyage d'un monde à l'autre (ou on redécolle vers le monde quand on est dessus) ; sur le côté, on avance ou on recule dans ce qui est ouvert.
+// Un écran qui défile garde son défilement : le voyage ne part que si le doigt se pose alors qu'on est déjà au bout.
 let passage=0;
 function passe(d){if(passage||!cu||ci<0)return;const T=cu,k=ci+d,X=$("#v-culture .crt"),va=()=>{passage=0;if(cu!=T||vue!="culture")return;if(T.tac){carteTac();const Y=$("#v-culture .crt");Y.style.animation="none";anime(Y,d*120,0,320);return}if(T.rev){if(k>=T.c.length){finRev();return}ci=k;carteRev();const Y=$("#v-culture .crt");Y.style.animation="none";anime(Y,d*120,0,320);return}if(k<0||k>=T.c.length){retour("culture-"+T.id);return}ci=k;carte();hist();const Y=$("#v-culture .crt");Y.style.animation="none";anime(Y,d*120,0,320)};
  if(calme()||!X?.animate){va();return}passage=1;const w=X.animate([{transform:X.style.transform||"none",opacity:1},{transform:`translateX(${-d*180}px)`,opacity:0}],{duration:140,easing:"ease-in",fill:"forwards"});w.onfinish=w.oncancel=va}
 // ce que le geste peut faire ici ; d = 1 pour avancer, -1 pour reculer
-function geste(d,c){if(vue=="ciel"&&!c.closest("#zone"))return{x:$(".bas"),va:()=>tourne(d)};if(vue=="culture"&&cu&&ci>=0&&$("#v-culture .crt"))return{x:$("#v-culture .crt"),va:()=>{S.gc=(S.gc||0)+1;sauve();passe(d)},non:cu.tac?d<0:cu.rev?d<0||!cu.joue:d>0&&cu.suite&&!essaye(cu,ci)};
+function geste(cote,d,c){if(!cote){const x=$("#v-"+vue);if(MONDES.includes(vue)&&!(vue=="culture"&&cu))return{x,monde:1,va:()=>voyage(d),non:!MONDES[MONDES.indexOf(vue)+d]};
+  if(d<0&&(vue=="sol"||vue=="examen"&&!xa||vue=="sprint"&&!sp.on))return{x,va:()=>retour(HM[ENTREE[vue]])};return null}
+ if(vue=="ciel"&&!c.closest("#zone"))return{x:$(".bas"),va:()=>tourne(d)};if(vue=="culture"&&cu&&ci>=0&&$("#v-culture .crt"))return{x:$("#v-culture .crt"),va:()=>{S.gc=(S.gc||0)+1;sauve();passe(d)},non:cu.tac?d<0:cu.rev?d<0||!cu.joue:d>0&&cu.suite&&!essaye(cu,ci)};
  if(vue=="livre"&&lec)return{x:$("#lp .pg"),va:()=>d>0?lec.suite():lec.recule(),non:d>0?!lec.peut.av:!lec.peut.re};return null}
-$$(".vue").forEach(P=>{let g=null;const lache=q=>{const X=q.a.x,t=X.style.transform;X.style.transform="";if(!calme()&&X.animate&&t)X.animate([{transform:t},{transform:"none"}],{duration:220,easing:"cubic-bezier(.2,.8,.3,1)"})},
+$$(".vue").forEach(P=>{let g=null;const lache=q=>{if(q.a.monde)ESPACE.go({y:q.e.y});const X=q.a.x,t=X.style.transform;X.style.transform="";if(!calme()&&X.animate&&t)X.animate([{transform:t},{transform:"none"}],{duration:220,easing:"cubic-bezier(.2,.8,.3,1)"})},
  large=e=>{for(;e&&e!=P;e=e.parentElement)if(e.scrollWidth>e.clientWidth+1&&/auto|scroll/.test(getComputedStyle(e).overflowX)&&e.id!="lp")return true};
- P.addEventListener("touchstart",e=>{if(g&&g.a)lache(g);const t=e.touches[0];g=e.touches.length==1&&!passage&&!e.target.closest("input")?{x:t.clientX,y:t.clientY,c:e.target}:null},{passive:true});
+ P.addEventListener("touchstart",e=>{if(g&&g.a)lache(g);const t=e.touches[0],B=[P,e.target.closest(".pl")].filter(Boolean);g=e.touches.length==1&&!passage&&!e.target.closest("input")?{x:t.clientX,y:t.clientY,c:e.target,haut:B.every(c=>c.scrollTop<=1),bas:B.every(c=>c.scrollTop+c.clientHeight>=c.scrollHeight-2)}:null},{passive:true});
  P.addEventListener("touchmove",e=>{if(!g)return;const x=e.touches[0].clientX-g.x,y=e.touches[0].clientY-g.y;
-  if(!g.a){if(Math.abs(x)<8&&Math.abs(y)<8)return;const d=x<0?1:-1;
-   g.a=e.cancelable&&Math.abs(x)>Math.abs(y)*1.2&&!(g.x<20||g.x>innerWidth-20||large(g.c))&&geste(d,g.c)||null;if(!g.a){g=null;return}g.d=d}
-  e.preventDefault();g.m=g.d>0?Math.min(0,x):Math.max(0,x);const k=g.m*(g.a.non?.12:.45);g.a.x.style.animation="none";g.a.x.style.transform=`translateX(${k}px)`},{passive:false});
- P.addEventListener("touchend",()=>{const q=g;g=null;if(!q||!q.a)return;if(Math.abs(q.m)>60&&!q.a.non){q.a.va();if(!passage)q.a.x.style.transform=""}else lache(q)});
+  if(!g.a){if(Math.abs(x)<8&&Math.abs(y)<8)return;const h=Math.abs(x)>Math.abs(y)*1.2,v=Math.abs(y)>Math.abs(x)*1.2,d=(h?x:y)<0?1:-1;
+   g.a=e.cancelable&&(h?!(g.x<20||g.x>innerWidth-20||large(g.c)):v&&(d>0?g.bas:g.haut))&&geste(h,d,g.c)||null;if(!g.a){g=null;return}g.h=h;g.d=d;g.e=ESPACE.cible()}
+  e.preventDefault();{const m=g.h?x:y;g.m=g.d>0?Math.min(0,m):Math.max(0,m)}const k=g.m*(g.a.non?.12:.45);g.a.x.style.animation="none";g.a.x.style.transform=g.h?`translateX(${k}px)`:`translateY(${k}px)`;if(g.a.monde)ESPACE.met({y:g.e.y-k*1.5/Math.min(innerWidth,innerHeight)})},{passive:false});
+ P.addEventListener("touchend",()=>{const q=g;g=null;if(!q||!q.a)return;if(Math.abs(q.m)>(q.h?60:70)&&!q.a.non){q.a.va();if(!passage)q.a.x.style.transform=""}else lache(q)});
  P.addEventListener("touchcancel",()=>{if(g?.a)lache(g);g=null})});
 
 /* ---------- examens blancs ---------- */
@@ -407,16 +418,12 @@ const NOMN=()=>NIVS[S.vu.m]?.[S.vu.v]||SCI[0],duN=()=>CHAP.filter(c=>c.w&&NIVS[c
 function enCours(){let c=S.rep&&CHAP.find(c=>c.id==S.rep.c&&c.w&&c.w<3);if(c&&av(c)>=.99)c=null;return c||CHAP.filter(c=>c.w&&c.w<3&&S.c[c.id]?.t&&av(c)>0&&av(c)<.99).sort((a,b)=>S.c[b.id].t-S.c[a.id].t)[0]}
 function ouJ(c){const s=S.c[c.id]||{};if(S.rep?.c==c.id&&!(S.rep.p==1&&s.c&&parts(c)[1]==1))return S.rep.p;const p=parts(c).findIndex((x,i)=>x<.99&&i>0);return p<0?1:c.w==1&&p>2?2:p}
 function reprends(c,p=ouJ(c)){niv=c.v;mat=c.m;mode=null;ouvre(c,p)}
-function accueil(){rattrape();cu=null;xa=null;montre("jour");const V=$("#v-jour"),c=enCours(),n=dues().length;let f=0,o=S.d[jour()]?0:-1;while(S.d[jour(o)]){f++;o--}const p=c&&ouJ(c),s=c&&S.c[c.id]||{},N=pct(duN());
- V.innerHTML=`<div class="in jr"><h1>Aujourd’hui</h1></div>`;const Z=$(".in",V),k=h=>{const x=el(`<section class="crd">${h}</section>`);Z.append(x);return x};
- if(c){const x=k(`<small>${p==1?s.L?`Reprendre, leçon ${Math.min((S.rep?.c==c.id&&S.rep.p==1?S.rep.i:s.z||0)+1,s.L)} sur ${s.L}`:"Reprendre le cours":`Reprendre, ${(p==3?type(c):PART[p]).toLowerCase()}`}</small><h2>${inse(c.t)}</h2><small>${lieu(c)}</small><div class="voie"><i style="width:${av(c)*100}%"></i></div><button class="go">Continuer</button>`);x.dataset.m=c.m;$(".go",x).onclick=()=>reprends(c)}
- else{const x=k(`<h2>Choisis ton premier chapitre</h2><p>Tu le retrouveras ici pour le reprendre en un appui.</p><button class="go">Voir les cours</button>`);$(".go",x).onclick=()=>racine("cours")}
- {const x=k(`<h3>À revoir</h3><p>${n?`${pl(n,"question")} que tu avais ratée${n>1?"s":""} revien${n>1?"nent":"t"} aujourd’hui.`:"Rien pour aujourd’hui. Une question ratée revient ici après 2 jours."}</p>${n?`<button class="go sec2">Revoir</button>`:""}`);if(n)$(".go",x).onclick=()=>revoir()}
- k(`<h3>${f>1?f+" jours d’affilée":"Ta semaine"}</h3><div class="sem">${[-6,-5,-4,-3,-2,-1,0].map(o=>{const d=new Date();d.setDate(d.getDate()+o);return`<div><i class="${S.d[jour(o)]?"plein":""}"></i>${"DLMMJVS"[d.getDay()]}</div>`}).join("")}</div>`);
- k(`<div class="nvx"><h3>${NOMN()}</h3><b>${ecrisP(N)}</b></div><div class="voie"><i style="width:${N}%"></i></div>`);hist()}
-function entrainer(){rattrape();cu=null;xa=null;montre("train");const V=$("#v-train"),E=erreurs().length,c=enCours(),q=c&&[2,3,4].find(i=>parts(c)[i]<.99&&(c.w>1||i==2)),ex=EXAMENS.filter(x=>S.e[x.id]?.m!=null).length,ouv=EXAMENS.find(x=>S.e[x.id]?.d&&!S.e[x.id].f);V.innerHTML=`<div class="in jr"><h1>S’entraîner</h1></div>`;const Z=$(".in",V);
- {const x=el(`<section class="crd"><h3>Mes erreurs</h3><p>${E?`${pl(E,"question")} de cours à refaire, une par écran.`:"Aucune erreur à refaire dans tes cours."}</p>${E?`<button class="go">Refaire</button>`:""}</section>`);Z.append(x);if(E)$(".go",x).onclick=()=>revoir(1)}
- [["Exercices du chapitre",q?`${c.t} : ${(q==3?type(c):PART[q]).toLowerCase()}`:"Choisis un chapitre, puis Application",()=>q?reprends(c,q):racine("cours")],["Sprint",`60 secondes de calcul, programme de première. ${S.best?"Record : "+S.best:"Pas encore joué"}`,()=>{montre("sprint");hist()}],["Examens blancs",ouv?`${ouv.t} en cours`:`Maths, fin de première. ${ex?`${ex} sur ${EXAMENS.length} faits`:EXAMENS.length+" sujets de 2 heures"}`,examens]].forEach(([t,s,f])=>{const b=el(`<button class="crd lnk"><h3>${t}</h3><p>${inse(s)}</p></button>`);b.onclick=f;Z.append(b)});hist()}
+function accueil(){rattrape();cu=null;xa=null;const c=enCours(),n=dues().length;astre={m:c?c.m:S.vu.m,v:c?c.v:S.vu.v};montre("jour");let f=0,o=S.d[jour()]?0:-1;while(S.d[jour(o)]){f++;o--}const V=$("#v-jour"),p=c&&ouJ(c),s=c&&S.c[c.id]||{},N=pct(duN());V.dataset.m=astre.m;
+ const ou=c&&(p==1?s.L?`leçon ${Math.min((S.rep?.c==c.id&&S.rep.p==1?S.rep.i:s.z||0)+1,s.L)} sur ${s.L}`:"cours":(p==3?type(c):PART[p]).toLowerCase());
+ V.innerHTML=`<div class="mon"><h1 class="tm">Aujourd’hui</h1><button class="orb" aria-label="${c?"Continuer":"Voir les cours"}"></button><div class="bas"><p>${c?`${lieu(c)} · ${ou}`:"Ton voyage commence ici"}</p><h1 class="tc">${c?inse(c.t):"Choisis ta première planète"}</h1>${c?`<div class="voie"><i style="width:${av(c)*100}%"></i></div>`:""}<button class="go">${c?"Continuer":"Explorer l’univers"}</button></div><div class="lun"><button class="crd" id="jr"><b>${n}</b><small>${n>1?"questions":"question"} à revoir</small></button><button class="crd" id="jn"><b>${ecrisP(N)}</b><small>de ${NOMN()}</small></button></div><div class="crd sm"><div class="sem">${[-6,-5,-4,-3,-2,-1,0].map(o=>{const d=new Date();d.setDate(d.getDate()+o);return`<div><i class="${S.d[jour(o)]?"plein":""}"></i>${"DLMMJVS"[d.getDay()]}</div>`}).join("")}</div></div></div>`;
+ const va=()=>c?reprends(c):racine("cours");$(".go",V).onclick=va;$(".orb",V).onclick=va;$("#jr").disabled=!n;$("#jr").onclick=()=>revoir();$("#jn").onclick=()=>menu(1);orbite($(".orb",V));hist()}
+function entrainer(){rattrape();cu=null;xa=null;astre={m:1,v:0};montre("train");const V=$("#v-train"),E=erreurs().length,c=enCours(),q=c&&[2,3,4].find(i=>parts(c)[i]<.99&&(c.w>1||i==2)),ex=EXAMENS.filter(x=>S.e[x.id]?.m!=null).length,ouv=EXAMENS.find(x=>S.e[x.id]?.d&&!S.e[x.id].f);V.innerHTML=`<div class="mon"><h1 class="tm">S’entraîner</h1><div class="orb"></div><div class="lst"></div></div>`;
+ [["Mes erreurs",E?`${pl(E,"question")} à refaire, une par écran`:"Rien à refaire dans tes cours",E&&(()=>revoir(1))],["Exercices du chapitre",q?`${c.t} : ${(q==3?type(c):PART[q]).toLowerCase()}`:"Choisis d’abord un chapitre",()=>q?reprends(c,q):racine("cours")],["Sprint",`60 secondes de calcul. ${S.best?"Record : "+S.best:"Pas encore joué"}`,()=>{montre("sprint");hist()}],["Examens blancs",ouv?`${ouv.t} en cours`:ex?`${ex} sur ${EXAMENS.length} faits`:`${EXAMENS.length} sujets de maths, 2 heures`,examens]].forEach(([t,s,f])=>{const b=el(`<button class="crd lnk"><h3>${t}</h3><p>${inse(s)}</p></button>`);b.disabled=!f;b.onclick=f;$(".lst",V).append(b)});orbite($(".orb",V));hist()}
 const quitteSprint=()=>{if(sp.on){sp.on=false;$("#v-sprint").classList.remove("jeu")}},menu=o=>{const m=$("#menu");if(o&&!m.open){etatMenu();$("#tr").hidden=true;$("#cm").textContent="";m.showModal();m.focus();m.scrollTop=0}else if(!o&&m.open)m.close()};
 // progression du niveau, matière par matière
 function etatMenu(){const L=duN(),p=pct(L);$("#mp span").textContent="Ta progression, "+NOMN();$("#mp b").textContent=ecrisP(p);$("#mp .voie i").style.width=p+"%";$("#mx").innerHTML=[...new Set(L.map(c=>c.m))].map(m=>{const K=L.filter(c=>c.m==m);return`<div class="niv"><span>${MAT[m]}</span><div class="voie"><i style="width:${pct(K)}%"></i></div><b>${K.filter(c=>av(c)>=.99).length} / ${K.length}</b></div>`}).join("");etatMenu.son?.()}
@@ -425,10 +432,10 @@ $("#cop").onclick=async()=>{const z=btoa(unescape(encodeURIComponent(JSON.string
  const s=$("#son"),m=()=>{s.setAttribute("aria-pressed",!!S.son);s.classList.toggle("non",!S.son)};etatMenu.son=m;s.onclick=()=>{S.son=!S.son;sauve();m();bon()}}
 $("#trb").onclick=()=>{const t=$("#tr");t.hidden=!t.hidden;if(!t.hidden)$("#menu").scrollTop=1e4};
 $("#mb").onclick=()=>menu(1);$("#menu").onclick=e=>{if(e.target.id=="menu")menu(0)};$("#mf").onclick=()=>menu(0);
-$$("#barre button").forEach(b=>b.onclick=()=>{note(260,.15,0,.04);racine(b.dataset.h)});
+$$("#barre button").forEach(b=>b.onclick=()=>{const d=MONDES.indexOf(b.dataset.v)-MONDES.indexOf(ENTREE[vue]);d&&!(vue=="culture"&&cu)?voyage(d):racine(b.dataset.h)});
 $("#v-sprint .ret").onclick=()=>{quitteSprint();retour("entrainer")};$("#chx").onclick=cherche;
 document.addEventListener("gesturestart",e=>e.preventDefault());
-let large0=innerWidth;addEventListener("resize",()=>{if(vue=="sol"&&innerWidth!=large0)sol();else if(vue=="ciel")ciel();else montre(vue);large0=innerWidth});
+let large0=innerWidth;addEventListener("resize",()=>{if(vue=="sol"&&innerWidth!=large0)sol();else if(vue=="ciel")ciel();else if(vue=="jour")accueil();else if(vue=="train")entrainer();else montre(vue);large0=innerWidth});
 THEME.suivre(()=>{if(vue=="culture")cu?teinte(cu):culture()});
 route();requestAnimationFrame(boucle);
 if("serviceWorker"in navigator&&/github\.io$|^localhost$/.test(location.hostname)){const W=navigator.serviceWorker,avant=!!W.controller,t0=Date.now();
